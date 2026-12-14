@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Future Arlington: Ballston</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div id="map"></div>
+    <header>
+      <h1>Future Arlington <span>Ballston proof of concept</span></h1>
+      <div class="toggle" role="group" aria-label="View mode (press T)">
+        <button id="today" type="button" aria-pressed="false">Today</button>
+        <button id="future" type="button" aria-pressed="true">Future</button>
+      </div>
+    </header>
+    <aside id="panel">
+      <fieldset id="filters"><legend>Status</legend></fieldset>
+      <h2>Projects (<span id="count">0</span>)</h2>
+      <ul id="list"></ul>
+      <button id="reset" type="button">Reset view</button>
+      <p class="note">Unofficial. Massing is approximate and plans change.</p>
+    </aside>
+    <section id="card" hidden aria-live="polite"></section>
+    <div id="banner" role="status" hidden></div>
+    <script type="module" src="/src/viewer/main.ts"></script>
+  </body>
+</html>

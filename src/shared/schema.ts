@@ -1,0 +1,69 @@
+import { z } from 'zod';
+
+const lonLat = z.tuple([z.number().min(-77.2).max(-77.0), z.number().min(38.8).max(38.95)]);
+
+export const Polygon = z.object({
+  type: z.literal('Polygon'),
+  coordinates: z.array(z.array(lonLat).min(4)).min(1),
+});
+
+export const Status = z.enum(['proposed', 'approved', 'under_construction', 'complete']);
+
+export const Mass = z.object({
+  name: z.string(),
+  footprint: Polygon,
+  baseM: z.number().min(0),
+  topM: z.number().positive().max(200),
+  use: z.enum(['residential', 'office', 'retail', 'hotel', 'mixed', 'parking', 'civic']).optional(),
+  roof: z.enum(['flat', 'mechanical_penthouse']).optional(),
+});
+
+export const Project = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string(),
+  caseNumbers: z.array(z.string()),
+  address: z.string(),
+  neighborhood: z.string(),
+  status: Status,
+  statusHistory: z.array(z.object({ status: Status, date: z.string(), note: z.string().optional() })),
+  dates: z.object({
+    filed: z.string().optional(),
+    approved: z.string().optional(),
+    constructionStart: z.string().optional(),
+    expectedCompletion: z.string().optional(),
+  }),
+  program: z.object({
+    residentialUnits: z.number().int().optional(),
+    officeSqFt: z.number().optional(),
+    retailSqFt: z.number().optional(),
+    hotelRooms: z.number().int().optional(),
+    parkingSpaces: z.number().int().optional(),
+  }),
+  heightFt: z.number().positive(),
+  stories: z.number().int().positive(),
+  masses: z.array(Mass).min(1),
+  demolition: z.array(Polygon).min(1),
+  /** WGS84 ellipsoidal height of grade; only used on the Google tiles. */
+  groundElevationM: z.number(),
+  sources: z.array(
+    z.object({
+      kind: z.enum(['staff_report', 'rendering', 'news', 'gis', 'other']),
+      title: z.string(),
+      url: z.url(),
+      retrieved: z.string(),
+    }),
+  ),
+  credits: z.object({ architect: z.string().optional(), developer: z.string().optional() }),
+  extraction: z.object({
+    model: z.string(),
+    extractedAt: z.string(),
+    reviewedAt: z.string().optional(),
+    reviewer: z.string().optional(),
+    lowConfidenceFields: z.array(z.string()),
+  }),
+  notes: z.string().optional(),
+});
+
+export type Project = z.infer<typeof Project>;
+export type Status = z.infer<typeof Status>;
+export type Polygon = z.infer<typeof Polygon>;

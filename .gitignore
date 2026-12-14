@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/projects.json
+data/pdfs/
+.env
+.env.*
+!.env.google
+!.env.example

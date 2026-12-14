@@ -1,0 +1,437 @@
+{
+  "id": "ballston-macys",
+  "name": "Ballston Macy's redevelopment",
+  "caseNumbers": [
+    "SP-193"
+  ],
+  "address": "685 N. Glebe Rd",
+  "neighborhood": "Ballston",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-17"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-03-01",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "approved": "2022-12-17",
+    "constructionStart": "2026-03-01",
+    "expectedCompletion": "2027"
+  },
+  "program": {
+    "residentialUnits": 553,
+    "retailSqFt": 40400
+  },
+  "heightFt": 198.2,
+  "stories": 16,
+  "masses": [
+    {
+      "name": "South building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.11226,
+              38.879084
+            ],
+            [
+              -77.111847,
+              38.878792
+            ],
+            [
+              -77.111827,
+              38.878831
+            ],
+            [
+              -77.111816,
+              38.878853
+            ],
+            [
+              -77.111763,
+              38.87896
+            ],
+            [
+              -77.111746,
+              38.878994
+            ],
+            [
+              -77.111594,
+              38.879299
+            ],
+            [
+              -77.112153,
+              38.879299
+            ],
+            [
+              -77.112231,
+              38.879142
+            ],
+            [
+              -77.112241,
+              38.879122
+            ],
+            [
+              -77.11226,
+              38.879084
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 54.3,
+      "use": "mixed"
+    },
+    {
+      "name": "North building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.112109,
+              38.879389
+            ],
+            [
+              -77.11155,
+              38.879389
+            ],
+            [
+              -77.11136,
+              38.879771
+            ],
+            [
+              -77.11136,
+              38.879865
+            ],
+            [
+              -77.11136,
+              38.879874
+            ],
+            [
+              -77.111409,
+              38.87988
+            ],
+            [
+              -77.111563,
+              38.879897
+            ],
+            [
+              -77.111717,
+              38.879909
+            ],
+            [
+              -77.111847,
+              38.879915
+            ],
+            [
+              -77.111853,
+              38.879902
+            ],
+            [
+              -77.112109,
+              38.879389
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 54.3,
+      "use": "mixed"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.111947,
+              38.879389
+            ],
+            [
+              -77.111711,
+              38.879389
+            ],
+            [
+              -77.111519,
+              38.879774
+            ],
+            [
+              -77.111581,
+              38.879781
+            ],
+            [
+              -77.111729,
+              38.879792
+            ],
+            [
+              -77.111747,
+              38.879793
+            ],
+            [
+              -77.111947,
+              38.879389
+            ]
+          ]
+        ]
+      },
+      "baseM": 54.3,
+      "topM": 60.4,
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.111784,
+            38.878818
+          ],
+          [
+            -77.111773,
+            38.87884
+          ],
+          [
+            -77.11172,
+            38.878947
+          ],
+          [
+            -77.111703,
+            38.878981
+          ],
+          [
+            -77.111314,
+            38.879763
+          ],
+          [
+            -77.111314,
+            38.879765
+          ],
+          [
+            -77.111313,
+            38.879766
+          ],
+          [
+            -77.111314,
+            38.879865
+          ],
+          [
+            -77.111314,
+            38.879897
+          ],
+          [
+            -77.111314,
+            38.879899
+          ],
+          [
+            -77.111314,
+            38.8799
+          ],
+          [
+            -77.111316,
+            38.879902
+          ],
+          [
+            -77.111317,
+            38.879903
+          ],
+          [
+            -77.111319,
+            38.879904
+          ],
+          [
+            -77.111321,
+            38.879905
+          ],
+          [
+            -77.111323,
+            38.879906
+          ],
+          [
+            -77.111402,
+            38.879915
+          ],
+          [
+            -77.111402,
+            38.879916
+          ],
+          [
+            -77.111557,
+            38.879932
+          ],
+          [
+            -77.111558,
+            38.879933
+          ],
+          [
+            -77.111713,
+            38.879945
+          ],
+          [
+            -77.111714,
+            38.879945
+          ],
+          [
+            -77.11187,
+            38.879952
+          ],
+          [
+            -77.111872,
+            38.879952
+          ],
+          [
+            -77.111874,
+            38.879951
+          ],
+          [
+            -77.111876,
+            38.87995
+          ],
+          [
+            -77.111878,
+            38.879949
+          ],
+          [
+            -77.11188,
+            38.879948
+          ],
+          [
+            -77.111881,
+            38.879946
+          ],
+          [
+            -77.111896,
+            38.879915
+          ],
+          [
+            -77.112275,
+            38.879155
+          ],
+          [
+            -77.112285,
+            38.879135
+          ],
+          [
+            -77.112312,
+            38.879079
+          ],
+          [
+            -77.112313,
+            38.879078
+          ],
+          [
+            -77.112313,
+            38.879076
+          ],
+          [
+            -77.112312,
+            38.879074
+          ],
+          [
+            -77.112312,
+            38.879072
+          ],
+          [
+            -77.112311,
+            38.879071
+          ],
+          [
+            -77.112309,
+            38.87907
+          ],
+          [
+            -77.11184,
+            38.878738
+          ],
+          [
+            -77.111839,
+            38.878737
+          ],
+          [
+            -77.111837,
+            38.878737
+          ],
+          [
+            -77.111834,
+            38.878736
+          ],
+          [
+            -77.111832,
+            38.878736
+          ],
+          [
+            -77.11183,
+            38.878736
+          ],
+          [
+            -77.111828,
+            38.878737
+          ],
+          [
+            -77.111826,
+            38.878738
+          ],
+          [
+            -77.111824,
+            38.878739
+          ],
+          [
+            -77.111823,
+            38.87874
+          ],
+          [
+            -77.111822,
+            38.878742
+          ],
+          [
+            -77.111784,
+            38.878818
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 48.7,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff report, 685 & 701 N. Glebe Rd",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/commissions/documents/transportation/22_12_01_tc/macys-draft-staff-report-11.28-2022.pdf",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "kind": "news",
+      "title": "ARLnow: first move-ins expected next year",
+      "url": "https://www.arlnow.com/2026/08/03/new-apartments-at-former-macys-site-in-ballston-expect-first-move-ins-next-year/",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-13"
+    }
+  ],
+  "credits": {
+    "developer": "Insight Property Group",
+    "architect": "SK+I Architecture"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-13",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "stories",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Heights are the staff report main roof (178.2 ft) and mechanical penthouse (198.2 ft). Later reporting says 15 stories. The split into two buildings is approximate."
+}
