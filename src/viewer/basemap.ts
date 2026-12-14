@@ -20,12 +20,33 @@ export async function googleBasemap(viewer: Cesium.Viewer, key: string): Promise
   viewer.scene.globe.show = false;
   const clipping = new Cesium.ClippingPolygonCollection();
   tileset.clippingPolygons = clipping;
+
+  // Clipping removes the ground along with the building and the globe is hidden, so a
+  // cleared site would show as a black hole. Fill each one with a flat slab, top just
+  // below grade, deep enough to close the sides where the surrounding ground is lower.
+  let pads: Cesium.Entity[] = [];
+
   return {
     groundFor: (p) => p.groundElevationM,
     clear(projects) {
       clipping.removeAll();
+      for (const pad of pads) viewer.entities.remove(pad);
+      pads = [];
       for (const p of projects) {
-        for (const d of p.demolition) clipping.add(new Cesium.ClippingPolygon({ positions: toPositions(d) }));
+        for (const d of p.demolition) {
+          const positions = toPositions(d);
+          clipping.add(new Cesium.ClippingPolygon({ positions }));
+          pads.push(
+            viewer.entities.add({
+              polygon: {
+                hierarchy: new Cesium.PolygonHierarchy(positions),
+                height: p.groundElevationM - 0.2,
+                extrudedHeight: p.groundElevationM - 8,
+                material: Cesium.Color.fromCssColorString('#8b8a82'),
+              },
+            }),
+          );
+        }
       }
     },
   };
