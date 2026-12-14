@@ -135,7 +135,7 @@ A full-screen 3D map of Arlington built on photorealistic imagery. You switch be
 |---|---|
 | Project already partly built in the Google imagery | Still clipped and replaced by its massing in Future mode. |
 | Two projects with overlapping demolition areas (e.g. phases) | Union the polygons; if needed, show phases selected by the timeline. |
-| Project has no geometry yet (extracted but not reviewed) | Hidden from the map; listed with a "location pending" chip if `extraction.reviewedAt` is missing (dev builds only). |
+| Project has no geometry yet (written but not reviewed) | Hidden from the map; listed with a "location pending" chip if `extraction.reviewedAt` is missing (dev builds only). |
 | Withdrawn or denied project | Kept in the data with that status, never shown in the viewer. |
 | Very tall towers next to the camera limits | Camera height limits don't apply to masses; picking still works. |
 | Slow device | Lower tile detail (`maximumScreenSpaceError`), turn off translucency. |
@@ -147,7 +147,7 @@ A full-screen 3D map of Arlington built on photorealistic imagery. You switch be
 - **Privacy:** no analytics or cookies in the MVP; searches go only to the geocoder.
 
 ## 8. Out of scope for this spec
-- How the review editor works internally (see ARCHITECTURE §6.3).
+- How projects are added (see [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md)).
 - Accounts, comments or user contributions.
 
 ## 9. Open questions

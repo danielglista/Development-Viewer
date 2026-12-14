@@ -26,11 +26,12 @@ This document covers the technology choices, system structure, data model and da
 ```
 ┌──────────────────────── OFFLINE (owner's machine) ────────────────────────┐
 │                                                                            │
-│  Staff report PDFs ──► [1] Extract ──► draft JSON ──► [2] Review Editor ──►│──► data/projects/*.json
-│  (downloaded by hand)   (Claude API)   (per project)   (browser, dev only) │        (source of truth)
+│  Staff report PDFs ──► [1] Claude Code ──► data/projects/*.json            │
+│  (downloaded by hand)     writes record     (source of truth)              │
+│                           owner checks it                                  │
 │                                                                            │
-│                         [3] Build ── validates + merges ──► public/projects.json
-│                              └─ (Phase 3) builds glTF models ──► public/models/*.glb
+│                        [2] Build ── validates + merges ──► public/projects.json
+│                             └─ (Phase 3) builds glTF models ──► public/models/*.glb
 └────────────────────────────────────────────────────────────────────────────┘
                                         │  static deploy
                                         ▼
@@ -49,16 +50,16 @@ There is no backend server. The deployed site is static files plus API calls fro
 
 | Concern | Choice | Notes / alternatives considered |
 |---|---|---|
-| Language | **TypeScript** everywhere (viewer, editor, pipeline) | One language for the whole project; Node runs the pipeline scripts. |
-| Build tool | **Vite** | Fast dev server; multi-page build gives the viewer and editor separate entry points. A Vite middleware plugin lets the editor save files. |
+| Language | **TypeScript** everywhere (viewer, pipeline) | One language for the whole project; Node runs the build script. |
+| Build tool | **Vite** | Fast dev server and static build. |
 | 3D globe engine | **CesiumJS** | Native 3D Tiles support, `createGooglePhotorealistic3DTileset()`, **clipping polygons** (`ClippingPolygonCollection`), first-person cameras, shadows and sun position. *Rejected:* Google Maps JS 3D (can't hide existing buildings); three.js + `3d-tiles-renderer` (we'd have to rebuild globe navigation ourselves). |
 | Base imagery | **Google Map Tiles API — Photorealistic 3D Tiles** | Billed per root tileset request (one per session of up to 3 hours). 1,000 free per month, then about $6 per 1,000 (check current pricing). |
 | Fallback / dev base map | Cesium World Terrain or ellipsoid + **OSM Buildings** or plain extrusions | Used in dev mode and when the quota is used up, so it doesn't spend Google quota. Cesium ion services need a free ion token (non-commercial use is fine). |
 | Address search | **Google Geocoding API** (separate SKU and free allowance) *or* Nominatim | Results restricted to the Arlington bounding box. Nominatim's usage policy requires debouncing and attribution. Pick one in implementation. |
-| PDF extraction | **Claude API** (`@anthropic-ai/sdk`, model `claude-opus-5-5`) | PDF document input plus structured outputs (`output_config.format`) for schema-valid JSON. Adaptive thinking, `effort: "high"`. Optionally the Batch API (50% off) for bulk runs. |
+| Adding projects | **Claude Code**, following [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md) | No extraction script, editor or API key. *Deferred:* a Claude API script and a drag-the-corners editor, worth it only if there are many more projects or other contributors. |
 | Polygon math | **@turf/turf** | Area, centroid, buffering clip polygons, checking that a footprint sits inside its parcel. |
 | glTF building (Phase 3) | **@gltf-transform/core** + **earcut** | Extrude footprints into meshes, add facade textures, write `.glb`. Node only; no Blender required. |
-| Schema validation | **zod** | One schema shared by the extraction output, editor and build step. Also generates the JSON Schema for Claude's structured output. |
+| Schema validation | **zod** | One schema shared by the viewer and the build step. |
 | Hosting | **Cloudflare Pages** (or GitHub Pages) | Free static hosting. The Google API key is restricted by HTTP referrer to the production domain. |
 | Version control | git + GitHub | PDFs are **not** committed (too large); only their metadata and source URLs are. |
 
@@ -68,17 +69,12 @@ There is no backend server. The deployed site is static files plus API calls fro
 /docs                    specs (this file, FEATURE_SPEC.md)
 /src
   /viewer                viewer app (index.html entry)
-  /editor                review editor (editor.html entry; dev server only, never deployed)
-  /shared                zod schemas, geometry helpers, Cesium setup used by both
+  /shared                zod schema
 /pipeline
-  extract.ts             PDF → draft project JSON (Claude API)
   build.ts               validate + merge → public/projects.json (+ GLBs in Phase 3)
-  prompts/               extraction prompt text
 /data
   /pdfs                  local staff reports (gitignored)
-  /drafts                raw extraction output, one file per project
   /projects              reviewed source-of-truth JSON, one file per project
-  /gis                   cached Arlington GIS layers (parcels, footprints) as GeoJSON
 /public
   projects.json          generated; what the viewer loads
   /models                generated GLBs (Phase 3)
@@ -133,35 +129,19 @@ Mass {
 
 ## 6. Pipeline
 
-### 6.1 Ingest (manual)
-The owner downloads staff reports from the County Board agenda or site plan pages into `data/pdfs/`, named `<case>_<yyyy-mm>_<doc>.pdf`. They write down each source URL and download date in `data/pdfs/index.csv`.
+### 6.1 Add a project
+The owner downloads a staff report into `data/pdfs/`, and Claude Code writes `data/projects/<id>.json` from it: facts from the county documents, footprints placed inside county parcel outlines. The owner checks the facts and the result in the viewer before the record is marked reviewed. The steps are in [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md).
 
-### 6.2 Extract — `pipeline/extract.ts <pdf> [--project <id>]`
-- Sends the PDF to Claude as a `document` block, with an extraction prompt and a JSON schema generated from zod (structured outputs).
-- What it pulls out: name, case numbers, address, status, dates, program numbers, height and stories, a list of masses described in words (e.g. "7-story podium, 22-story tower set back 15 ft from N. Glebe Rd"), setbacks, step-backs, architect, developer, the page numbers each value came from, and a confidence flag for each field.
-- **It does not try to produce coordinates.** Site plan drawings aren't georeferenced, so placing the footprint is the editor's job.
-- Output goes to `data/drafts/<id>.json`.
-- **Limits:** requests are capped at 32 MB and 600 pages. Bigger reports are uploaded with the Files API, or split so only the narrative and key drawing pages are sent.
-- **Cost estimate:** a 100–150 page report is roughly 150–400k input tokens, so about $1–2 per report on Opus 5.5 ($4 per million input tokens), or half that with the Batch API. To be confirmed by measuring the first few reports.
-- **Auth:** run `ant auth login` once, or set `ANTHROPIC_API_KEY`. Keys are never committed.
-
-### 6.3 Review editor (dev-only browser tool)
-- Opens a draft next to a Cesium map centered on the address, with Arlington parcel and building-footprint layers on top.
-- The owner traces each mass footprint by clicking corners. Snapping to parcel edges is optional. They set base and top height for each mass, then draw or accept the demolition polygon (by default the parcel, buffered 1 m).
-- The owner can open the PDF next to the map at the cited page, to check values flagged as low confidence.
-- Saving writes `data/projects/<id>.json` through a Vite dev-server endpoint and fills in `extraction.reviewedAt`.
-- Grade elevation is computed when you save (see §7).
-
-### 6.4 Build — `pipeline/build.ts`
+### 6.2 Build — `pipeline/build.ts`
 - Validates every project against the schema and checks geometry: footprints are valid polygons inside or near the demolition area, and heights are in range. The checked numbers must match the report: if the tallest mass's `topM` differs from `heightFt` by more than 5%, it fails with a warning.
 - Merges everything into `public/projects.json` for the viewer.
 - Phase 3: builds one `.glb` per project from its masses and facade textures.
 
 ## 7. Coordinates and heights (high-risk area)
 
-- Google 3D Tiles and Cesium use **WGS84 ellipsoidal heights**. In Arlington the geoid sits about **33 m below** the ellipsoid. A building placed using sea-level heights would sink about 33 m into the ground.
-- **Approach:** store heights relative to grade, and store the ellipsoidal grade height once per project (`groundElevationM`). The editor samples it with `scene.sampleHeightMostDetailed` on the Google tileset at several points **just outside** the footprint, on sidewalk or street, and takes the median. Sampling inside the footprint would hit the roof of the building being demolished.
-- A fallback that doesn't depend on Google: the county or state LiDAR ground model (NAVD88) plus a geoid conversion. Use it if the sampled values look noisy.
+- Google 3D Tiles and Cesium use **WGS84 ellipsoidal heights**. In Arlington the geoid sits about **32 m below** the ellipsoid. A building placed using sea-level heights would sink about 32 m into the ground.
+- **Approach:** store heights relative to grade, and store the ellipsoidal grade height once per project (`groundElevationM`). It is the USGS ground elevation (NAVD88) on the street beside the site plus the NOAA GEOID18 height, which is about -32 m in Ballston.
+- If a building floats or sinks on the Google tiles, compare with `scene.sampleHeightMostDetailed` at points **just outside** the footprint. Sampling inside it would hit the roof of the building being demolished.
 - In the viewer, each mass becomes a polygon whose bottom and top are set from `groundElevationM` plus `baseM` and `topM` (Phase 1–2), or a GLB placed at an east-north-up frame on the footprint centroid (Phase 3).
 
 ## 8. Viewer rendering approach
@@ -193,10 +173,10 @@ The owner downloads staff reports from the County Board agenda or site plan page
 
 | Risk | Impact | Mitigation |
 |---|---|---|
-| Height or position errors (geoid, sampling the roof of the old building) | Buildings float, sink or drift | §7 sampling approach; visual QA checklist in the editor |
-| Clipping cuts too much or too little | Gaps in the street, or old buildings poking through | Buffered parcel default; adjustable in the editor |
+| Height or position errors (geoid, footprints placed by eye) | Buildings float, sink or drift | §7 elevation method; visual check in the viewer |
+| Clipping cuts too much or too little | Gaps in the street, or old buildings poking through | Buffered parcel default; adjusted by hand if needed |
 | Google pricing or terms change | Cost or loss of the base map | Fallback base map already built for dev mode |
-| Staff report formats vary | Extraction misses values | Per-field confidence and page citations; a person reviews every project |
+| Staff report formats vary | Values missed or misread | Low-confidence fields recorded; page citations; a person checks every project |
 | Projects change after approval (amendments, deferrals) | Out-of-date map | `statusHistory`, "last verified" date on cards, a recheck list sorted by age |
 | Ground-level views look poor (melted photogrammetry) | Street-level mode disappoints | Set expectations in the UI; consider Street View photo compositing later |
 | Many clipping polygons slow down rendering | Low frame rate | Clip only nearby projects; measure early |
@@ -204,7 +184,7 @@ The owner downloads staff reports from the County Board agenda or site plan page
 ## 12. Phases
 
 1. **Proof of concept:** viewer with Google tiles, 3–5 hand-written project JSONs in one neighborhood, clipping, the Today/Future toggle, extruded masses.
-2. **Pipeline:** extract script, review editor, build step; cover one full neighborhood, then the county.
+2. **Coverage:** add projects with the written process; cover one full neighborhood, then decide whether going county-wide needs more tooling.
 3. **Fidelity:** GLB builder, mechanical penthouses, facade textures, shadows and time of day.
 4. **Extras:** Street View before/after composites, phase timelines.
 
@@ -212,4 +192,3 @@ The owner downloads staff reports from the County Board agenda or site plan page
 - Which neighborhood is the proof of concept? (Ballston and Rosslyn have the most site plan activity.)
 - Should "proposed" include projects mentioned only in news coverage or early conversations with the county, or only formally filed site plans?
 - Geocoding provider: Google or Nominatim.
-- Should the editor be good enough to share with other contributors later, or stay a single-user tool?
