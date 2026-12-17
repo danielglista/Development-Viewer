@@ -54,7 +54,8 @@ export async function googleBasemap(viewer: Cesium.Viewer, key: string): Promise
 
 const BUILDINGS =
   'https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Building_Height_Polygons/MapServer/0/query';
-const BALLSTON_BBOX = '-77.1215,38.875,-77.104,38.887';
+// Ballston to Rosslyn along the Wilson/Clarendon corridor (west, south, east, north).
+const CORRIDOR_BBOX = '-77.1235,38.8735,-77.0640,38.9025';
 
 type Footprint = GeoJSON.Feature<GeoJSON.Polygon | GeoJSON.MultiPolygon, { Est_Building_Height_ft: number | null }>;
 
@@ -62,7 +63,7 @@ async function fetchBuildings(): Promise<Footprint[]> {
   const all: Footprint[] = [];
   for (let offset = 0; ; ) {
     const query = new URLSearchParams({
-      geometry: BALLSTON_BBOX,
+      geometry: CORRIDOR_BBOX,
       geometryType: 'esriGeometryEnvelope',
       inSR: '4326',
       outSR: '4326',

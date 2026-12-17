@@ -9,7 +9,7 @@ const STATUS: Record<Exclude<Status, 'complete'>, { label: string; color: string
   approved: { label: 'Approved', color: '#2f7de1' },
   under_construction: { label: 'Under construction', color: '#e8590c' },
 };
-const HOME = { lon: -77.1152, lat: 38.8804, range: 1350, heading: 0, pitch: -42 };
+const HOME = { lon: -77.0925, lat: 38.8885, range: 4200, heading: 0, pitch: -42 };
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
