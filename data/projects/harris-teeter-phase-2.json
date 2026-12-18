@@ -1,0 +1,203 @@
+{
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "masses.topM",
+      "program.residentialUnits",
+      "status"
+    ]
+  },
+  "id": "harris-teeter-phase-2",
+  "name": "Harris Teeter site, Phase 2 (520 N Tazewell St)",
+  "caseNumbers": [
+    "SP-72",
+    "SP-315"
+  ],
+  "address": "520 N Tazewell St",
+  "neighborhood": "Ballston",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "under_construction",
+      "date": "2026-12-16",
+      "note": "Status per County tracking layer"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 195
+  },
+  "heightFt": 89.7,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "5-story wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.110401,
+              38.875723
+            ],
+            [
+              -77.11135,
+              38.876397
+            ],
+            [
+              -77.111109,
+              38.876605
+            ],
+            [
+              -77.11016,
+              38.875931
+            ],
+            [
+              -77.110401,
+              38.875723
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.1,
+      "use": "residential"
+    },
+    {
+      "name": "7-story wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.109943,
+              38.876118
+            ],
+            [
+              -77.11016,
+              38.875931
+            ],
+            [
+              -77.111109,
+              38.876605
+            ],
+            [
+              -77.110891,
+              38.876792
+            ],
+            [
+              -77.109943,
+              38.876118
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.3,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.110892,
+            38.876831
+          ],
+          [
+            -77.110884,
+            38.876834
+          ],
+          [
+            -77.110876,
+            38.876831
+          ],
+          [
+            -77.109885,
+            38.876122
+          ],
+          [
+            -77.109887,
+            38.876113
+          ],
+          [
+            -77.110426,
+            38.875645
+          ],
+          [
+            -77.110432,
+            38.875642
+          ],
+          [
+            -77.110442,
+            38.875644
+          ],
+          [
+            -77.111458,
+            38.876367
+          ],
+          [
+            -77.111456,
+            38.876377
+          ],
+          [
+            -77.111203,
+            38.876593
+          ],
+          [
+            -77.111215,
+            38.876603
+          ],
+          [
+            -77.111212,
+            38.876612
+          ],
+          [
+            -77.110963,
+            38.876826
+          ],
+          [
+            -77.110956,
+            38.876828
+          ],
+          [
+            -77.110948,
+            38.876827
+          ],
+          [
+            -77.11092,
+            38.876807
+          ],
+          [
+            -77.110892,
+            38.876831
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 47.6,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 29 Apr 2019",
+      "url": "https://arlingtonva.s3.amazonaws.com/wp-content/uploads/sites/31/2019/04/HarrisTeeter_SPRC1.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {},
+  "notes": "Residential \"Building 2\" of the Harris Teeter redevelopment: 5 stories on the southwest side stepping up to 7 (parapet 89 ft 8 in). Heights, stories and building positions are from the April 2019 SPRC #1 presentation (the first review draft); the approved design may differ. Unit counts and status are from the County tracking layer. Phase 1 (Building 1, with the new Harris Teeter) is already built and appears in the county building data, so it is not drawn here. The SPRC #1 plan showed 234 units; the tracking layer lists 195. The two courtyards in the plan are not modeled."
+}

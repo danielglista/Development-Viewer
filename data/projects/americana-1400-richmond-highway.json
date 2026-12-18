@@ -1,0 +1,128 @@
+{
+  "id": "americana-1400-richmond-highway",
+  "name": "Americana Hotel redevelopment (1400 Richmond Hwy)",
+  "caseNumbers": [
+    "SP-466",
+    "SPLN22-00004",
+    "REZN22-00001"
+  ],
+  "address": "1400 Richmond Hwy",
+  "neighborhood": "Crystal City",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-11-28",
+      "note": "First Site Plan Review Committee meeting"
+    },
+    {
+      "status": "approved",
+      "date": "2023-04-22",
+      "note": "Site plan date in county tracking; SP amendment approved 5 Apr 2025 (units cut), validity extended to 31 Mar 2029 on 14 Mar 2026"
+    }
+  ],
+  "dates": {
+    "filed": "2022-11-28",
+    "approved": "2023-04-22"
+  },
+  "program": {
+    "residentialUnits": 572,
+    "retailSqFt": 4212
+  },
+  "heightFt": 200,
+  "stories": 19,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff slides, Site Plan Review Committee, 28 Nov 2022 (Americana Hotel)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/americana/staff-sprc-presentation-slides-sprc-meeting-1.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "program.residentialUnits",
+      "heightFt"
+    ]
+  },
+  "notes": "Replaces the Americana Hotel with one 19-story, 200 ft residential building. The November 2022 slides show 636 units, 3,801 sf of retail, 8.61 FAR and 0.60 parking spaces per unit with underground parking plus off-site parking at the Bartlett. The county tracking layer reflects a later amendment (approved 5 Apr 2025) that cut units from 639 to 572 and raised retail to 4,212 sf; those figures are used here. Height and stories are from the 2022 slides and were not re-checked after the amendment. The building is shown as one mass filling the parcel less a small setback; podium and step-backs are not modelled.",
+  "masses": [
+    {
+      "name": "Tower (to 200 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.053569,
+              38.860584
+            ],
+            [
+              -77.052044,
+              38.86072
+            ],
+            [
+              -77.052016,
+              38.861042
+            ],
+            [
+              -77.053644,
+              38.86089
+            ],
+            [
+              -77.053569,
+              38.860584
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 61.0,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.053601,
+            38.86055
+          ],
+          [
+            -77.052006,
+            38.860692
+          ],
+          [
+            -77.051972,
+            38.861078
+          ],
+          [
+            -77.053692,
+            38.860917
+          ],
+          [
+            -77.053601,
+            38.86055
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -19.0,
+  "kind": "new"
+}

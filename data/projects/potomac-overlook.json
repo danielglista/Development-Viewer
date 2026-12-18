@@ -1,0 +1,785 @@
+{
+  "id": "potomac-overlook",
+  "name": "Potomac Overlook (1401 Langston Blvd, former Key Bridge Marriott)",
+  "caseNumbers": [],
+  "address": "1401 Langston Blvd",
+  "neighborhood": "Rosslyn",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-12-22",
+      "note": "Plans filed per developer press release; county records show a special GLUP study request submitted in December 2025"
+    }
+  ],
+  "dates": {
+    "filed": "2025-12-22"
+  },
+  "program": {
+    "residentialUnits": 1775,
+    "hotelRooms": 200
+  },
+  "heightFt": 350,
+  "stories": 29,
+  "masses": [
+    {
+      "name": "Tower A, wide slab (26 stories, to 314 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.073946,
+              38.899638
+            ],
+            [
+              -77.073577,
+              38.899638
+            ],
+            [
+              -77.073577,
+              38.900124
+            ],
+            [
+              -77.073646,
+              38.900142
+            ],
+            [
+              -77.073946,
+              38.899998
+            ],
+            [
+              -77.073946,
+              38.899638
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 95.7,
+      "use": "residential"
+    },
+    {
+      "name": "Tower B, elliptical (28 stories, to 338 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.073184,
+              38.899908
+            ],
+            [
+              -77.073187,
+              38.89995
+            ],
+            [
+              -77.073196,
+              38.899991
+            ],
+            [
+              -77.07321,
+              38.900028
+            ],
+            [
+              -77.073228,
+              38.900061
+            ],
+            [
+              -77.073251,
+              38.900088
+            ],
+            [
+              -77.073277,
+              38.900108
+            ],
+            [
+              -77.073305,
+              38.90012
+            ],
+            [
+              -77.073334,
+              38.900124
+            ],
+            [
+              -77.073364,
+              38.90012
+            ],
+            [
+              -77.073392,
+              38.900108
+            ],
+            [
+              -77.073418,
+              38.900088
+            ],
+            [
+              -77.07344,
+              38.900061
+            ],
+            [
+              -77.073459,
+              38.900028
+            ],
+            [
+              -77.073473,
+              38.899991
+            ],
+            [
+              -77.073481,
+              38.89995
+            ],
+            [
+              -77.073484,
+              38.899908
+            ],
+            [
+              -77.073481,
+              38.899866
+            ],
+            [
+              -77.073473,
+              38.899825
+            ],
+            [
+              -77.073459,
+              38.899788
+            ],
+            [
+              -77.07344,
+              38.899755
+            ],
+            [
+              -77.073418,
+              38.899728
+            ],
+            [
+              -77.073392,
+              38.899708
+            ],
+            [
+              -77.073364,
+              38.899696
+            ],
+            [
+              -77.073334,
+              38.899692
+            ],
+            [
+              -77.073305,
+              38.899696
+            ],
+            [
+              -77.073277,
+              38.899708
+            ],
+            [
+              -77.073251,
+              38.899728
+            ],
+            [
+              -77.073228,
+              38.899755
+            ],
+            [
+              -77.07321,
+              38.899788
+            ],
+            [
+              -77.073196,
+              38.899825
+            ],
+            [
+              -77.073187,
+              38.899866
+            ],
+            [
+              -77.073184,
+              38.899908
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 103,
+      "use": "residential",
+      "outline": false
+    },
+    {
+      "name": "Tower C, slender slab (29 stories, to 350 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.073092,
+              38.899692
+            ],
+            [
+              -77.072815,
+              38.899692
+            ],
+            [
+              -77.072815,
+              38.900196
+            ],
+            [
+              -77.073092,
+              38.900232
+            ],
+            [
+              -77.073092,
+              38.899692
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 106.7,
+      "use": "residential"
+    },
+    {
+      "name": "Tower D, slender slab (27 stories, to 326 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.072723,
+              38.899674
+            ],
+            [
+              -77.072446,
+              38.899674
+            ],
+            [
+              -77.072446,
+              38.900106
+            ],
+            [
+              -77.072723,
+              38.900106
+            ],
+            [
+              -77.072723,
+              38.899674
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 99.4,
+      "use": "residential"
+    },
+    {
+      "name": "Tower E, cylindrical (28 stories, to 338 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.071985,
+              38.899854
+            ],
+            [
+              -77.071988,
+              38.899881
+            ],
+            [
+              -77.071997,
+              38.899906
+            ],
+            [
+              -77.072011,
+              38.899931
+            ],
+            [
+              -77.072031,
+              38.899952
+            ],
+            [
+              -77.072055,
+              38.899971
+            ],
+            [
+              -77.072083,
+              38.899987
+            ],
+            [
+              -77.072114,
+              38.899998
+            ],
+            [
+              -77.072147,
+              38.900005
+            ],
+            [
+              -77.072181,
+              38.900007
+            ],
+            [
+              -77.072215,
+              38.900005
+            ],
+            [
+              -77.072248,
+              38.899998
+            ],
+            [
+              -77.072279,
+              38.899987
+            ],
+            [
+              -77.072307,
+              38.899971
+            ],
+            [
+              -77.072331,
+              38.899952
+            ],
+            [
+              -77.072351,
+              38.899931
+            ],
+            [
+              -77.072365,
+              38.899906
+            ],
+            [
+              -77.072374,
+              38.899881
+            ],
+            [
+              -77.072377,
+              38.899854
+            ],
+            [
+              -77.072374,
+              38.899827
+            ],
+            [
+              -77.072365,
+              38.899802
+            ],
+            [
+              -77.072351,
+              38.899777
+            ],
+            [
+              -77.072331,
+              38.899756
+            ],
+            [
+              -77.072307,
+              38.899737
+            ],
+            [
+              -77.072279,
+              38.899721
+            ],
+            [
+              -77.072248,
+              38.89971
+            ],
+            [
+              -77.072215,
+              38.899703
+            ],
+            [
+              -77.072181,
+              38.899701
+            ],
+            [
+              -77.072147,
+              38.899703
+            ],
+            [
+              -77.072114,
+              38.89971
+            ],
+            [
+              -77.072083,
+              38.899721
+            ],
+            [
+              -77.072055,
+              38.899737
+            ],
+            [
+              -77.072031,
+              38.899756
+            ],
+            [
+              -77.072011,
+              38.899777
+            ],
+            [
+              -77.071997,
+              38.899802
+            ],
+            [
+              -77.071988,
+              38.899827
+            ],
+            [
+              -77.071985,
+              38.899854
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 103,
+      "use": "residential",
+      "outline": false
+    },
+    {
+      "name": "Low building (10 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.072642,
+              38.899278
+            ],
+            [
+              -77.072008,
+              38.899278
+            ],
+            [
+              -77.072008,
+              38.899512
+            ],
+            [
+              -77.072642,
+              38.899512
+            ],
+            [
+              -77.072642,
+              38.899278
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 37.2,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.071948,
+            38.899304
+          ],
+          [
+            -77.071944,
+            38.899349
+          ],
+          [
+            -77.071901,
+            38.899953
+          ],
+          [
+            -77.071896,
+            38.900028
+          ],
+          [
+            -77.071896,
+            38.90003
+          ],
+          [
+            -77.071897,
+            38.900032
+          ],
+          [
+            -77.071898,
+            38.900034
+          ],
+          [
+            -77.071899,
+            38.900035
+          ],
+          [
+            -77.071901,
+            38.900036
+          ],
+          [
+            -77.071903,
+            38.900037
+          ],
+          [
+            -77.071906,
+            38.900038
+          ],
+          [
+            -77.072318,
+            38.900089
+          ],
+          [
+            -77.073059,
+            38.900279
+          ],
+          [
+            -77.073061,
+            38.900279
+          ],
+          [
+            -77.073063,
+            38.90028
+          ],
+          [
+            -77.073065,
+            38.900279
+          ],
+          [
+            -77.073093,
+            38.900275
+          ],
+          [
+            -77.073333,
+            38.900239
+          ],
+          [
+            -77.073334,
+            38.900238
+          ],
+          [
+            -77.073649,
+            38.900152
+          ],
+          [
+            -77.073651,
+            38.900151
+          ],
+          [
+            -77.074038,
+            38.899947
+          ],
+          [
+            -77.07404,
+            38.899945
+          ],
+          [
+            -77.074042,
+            38.899944
+          ],
+          [
+            -77.074043,
+            38.899942
+          ],
+          [
+            -77.074043,
+            38.89994
+          ],
+          [
+            -77.074043,
+            38.899938
+          ],
+          [
+            -77.074005,
+            38.899578
+          ],
+          [
+            -77.073978,
+            38.899328
+          ],
+          [
+            -77.073969,
+            38.899243
+          ],
+          [
+            -77.073969,
+            38.899242
+          ],
+          [
+            -77.073963,
+            38.899206
+          ],
+          [
+            -77.073962,
+            38.899205
+          ],
+          [
+            -77.073962,
+            38.899203
+          ],
+          [
+            -77.07396,
+            38.899202
+          ],
+          [
+            -77.073959,
+            38.899201
+          ],
+          [
+            -77.073957,
+            38.8992
+          ],
+          [
+            -77.073955,
+            38.899199
+          ],
+          [
+            -77.073953,
+            38.899199
+          ],
+          [
+            -77.073903,
+            38.899195
+          ],
+          [
+            -77.073902,
+            38.899195
+          ],
+          [
+            -77.073161,
+            38.899195
+          ],
+          [
+            -77.073112,
+            38.899194
+          ],
+          [
+            -77.073112,
+            38.899194
+          ],
+          [
+            -77.073003,
+            38.899195
+          ],
+          [
+            -77.073001,
+            38.899195
+          ],
+          [
+            -77.072755,
+            38.899217
+          ],
+          [
+            -77.072626,
+            38.899227
+          ],
+          [
+            -77.072388,
+            38.899215
+          ],
+          [
+            -77.072388,
+            38.899215
+          ],
+          [
+            -77.072145,
+            38.899206
+          ],
+          [
+            -77.071978,
+            38.8992
+          ],
+          [
+            -77.071967,
+            38.899199
+          ],
+          [
+            -77.071964,
+            38.899199
+          ],
+          [
+            -77.071962,
+            38.8992
+          ],
+          [
+            -77.07196,
+            38.899201
+          ],
+          [
+            -77.071958,
+            38.899202
+          ],
+          [
+            -77.071957,
+            38.899203
+          ],
+          [
+            -77.071956,
+            38.899204
+          ],
+          [
+            -77.071955,
+            38.899206
+          ],
+          [
+            -77.071955,
+            38.899208
+          ],
+          [
+            -77.071954,
+            38.899222
+          ],
+          [
+            -77.071948,
+            38.899304
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -12.9,
+  "sources": [
+    {
+      "kind": "news",
+      "title": "ARLnow, 6 Jan 2026: New plan for Key Bridge Marriott site calls for 1,775 residential units and a hotel",
+      "url": "https://www.arlnow.com/2026/01/06/just-in-new-plan-for-key-bridge-marriott-site-calls-for-1775-residential-units-and-a-hotel/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 1401 Langston Blvd (expired SP #53; special GLUP study request)",
+      "url": "https://arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1401-Langston-Blvd",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County Long Range Planning Committee draft presentation, 1401 Langston special GLUP study, Sept 2026",
+      "url": "https://www.arlingtonva.us/files/assets/public/v/1/1401-langston-sglup-study-draft-ppt-for-tier-ii-lrpc-2-september-2026-copy-with-all-backup-slides.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "Applicant submission to the Long Range Planning Committee, 30 Sept 2026",
+      "url": "https://www.arlingtonva.us/files/assets/public/v/1/long-range-planning-committee_special-land-use-study-1401-langston-boulevard_applicant-submission_9.30.26-lrpc-meeting.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Quadrangle Development Corporation (development consultant for the lender)"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "masses.name",
+      "program.residentialUnits",
+      "program.hotelRooms",
+      "heightFt",
+      "stories",
+      "demolition",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "notes": "Not yet a formal site plan: the county has no site plan case number for it. The earlier approval (SP #53, March 2020: two new residential buildings plus renovation of the hotel) expired on 30 June 2025, and the 5.5-acre site has been cleared; the hotel was demolished in 2025. The county's page says a special General Land Use Plan study request was submitted in December 2025, and the project is being reviewed by the Long Range Planning Committee (the applicant's submission is dated 30 September 2026). A site plan application would follow if the study moves forward. The county's September 2026 presentation describes one 10-story residential building and five residential buildings of 26 to 29 stories, up to 350 ft, about 2 million sf (about 8.5 FAR). ARLnow (January 2026) reports 1,775 units in five residential buildings plus a 200-room hotel; the two do not agree on the building count, and the 10-story building here may be the hotel, so it is shown as mixed use. Units and rooms come from ARLnow only. The applicant has asked that buildings stay under 435 ft above sea level; the county notes heights are under review and the airports authority has asked for lower scenarios. The tower shapes follow the county's \"Example 00\" massing study (p. 39 to 40 of the September 2026 presentation) and the ARLnow/Quadrangle mock-up: a wide slab at the west end, an elliptical tower, two slender slabs, a cylindrical tower, and the lower building at the east end near Rosslyn Circle. Which tower has which height, and where each stands, is an assumption: the sources give only the range and say the buildings are tall, slender and well separated. Treat the massing as a placeholder until drawings are published. The lender, not the record owner (KBLH, a Woodbridge Capital Partners subsidiary), is the party behind the Quadrangle plan."
+}

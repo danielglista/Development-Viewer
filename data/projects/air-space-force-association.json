@@ -1,0 +1,295 @@
+{
+  "id": "air-space-force-association",
+  "name": "Air & Space Force Association Site (1501 Langston Blvd)",
+  "caseNumbers": [
+    "SPLA25-00018",
+    "SP #361",
+    "UPER25-00038"
+  ],
+  "address": "1501 Langston Blvd",
+  "neighborhood": "Rosslyn–Langston Blvd (Key Bridge)",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-03-19",
+      "note": "SPRC meeting #1"
+    },
+    {
+      "status": "approved",
+      "date": "2026-09-19",
+      "note": "County Board hearing (county September 2026 wrap-up reports approval)"
+    }
+  ],
+  "dates": {
+    "filed": "2025-12-01",
+    "approved": "2026-09-19"
+  },
+  "program": {
+    "residentialUnits": 88,
+    "retailSqFt": 0,
+    "parkingSpaces": 144
+  },
+  "heightFt": 88,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Main building (7 stories, assumed ~78 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.076746,
+              38.898951
+            ],
+            [
+              -77.076466,
+              38.89901
+            ],
+            [
+              -77.076187,
+              38.899059
+            ],
+            [
+              -77.0759,
+              38.899099
+            ],
+            [
+              -77.075611,
+              38.89913
+            ],
+            [
+              -77.075524,
+              38.899477
+            ],
+            [
+              -77.076128,
+              38.899497
+            ],
+            [
+              -77.076186,
+              38.899199
+            ],
+            [
+              -77.07621,
+              38.89916
+            ],
+            [
+              -77.076257,
+              38.899138
+            ],
+            [
+              -77.076313,
+              38.899135
+            ],
+            [
+              -77.076343,
+              38.899105
+            ],
+            [
+              -77.076377,
+              38.899092
+            ],
+            [
+              -77.076756,
+              38.899075
+            ],
+            [
+              -77.076746,
+              38.898951
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 23.8,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Mechanical penthouse level (8th story, to 88 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.076119,
+              38.899142
+            ],
+            [
+              -77.075913,
+              38.89917
+            ],
+            [
+              -77.075689,
+              38.899194
+            ],
+            [
+              -77.075635,
+              38.899409
+            ],
+            [
+              -77.076049,
+              38.899422
+            ],
+            [
+              -77.076095,
+              38.899188
+            ],
+            [
+              -77.076103,
+              38.899168
+            ],
+            [
+              -77.076119,
+              38.899142
+            ]
+          ]
+        ]
+      },
+      "baseM": 23.8,
+      "topM": 26.8,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.076825,
+            38.898845
+          ],
+          [
+            -77.076531,
+            38.898911
+          ],
+          [
+            -77.076248,
+            38.898963
+          ],
+          [
+            -77.075917,
+            38.899013
+          ],
+          [
+            -77.075594,
+            38.899048
+          ],
+          [
+            -77.075557,
+            38.899058
+          ],
+          [
+            -77.075525,
+            38.89908
+          ],
+          [
+            -77.075508,
+            38.899106
+          ],
+          [
+            -77.075397,
+            38.899551
+          ],
+          [
+            -77.075405,
+            38.899556
+          ],
+          [
+            -77.076214,
+            38.899582
+          ],
+          [
+            -77.076221,
+            38.899577
+          ],
+          [
+            -77.076291,
+            38.899219
+          ],
+          [
+            -77.076408,
+            38.899213
+          ],
+          [
+            -77.076415,
+            38.899207
+          ],
+          [
+            -77.076413,
+            38.899173
+          ],
+          [
+            -77.076865,
+            38.899152
+          ],
+          [
+            -77.076846,
+            38.898852
+          ],
+          [
+            -77.07684,
+            38.898844
+          ],
+          [
+            -77.076825,
+            38.898845
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -3.4,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to SPRC, meeting #1, 19 Mar 2026",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/air-amp-space-force-assoc.-bldg-1501-langston/afa-site-sprc-1-presentation-post.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 1501 Langston Boulevard",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1501-Langston-Boulevard",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County Board wrap-up, September 2026",
+      "url": "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/September-2026-Arlington-County-Board-Wrap-Up",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County parcel polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "dates.filed",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "program.retailSqFt",
+      "status"
+    ]
+  },
+  "notes": "Amendment to SP #361: demolishes the existing office building (a 4-story addition was completed in 2006) and builds an 8-story, 88-unit condominium with 1,266 sf of ground-floor institutional (museum) use. Site area 56,946 sf; proposed density 69 du/ac against a 72 du/ac base; parking 144 spaces (1.6/unit). The staff slide gives 8 stories / 88 feet; the 8th \"story\" is a mechanical penthouse that holds a residential lobby and amenity space and counts toward GFA, so it is shown as a smaller top mass above an assumed 7-story main body (~78 ft). Status is taken from the county's September 2026 Board wrap-up; the county project page lists a September 19, 2026 hearing. The footprint is approximate: the parcel (which includes the Custis Trail conservation-easement strip) was inset to about half the site area. Not traced from the site plan. Program retail is zero; the museum use is 1,266 sf and is not modeled. The 144-space garage and the tracking layer's earlier record of the existing office building were not reconciled. Ground elevation: USGS median 28.6 m + GEOID18 -32.0 m."
+}

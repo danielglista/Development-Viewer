@@ -1,0 +1,521 @@
+{
+  "id": "clarendon-square",
+  "name": "Clarendon Square (3033 Wilson Blvd)",
+  "caseNumbers": [
+    "SP-479",
+    "SPLN24-00003"
+  ],
+  "address": "3033 Wilson Blvd",
+  "neighborhood": "Clarendon",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2024-11",
+      "note": "Site plan accepted by county"
+    },
+    {
+      "status": "approved",
+      "date": "2025-05-10",
+      "note": "Date from county development tracking"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-09-24",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "filed": "2024-11",
+    "approved": "2025-05-10",
+    "constructionStart": "2026-09-24"
+  },
+  "program": {
+    "residentialUnits": 316,
+    "retailSqFt": 6778,
+    "parkingSpaces": 285
+  },
+  "heightFt": 94,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094294,
+              38.888449
+            ],
+            [
+              -77.094302,
+              38.888512
+            ],
+            [
+              -77.094293,
+              38.888513
+            ],
+            [
+              -77.094301,
+              38.888576
+            ],
+            [
+              -77.094309,
+              38.888639
+            ],
+            [
+              -77.094317,
+              38.888702
+            ],
+            [
+              -77.094325,
+              38.888765
+            ],
+            [
+              -77.094672,
+              38.888738
+            ],
+            [
+              -77.094664,
+              38.888675
+            ],
+            [
+              -77.095035,
+              38.888646
+            ],
+            [
+              -77.095027,
+              38.888583
+            ],
+            [
+              -77.095019,
+              38.88852
+            ],
+            [
+              -77.095011,
+              38.888457
+            ],
+            [
+              -77.095003,
+              38.888394
+            ],
+            [
+              -77.094969,
+              38.888397
+            ],
+            [
+              -77.094961,
+              38.888334
+            ],
+            [
+              -77.094953,
+              38.888271
+            ],
+            [
+              -77.094945,
+              38.888208
+            ],
+            [
+              -77.094937,
+              38.888145
+            ],
+            [
+              -77.094929,
+              38.888082
+            ],
+            [
+              -77.094921,
+              38.888019
+            ],
+            [
+              -77.094913,
+              38.887956
+            ],
+            [
+              -77.094842,
+              38.887898
+            ],
+            [
+              -77.094729,
+              38.887806
+            ],
+            [
+              -77.094578,
+              38.887919
+            ],
+            [
+              -77.094569,
+              38.887925
+            ],
+            [
+              -77.094572,
+              38.887944
+            ],
+            [
+              -77.094324,
+              38.888129
+            ],
+            [
+              -77.09426,
+              38.888177
+            ],
+            [
+              -77.094262,
+              38.888197
+            ],
+            [
+              -77.09427,
+              38.88826
+            ],
+            [
+              -77.094278,
+              38.888323
+            ],
+            [
+              -77.094286,
+              38.888386
+            ],
+            [
+              -77.094294,
+              38.888449
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "mixed"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09447,
+              38.888383
+            ],
+            [
+              -77.094474,
+              38.888414
+            ],
+            [
+              -77.094469,
+              38.888414
+            ],
+            [
+              -77.094473,
+              38.888445
+            ],
+            [
+              -77.094477,
+              38.888476
+            ],
+            [
+              -77.094481,
+              38.888507
+            ],
+            [
+              -77.094485,
+              38.888538
+            ],
+            [
+              -77.094655,
+              38.888524
+            ],
+            [
+              -77.094651,
+              38.888494
+            ],
+            [
+              -77.094832,
+              38.888479
+            ],
+            [
+              -77.094828,
+              38.888449
+            ],
+            [
+              -77.094825,
+              38.888418
+            ],
+            [
+              -77.094821,
+              38.888387
+            ],
+            [
+              -77.094817,
+              38.888356
+            ],
+            [
+              -77.0948,
+              38.888357
+            ],
+            [
+              -77.094796,
+              38.888327
+            ],
+            [
+              -77.094792,
+              38.888296
+            ],
+            [
+              -77.094788,
+              38.888265
+            ],
+            [
+              -77.094784,
+              38.888234
+            ],
+            [
+              -77.094781,
+              38.888203
+            ],
+            [
+              -77.094777,
+              38.888173
+            ],
+            [
+              -77.094773,
+              38.888142
+            ],
+            [
+              -77.094738,
+              38.888113
+            ],
+            [
+              -77.094683,
+              38.888068
+            ],
+            [
+              -77.094609,
+              38.888123
+            ],
+            [
+              -77.094605,
+              38.888127
+            ],
+            [
+              -77.094606,
+              38.888136
+            ],
+            [
+              -77.094485,
+              38.888226
+            ],
+            [
+              -77.094453,
+              38.88825
+            ],
+            [
+              -77.094454,
+              38.88826
+            ],
+            [
+              -77.094458,
+              38.888291
+            ],
+            [
+              -77.094462,
+              38.888321
+            ],
+            [
+              -77.094466,
+              38.888352
+            ],
+            [
+              -77.09447,
+              38.888383
+            ]
+          ]
+        ]
+      },
+      "baseM": 25.9,
+      "topM": 28.7,
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.094257,
+            38.888463
+          ],
+          [
+            -77.094266,
+            38.888533
+          ],
+          [
+            -77.094255,
+            38.888534
+          ],
+          [
+            -77.094264,
+            38.888604
+          ],
+          [
+            -77.094273,
+            38.888674
+          ],
+          [
+            -77.094282,
+            38.888744
+          ],
+          [
+            -77.094291,
+            38.888814
+          ],
+          [
+            -77.094676,
+            38.888784
+          ],
+          [
+            -77.094667,
+            38.888714
+          ],
+          [
+            -77.095078,
+            38.888682
+          ],
+          [
+            -77.095069,
+            38.888612
+          ],
+          [
+            -77.09506,
+            38.888542
+          ],
+          [
+            -77.095051,
+            38.888472
+          ],
+          [
+            -77.095043,
+            38.888402
+          ],
+          [
+            -77.095005,
+            38.888405
+          ],
+          [
+            -77.094996,
+            38.888335
+          ],
+          [
+            -77.094987,
+            38.888266
+          ],
+          [
+            -77.094978,
+            38.888196
+          ],
+          [
+            -77.094969,
+            38.888126
+          ],
+          [
+            -77.094961,
+            38.888056
+          ],
+          [
+            -77.094952,
+            38.887986
+          ],
+          [
+            -77.094943,
+            38.887917
+          ],
+          [
+            -77.094864,
+            38.887852
+          ],
+          [
+            -77.094739,
+            38.88775
+          ],
+          [
+            -77.094572,
+            38.887875
+          ],
+          [
+            -77.094562,
+            38.887882
+          ],
+          [
+            -77.094564,
+            38.887904
+          ],
+          [
+            -77.094289,
+            38.888108
+          ],
+          [
+            -77.094219,
+            38.888161
+          ],
+          [
+            -77.094221,
+            38.888184
+          ],
+          [
+            -77.09423,
+            38.888254
+          ],
+          [
+            -77.094239,
+            38.888324
+          ],
+          [
+            -77.094248,
+            38.888393
+          ],
+          [
+            -77.094257,
+            38.888463
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 48.0,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 13 Feb 2025",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/projects/documents/site-plan-projects/3033-wilson-blvd/new-folder/use-this3033-wilson-02132025-staff-pres.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 3033 Wilson Blvd",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/3033-Wilson-Blvd",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Carr Properties"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "heightFt",
+      "residentialUnits",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Presentation (Feb 2025) gives 312 units, 8 stories, 85 ft plus 9 ft penthouse (94 ft total), 285 parking spaces in the retained existing garage. County tracking now shows 316 units after a site plan amendment approved 12/13/2025, with retail 6,036 sq ft (presentation: 6,778). Site ~1.5 acres, 4.9 FAR. The existing 7-story, 75 ft office building is demolished but the garage stays, so the real footprint is smaller than the parcel; the mass is the merged parcel (RPC 15-067-039, formerly -002/-003/-005/-006/-007/-033/-036) shrunk toward its centre, not a traced plan. Final approved height not checked against the amendment."
+}

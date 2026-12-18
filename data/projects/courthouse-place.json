@@ -1,0 +1,359 @@
+{
+  "id": "courthouse-place",
+  "name": "Courthouse Place (2000 14th St N)",
+  "caseNumbers": [
+    "SPLA26-00009",
+    "SP #162"
+  ],
+  "address": "2000 14th St N",
+  "neighborhood": "Courthouse",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-10-22",
+      "note": "First SPRC meeting; online engagement ran 8-17 Sep 2026"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 341,
+    "parkingSpaces": 145
+  },
+  "heightFt": 194,
+  "stories": 18,
+  "masses": [
+    {
+      "name": "Tower (18 stories, roof at about 180 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081813,
+              38.889282
+            ],
+            [
+              -77.081864,
+              38.889656
+            ],
+            [
+              -77.08269,
+              38.889588
+            ],
+            [
+              -77.082658,
+              38.889351
+            ],
+            [
+              -77.08224,
+              38.889385
+            ],
+            [
+              -77.08222,
+              38.889372
+            ],
+            [
+              -77.082207,
+              38.88925
+            ],
+            [
+              -77.081813,
+              38.889282
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 54.9,
+      "use": "residential"
+    },
+    {
+      "name": "Mechanical penthouse (to about 194 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081889,
+              38.88933
+            ],
+            [
+              -77.081925,
+              38.889596
+            ],
+            [
+              -77.082614,
+              38.88954
+            ],
+            [
+              -77.082597,
+              38.88941
+            ],
+            [
+              -77.082234,
+              38.889439
+            ],
+            [
+              -77.082199,
+              38.889431
+            ],
+            [
+              -77.082161,
+              38.889401
+            ],
+            [
+              -77.08215,
+              38.889373
+            ],
+            [
+              -77.082144,
+              38.889309
+            ],
+            [
+              -77.081889,
+              38.88933
+            ]
+          ]
+        ]
+      },
+      "baseM": 54.9,
+      "topM": 59.1,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.081787,
+            38.889257
+          ],
+          [
+            -77.081784,
+            38.889257
+          ],
+          [
+            -77.081782,
+            38.889258
+          ],
+          [
+            -77.08178,
+            38.889259
+          ],
+          [
+            -77.081779,
+            38.88926
+          ],
+          [
+            -77.081778,
+            38.889261
+          ],
+          [
+            -77.081777,
+            38.889263
+          ],
+          [
+            -77.081776,
+            38.889265
+          ],
+          [
+            -77.081776,
+            38.889267
+          ],
+          [
+            -77.081831,
+            38.889676
+          ],
+          [
+            -77.081832,
+            38.889678
+          ],
+          [
+            -77.081833,
+            38.88968
+          ],
+          [
+            -77.081834,
+            38.889681
+          ],
+          [
+            -77.081836,
+            38.889683
+          ],
+          [
+            -77.081838,
+            38.889683
+          ],
+          [
+            -77.08184,
+            38.889684
+          ],
+          [
+            -77.081842,
+            38.889684
+          ],
+          [
+            -77.081844,
+            38.889684
+          ],
+          [
+            -77.082717,
+            38.889613
+          ],
+          [
+            -77.082719,
+            38.889612
+          ],
+          [
+            -77.082721,
+            38.889612
+          ],
+          [
+            -77.082723,
+            38.889611
+          ],
+          [
+            -77.082725,
+            38.889609
+          ],
+          [
+            -77.082726,
+            38.889608
+          ],
+          [
+            -77.082727,
+            38.889606
+          ],
+          [
+            -77.082727,
+            38.889604
+          ],
+          [
+            -77.082727,
+            38.889603
+          ],
+          [
+            -77.08269,
+            38.88933
+          ],
+          [
+            -77.08269,
+            38.889329
+          ],
+          [
+            -77.082689,
+            38.889327
+          ],
+          [
+            -77.082688,
+            38.889326
+          ],
+          [
+            -77.082686,
+            38.889324
+          ],
+          [
+            -77.082684,
+            38.889323
+          ],
+          [
+            -77.082682,
+            38.889323
+          ],
+          [
+            -77.08268,
+            38.889322
+          ],
+          [
+            -77.082678,
+            38.889322
+          ],
+          [
+            -77.082253,
+            38.889357
+          ],
+          [
+            -77.082239,
+            38.889229
+          ],
+          [
+            -77.082239,
+            38.889227
+          ],
+          [
+            -77.082238,
+            38.889226
+          ],
+          [
+            -77.082237,
+            38.889224
+          ],
+          [
+            -77.082235,
+            38.889223
+          ],
+          [
+            -77.082233,
+            38.889222
+          ],
+          [
+            -77.082231,
+            38.889221
+          ],
+          [
+            -77.082229,
+            38.889221
+          ],
+          [
+            -77.082227,
+            38.889221
+          ],
+          [
+            -77.081787,
+            38.889257
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 38.2,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 22 Oct 2026",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/2000-14th-st-n/staff-presentation-sprc1-courthouseplace.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 2000 14th St. N. - Courthouse Place",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2000-14th-St-N",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Penzance"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "program.parkingSpaces"
+    ]
+  },
+  "notes": "The eight-story office building is replaced by an 18-story, 341-unit residential building; the below-grade garage is retained. The presentation gives 363,477 sf residential GFA (11.63 FAR), a roof at about 180 ft and a height of about 195 ft to the top of the penthouse (the C-O district measures to the penthouse); the county page says 194 ft and 364,064 sf, which are used for height. Parking: 135 resident plus 10 visitor spaces (145) in the presentation, 142 spaces on the county page. Still under review as of the county page; the second SPRC meeting was set for 16 Nov 2026 and no Board date was given. The footprint is the full parcel inset by an assumed 2 m, since the existing garage footprint to be retained was not traced."
+}

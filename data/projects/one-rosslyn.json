@@ -1,0 +1,592 @@
+{
+  "id": "one-rosslyn",
+  "name": "One Rosslyn (1901 & 1911 Fort Myer Dr)",
+  "caseNumbers": [
+    "SP-419",
+    "SPLA24-00040",
+    "SPLA24-00041",
+    "REZN25-00001"
+  ],
+  "address": "1901 Fort Myer Dr",
+  "neighborhood": "Rosslyn",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-07-22",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "approved": "2025-07-22"
+  },
+  "program": {
+    "residentialUnits": 845,
+    "retailSqFt": 14584
+  },
+  "heightFt": 300,
+  "stories": 29,
+  "masses": [
+    {
+      "name": "Podium (to 54 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.072457,
+              38.89806
+            ],
+            [
+              -77.072407,
+              38.897658
+            ],
+            [
+              -77.072353,
+              38.897247
+            ],
+            [
+              -77.072138,
+              38.897239
+            ],
+            [
+              -77.071787,
+              38.897227
+            ],
+            [
+              -77.071787,
+              38.897227
+            ],
+            [
+              -77.07162,
+              38.89722
+            ],
+            [
+              -77.07161,
+              38.897348
+            ],
+            [
+              -77.071601,
+              38.897485
+            ],
+            [
+              -77.0716,
+              38.897499
+            ],
+            [
+              -77.0716,
+              38.897499
+            ],
+            [
+              -77.071595,
+              38.897619
+            ],
+            [
+              -77.071595,
+              38.89762
+            ],
+            [
+              -77.071585,
+              38.89776
+            ],
+            [
+              -77.071575,
+              38.897897
+            ],
+            [
+              -77.071566,
+              38.89803
+            ],
+            [
+              -77.071673,
+              38.898034
+            ],
+            [
+              -77.072084,
+              38.898047
+            ],
+            [
+              -77.072084,
+              38.898047
+            ],
+            [
+              -77.072284,
+              38.898055
+            ],
+            [
+              -77.072457,
+              38.89806
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.5,
+      "use": "mixed"
+    },
+    {
+      "name": "Northeast Tower (to 261 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.07196,
+              38.897683
+            ],
+            [
+              -77.071637,
+              38.897669
+            ],
+            [
+              -77.071631,
+              38.897762
+            ],
+            [
+              -77.071621,
+              38.897899
+            ],
+            [
+              -77.071614,
+              38.897996
+            ],
+            [
+              -77.071675,
+              38.897998
+            ],
+            [
+              -77.07196,
+              38.898007
+            ],
+            [
+              -77.07196,
+              38.897683
+            ]
+          ]
+        ]
+      },
+      "baseM": 16.5,
+      "topM": 79.6,
+      "use": "residential"
+    },
+    {
+      "name": "Northwest Tower (to 285 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.072406,
+              38.898023
+            ],
+            [
+              -77.072366,
+              38.8977
+            ],
+            [
+              -77.072307,
+              38.897698
+            ],
+            [
+              -77.072307,
+              38.897698
+            ],
+            [
+              -77.072107,
+              38.89769
+            ],
+            [
+              -77.072106,
+              38.89769
+            ],
+            [
+              -77.07206,
+              38.897688
+            ],
+            [
+              -77.07206,
+              38.898011
+            ],
+            [
+              -77.072086,
+              38.898011
+            ],
+            [
+              -77.072087,
+              38.898011
+            ],
+            [
+              -77.072286,
+              38.898019
+            ],
+            [
+              -77.072406,
+              38.898023
+            ]
+          ]
+        ]
+      },
+      "baseM": 16.5,
+      "topM": 86.9,
+      "use": "residential"
+    },
+    {
+      "name": "South Tower (to 300 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.071839,
+              38.897265
+            ],
+            [
+              -77.071832,
+              38.897358
+            ],
+            [
+              -77.071822,
+              38.897494
+            ],
+            [
+              -77.071822,
+              38.897507
+            ],
+            [
+              -77.071821,
+              38.897516
+            ],
+            [
+              -77.071817,
+              38.897524
+            ],
+            [
+              -77.071811,
+              38.897532
+            ],
+            [
+              -77.071804,
+              38.897539
+            ],
+            [
+              -77.071794,
+              38.897544
+            ],
+            [
+              -77.071784,
+              38.897548
+            ],
+            [
+              -77.071773,
+              38.897551
+            ],
+            [
+              -77.071761,
+              38.897551
+            ],
+            [
+              -77.071644,
+              38.897545
+            ],
+            [
+              -77.071643,
+              38.897579
+            ],
+            [
+              -77.072113,
+              38.8976
+            ],
+            [
+              -77.072313,
+              38.897608
+            ],
+            [
+              -77.072354,
+              38.897609
+            ],
+            [
+              -77.072311,
+              38.897282
+            ],
+            [
+              -77.072136,
+              38.897275
+            ],
+            [
+              -77.071839,
+              38.897265
+            ]
+          ]
+        ]
+      },
+      "baseM": 16.5,
+      "topM": 91.4,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.07247,
+            38.898078
+          ],
+          [
+            -77.072472,
+            38.898078
+          ],
+          [
+            -77.072474,
+            38.898078
+          ],
+          [
+            -77.072476,
+            38.898077
+          ],
+          [
+            -77.072478,
+            38.898076
+          ],
+          [
+            -77.072479,
+            38.898075
+          ],
+          [
+            -77.07248,
+            38.898073
+          ],
+          [
+            -77.072481,
+            38.898072
+          ],
+          [
+            -77.072482,
+            38.89807
+          ],
+          [
+            -77.072482,
+            38.898068
+          ],
+          [
+            -77.07243,
+            38.897656
+          ],
+          [
+            -77.07243,
+            38.897656
+          ],
+          [
+            -77.072375,
+            38.897238
+          ],
+          [
+            -77.072375,
+            38.897236
+          ],
+          [
+            -77.072374,
+            38.897234
+          ],
+          [
+            -77.072372,
+            38.897233
+          ],
+          [
+            -77.072371,
+            38.897232
+          ],
+          [
+            -77.072369,
+            38.897231
+          ],
+          [
+            -77.072367,
+            38.89723
+          ],
+          [
+            -77.072364,
+            38.89723
+          ],
+          [
+            -77.072139,
+            38.897221
+          ],
+          [
+            -77.072139,
+            38.897221
+          ],
+          [
+            -77.071788,
+            38.897209
+          ],
+          [
+            -77.071609,
+            38.897201
+          ],
+          [
+            -77.071607,
+            38.897201
+          ],
+          [
+            -77.071605,
+            38.897202
+          ],
+          [
+            -77.071603,
+            38.897203
+          ],
+          [
+            -77.071601,
+            38.897204
+          ],
+          [
+            -77.071599,
+            38.897205
+          ],
+          [
+            -77.071598,
+            38.897206
+          ],
+          [
+            -77.071598,
+            38.897208
+          ],
+          [
+            -77.071597,
+            38.89721
+          ],
+          [
+            -77.071587,
+            38.897347
+          ],
+          [
+            -77.071578,
+            38.897484
+          ],
+          [
+            -77.071578,
+            38.897484
+          ],
+          [
+            -77.071577,
+            38.897498
+          ],
+          [
+            -77.071571,
+            38.897619
+          ],
+          [
+            -77.071562,
+            38.897759
+          ],
+          [
+            -77.071552,
+            38.897896
+          ],
+          [
+            -77.071552,
+            38.897896
+          ],
+          [
+            -77.071542,
+            38.898038
+          ],
+          [
+            -77.071542,
+            38.89804
+          ],
+          [
+            -77.071543,
+            38.898042
+          ],
+          [
+            -77.071544,
+            38.898044
+          ],
+          [
+            -77.071545,
+            38.898045
+          ],
+          [
+            -77.071547,
+            38.898046
+          ],
+          [
+            -77.071549,
+            38.898047
+          ],
+          [
+            -77.071551,
+            38.898048
+          ],
+          [
+            -77.071553,
+            38.898048
+          ],
+          [
+            -77.071672,
+            38.898052
+          ],
+          [
+            -77.071672,
+            38.898052
+          ],
+          [
+            -77.072083,
+            38.898065
+          ],
+          [
+            -77.072283,
+            38.898073
+          ],
+          [
+            -77.072284,
+            38.898073
+          ],
+          [
+            -77.07247,
+            38.898078
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -8.1,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 27 Mar 2025",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/projects/documents/site-plan-projects/one-rosslyn/staff-presentation-sprc1-onerosslyn.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, One Rosslyn",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1901-1911-Fort-Myer-Drive-%E2%80%93-One-Rosslyn",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Penzance"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "program.parkingSpaces"
+    ]
+  },
+  "notes": "Three residential towers above a mixed-use podium replace the two existing office buildings and the unbuilt 2012 Rosslyn Gateway approval. The March 2025 presentation showed 854 units and 9.71 FAR; the approved figures on the county page and tracking layer are 845 units, 9.92 FAR and 14,584 sf retail, which are used here. Tower heights from the presentation (from average site elevation): northeast 261 ft / 23 stories, northwest 285 ft / 27 stories, south 300 ft / 29 stories; the county page gives the same story counts and units of 73 (northeast, condo), 311 and 461. Podium of about 54 ft (5 stories). The county page gives 0.65 parking spaces per unit and 6 retail spaces; a space count is left out. The three parcels (about 71,500 sf) are smaller than the roughly 98,000 sf implied by the density, so the site area is uncertain. Tower positions inside the parcels are assumptions, not traced from drawings."
+}

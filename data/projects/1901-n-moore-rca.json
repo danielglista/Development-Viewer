@@ -1,0 +1,491 @@
+{
+  "id": "1901-n-moore-rca",
+  "name": "Rosslyn RCA Site (1901 N. Moore St)",
+  "caseNumbers": [
+    "SP-66",
+    "SPLA25-00036"
+  ],
+  "address": "1901 N Moore St",
+  "neighborhood": "Rosslyn",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-06-12",
+      "note": "Date from county development tracking"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-09-01",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "approved": "2021-06-12",
+    "constructionStart": "2024-09-01"
+  },
+  "program": {
+    "residentialUnits": 422,
+    "retailSqFt": 11201,
+    "parkingSpaces": 283
+  },
+  "heightFt": 260,
+  "stories": 27,
+  "masses": [
+    {
+      "name": "Podium (to 70 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.071062,
+              38.897325
+            ],
+            [
+              -77.071061,
+              38.897325
+            ],
+            [
+              -77.071052,
+              38.897462
+            ],
+            [
+              -77.071042,
+              38.897599
+            ],
+            [
+              -77.071032,
+              38.897737
+            ],
+            [
+              -77.071022,
+              38.897874
+            ],
+            [
+              -77.071014,
+              38.898
+            ],
+            [
+              -77.071158,
+              38.898004
+            ],
+            [
+              -77.071158,
+              38.898004
+            ],
+            [
+              -77.071239,
+              38.898008
+            ],
+            [
+              -77.07133,
+              38.898011
+            ],
+            [
+              -77.071339,
+              38.897885
+            ],
+            [
+              -77.071345,
+              38.897751
+            ],
+            [
+              -77.071345,
+              38.89775
+            ],
+            [
+              -77.071355,
+              38.897613
+            ],
+            [
+              -77.071361,
+              38.897476
+            ],
+            [
+              -77.071361,
+              38.897476
+            ],
+            [
+              -77.071371,
+              38.897339
+            ],
+            [
+              -77.07138,
+              38.897215
+            ],
+            [
+              -77.071067,
+              38.897204
+            ],
+            [
+              -77.071062,
+              38.897325
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.3,
+      "use": "mixed"
+    },
+    {
+      "name": "South tower (to 260 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0711,
+              38.897232
+            ],
+            [
+              -77.071079,
+              38.897544
+            ],
+            [
+              -77.071324,
+              38.897553
+            ],
+            [
+              -77.071343,
+              38.897241
+            ],
+            [
+              -77.0711,
+              38.897232
+            ]
+          ]
+        ]
+      },
+      "baseM": 21.3,
+      "topM": 79.2,
+      "use": "residential"
+    },
+    {
+      "name": "North tower (to 260 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.07107,
+              38.897677
+            ],
+            [
+              -77.07105,
+              38.897974
+            ],
+            [
+              -77.071297,
+              38.897983
+            ],
+            [
+              -77.071315,
+              38.897686
+            ],
+            [
+              -77.07107,
+              38.897677
+            ]
+          ]
+        ]
+      },
+      "baseM": 21.3,
+      "topM": 79.2,
+      "use": "residential"
+    },
+    {
+      "name": "Sky bridge (top two floors)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.071079,
+              38.897544
+            ],
+            [
+              -77.07107,
+              38.897677
+            ],
+            [
+              -77.071315,
+              38.897686
+            ],
+            [
+              -77.071324,
+              38.897553
+            ],
+            [
+              -77.071079,
+              38.897544
+            ]
+          ]
+        ]
+      },
+      "baseM": 73.4,
+      "topM": 79.2,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.071033,
+            38.897324
+          ],
+          [
+            -77.071023,
+            38.897461
+          ],
+          [
+            -77.071013,
+            38.897598
+          ],
+          [
+            -77.071003,
+            38.897735
+          ],
+          [
+            -77.070994,
+            38.897873
+          ],
+          [
+            -77.070984,
+            38.898012
+          ],
+          [
+            -77.070984,
+            38.898014
+          ],
+          [
+            -77.070984,
+            38.898016
+          ],
+          [
+            -77.070985,
+            38.898018
+          ],
+          [
+            -77.070987,
+            38.898019
+          ],
+          [
+            -77.070989,
+            38.89802
+          ],
+          [
+            -77.07099,
+            38.898021
+          ],
+          [
+            -77.070993,
+            38.898022
+          ],
+          [
+            -77.070995,
+            38.898022
+          ],
+          [
+            -77.071156,
+            38.898027
+          ],
+          [
+            -77.071237,
+            38.89803
+          ],
+          [
+            -77.071237,
+            38.89803
+          ],
+          [
+            -77.071346,
+            38.898034
+          ],
+          [
+            -77.071348,
+            38.898034
+          ],
+          [
+            -77.07135,
+            38.898034
+          ],
+          [
+            -77.071352,
+            38.898033
+          ],
+          [
+            -77.071354,
+            38.898032
+          ],
+          [
+            -77.071356,
+            38.898031
+          ],
+          [
+            -77.071357,
+            38.898029
+          ],
+          [
+            -77.071358,
+            38.898028
+          ],
+          [
+            -77.071358,
+            38.898026
+          ],
+          [
+            -77.071368,
+            38.897886
+          ],
+          [
+            -77.071368,
+            38.897886
+          ],
+          [
+            -77.071374,
+            38.897751
+          ],
+          [
+            -77.071384,
+            38.897614
+          ],
+          [
+            -77.071384,
+            38.897614
+          ],
+          [
+            -77.07139,
+            38.897477
+          ],
+          [
+            -77.0714,
+            38.89734
+          ],
+          [
+            -77.07141,
+            38.897203
+          ],
+          [
+            -77.071409,
+            38.897201
+          ],
+          [
+            -77.071409,
+            38.897199
+          ],
+          [
+            -77.071408,
+            38.897198
+          ],
+          [
+            -77.071407,
+            38.897196
+          ],
+          [
+            -77.071405,
+            38.897195
+          ],
+          [
+            -77.071403,
+            38.897194
+          ],
+          [
+            -77.071401,
+            38.897194
+          ],
+          [
+            -77.071399,
+            38.897193
+          ],
+          [
+            -77.071051,
+            38.897181
+          ],
+          [
+            -77.071049,
+            38.897181
+          ],
+          [
+            -77.071046,
+            38.897181
+          ],
+          [
+            -77.071044,
+            38.897182
+          ],
+          [
+            -77.071043,
+            38.897183
+          ],
+          [
+            -77.071041,
+            38.897184
+          ],
+          [
+            -77.07104,
+            38.897186
+          ],
+          [
+            -77.071039,
+            38.897188
+          ],
+          [
+            -77.071039,
+            38.897189
+          ],
+          [
+            -77.071033,
+            38.897324
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -11,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation, major site plan amendment community meeting (SPLA25-00036)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/1901-n-moore-maj-site-plan-amend/1901-n-moore-street-community-meeting-ppt-full-version-with-backup-slides.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 1901 N. Moore St (RCA site)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1901-N-Moore-St",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 1901 N. Moore St amendment",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1901-N-Moore-St-Amend",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "program.residentialUnits",
+      "masses.bridge"
+    ]
+  },
+  "notes": "Approved SP #66: one 27-story residential building, 422 units (450,339 sf residential, 11,201 sf retail, 461,540 sf total, 9.94 FAR), 283 parking spaces. Height of 260 ft is the main roof height on the county project page (not in the cited presentation). The pending amendment (SPLA25-00036) would convert 125 units and 77 parking spaces to temporary hotel use; the county tracking layer (2Q 2026) says a temporary conversion was approved through 31 May 2028 and lists 297 residential units plus 125 hotel rooms. The 422 approved units are used here. Tracking gives 12,130 sf retail; the presentation's 11,201 sf is used. The existing RCA building was demolished in 2023, so the demolition footprint only matters for the Google view. Only parcel RPC 16-019-005 (about 29,500 sf) was found at the site, which is smaller than the roughly 46,000 sf implied by 461,540 sf at 9.94 FAR, so the site may include other land. The podium height (70 ft) and the tower inset are assumptions. The building is two towers (north toward Langston Blvd, south toward 19th St N) on a shared podium: the county presentation's Level 7 to 17 plans show them separated by a gap of roughly 50 ft, and the 2021 rendering shows them joined near the top. The tower and gap proportions (0.42 / 0.18 / 0.40 of the site's length) are scaled from those plans; the presentation has no plans above Level 17, so the bridge's location (top two floors, full roof height) is read from the rendering and is an assumption."
+}

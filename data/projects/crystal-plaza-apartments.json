@@ -1,0 +1,260 @@
+{
+  "id": "crystal-plaza-apartments",
+  "name": "Crystal Plaza Apartments new tower (2101-2111 Richmond Hwy)",
+  "caseNumbers": [
+    "SPLN23-00007",
+    "SPLA23-00027",
+    "REZN23-00002",
+    "CCBP-M-3"
+  ],
+  "address": "2101 and 2111 Richmond Hwy",
+  "neighborhood": "Crystal City",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2024-03-01",
+      "note": "Site plan accepted March 2024; Long Range Planning Committee 24 Jun 2024"
+    }
+  ],
+  "dates": {
+    "filed": "2024-03-01"
+  },
+  "program": {
+    "residentialUnits": 403,
+    "retailSqFt": 7851
+  },
+  "heightFt": 250,
+  "stories": 25,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County Long Range Planning Committee slides, Crystal City Block M, 24 Jun 2024",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/crystal-plaza-apartments/plaza-apartments-lrpc-slides.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 2101-2111 Richmond Highway - Crystal Plaza Apartments (archived)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2101-2111-Richmond-Highway-Crystal-Plaza-Apartments",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "Dweck Properties (CP One Owner LLC)"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "status",
+      "stories",
+      "masses.topM",
+      "program.parkingSpaces",
+      "masses (location is approximate)"
+    ]
+  },
+  "notes": "Proposal: demolish the northern wing of the Crystal Plaza Apartments and build a new residential building with ground-floor retail on a realigned Clark-Bell Street: 403 units, 7,851 sf of retail, 405,124 sf of residential, 5.2 FAR, 0.3 parking spaces per unit. The June 2024 slides say the building stays under the Sector Plan limit of 250 ft (plus a 23 ft mechanical penthouse). Stories are not given; 25 is an estimate from the height. The county page is marked ARCHIVED and still says Under Review with no hearing dates, so the project may be dormant; no tracking record was found. The mass sits on the footprint of the existing northern wing (grown 2 m) and is approximate, since the realigned street is not modelled.",
+  "masses": [
+    {
+      "name": "Tower (to 250 ft, penthouse not modelled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.051318,
+              38.855192
+            ],
+            [
+              -77.051329,
+              38.855041
+            ],
+            [
+              -77.05131,
+              38.85504
+            ],
+            [
+              -77.051316,
+              38.854964
+            ],
+            [
+              -77.051025,
+              38.85495
+            ],
+            [
+              -77.051005,
+              38.855222
+            ],
+            [
+              -77.051029,
+              38.855223
+            ],
+            [
+              -77.051023,
+              38.855293
+            ],
+            [
+              -77.051021,
+              38.855278
+            ],
+            [
+              -77.050429,
+              38.85525
+            ],
+            [
+              -77.050412,
+              38.855477
+            ],
+            [
+              -77.051272,
+              38.855518
+            ],
+            [
+              -77.051285,
+              38.855354
+            ],
+            [
+              -77.051323,
+              38.855356
+            ],
+            [
+              -77.05132,
+              38.855396
+            ],
+            [
+              -77.051708,
+              38.855414
+            ],
+            [
+              -77.051725,
+              38.855189
+            ],
+            [
+              -77.051337,
+              38.855171
+            ],
+            [
+              -77.051336,
+              38.855193
+            ],
+            [
+              -77.051318,
+              38.855192
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 76.2,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050424,
+            38.855468
+          ],
+          [
+            -77.051261,
+            38.855509
+          ],
+          [
+            -77.051274,
+            38.855345
+          ],
+          [
+            -77.051335,
+            38.855347
+          ],
+          [
+            -77.051332,
+            38.855387
+          ],
+          [
+            -77.051697,
+            38.855405
+          ],
+          [
+            -77.051713,
+            38.855198
+          ],
+          [
+            -77.051348,
+            38.85518
+          ],
+          [
+            -77.051347,
+            38.855202
+          ],
+          [
+            -77.051286,
+            38.8552
+          ],
+          [
+            -77.051288,
+            38.855186
+          ],
+          [
+            -77.051307,
+            38.855187
+          ],
+          [
+            -77.051317,
+            38.85505
+          ],
+          [
+            -77.051298,
+            38.855049
+          ],
+          [
+            -77.051304,
+            38.854973
+          ],
+          [
+            -77.051036,
+            38.854959
+          ],
+          [
+            -77.051017,
+            38.855214
+          ],
+          [
+            -77.051042,
+            38.855215
+          ],
+          [
+            -77.051034,
+            38.855303
+          ],
+          [
+            -77.051008,
+            38.855301
+          ],
+          [
+            -77.051009,
+            38.855287
+          ],
+          [
+            -77.05044,
+            38.855259
+          ],
+          [
+            -77.050424,
+            38.855468
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -17.7,
+  "kind": "new"
+}

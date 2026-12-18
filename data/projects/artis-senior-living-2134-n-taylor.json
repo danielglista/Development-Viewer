@@ -1,0 +1,191 @@
+{
+  "id": "artis-senior-living-2134-n-taylor",
+  "name": "Artis Senior Living (2134 N Taylor St)",
+  "caseNumbers": [
+    "SP #353 (earlier)",
+    "Rezoning to RA8-18",
+    "New site plan (SPRC 12 Dec 2019)"
+  ],
+  "address": "2134 N Taylor St",
+  "neighborhood": "Cherrydale / Lee Highway",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2019-12-12",
+      "note": "SPRC meeting #1"
+    },
+    {
+      "status": "approved",
+      "date": "2020-04-25",
+      "note": "County Board approval per tracking layer; superseded in 2026 by Waverly Ridge (47 townhouses)"
+    }
+  ],
+  "dates": {
+    "filed": "2019-12-12",
+    "approved": "2020-04-25"
+  },
+  "program": {
+    "residentialUnits": 175,
+    "parkingSpaces": 109
+  },
+  "heightFt": 87,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Main building (6 stories, 75 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.114624,
+              38.897457
+            ],
+            [
+              -77.113317,
+              38.897074
+            ],
+            [
+              -77.113215,
+              38.897689
+            ],
+            [
+              -77.114287,
+              38.898002
+            ],
+            [
+              -77.114624,
+              38.897457
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.9,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse (12 ft above main roof)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.114497,
+              38.897497
+            ],
+            [
+              -77.113394,
+              38.897173
+            ],
+            [
+              -77.113316,
+              38.897642
+            ],
+            [
+              -77.11424,
+              38.897912
+            ],
+            [
+              -77.114497,
+              38.897497
+            ]
+          ]
+        ]
+      },
+      "baseM": 22.9,
+      "topM": 26.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.114794,
+            38.897411
+          ],
+          [
+            -77.114788,
+            38.897399
+          ],
+          [
+            -77.113216,
+            38.896941
+          ],
+          [
+            -77.11321,
+            38.896948
+          ],
+          [
+            -77.113077,
+            38.897747
+          ],
+          [
+            -77.113082,
+            38.897755
+          ],
+          [
+            -77.11435,
+            38.898124
+          ],
+          [
+            -77.114794,
+            38.897411
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 79.6,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to SPRC, meeting #1, 12 Dec 2019",
+      "url": "https://arlingtonva.s3.amazonaws.com/wp-content/uploads/sites/5/2019/12/Artis-SPRC-1-Staff-Presentation.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 2134 N. Taylor St. – Artis Senior Living",
+      "url": "https://arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2134-N.-Taylor",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County parcel polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "stories",
+      "heightFt",
+      "dates.filed",
+      "program.residentialUnits",
+      "neighborhood"
+    ]
+  },
+  "notes": "SUPERSEDED. The 2019 proposal was a 6-story, 175-unit assisted living facility (80 memory-care and 95 assisted-living units) with 109 parking spaces, approved by the County Board in April 2020 (date from the tracking layer). The tracking layer now says the approval is superseded by Waverly Ridge (SP #452), a 47-unit townhouse plan approved in 2Q 2026, so this building is very unlikely to be built; it is kept because it was asked for and shows what was approved. The staff table gives main roof 75 ft above average grade and a 12 ft penthouse (87 ft total) and 6 stories; the table's labels and values were misaligned in the PDF text, so the unit count (175 proposed; the table also shows 183) and the penthouse reading should be checked against the page. The nine parcels (06001024-030, -032, -033) were identified by matching their combined area (~122,000 sf) to the 121,548 sf site; the layer's current parcels may differ from 2019. Footprint is the parcels inset to 65% lot coverage (the requested modification) and is not traced from the plan. Ground elevation: USGS median 111.5 m + GEOID18 -32.0 m."
+}

@@ -1,0 +1,292 @@
+{
+  "id": "block-w-2451-crystal-drive",
+  "name": "Crystal City Block W (2451 Crystal Dr)",
+  "caseNumbers": [
+    "SP-475",
+    "SP-167"
+  ],
+  "address": "2451 Crystal Dr",
+  "neighborhood": "Crystal City",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2024-03-14",
+      "note": "First Site Plan Review Committee meeting; county page lists a later committee meeting 25 Jul 2024"
+    }
+  ],
+  "dates": {
+    "filed": "2024-03-14"
+  },
+  "program": {
+    "residentialUnits": 370,
+    "retailSqFt": 3360,
+    "parkingSpaces": 200
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff slides, Site Plan Review Committee, 14 Mar 2024 (Crystal City Block W)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/crystal-city-block-w/block-w-sprc-1-presentation-3.14.24-webpage.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 2451 Crystal Drive - Crystal City Block W",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2451-Crystal-Drive-Crystal-City-Block-W",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "JBG Smith (Fifth Crystal Park Associates L.P. and CESC Park Five Land L.L.C.)"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "status",
+      "masses.footprint"
+    ]
+  },
+  "notes": "A new 7-story, 85 ft residential building with ground-floor retail on the parcel south of the Park 5 office, now volleyball courts and surface parking: 370 units, 3,360 sf retail, 382,689 sf total, 2.19 FAR, 0.50 parking spaces per unit (105 above grade, 95 below, 200 total). Requires rezoning from C-O-1.5 to C-O Crystal City, a Block Plan and removing 175,133 sf from SP #167. The county page still shows Proposed with the County Board hearing date to be determined; no approval was found. The mass fills the parcel less a 4 m setback and a buffer around the Park 5 office, which stays; the real building shape is not known.",
+  "masses": [
+    {
+      "name": "Building (7 stories, 85 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050436,
+              38.850221
+            ],
+            [
+              -77.050241,
+              38.850163
+            ],
+            [
+              -77.050094,
+              38.850385
+            ],
+            [
+              -77.049859,
+              38.850674
+            ],
+            [
+              -77.049078,
+              38.851468
+            ],
+            [
+              -77.048822,
+              38.851759
+            ],
+            [
+              -77.049222,
+              38.851802
+            ],
+            [
+              -77.049226,
+              38.851794
+            ],
+            [
+              -77.049356,
+              38.851819
+            ],
+            [
+              -77.049354,
+              38.851827
+            ],
+            [
+              -77.049703,
+              38.851916
+            ],
+            [
+              -77.049763,
+              38.851949
+            ],
+            [
+              -77.049794,
+              38.851989
+            ],
+            [
+              -77.049928,
+              38.85148
+            ],
+            [
+              -77.049997,
+              38.851492
+            ],
+            [
+              -77.050182,
+              38.850901
+            ],
+            [
+              -77.050436,
+              38.850221
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.049668,
+            38.852351
+          ],
+          [
+            -77.049642,
+            38.852385
+          ],
+          [
+            -77.049597,
+            38.852411
+          ],
+          [
+            -77.049752,
+            38.85243
+          ],
+          [
+            -77.049881,
+            38.851868
+          ],
+          [
+            -77.049971,
+            38.851534
+          ],
+          [
+            -77.05004,
+            38.851546
+          ],
+          [
+            -77.050238,
+            38.850913
+          ],
+          [
+            -77.050507,
+            38.850194
+          ],
+          [
+            -77.050212,
+            38.850106
+          ],
+          [
+            -77.050044,
+            38.850363
+          ],
+          [
+            -77.049812,
+            38.850648
+          ],
+          [
+            -77.049032,
+            38.85144
+          ],
+          [
+            -77.048826,
+            38.851669
+          ],
+          [
+            -77.04874,
+            38.851777
+          ],
+          [
+            -77.048584,
+            38.852005
+          ],
+          [
+            -77.048447,
+            38.852256
+          ],
+          [
+            -77.049067,
+            38.852411
+          ],
+          [
+            -77.049088,
+            38.852359
+          ],
+          [
+            -77.048706,
+            38.852264
+          ],
+          [
+            -77.048674,
+            38.85225
+          ],
+          [
+            -77.048646,
+            38.852219
+          ],
+          [
+            -77.048638,
+            38.852023
+          ],
+          [
+            -77.04863,
+            38.852021
+          ],
+          [
+            -77.048637,
+            38.851989
+          ],
+          [
+            -77.04865,
+            38.851992
+          ],
+          [
+            -77.048751,
+            38.851838
+          ],
+          [
+            -77.048782,
+            38.851814
+          ],
+          [
+            -77.048842,
+            38.851802
+          ],
+          [
+            -77.049263,
+            38.851851
+          ],
+          [
+            -77.049677,
+            38.851957
+          ],
+          [
+            -77.04972,
+            38.85198
+          ],
+          [
+            -77.049749,
+            38.852018
+          ],
+          [
+            -77.049755,
+            38.852066
+          ],
+          [
+            -77.049668,
+            38.852351
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -21.8,
+  "kind": "new"
+}

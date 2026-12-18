@@ -1,0 +1,582 @@
+{
+  "id": "ames-center",
+  "name": "Ames Center (1820 N Fort Myer Dr)",
+  "caseNumbers": [
+    "SP-1",
+    "SPLA19-00009"
+  ],
+  "address": "1820 Fort Myer Dr",
+  "neighborhood": "Rosslyn",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-01-23",
+      "note": "County Board approval; amended June 2023"
+    }
+  ],
+  "dates": {
+    "approved": "2021-01-23"
+  },
+  "program": {
+    "residentialUnits": 740,
+    "retailSqFt": 7988,
+    "parkingSpaces": 574
+  },
+  "heightFt": 310,
+  "stories": 31,
+  "masses": [
+    {
+      "name": "Podium (assumed ~7 floors)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.073164,
+              38.895313
+            ],
+            [
+              -77.073116,
+              38.895317
+            ],
+            [
+              -77.07269,
+              38.895353
+            ],
+            [
+              -77.072461,
+              38.895372
+            ],
+            [
+              -77.072461,
+              38.895372
+            ],
+            [
+              -77.072376,
+              38.895379
+            ],
+            [
+              -77.072391,
+              38.895486
+            ],
+            [
+              -77.072391,
+              38.895487
+            ],
+            [
+              -77.072409,
+              38.895624
+            ],
+            [
+              -77.072428,
+              38.895759
+            ],
+            [
+              -77.072446,
+              38.895894
+            ],
+            [
+              -77.072446,
+              38.895894
+            ],
+            [
+              -77.072461,
+              38.896031
+            ],
+            [
+              -77.072475,
+              38.896141
+            ],
+            [
+              -77.07256,
+              38.896132
+            ],
+            [
+              -77.07256,
+              38.896132
+            ],
+            [
+              -77.072916,
+              38.896101
+            ],
+            [
+              -77.072917,
+              38.896101
+            ],
+            [
+              -77.072966,
+              38.896098
+            ],
+            [
+              -77.073001,
+              38.895978
+            ],
+            [
+              -77.073002,
+              38.895977
+            ],
+            [
+              -77.073047,
+              38.895832
+            ],
+            [
+              -77.073088,
+              38.895693
+            ],
+            [
+              -77.073088,
+              38.895693
+            ],
+            [
+              -77.073103,
+              38.895645
+            ],
+            [
+              -77.073118,
+              38.895556
+            ],
+            [
+              -77.073118,
+              38.895555
+            ],
+            [
+              -77.073146,
+              38.895419
+            ],
+            [
+              -77.073153,
+              38.895372
+            ],
+            [
+              -77.073164,
+              38.895313
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24,
+      "use": "mixed"
+    },
+    {
+      "name": "North Tower (30 stories, to 300 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.073026,
+              38.895742
+            ],
+            [
+              -77.072472,
+              38.895742
+            ],
+            [
+              -77.072473,
+              38.895755
+            ],
+            [
+              -77.072492,
+              38.89589
+            ],
+            [
+              -77.072492,
+              38.895891
+            ],
+            [
+              -77.072507,
+              38.896028
+            ],
+            [
+              -77.072517,
+              38.896101
+            ],
+            [
+              -77.072554,
+              38.896097
+            ],
+            [
+              -77.072555,
+              38.896097
+            ],
+            [
+              -77.072911,
+              38.896065
+            ],
+            [
+              -77.072913,
+              38.896065
+            ],
+            [
+              -77.072928,
+              38.896064
+            ],
+            [
+              -77.072956,
+              38.895969
+            ],
+            [
+              -77.072957,
+              38.895969
+            ],
+            [
+              -77.073002,
+              38.895824
+            ],
+            [
+              -77.073026,
+              38.895742
+            ]
+          ]
+        ]
+      },
+      "baseM": 24,
+      "topM": 91.4,
+      "use": "residential"
+    },
+    {
+      "name": "South Tower (31 stories, to 310 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.073042,
+              38.895359
+            ],
+            [
+              -77.072695,
+              38.895388
+            ],
+            [
+              -77.072466,
+              38.895408
+            ],
+            [
+              -77.072466,
+              38.895408
+            ],
+            [
+              -77.072461,
+              38.895408
+            ],
+            [
+              -77.072461,
+              38.895664
+            ],
+            [
+              -77.072468,
+              38.895712
+            ],
+            [
+              -77.073035,
+              38.895712
+            ],
+            [
+              -77.073042,
+              38.895689
+            ],
+            [
+              -77.073042,
+              38.895359
+            ]
+          ]
+        ]
+      },
+      "baseM": 24,
+      "topM": 94.5,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.073189,
+            38.895275
+          ],
+          [
+            -77.073111,
+            38.895281
+          ],
+          [
+            -77.073111,
+            38.895281
+          ],
+          [
+            -77.072685,
+            38.895317
+          ],
+          [
+            -77.072456,
+            38.895336
+          ],
+          [
+            -77.072337,
+            38.895346
+          ],
+          [
+            -77.072334,
+            38.895346
+          ],
+          [
+            -77.072332,
+            38.895347
+          ],
+          [
+            -77.072331,
+            38.895348
+          ],
+          [
+            -77.072329,
+            38.895349
+          ],
+          [
+            -77.072328,
+            38.89535
+          ],
+          [
+            -77.072327,
+            38.895352
+          ],
+          [
+            -77.072326,
+            38.895354
+          ],
+          [
+            -77.072326,
+            38.895356
+          ],
+          [
+            -77.072345,
+            38.89549
+          ],
+          [
+            -77.072363,
+            38.895628
+          ],
+          [
+            -77.072363,
+            38.895628
+          ],
+          [
+            -77.072382,
+            38.895763
+          ],
+          [
+            -77.0724,
+            38.895897
+          ],
+          [
+            -77.072415,
+            38.896035
+          ],
+          [
+            -77.072415,
+            38.896035
+          ],
+          [
+            -77.072433,
+            38.896172
+          ],
+          [
+            -77.072434,
+            38.896174
+          ],
+          [
+            -77.072435,
+            38.896176
+          ],
+          [
+            -77.072436,
+            38.896177
+          ],
+          [
+            -77.072437,
+            38.896179
+          ],
+          [
+            -77.072439,
+            38.896179
+          ],
+          [
+            -77.072442,
+            38.89618
+          ],
+          [
+            -77.072444,
+            38.89618
+          ],
+          [
+            -77.072446,
+            38.89618
+          ],
+          [
+            -77.072566,
+            38.896168
+          ],
+          [
+            -77.072921,
+            38.896137
+          ],
+          [
+            -77.072995,
+            38.896132
+          ],
+          [
+            -77.072997,
+            38.896132
+          ],
+          [
+            -77.072999,
+            38.896131
+          ],
+          [
+            -77.073001,
+            38.89613
+          ],
+          [
+            -77.073003,
+            38.896129
+          ],
+          [
+            -77.073004,
+            38.896127
+          ],
+          [
+            -77.073005,
+            38.896125
+          ],
+          [
+            -77.073046,
+            38.895986
+          ],
+          [
+            -77.073091,
+            38.895841
+          ],
+          [
+            -77.073092,
+            38.895841
+          ],
+          [
+            -77.073133,
+            38.895701
+          ],
+          [
+            -77.073148,
+            38.895652
+          ],
+          [
+            -77.073148,
+            38.895651
+          ],
+          [
+            -77.073164,
+            38.895561
+          ],
+          [
+            -77.073191,
+            38.895424
+          ],
+          [
+            -77.073191,
+            38.895424
+          ],
+          [
+            -77.073199,
+            38.895377
+          ],
+          [
+            -77.073215,
+            38.895284
+          ],
+          [
+            -77.073215,
+            38.895282
+          ],
+          [
+            -77.073215,
+            38.89528
+          ],
+          [
+            -77.073214,
+            38.895279
+          ],
+          [
+            -77.073213,
+            38.895277
+          ],
+          [
+            -77.073211,
+            38.895276
+          ],
+          [
+            -77.073209,
+            38.895275
+          ],
+          [
+            -77.073207,
+            38.895274
+          ],
+          [
+            -77.073205,
+            38.895274
+          ],
+          [
+            -77.073203,
+            38.895274
+          ],
+          [
+            -77.073189,
+            38.895275
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 0.5,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 24 Feb 2020",
+      "url": "https://arlingtonva.s3.amazonaws.com/wp-content/uploads/sites/31/2020/02/Ames-Center-Staff-Presentation-SPRC-1.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 1820 Fort Myer Drive – Ames Center",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1820-Fort-Myer-Drive",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Ames Center LC (Snell Properties)"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "program.retailSqFt",
+      "program.residentialUnits",
+      "status"
+    ]
+  },
+  "notes": "Two residential towers replace the 12-story Ames office building (demolished early 2023 per the tracking layer). The Arlington Temple church and fueling station on the adjacent parcel stay. Tower heights and story counts are from the February 2020 SPRC #1 presentation (south tower 31 stories / 310 ft, north tower 30 stories / 300 ft); the county page confirms 30 and 31 stories but gives no heights, so the heights may have changed through the 2021 approval. Units: the SPRC #1 proposal was 788; the county page now says 740, and the tracking layer says 736 with a note about a +4 amendment in June 2023, so 740 is used. Retail is the tracking layer's 7,988 sf after the June 2023 amendment; the county page lists 10,146 sf retail plus 8,291 sf of office-or-retail from the original approval. Parking is 574 spaces per the county page (650 in the 2020 proposal). The approval allows up to 225 hotel units for an interim hotel use for the first five years, which is not shown. The tracking layer still lists the project as approved and not under construction; check current permit status. The podium height (about 7 floors) and the tower positions are assumptions, not traced from drawings. The site is about 78,671 sf; the massing sits on the larger of its two parcels, and the slope across the site makes ground elevation uncertain."
+}

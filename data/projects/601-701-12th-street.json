@@ -1,0 +1,239 @@
+{
+  "id": "601-701-12th-street",
+  "name": "601 & 701 12th St S (elder care amendment)",
+  "caseNumbers": [
+    "SP-105",
+    "SPLA26-00034",
+    "SPLA26-00036",
+    "AR105"
+  ],
+  "address": "601 and 701 12th St S",
+  "neighborhood": "Pentagon City",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-07-18",
+      "note": "Adaptive reuse approval for the whole site, county tracking"
+    }
+  ],
+  "dates": {
+    "approved": "2026-07-18"
+  },
+  "program": {
+    "residentialUnits": 519,
+    "retailSqFt": 29990
+  },
+  "heightFt": 156,
+  "stories": 12,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 601-701 12th Street (Elder Care - Major Site Plan Amendment)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/601-701-12th-Street-Amendment",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "JM Zell Partners"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "program.residentialUnits",
+      "heightFt",
+      "stories",
+      "masses.topM"
+    ]
+  },
+  "notes": "The two vacant office buildings on this 4.8-acre Pentagon City site were approved for adaptive reuse in 2026 (607 units and 29,990 sf of retail in county tracking). In an amendment now under review (accepted Oct 2026; Lunch and Learn 18 Nov 2026), the 601 building changes from 328 apartments to 240 elder care units (133 independent living, 75 assisted living, 32 memory care; 323,741 sf); the 701 building and the exterior do not change. The unit figure here is 240 + 279 = 519, where 279 is 607 minus 328 and is inferred, not stated. Elder care units are counted as residential units. Heights are county footprint-layer estimates and stories are assumed; which building is 601 and which is 701 is inferred from the street layout. The record is shown as approved because the underlying approval stands while the amendment is pending.",
+  "masses": [
+    {
+      "name": "601 12th St S (existing)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.057166,
+              38.862993
+            ],
+            [
+              -77.057112,
+              38.863201
+            ],
+            [
+              -77.057455,
+              38.863732
+            ],
+            [
+              -77.057713,
+              38.863769
+            ],
+            [
+              -77.057721,
+              38.863765
+            ],
+            [
+              -77.057825,
+              38.863332
+            ],
+            [
+              -77.057582,
+              38.863054
+            ],
+            [
+              -77.057166,
+              38.862993
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 47.5,
+      "use": "residential"
+    },
+    {
+      "name": "701 12th St S (existing)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.058543,
+              38.863364
+            ],
+            [
+              -77.058187,
+              38.863554
+            ],
+            [
+              -77.058109,
+              38.863879
+            ],
+            [
+              -77.058115,
+              38.863885
+            ],
+            [
+              -77.058374,
+              38.863923
+            ],
+            [
+              -77.058845,
+              38.863624
+            ],
+            [
+              -77.058893,
+              38.863419
+            ],
+            [
+              -77.058543,
+              38.863364
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 46.6,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.057163,
+            38.862983
+          ],
+          [
+            -77.05715,
+            38.862991
+          ],
+          [
+            -77.0571,
+            38.863202
+          ],
+          [
+            -77.057447,
+            38.86374
+          ],
+          [
+            -77.057715,
+            38.863779
+          ],
+          [
+            -77.057731,
+            38.863771
+          ],
+          [
+            -77.057837,
+            38.86333
+          ],
+          [
+            -77.057589,
+            38.863046
+          ],
+          [
+            -77.057163,
+            38.862983
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.058541,
+            38.863354
+          ],
+          [
+            -77.058177,
+            38.863549
+          ],
+          [
+            -77.058097,
+            38.863881
+          ],
+          [
+            -77.058109,
+            38.863893
+          ],
+          [
+            -77.058377,
+            38.863933
+          ],
+          [
+            -77.058856,
+            38.863629
+          ],
+          [
+            -77.058906,
+            38.863412
+          ],
+          [
+            -77.058541,
+            38.863354
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -19.5
+}

@@ -1,0 +1,135 @@
+{
+  "id": "333-s-glebe-dominion-arms",
+  "name": "Dominion Arms Site (333 S Glebe Road)",
+  "caseNumbers": [
+    "SP-472",
+    "SPLN25-00006"
+  ],
+  "address": "333 S Glebe Road",
+  "neighborhood": "Arlington Ridge",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-12-12",
+      "note": "Site plan acceptance; under review, SPRC meetings scheduled for 2027"
+    }
+  ],
+  "dates": {
+    "filed": "2025-12-12"
+  },
+  "program": {
+    "residentialUnits": 124,
+    "parkingSpaces": 320
+  },
+  "stories": 4,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 333 S Glebe Road",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/333-S-Glebe-Rd",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "333 S. Glebe, LLC"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "heightFt",
+      "residentialUnits",
+      "groundElevationM"
+    ]
+  },
+  "notes": "County page (under review): the existing Dominion Arms apartments stay; a new 4-story apartment building of about 124 units and up to 114,860 sq ft is proposed at the corner of S Old Glebe Road and 2nd Street South, with 320 total parking spaces (173 in a new garage, 147 in the existing lot). The page gives no height in feet: 50 ft is an estimate for 4 stories. The unit count is the page's figure for the new building only. The county shows no demolition, so the demolition outline is only the new building's footprint plus 1 m (the existing surface lot area). The footprint is a guess: a 2,666 m2 (about 28,700 sq ft) shape in the north end of the parcel, near 2nd Street South and the west edge, sized from 114,860 sq ft over 4 stories and kept clear of the existing building. It is not a traced plan. The page lists RPC 24-015-066 and -017 for the site; the viewer uses RPC 24-015-015, the parcel returned by the county layer at the site point.",
+  "heightFt": 50,
+  "masses": [
+    {
+      "name": "New apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0967,
+              38.86859
+            ],
+            [
+              -77.096653,
+              38.868479
+            ],
+            [
+              -77.095505,
+              38.868479
+            ],
+            [
+              -77.095656,
+              38.86885
+            ],
+            [
+              -77.0967,
+              38.86859
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.096704,
+            38.868598
+          ],
+          [
+            -77.09671,
+            38.868594
+          ],
+          [
+            -77.096711,
+            38.868587
+          ],
+          [
+            -77.096664,
+            38.868476
+          ],
+          [
+            -77.096653,
+            38.86847
+          ],
+          [
+            -77.095505,
+            38.86847
+          ],
+          [
+            -77.095493,
+            38.868478
+          ],
+          [
+            -77.095645,
+            38.868852
+          ],
+          [
+            -77.095655,
+            38.868859
+          ],
+          [
+            -77.096704,
+            38.868598
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 28.8
+}

@@ -17,7 +17,7 @@
     {
       "status": "proposed",
       "date": "2025-04",
-      "note": "Site plan amendment filed by Aria"
+      "note": "Site plan amendment filed by Aria; SPRC #1 held 2026-02-23"
     }
   ],
   "dates": {
@@ -809,6 +809,12 @@
   "sources": [
     {
       "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 23 Feb 2026 (SPRC #1)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/4420-fairfax-drive/sprc-1/2staff-presentation-4420-sprc-1.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "staff_report",
       "title": "County staff presentation, January 2026",
       "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/4420-fairfax-drive/online-engagement/4420-fairfax-virtual-engagement-staff-presentation.pdf",
       "retrieved": "2026-12-13"
@@ -840,5 +846,5 @@
       "groundElevationM"
     ]
   },
-  "notes": "Shows the January 2026 design. A May 2026 revision reports 23 stories and an option with 241 units. No County Board vote was found. The base height in feet is estimated."
+  "notes": "Shows the January 2026 design. A May 2026 revision reports 23 stories and an option with 241 units. No County Board vote was found. The base height in feet is estimated. The February 2026 SPRC #1 presentation confirms the 302 units, 22 stories and 246 ft including a 20 ft penthouse, about 5,000 sq ft of ground-floor retail, 92 parking spaces and a 27,461 sq ft site (9.17 FAR)."
 }

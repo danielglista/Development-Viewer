@@ -1,0 +1,221 @@
+{
+  "id": "crystal-plaza-5",
+  "name": "Crystal Plaza 5 (223 23rd St S and 2250 Crystal Dr)",
+  "caseNumbers": [
+    "SP-464"
+  ],
+  "address": "223 23rd St S and 2250 Crystal Dr",
+  "neighborhood": "Crystal City",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-07-11",
+      "note": "First Site Plan Review Committee meeting"
+    },
+    {
+      "status": "approved",
+      "date": "2023-01-21",
+      "note": "Original approval date in county tracking and on a later county slide (January 2023)"
+    }
+  ],
+  "dates": {
+    "filed": "2022-07-11",
+    "approved": "2023-01-21"
+  },
+  "program": {
+    "residentialUnits": 1440,
+    "retailSqFt": 17300
+  },
+  "heightFt": 309,
+  "stories": 30,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff slides, Site Plan Review Committee, 11 Jul 2022 (Crystal Plaza 5)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/crystal-plaza-5/sprc-1-slides-7-11-22.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "County Development Tracking: Crystal Plaza 5 (marked expired/discontinued)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "architect": "KGD Architecture (223 23rd St); SCB Architecture (2250 Crystal Dr)"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "program",
+      "masses.topM",
+      "masses (tower positions are guesses)"
+    ]
+  },
+  "notes": "DISCONTINUED: county tracking records both towers as expired, discontinued 13 Dec 2025, original approval 21 Jan 2023. The schema has no expired status, so it is recorded as approved. Two residential towers with ground-floor retail, from the July 2022 first-review slides: 223 23rd St S, 30 stories (309 ft), 613 units, 4,300 sf retail; 2250 Crystal Dr, 30 stories (304 ft), 827 units, 13,000 sf retail; 0.30 parking spaces per unit in a rebuilt garage. Totals 1,440 units and 17,300 sf of retail (tracking shows 613 and 826 units at approval, so the total may be 1,439). The slides show no site drawings that were read; tower positions come from the tracking points and are approximate.",
+  "masses": [
+    {
+      "name": "223 23rd St S tower (30 stories, 309 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050749,
+              38.853912
+            ],
+            [
+              -77.050777,
+              38.853576
+            ],
+            [
+              -77.050095,
+              38.853542
+            ],
+            [
+              -77.050067,
+              38.853808
+            ],
+            [
+              -77.050547,
+              38.853832
+            ],
+            [
+              -77.050541,
+              38.853902
+            ],
+            [
+              -77.050749,
+              38.853912
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 94.2,
+      "use": "residential"
+    },
+    {
+      "name": "2250 Crystal Dr tower (30 stories, 304 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.049841,
+              38.853514
+            ],
+            [
+              -77.049567,
+              38.853514
+            ],
+            [
+              -77.049525,
+              38.853966
+            ],
+            [
+              -77.050058,
+              38.853966
+            ],
+            [
+              -77.050058,
+              38.853914
+            ],
+            [
+              -77.049802,
+              38.853902
+            ],
+            [
+              -77.049841,
+              38.853514
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 92.7,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.05076,
+            38.853922
+          ],
+          [
+            -77.050789,
+            38.853567
+          ],
+          [
+            -77.050084,
+            38.853532
+          ],
+          [
+            -77.050055,
+            38.853817
+          ],
+          [
+            -77.050535,
+            38.853841
+          ],
+          [
+            -77.050529,
+            38.85391
+          ],
+          [
+            -77.05076,
+            38.853922
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.049854,
+            38.853505
+          ],
+          [
+            -77.049557,
+            38.853505
+          ],
+          [
+            -77.049512,
+            38.853975
+          ],
+          [
+            -77.05007,
+            38.853975
+          ],
+          [
+            -77.05007,
+            38.853906
+          ],
+          [
+            -77.049814,
+            38.853893
+          ],
+          [
+            -77.049854,
+            38.853505
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -19.6,
+  "kind": "new"
+}

@@ -1,0 +1,194 @@
+{
+  "id": "wells-fargo-verizon",
+  "name": "Wells Fargo/Verizon site (3140 Washington Blvd)",
+  "caseNumbers": [
+    "SPLN22-00002"
+  ],
+  "address": "3140 Washington Blvd & 1025 N. Irving St",
+  "neighborhood": "Clarendon",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-11",
+      "note": "Site plan accepted by county"
+    }
+  ],
+  "dates": {
+    "filed": "2022-11"
+  },
+  "program": {
+    "residentialUnits": 238,
+    "officeSqFt": 60000,
+    "retailSqFt": 29000
+  },
+  "heightFt": 128,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09681,
+              38.885824
+            ],
+            [
+              -77.0968,
+              38.885519
+            ],
+            [
+              -77.096073,
+              38.885533
+            ],
+            [
+              -77.096058,
+              38.885517
+            ],
+            [
+              -77.096048,
+              38.885231
+            ],
+            [
+              -77.09573,
+              38.885256
+            ],
+            [
+              -77.095811,
+              38.885856
+            ],
+            [
+              -77.096099,
+              38.88588
+            ],
+            [
+              -77.096284,
+              38.885879
+            ],
+            [
+              -77.096543,
+              38.885864
+            ],
+            [
+              -77.09681,
+              38.885824
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.0,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.096836,
+            38.885847
+          ],
+          [
+            -77.096845,
+            38.885838
+          ],
+          [
+            -77.096841,
+            38.885662
+          ],
+          [
+            -77.096834,
+            38.8855
+          ],
+          [
+            -77.096829,
+            38.885492
+          ],
+          [
+            -77.096092,
+            38.885507
+          ],
+          [
+            -77.096084,
+            38.885249
+          ],
+          [
+            -77.096077,
+            38.885204
+          ],
+          [
+            -77.095702,
+            38.885231
+          ],
+          [
+            -77.095693,
+            38.885236
+          ],
+          [
+            -77.095778,
+            38.885873
+          ],
+          [
+            -77.095784,
+            38.88588
+          ],
+          [
+            -77.096097,
+            38.885907
+          ],
+          [
+            -77.096285,
+            38.885906
+          ],
+          [
+            -77.096569,
+            38.885888
+          ],
+          [
+            -77.096836,
+            38.885847
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 28.3,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 27 Feb 2023",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/wells-fargoverizon/wells-fargo-sprc1-staff-presentation-slides-only.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, Wells Fargo/Verizon site",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/3140-Washington-Blvd.-1025-N.-Irving-St.-Wells-FargoVerizon-Site",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "status",
+      "dates.approved",
+      "program",
+      "masses.footprint",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Status 'approved' is as told by the owner; no approval date was found and the county tracking layer has no record for this site plan. Figures are from the Feb 2023 presentation: 238 units, about 60,000 sq ft office, 29,000 sq ft retail (including a new bank), 12 stories and 128 ft, 3.8 FAR including the retained Verizon building. Later changes were not checked. Footprint is the Wells Fargo parcels (RPC 19-004-008 and -011) shrunk 2 m, a single mass with no tapers or stepbacks, so the real shape differs. The Verizon building stays and the new 10th Road North is not modelled."
+}

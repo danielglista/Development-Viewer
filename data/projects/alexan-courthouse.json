@@ -1,0 +1,512 @@
+{
+  "id": "alexan-courthouse",
+  "name": "Alexan Courthouse (2000 15th St N)",
+  "caseNumbers": [
+    "SPLA25-00025",
+    "SP #173"
+  ],
+  "address": "2000 15th St N",
+  "neighborhood": "Courthouse",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-11",
+      "note": "Site plan accepted for review (month only)"
+    },
+    {
+      "status": "approved",
+      "date": "2026-06-13",
+      "note": "County Board; date from county development tracking"
+    }
+  ],
+  "dates": {
+    "filed": "2025-11",
+    "approved": "2026-06-13"
+  },
+  "program": {
+    "residentialUnits": 394,
+    "parkingSpaces": 269
+  },
+  "heightFt": 194,
+  "stories": 19,
+  "masses": [
+    {
+      "name": "Podium (to about 58 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.082367,
+              38.890345
+            ],
+            [
+              -77.081953,
+              38.890379
+            ],
+            [
+              -77.082015,
+              38.890879
+            ],
+            [
+              -77.082157,
+              38.890876
+            ],
+            [
+              -77.082845,
+              38.89082
+            ],
+            [
+              -77.08278,
+              38.890311
+            ],
+            [
+              -77.082367,
+              38.890345
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 17.7,
+      "use": "residential"
+    },
+    {
+      "name": "Middle (to about 166 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.082371,
+              38.890381
+            ],
+            [
+              -77.082003,
+              38.890411
+            ],
+            [
+              -77.082057,
+              38.890844
+            ],
+            [
+              -77.082794,
+              38.890788
+            ],
+            [
+              -77.082739,
+              38.890351
+            ],
+            [
+              -77.082371,
+              38.890381
+            ]
+          ]
+        ]
+      },
+      "baseM": 17.7,
+      "topM": 50.6,
+      "use": "residential"
+    },
+    {
+      "name": "Top (to about 194 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.082375,
+              38.890408
+            ],
+            [
+              -77.08204,
+              38.890435
+            ],
+            [
+              -77.082089,
+              38.890816
+            ],
+            [
+              -77.082756,
+              38.890764
+            ],
+            [
+              -77.082708,
+              38.89038
+            ],
+            [
+              -77.082375,
+              38.890408
+            ]
+          ]
+        ]
+      },
+      "baseM": 50.6,
+      "topM": 59.1,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.082363,
+            38.890318
+          ],
+          [
+            -77.081927,
+            38.890354
+          ],
+          [
+            -77.081924,
+            38.890354
+          ],
+          [
+            -77.081922,
+            38.890355
+          ],
+          [
+            -77.08192,
+            38.890356
+          ],
+          [
+            -77.081919,
+            38.890357
+          ],
+          [
+            -77.081918,
+            38.890359
+          ],
+          [
+            -77.081917,
+            38.89036
+          ],
+          [
+            -77.081916,
+            38.890362
+          ],
+          [
+            -77.081916,
+            38.890364
+          ],
+          [
+            -77.081931,
+            38.890499
+          ],
+          [
+            -77.081931,
+            38.890499
+          ],
+          [
+            -77.08195,
+            38.890636
+          ],
+          [
+            -77.081983,
+            38.890897
+          ],
+          [
+            -77.081983,
+            38.890899
+          ],
+          [
+            -77.081984,
+            38.890901
+          ],
+          [
+            -77.081986,
+            38.890902
+          ],
+          [
+            -77.081987,
+            38.890904
+          ],
+          [
+            -77.081989,
+            38.890905
+          ],
+          [
+            -77.081992,
+            38.890905
+          ],
+          [
+            -77.081994,
+            38.890906
+          ],
+          [
+            -77.082005,
+            38.890906
+          ],
+          [
+            -77.082005,
+            38.890906
+          ],
+          [
+            -77.082016,
+            38.890906
+          ],
+          [
+            -77.082016,
+            38.890906
+          ],
+          [
+            -77.082027,
+            38.890907
+          ],
+          [
+            -77.082027,
+            38.890907
+          ],
+          [
+            -77.082038,
+            38.890907
+          ],
+          [
+            -77.082038,
+            38.890907
+          ],
+          [
+            -77.082049,
+            38.890907
+          ],
+          [
+            -77.082049,
+            38.890907
+          ],
+          [
+            -77.08206,
+            38.890907
+          ],
+          [
+            -77.082061,
+            38.890907
+          ],
+          [
+            -77.082072,
+            38.890907
+          ],
+          [
+            -77.082072,
+            38.890907
+          ],
+          [
+            -77.082083,
+            38.890907
+          ],
+          [
+            -77.082083,
+            38.890907
+          ],
+          [
+            -77.082094,
+            38.890906
+          ],
+          [
+            -77.082094,
+            38.890906
+          ],
+          [
+            -77.082105,
+            38.890906
+          ],
+          [
+            -77.082105,
+            38.890906
+          ],
+          [
+            -77.082116,
+            38.890906
+          ],
+          [
+            -77.082116,
+            38.890906
+          ],
+          [
+            -77.082127,
+            38.890905
+          ],
+          [
+            -77.082127,
+            38.890905
+          ],
+          [
+            -77.082138,
+            38.890904
+          ],
+          [
+            -77.082138,
+            38.890904
+          ],
+          [
+            -77.082149,
+            38.890904
+          ],
+          [
+            -77.082149,
+            38.890904
+          ],
+          [
+            -77.08216,
+            38.890903
+          ],
+          [
+            -77.08216,
+            38.890903
+          ],
+          [
+            -77.082171,
+            38.890902
+          ],
+          [
+            -77.082171,
+            38.890902
+          ],
+          [
+            -77.082347,
+            38.890888
+          ],
+          [
+            -77.082347,
+            38.890888
+          ],
+          [
+            -77.08252,
+            38.890873
+          ],
+          [
+            -77.082696,
+            38.890859
+          ],
+          [
+            -77.082872,
+            38.890845
+          ],
+          [
+            -77.082874,
+            38.890844
+          ],
+          [
+            -77.082876,
+            38.890844
+          ],
+          [
+            -77.082878,
+            38.890843
+          ],
+          [
+            -77.08288,
+            38.890841
+          ],
+          [
+            -77.082881,
+            38.89084
+          ],
+          [
+            -77.082882,
+            38.890838
+          ],
+          [
+            -77.082882,
+            38.890837
+          ],
+          [
+            -77.082882,
+            38.890835
+          ],
+          [
+            -77.082845,
+            38.890563
+          ],
+          [
+            -77.08283,
+            38.890428
+          ],
+          [
+            -77.08283,
+            38.890428
+          ],
+          [
+            -77.082812,
+            38.89029
+          ],
+          [
+            -77.082812,
+            38.890288
+          ],
+          [
+            -77.082811,
+            38.890287
+          ],
+          [
+            -77.082809,
+            38.890285
+          ],
+          [
+            -77.082808,
+            38.890284
+          ],
+          [
+            -77.082806,
+            38.890283
+          ],
+          [
+            -77.082804,
+            38.890283
+          ],
+          [
+            -77.082802,
+            38.890282
+          ],
+          [
+            -77.082799,
+            38.890282
+          ],
+          [
+            -77.082363,
+            38.890318
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 37,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 5 Feb 2026",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/2000-15th-st.-n.-alexan/sprc-1-presentation-alexan-2000-15th-st.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 2000 15th St. N. - Alexan",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2000-15th-St-N",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Maple Multi-Family Land East Coast L.P."
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "notes": "A 19-story, 394-unit residential building replaces a mostly vacant office building (Arlington Plaza); no retail. The February 2026 presentation marks heights of about 194, 166 and 58 ft; these are taken as the top, middle and podium levels. Units, parking (269 spaces, 0.66 per unit) and 19 stories are from the presentation and county page. The County Board approved the site plan amendment in June 2026 per the county development tracking layer and news reports; the county project page still read \"Under Review\" when checked. Residential GFA is 411,757 sf in the presentation and 410,281 sf on the county page. The three levels and their insets are assumptions, not traced from drawings."
+}

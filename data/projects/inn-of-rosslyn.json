@@ -1,0 +1,336 @@
+{
+  "id": "inn-of-rosslyn",
+  "name": "Inn of Rosslyn (1601 Fairfax Dr)",
+  "caseNumbers": [
+    "SP-471",
+    "SPLN22-00018",
+    "RZN25-00003"
+  ],
+  "address": "1601 Fairfax Dr",
+  "neighborhood": "Rosslyn",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-01-24",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "filed": "2023-02-06",
+    "approved": "2026-01-24"
+  },
+  "program": {
+    "residentialUnits": 141,
+    "parkingSpaces": 72
+  },
+  "heightFt": 85,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Building (8 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.077009,
+              38.890947
+            ],
+            [
+              -77.076872,
+              38.891
+            ],
+            [
+              -77.076871,
+              38.891
+            ],
+            [
+              -77.076702,
+              38.891059
+            ],
+            [
+              -77.076701,
+              38.891059
+            ],
+            [
+              -77.076531,
+              38.891106
+            ],
+            [
+              -77.07653,
+              38.891106
+            ],
+            [
+              -77.076368,
+              38.891142
+            ],
+            [
+              -77.076394,
+              38.891335
+            ],
+            [
+              -77.076558,
+              38.891322
+            ],
+            [
+              -77.076732,
+              38.891308
+            ],
+            [
+              -77.076907,
+              38.891293
+            ],
+            [
+              -77.07707,
+              38.89128
+            ],
+            [
+              -77.077028,
+              38.890968
+            ],
+            [
+              -77.077024,
+              38.890941
+            ],
+            [
+              -77.077009,
+              38.890947
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.076998,
+            38.890931
+          ],
+          [
+            -77.076861,
+            38.890984
+          ],
+          [
+            -77.076693,
+            38.891042
+          ],
+          [
+            -77.076524,
+            38.891089
+          ],
+          [
+            -77.076353,
+            38.891126
+          ],
+          [
+            -77.07635,
+            38.891127
+          ],
+          [
+            -77.076349,
+            38.891128
+          ],
+          [
+            -77.076347,
+            38.891129
+          ],
+          [
+            -77.076346,
+            38.891131
+          ],
+          [
+            -77.076345,
+            38.891132
+          ],
+          [
+            -77.076344,
+            38.891134
+          ],
+          [
+            -77.076344,
+            38.891136
+          ],
+          [
+            -77.076373,
+            38.891346
+          ],
+          [
+            -77.076373,
+            38.891348
+          ],
+          [
+            -77.076374,
+            38.89135
+          ],
+          [
+            -77.076375,
+            38.891351
+          ],
+          [
+            -77.076377,
+            38.891352
+          ],
+          [
+            -77.076379,
+            38.891353
+          ],
+          [
+            -77.076381,
+            38.891354
+          ],
+          [
+            -77.076383,
+            38.891354
+          ],
+          [
+            -77.076385,
+            38.891354
+          ],
+          [
+            -77.07656,
+            38.89134
+          ],
+          [
+            -77.076735,
+            38.891325
+          ],
+          [
+            -77.076909,
+            38.891311
+          ],
+          [
+            -77.077084,
+            38.891297
+          ],
+          [
+            -77.077086,
+            38.891296
+          ],
+          [
+            -77.077088,
+            38.891296
+          ],
+          [
+            -77.07709,
+            38.891295
+          ],
+          [
+            -77.077092,
+            38.891293
+          ],
+          [
+            -77.077093,
+            38.891292
+          ],
+          [
+            -77.077094,
+            38.89129
+          ],
+          [
+            -77.077094,
+            38.891289
+          ],
+          [
+            -77.077094,
+            38.891287
+          ],
+          [
+            -77.077051,
+            38.890966
+          ],
+          [
+            -77.077046,
+            38.890926
+          ],
+          [
+            -77.077045,
+            38.890925
+          ],
+          [
+            -77.077044,
+            38.890923
+          ],
+          [
+            -77.077043,
+            38.890922
+          ],
+          [
+            -77.077042,
+            38.89092
+          ],
+          [
+            -77.07704,
+            38.890919
+          ],
+          [
+            -77.077038,
+            38.890919
+          ],
+          [
+            -77.077036,
+            38.890918
+          ],
+          [
+            -77.077033,
+            38.890918
+          ],
+          [
+            -77.077031,
+            38.890919
+          ],
+          [
+            -77.077029,
+            38.890919
+          ],
+          [
+            -77.076998,
+            38.890931
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 2.9,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 3 Apr 2025",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/inn-of-rosslyn/new-folder/version-2-inn-of-rosslyn-sprc-1-staff-presentation.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 1601 Fairfax Drive (Inn of Rosslyn)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1601-Fairfax-Drive-Inn-Rosslyn",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Monument Realty"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "One 8-story residential building with 141 units and about 122,110 sf residential GFA (5.3 FAR) on RPC 17-027-008, replacing the 1957 motel. No source gives a height in feet; 85 ft is an estimate for eight stories of stick construction over a concrete base. The April 2025 presentation showed 142 units, 5.6 FAR and 85 parking spaces; the county page and tracking layer show 141 units and 72 spaces, which are used. About 2,800-3,000 sf of Fairfax Drive right-of-way is to be vacated and rezoned; it is not modelled. A September 2025 deferral request appears on the county page, and the tracking layer later shows the project as approved (24 Jan 2026), so check the status."
+}

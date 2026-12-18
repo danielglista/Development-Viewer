@@ -1,0 +1,188 @@
+{
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "masses.topM",
+      "program",
+      "status"
+    ]
+  },
+  "id": "harris-teeter-phase-3",
+  "name": "Harris Teeter site, Phase 3 (600 N Glebe Rd)",
+  "caseNumbers": [
+    "SP-72",
+    "SP-315"
+  ],
+  "address": "600 N Glebe Rd",
+  "neighborhood": "Ballston",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-16",
+      "note": "Status per County tracking layer (approved, not under construction)"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 227,
+    "retailSqFt": 10177
+  },
+  "heightFt": 132.7,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "10-story section",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.109597,
+              38.876458
+            ],
+            [
+              -77.110084,
+              38.876804
+            ],
+            [
+              -77.11034,
+              38.876583
+            ],
+            [
+              -77.109853,
+              38.876237
+            ],
+            [
+              -77.109597,
+              38.876458
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 32.4,
+      "use": "mixed"
+    },
+    {
+      "name": "12-story section",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.10938,
+              38.876646
+            ],
+            [
+              -77.109867,
+              38.876992
+            ],
+            [
+              -77.110084,
+              38.876804
+            ],
+            [
+              -77.109597,
+              38.876458
+            ],
+            [
+              -77.10938,
+              38.876646
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 40.4,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.109293,
+            38.876628
+          ],
+          [
+            -77.109888,
+            38.876112
+          ],
+          [
+            -77.109895,
+            38.87611
+          ],
+          [
+            -77.109902,
+            38.876112
+          ],
+          [
+            -77.110516,
+            38.87655
+          ],
+          [
+            -77.11052,
+            38.876556
+          ],
+          [
+            -77.110517,
+            38.876563
+          ],
+          [
+            -77.109963,
+            38.877037
+          ],
+          [
+            -77.109918,
+            38.877076
+          ],
+          [
+            -77.10991,
+            38.877079
+          ],
+          [
+            -77.109901,
+            38.877077
+          ],
+          [
+            -77.109294,
+            38.876641
+          ],
+          [
+            -77.10929,
+            38.876635
+          ],
+          [
+            -77.109293,
+            38.876628
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 47.6,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 29 Apr 2019",
+      "url": "https://arlingtonva.s3.amazonaws.com/wp-content/uploads/sites/31/2019/04/HarrisTeeter_SPRC1.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {},
+  "notes": "Residential and retail \"Building 3\" of the Harris Teeter redevelopment, fronting N Glebe Rd; it replaces the old Harris Teeter and American Service Center buildings. The elevation shows 12 stories to a 132 ft 8 in parapet and 10 stories on the side facing the park; a separate section drawing gives a 106 ft 4 in roof, which is used for the 10-story part. Heights, stories and building positions are from the April 2019 SPRC #1 presentation (the first review draft); the approved design may differ. Unit counts and status are from the County tracking layer. Phase 1 (Building 1, with the new Harris Teeter) is already built and appears in the county building data, so it is not drawn here. The SPRC #1 plan showed 243 units and 10,592 sq ft of retail; the tracking layer lists 227 and 10,177."
+}

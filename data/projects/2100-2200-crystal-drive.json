@@ -1,0 +1,190 @@
+{
+  "id": "2100-2200-crystal-drive",
+  "name": "2100 & 2200 Crystal Drive (office to hotel and residential)",
+  "caseNumbers": [
+    "SPLA24-00047",
+    "SP-11"
+  ],
+  "address": "2100 and 2200 Crystal Dr",
+  "neighborhood": "Crystal City",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-07-19",
+      "note": "County Board hearing, 19 Jul 2025 (county project page)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-07-22",
+      "note": "County tracking: building permit approved for 2100 Crystal Dr (the hotel tower)"
+    }
+  ],
+  "dates": {
+    "filed": "2024-12-01",
+    "approved": "2025-07-19",
+    "constructionStart": "2026-07-22"
+  },
+  "program": {
+    "residentialUnits": 195,
+    "hotelRooms": 344
+  },
+  "heightFt": 136,
+  "stories": 11,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 2100 and 2200 Crystal Drive",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Adaptive-Reuse/2100-and-2200-Crystal-Drive",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "JBG Smith (CESC Plaza Limited Partnership)"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "heightFt",
+      "masses.topM"
+    ]
+  },
+  "notes": "Two vacant 11-story office towers in Crystal Plaza are converted: 2100 Crystal Dr to a 344-room hotel and 2200 Crystal Dr to 195 apartments, with facade changes and a parking ratio of 0.3 spaces per unit. The county says height and massing do not change, so the masses are the existing buildings; the 136 ft height is the county footprint-layer estimate (tracking lists 137 ft). Status is under construction because the tracking layer shows a permit for the 2100 tower on 22 Jul 2026; the 2200 tower is listed as approved, not yet under construction. The county page lists the application as accepted December 2024.",
+  "masses": [
+    {
+      "name": "2100 Crystal Dr (hotel, existing)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.049701,
+              38.855555
+            ],
+            [
+              -77.050069,
+              38.855573
+            ],
+            [
+              -77.050114,
+              38.855016
+            ],
+            [
+              -77.049746,
+              38.855008
+            ],
+            [
+              -77.049701,
+              38.855555
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 40.8,
+      "use": "hotel"
+    },
+    {
+      "name": "2200 Crystal Dr (residential, existing)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050147,
+              38.854611
+            ],
+            [
+              -77.050199,
+              38.853994
+            ],
+            [
+              -77.049829,
+              38.853977
+            ],
+            [
+              -77.04978,
+              38.854593
+            ],
+            [
+              -77.050147,
+              38.854611
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 41.4,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.049689,
+            38.855563
+          ],
+          [
+            -77.05008,
+            38.855583
+          ],
+          [
+            -77.050126,
+            38.855007
+          ],
+          [
+            -77.049735,
+            38.854999
+          ],
+          [
+            -77.049689,
+            38.855563
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050158,
+            38.854621
+          ],
+          [
+            -77.050211,
+            38.853986
+          ],
+          [
+            -77.049818,
+            38.853967
+          ],
+          [
+            -77.049768,
+            38.854601
+          ],
+          [
+            -77.050158,
+            38.854621
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -19.3
+}

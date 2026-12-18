@@ -1,0 +1,216 @@
+{
+  "id": "1800-1901-s-bell",
+  "name": "1800 & 1901 S Bell St (office to residential)",
+  "caseNumbers": [
+    "SPLA25-00028",
+    "SP-56"
+  ],
+  "address": "1800 S Bell St and 1901 S Bell St",
+  "neighborhood": "Crystal City",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-05-16",
+      "note": "Site plan date in county tracking (adaptive reuse)"
+    }
+  ],
+  "dates": {
+    "approved": "2026-05-16"
+  },
+  "program": {
+    "residentialUnits": 315,
+    "retailSqFt": 9943
+  },
+  "heightFt": 151,
+  "stories": 12,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County virtual community meeting slides, 1800 & 1901 S. Bell St adaptive reuse",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/a1800_1901-s.-bell-virtual-community-meeting.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "heightFt",
+      "stories",
+      "masses.topM",
+      "program.retailSqFt",
+      "status"
+    ]
+  },
+  "notes": "Two vacant office buildings in the Crystal Mall development (SP #56) become apartments with ground-floor retail. 1800 S Bell: existing 226,496 sf office becomes 129 units and about 5,000 sf of retail (tracking: 5,251 sf). 1901 S Bell: existing 317,009 sf office becomes 186 units and 4,692 sf of retail. Totals: 315 units; retail is 5,251 + 4,692 = 9,943 sf using the tracking figure for 1800. Changes are limited to windows, rooftop equipment and amenity areas, so the masses are the existing buildings; heights are the county footprint layer estimates (stories not given in the sources, about 12 assumed). Status taken from the county tracking layer, which dates the approval 16 May 2026; the community meeting slides themselves are undated.",
+  "masses": [
+    {
+      "name": "1800 S Bell (existing)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.051302,
+              38.857046
+            ],
+            [
+              -77.051261,
+              38.857075
+            ],
+            [
+              -77.051234,
+              38.857402
+            ],
+            [
+              -77.051273,
+              38.857435
+            ],
+            [
+              -77.051621,
+              38.857452
+            ],
+            [
+              -77.051661,
+              38.857423
+            ],
+            [
+              -77.051687,
+              38.857097
+            ],
+            [
+              -77.051652,
+              38.857064
+            ],
+            [
+              -77.051302,
+              38.857046
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 46.0,
+      "use": "residential"
+    },
+    {
+      "name": "1901 S Bell (existing)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050248,
+              38.856618
+            ],
+            [
+              -77.050958,
+              38.856651
+            ],
+            [
+              -77.050984,
+              38.856316
+            ],
+            [
+              -77.050274,
+              38.85628
+            ],
+            [
+              -77.050248,
+              38.856618
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 38.3,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.051298,
+            38.857037
+          ],
+          [
+            -77.05125,
+            38.857071
+          ],
+          [
+            -77.051222,
+            38.857405
+          ],
+          [
+            -77.051268,
+            38.857444
+          ],
+          [
+            -77.051625,
+            38.857461
+          ],
+          [
+            -77.051672,
+            38.857427
+          ],
+          [
+            -77.051699,
+            38.857094
+          ],
+          [
+            -77.051658,
+            38.857055
+          ],
+          [
+            -77.051298,
+            38.857037
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050236,
+            38.856626
+          ],
+          [
+            -77.050969,
+            38.856661
+          ],
+          [
+            -77.050996,
+            38.856308
+          ],
+          [
+            -77.050263,
+            38.85627
+          ],
+          [
+            -77.050236,
+            38.856626
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -16.9
+}

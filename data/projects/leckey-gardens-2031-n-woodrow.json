@@ -1,0 +1,181 @@
+{
+  "id": "leckey-gardens-2031-n-woodrow",
+  "name": "Leckey Gardens Site (2031 N Woodrow St)",
+  "caseNumbers": [
+    "GLPA25-00002",
+    "REZN25-00006",
+    "SPLN25-00007",
+    "SP #482"
+  ],
+  "address": "2031 N Woodrow St",
+  "neighborhood": "Lee Heights / Waverly Hills",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-11-13",
+      "note": "SPRC meeting #1; County Board took the item up on 2026-02-21 and continued it (a county dashboard suggests it was later approved; not confirmed)"
+    }
+  ],
+  "dates": {
+    "filed": "2025-09-23"
+  },
+  "program": {
+    "residentialUnits": 249,
+    "parkingSpaces": 218
+  },
+  "heightFt": 110.8,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Base (to ~80 ft, floors 1-7)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.119419,
+              38.897247
+            ],
+            [
+              -77.118801,
+              38.897041
+            ],
+            [
+              -77.118482,
+              38.897761
+            ],
+            [
+              -77.119206,
+              38.897772
+            ],
+            [
+              -77.119419,
+              38.897247
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Upper floors (stepped back, to 110.8 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.119376,
+              38.897262
+            ],
+            [
+              -77.118822,
+              38.897077
+            ],
+            [
+              -77.11853,
+              38.897735
+            ],
+            [
+              -77.119181,
+              38.897745
+            ],
+            [
+              -77.119376,
+              38.897262
+            ]
+          ]
+        ]
+      },
+      "baseM": 24.4,
+      "topM": 33.8,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.11949,
+            38.897228
+          ],
+          [
+            -77.119484,
+            38.897217
+          ],
+          [
+            -77.118767,
+            38.896981
+          ],
+          [
+            -77.118402,
+            38.8978
+          ],
+          [
+            -77.118413,
+            38.897807
+          ],
+          [
+            -77.11925,
+            38.897818
+          ],
+          [
+            -77.11949,
+            38.897228
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 78.7,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to SPRC, 13 Nov 2025",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/leckey-gardens/leckey-gardens-sprc-1-presentation-upload-rev.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 2031 N. Woodrow Street – Leckey Gardens Site",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2031-N-Woodrow-Street",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County Board wrap-up, February 2026",
+      "url": "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/February-2026-Arlington-County-Board-Wrap-Up",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County parcel polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "True Ground Housing Partners"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "status",
+      "dates.filed",
+      "stories",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "100% committed-affordable building: 249 units (68 one-bed, 144 two-bed, 35 three-bed, 2 four-bed), replacing about 40 garden apartments. Site 59,369 sf (1.36 ac); 183 du/ac vs 72 du/ac base; parking 222 spaces, revised to 218 on 7 Nov 2025 (0.83/unit). Height 11 stories / 110.8 ft by the zoning ordinance's measure; because of the steep grade, the P1 parking level counts as a story, but only 10 stories show above grade at the tallest side. The deck shows tapering step-backs (about 10 ft above ~80 ft, 32 ft at the top) that are modeled only as one 3 m inset above 80 ft. STATUS IS UNCERTAIN: the Planning Commission voted 9-2 on 9 Feb 2026 to support it, the Board took it up on 21 Feb 2026 and continued it, and a county affordable-housing dashboard implies site plan approval, but no approval date was found, so it stays \"proposed\" until checked. The two parcels (07-010-001/-002) are 0.4 acre in the layer, which is less than the 1.36 ac site, so other parcels of the Leckey Gardens complex may be missing from the outline. Footprint is not traced from plans. Ground elevation: USGS median 110.7 m + GEOID18 -32.0 m."
+}

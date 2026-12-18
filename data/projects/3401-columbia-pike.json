@@ -1,0 +1,153 @@
+{
+  "id": "3401-columbia-pike",
+  "name": "3401 Columbia Pike (Bank of America Site)",
+  "caseNumbers": [],
+  "address": "3401 Columbia Pike",
+  "neighborhood": "Columbia Pike",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-05-11",
+      "note": "First preliminary submission drawings"
+    },
+    {
+      "status": "approved",
+      "date": "2023-02-18",
+      "note": "Date from county development tracking; page reflects preliminary FBC review"
+    }
+  ],
+  "dates": {
+    "filed": "2022-05-11",
+    "approved": "2023-02-18"
+  },
+  "program": {
+    "residentialUnits": 250,
+    "retailSqFt": 5000,
+    "parkingSpaces": 287
+  },
+  "stories": 6,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 3401 Columbia Pike",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Form-Based-Code/3401-Columbia-Pike",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "MCP III Arlington LLC"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "heightFt",
+      "status",
+      "groundElevationM"
+    ]
+  },
+  "notes": "One 6-story mixed-use building on about 63,141 sq ft: 250 units, about 5,000 sq ft retail, about 287 below-grade spaces. The county page gives status Approved but only for the preliminary FBC review; it lists no use permit date, and the 2023-02-18 date comes from county tracking. Height in feet is not given: 70 ft is an estimate for 6 stories. The existing Bank of America building and lot are assumed cleared (the page does not say). Mass is the parcel (RPC 23-041-007) inset 3 m, not a traced plan. MCP III Arlington LLC is the applicant.",
+  "heightFt": 70,
+  "masses": [
+    {
+      "name": "Mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092621,
+              38.861854
+            ],
+            [
+              -77.092218,
+              38.861955
+            ],
+            [
+              -77.092225,
+              38.862212
+            ],
+            [
+              -77.093152,
+              38.861976
+            ],
+            [
+              -77.093073,
+              38.861739
+            ],
+            [
+              -77.092621,
+              38.861854
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.3,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.092607,
+            38.861819
+          ],
+          [
+            -77.092173,
+            38.861931
+          ],
+          [
+            -77.09218,
+            38.862249
+          ],
+          [
+            -77.092184,
+            38.862255
+          ],
+          [
+            -77.092192,
+            38.862258
+          ],
+          [
+            -77.092664,
+            38.862139
+          ],
+          [
+            -77.093197,
+            38.862003
+          ],
+          [
+            -77.093205,
+            38.861995
+          ],
+          [
+            -77.093109,
+            38.861703
+          ],
+          [
+            -77.093103,
+            38.861697
+          ],
+          [
+            -77.092607,
+            38.861819
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 31.3
+}

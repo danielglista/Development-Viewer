@@ -1,0 +1,194 @@
+{
+  "id": "2601-columbia-pike",
+  "name": "Fillmore Gardens / Penrose Square Phase 2 (2601 Columbia Pike)",
+  "caseNumbers": [
+    "FBCN25-00004"
+  ],
+  "address": "2601 Columbia Pike",
+  "neighborhood": "Penrose",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-10-03",
+      "note": "Preliminary submission drawings"
+    },
+    {
+      "status": "approved",
+      "date": "2025-12-13",
+      "note": "County Board approval of the FBC use permit; building permits not implied"
+    }
+  ],
+  "dates": {
+    "filed": "2025-10-03",
+    "approved": "2025-12-13"
+  },
+  "program": {
+    "residentialUnits": 270,
+    "retailSqFt": 15525,
+    "parkingSpaces": 321
+  },
+  "stories": 6,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 2601 Columbia Pike",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Form-Based-Code/2601-Columbia-Pike",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "Toll Brothers"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "heightFt",
+      "groundElevationM"
+    ]
+  },
+  "notes": "One 6-story mixed-use building replacing the Fillmore Gardens shopping center, with a 13,554 sq ft public square at the Columbia Pike / S Cleveland St corner. County page gives site as 2.41 acres but not height in feet: 70 ft is an estimate for 6 stories. Footprint is the merged parcels (RPC 25-016-004, -005, -014; the page does not list RPCs) inset 4 m with a roughly 36 m square removed at the south-east corner for the plaza; not a traced plan. Case number is the FBC search key FBCN25-00004.",
+  "heightFt": 70,
+  "masses": [
+    {
+      "name": "Mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.086187,
+              38.863386
+            ],
+            [
+              -77.086009,
+              38.862964
+            ],
+            [
+              -77.085091,
+              38.863205
+            ],
+            [
+              -77.085091,
+              38.863287
+            ],
+            [
+              -77.084722,
+              38.863287
+            ],
+            [
+              -77.084675,
+              38.8633
+            ],
+            [
+              -77.084752,
+              38.863655
+            ],
+            [
+              -77.085023,
+              38.863622
+            ],
+            [
+              -77.085051,
+              38.863638
+            ],
+            [
+              -77.085066,
+              38.863687
+            ],
+            [
+              -77.086187,
+              38.863386
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.3,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.086248,
+            38.863417
+          ],
+          [
+            -77.086255,
+            38.863413
+          ],
+          [
+            -77.086256,
+            38.863406
+          ],
+          [
+            -77.08605,
+            38.862915
+          ],
+          [
+            -77.086039,
+            38.862909
+          ],
+          [
+            -77.084925,
+            38.863201
+          ],
+          [
+            -77.084915,
+            38.863191
+          ],
+          [
+            -77.084896,
+            38.863194
+          ],
+          [
+            -77.084619,
+            38.863267
+          ],
+          [
+            -77.084611,
+            38.863275
+          ],
+          [
+            -77.084705,
+            38.863702
+          ],
+          [
+            -77.084716,
+            38.863706
+          ],
+          [
+            -77.085003,
+            38.863668
+          ],
+          [
+            -77.085018,
+            38.863737
+          ],
+          [
+            -77.085026,
+            38.863744
+          ],
+          [
+            -77.086248,
+            38.863417
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 25
+}

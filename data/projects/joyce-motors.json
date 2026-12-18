@@ -1,0 +1,294 @@
+{
+  "id": "joyce-motors",
+  "name": "10th & Irving (Joyce Motors site)",
+  "caseNumbers": [
+    "SP-465",
+    "SPLN19-00006",
+    "SPLA24-00013"
+  ],
+  "address": "3201 10th St N",
+  "neighborhood": "Clarendon",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-02-18",
+      "note": "Date from county development tracking"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-16",
+      "note": "Per owner; start date not found, date shown is when recorded"
+    }
+  ],
+  "dates": {
+    "approved": "2023-02-18"
+  },
+  "program": {
+    "residentialUnits": 231,
+    "retailSqFt": 3613,
+    "parkingSpaces": 144
+  },
+  "heightFt": 110,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Base (to 70 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.097663,
+              38.884752
+            ],
+            [
+              -77.097539,
+              38.884754
+            ],
+            [
+              -77.097523,
+              38.884746
+            ],
+            [
+              -77.097514,
+              38.884521
+            ],
+            [
+              -77.096952,
+              38.884533
+            ],
+            [
+              -77.096973,
+              38.885174
+            ],
+            [
+              -77.097401,
+              38.885166
+            ],
+            [
+              -77.097398,
+              38.885004
+            ],
+            [
+              -77.097663,
+              38.884752
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.3,
+      "use": "mixed"
+    },
+    {
+      "name": "Middle (70-90 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.097576,
+              38.884785
+            ],
+            [
+              -77.097518,
+              38.884783
+            ],
+            [
+              -77.097486,
+              38.884759
+            ],
+            [
+              -77.097481,
+              38.884742
+            ],
+            [
+              -77.097475,
+              38.884554
+            ],
+            [
+              -77.096994,
+              38.884563
+            ],
+            [
+              -77.097013,
+              38.885141
+            ],
+            [
+              -77.097359,
+              38.885135
+            ],
+            [
+              -77.097356,
+              38.885012
+            ],
+            [
+              -77.097363,
+              38.884989
+            ],
+            [
+              -77.097576,
+              38.884785
+            ]
+          ]
+        ]
+      },
+      "baseM": 21.3,
+      "topM": 27.4,
+      "use": "residential"
+    },
+    {
+      "name": "Top (90-110 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.097507,
+              38.884808
+            ],
+            [
+              -77.097475,
+              38.884793
+            ],
+            [
+              -77.097449,
+              38.884756
+            ],
+            [
+              -77.097441,
+              38.884581
+            ],
+            [
+              -77.097029,
+              38.88459
+            ],
+            [
+              -77.097046,
+              38.885114
+            ],
+            [
+              -77.097324,
+              38.885108
+            ],
+            [
+              -77.097321,
+              38.885012
+            ],
+            [
+              -77.097333,
+              38.884976
+            ],
+            [
+              -77.097507,
+              38.884808
+            ]
+          ]
+        ]
+      },
+      "baseM": 27.4,
+      "topM": 33.5,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.097709,
+            38.884743
+          ],
+          [
+            -77.097711,
+            38.884735
+          ],
+          [
+            -77.097702,
+            38.884729
+          ],
+          [
+            -77.09755,
+            38.884731
+          ],
+          [
+            -77.097543,
+            38.884508
+          ],
+          [
+            -77.097536,
+            38.884499
+          ],
+          [
+            -77.096928,
+            38.884512
+          ],
+          [
+            -77.096923,
+            38.88452
+          ],
+          [
+            -77.096946,
+            38.885191
+          ],
+          [
+            -77.096957,
+            38.885196
+          ],
+          [
+            -77.097425,
+            38.885186
+          ],
+          [
+            -77.09743,
+            38.885179
+          ],
+          [
+            -77.097425,
+            38.885014
+          ],
+          [
+            -77.097709,
+            38.884743
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 47.2,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 12 Sep 2022",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/joyce-motors/staff-presentation-sprc1-joycemotors.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 10th & Irving",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/10th-and-Irving",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "status",
+      "statusHistory",
+      "masses.footprint",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Status 'under construction' is as told by the owner; the county tracking layer and project page still say 'Approved (Not Under Construction)', and no start date was found. Sep 2022 presentation: 241 units, 3,825 sq ft retail, 110 ft (11 stories) with step-backs at 70, 90 and 110 ft, 144 underground spaces, 5.92 FAR. Tracking shows 231 units and 3,613 sq ft retail after SPLA24-00013 (County Board 7/22/2024), which are used here. The step-backs are modelled as three nested insets of the parcels (RPC 19-003-024 and -025), not traced from drawings. The historic facade preservation is not modelled."
+}

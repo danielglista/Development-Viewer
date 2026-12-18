@@ -1,0 +1,267 @@
+{
+  "id": "bingham-center",
+  "name": "Bingham Center (Silver Diner site)",
+  "caseNumbers": [
+    "SP-467",
+    "SPLN21-00009"
+  ],
+  "address": "3200 Wilson Blvd",
+  "neighborhood": "Clarendon",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-08",
+      "note": "Site plan accepted by county"
+    },
+    {
+      "status": "approved",
+      "date": "2023-09-23",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "filed": "2022-08",
+    "approved": "2023-09-23"
+  },
+  "program": {
+    "residentialUnits": 287,
+    "retailSqFt": 8464
+  },
+  "heightFt": 124,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Hotel building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098034,
+              38.884919
+            ],
+            [
+              -77.097793,
+              38.884764
+            ],
+            [
+              -77.097732,
+              38.884787
+            ],
+            [
+              -77.097511,
+              38.884998
+            ],
+            [
+              -77.097511,
+              38.885417
+            ],
+            [
+              -77.098034,
+              38.884919
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.2,
+      "use": "hotel"
+    },
+    {
+      "name": "Hotel penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.097937,
+              38.884926
+            ],
+            [
+              -77.097783,
+              38.884828
+            ],
+            [
+              -77.097776,
+              38.88483
+            ],
+            [
+              -77.09758,
+              38.885017
+            ],
+            [
+              -77.09758,
+              38.885266
+            ],
+            [
+              -77.097937,
+              38.884926
+            ]
+          ]
+        ]
+      },
+      "baseM": 33.2,
+      "topM": 37.8,
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.097373,
+              38.885527
+            ],
+            [
+              -77.09737,
+              38.885423
+            ],
+            [
+              -77.097331,
+              38.885398
+            ],
+            [
+              -77.097326,
+              38.885388
+            ],
+            [
+              -77.09732,
+              38.885199
+            ],
+            [
+              -77.09698,
+              38.885205
+            ],
+            [
+              -77.097003,
+              38.885788
+            ],
+            [
+              -77.09712,
+              38.885756
+            ],
+            [
+              -77.097158,
+              38.885737
+            ],
+            [
+              -77.097262,
+              38.885655
+            ],
+            [
+              -77.097333,
+              38.885587
+            ],
+            [
+              -77.097335,
+              38.885564
+            ],
+            [
+              -77.097373,
+              38.885527
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.5,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.098075,
+            38.884922
+          ],
+          [
+            -77.098074,
+            38.884909
+          ],
+          [
+            -77.097801,
+            38.884735
+          ],
+          [
+            -77.09771,
+            38.884766
+          ],
+          [
+            -77.097404,
+            38.885058
+          ],
+          [
+            -77.097407,
+            38.88517
+          ],
+          [
+            -77.09738,
+            38.885171
+          ],
+          [
+            -77.097373,
+            38.88518
+          ],
+          [
+            -77.097381,
+            38.885375
+          ],
+          [
+            -77.097503,
+            38.885454
+          ],
+          [
+            -77.097517,
+            38.885454
+          ],
+          [
+            -77.098075,
+            38.884922
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 47.7,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 20 Oct 2022",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/2/projects/documents/site-plan-projects/bingham-center/sprc-staff-pdf.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 3200 Wilson Blvd",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/3200-Wilson-Blvd",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Bingham Holdings LLC"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "stories",
+      "groundElevationM",
+      "program"
+    ]
+  },
+  "notes": "Oct 2022 presentation: 229-room hotel (10 stories, 109 ft, penthouse to 124 ft), 290-unit residential building (11 stories, 110 ft), 16,169 sq ft retail. A site plan amendment approved 9/13/2025 (county tracking) cut units to 287 and retail to 8,464 sq ft; those later figures are used. Hotel rooms (229) are not in the schema's program fields. The county page gives the site as 81,062 sq ft, but the parcels used here total about 47,000 sq ft, so the site is likely incomplete. Which half of the site holds the hotel versus the residential building, and the building shapes, are guesses (the site is split in two down the middle). Height and stories are not rechecked against the amendment."
+}

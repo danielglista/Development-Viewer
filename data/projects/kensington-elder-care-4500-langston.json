@@ -1,0 +1,247 @@
+{
+  "id": "kensington-elder-care-4500-langston",
+  "name": "Kensington Elder Care (4500 Langston Blvd)",
+  "caseNumbers": [
+    "GLPA25-00001",
+    "REZN25-00004",
+    "SPLN25-00005",
+    "SP #81"
+  ],
+  "address": "4500 Langston Blvd",
+  "neighborhood": "Langston Blvd / Cherry Hill Rd",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-07-27",
+      "note": "SPRC meeting #1"
+    }
+  ],
+  "dates": {
+    "filed": "2026-03-01"
+  },
+  "program": {
+    "retailSqFt": 3342,
+    "parkingSpaces": 109
+  },
+  "heightFt": 106,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Elder care building (7 stories, 90 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.118624,
+              38.898686
+            ],
+            [
+              -77.117963,
+              38.898675
+            ],
+            [
+              -77.117933,
+              38.898733
+            ],
+            [
+              -77.117796,
+              38.898804
+            ],
+            [
+              -77.117778,
+              38.898822
+            ],
+            [
+              -77.117775,
+              38.898842
+            ],
+            [
+              -77.117791,
+              38.898923
+            ],
+            [
+              -77.117773,
+              38.899085
+            ],
+            [
+              -77.118619,
+              38.89893
+            ],
+            [
+              -77.118624,
+              38.898686
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse (16 ft, to 106 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.11853,
+              38.898756
+            ],
+            [
+              -77.118025,
+              38.898748
+            ],
+            [
+              -77.11801,
+              38.898773
+            ],
+            [
+              -77.117999,
+              38.898784
+            ],
+            [
+              -77.11787,
+              38.898852
+            ],
+            [
+              -77.117882,
+              38.898912
+            ],
+            [
+              -77.117883,
+              38.898929
+            ],
+            [
+              -77.117876,
+              38.898992
+            ],
+            [
+              -77.118528,
+              38.898873
+            ],
+            [
+              -77.11853,
+              38.898756
+            ]
+          ]
+        ]
+      },
+      "baseM": 27.4,
+      "topM": 32.3,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.11866,
+            38.898668
+          ],
+          [
+            -77.118651,
+            38.898659
+          ],
+          [
+            -77.117942,
+            38.898649
+          ],
+          [
+            -77.117907,
+            38.898715
+          ],
+          [
+            -77.117776,
+            38.898782
+          ],
+          [
+            -77.117746,
+            38.898811
+          ],
+          [
+            -77.11774,
+            38.898837
+          ],
+          [
+            -77.117757,
+            38.898922
+          ],
+          [
+            -77.117738,
+            38.89908
+          ],
+          [
+            -77.117741,
+            38.899095
+          ],
+          [
+            -77.117757,
+            38.89911
+          ],
+          [
+            -77.117773,
+            38.899113
+          ],
+          [
+            -77.118415,
+            38.898999
+          ],
+          [
+            -77.118649,
+            38.898951
+          ],
+          [
+            -77.11866,
+            38.898668
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 83.1,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to SPRC, meeting #1, 27 Jul 2026",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/kensington/sprc1/staff-presentation-sprc-1-kensington.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 4500 Langston Blvd – Kensington Elder Care",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/4500-Langston-Blvd",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County parcel polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Kensington"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "dates.filed",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "status",
+      "program"
+    ]
+  },
+  "notes": "Proposal to demolish the existing building and build a 7-story elder care facility with up to 129 bedrooms and about 3,000-3,342 sf of ground-floor retail. Slides give 33,224 sf site area, 136,337 sf GFA (4.1 FAR), height 7 stories / 90 ft from average site elevation plus a 16 ft penthouse (106 ft), and 109 parking spaces (14 retail, 95 elder care). Requires a GLUP amendment (Service Commercial to Low O-A-H), rezoning C-O to C-O-1.5 and vacation of part of N. Upton Street. The slide text says \"approximately 3,000 sf\" in one place and 3,342 sf in the proposal slide; 3,342 is used. No county action after SPRC #1 was found as of December 2026 (project page listed Under Review). The 129 bedrooms are not residential units and are left out of program. The filing date is the \"March 2026\" site plan acceptance in the schedule slide (day assumed). Footprint is the three parcels inset to ~85% coverage (the vacated street area is not included) and is not traced from plans. Parking is partly above grade at Langston Blvd per the deck. Ground elevation: USGS median 115.1 m + GEOID18 -32.0 m."
+}

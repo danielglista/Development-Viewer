@@ -1,0 +1,385 @@
+{
+  "id": "wakefield-manor",
+  "name": "Wakefield Manor (2025 Fairfax Dr)",
+  "caseNumbers": [
+    "SPLN22-00001",
+    "SP #417"
+  ],
+  "address": "2025 Fairfax Dr",
+  "neighborhood": "Courthouse",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-10-12",
+      "note": "Amendment accepted for review; an earlier 2011 plan for the same site was approved"
+    }
+  ],
+  "dates": {
+    "filed": "2022-10-12"
+  },
+  "program": {
+    "residentialUnits": 166,
+    "parkingSpaces": 120
+  },
+  "heightFt": 125,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "New building, base (floors 1-4, to about 50 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.083236,
+              38.887821
+            ],
+            [
+              -77.083165,
+              38.887289
+            ],
+            [
+              -77.083145,
+              38.887223
+            ],
+            [
+              -77.083117,
+              38.887225
+            ],
+            [
+              -77.08316,
+              38.887546
+            ],
+            [
+              -77.083156,
+              38.887581
+            ],
+            [
+              -77.083147,
+              38.887597
+            ],
+            [
+              -77.083119,
+              38.887624
+            ],
+            [
+              -77.083079,
+              38.887641
+            ],
+            [
+              -77.082709,
+              38.887673
+            ],
+            [
+              -77.082734,
+              38.887863
+            ],
+            [
+              -77.083236,
+              38.887821
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "residential"
+    },
+    {
+      "name": "New building, upper floors (to 125 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.083204,
+              38.887801
+            ],
+            [
+              -77.083178,
+              38.887599
+            ],
+            [
+              -77.083137,
+              38.887642
+            ],
+            [
+              -77.083088,
+              38.887663
+            ],
+            [
+              -77.082741,
+              38.887693
+            ],
+            [
+              -77.08276,
+              38.887838
+            ],
+            [
+              -77.083204,
+              38.887801
+            ]
+          ]
+        ]
+      },
+      "baseM": 15.2,
+      "topM": 38.1,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.083237,
+            38.88783
+          ],
+          [
+            -77.08324,
+            38.887829
+          ],
+          [
+            -77.083242,
+            38.887829
+          ],
+          [
+            -77.083244,
+            38.887828
+          ],
+          [
+            -77.083245,
+            38.887826
+          ],
+          [
+            -77.083246,
+            38.887825
+          ],
+          [
+            -77.083247,
+            38.887823
+          ],
+          [
+            -77.083248,
+            38.887822
+          ],
+          [
+            -77.083248,
+            38.88782
+          ],
+          [
+            -77.083177,
+            38.887288
+          ],
+          [
+            -77.083177,
+            38.887287
+          ],
+          [
+            -77.083157,
+            38.887221
+          ],
+          [
+            -77.083156,
+            38.887219
+          ],
+          [
+            -77.083155,
+            38.887217
+          ],
+          [
+            -77.083153,
+            38.887216
+          ],
+          [
+            -77.083151,
+            38.887215
+          ],
+          [
+            -77.083149,
+            38.887214
+          ],
+          [
+            -77.083146,
+            38.887214
+          ],
+          [
+            -77.083144,
+            38.887214
+          ],
+          [
+            -77.083116,
+            38.887216
+          ],
+          [
+            -77.083114,
+            38.887216
+          ],
+          [
+            -77.083112,
+            38.887217
+          ],
+          [
+            -77.08311,
+            38.887218
+          ],
+          [
+            -77.083108,
+            38.887219
+          ],
+          [
+            -77.083107,
+            38.887221
+          ],
+          [
+            -77.083106,
+            38.887223
+          ],
+          [
+            -77.083106,
+            38.887224
+          ],
+          [
+            -77.083106,
+            38.887226
+          ],
+          [
+            -77.083148,
+            38.887546
+          ],
+          [
+            -77.083145,
+            38.887579
+          ],
+          [
+            -77.083137,
+            38.887593
+          ],
+          [
+            -77.083111,
+            38.887617
+          ],
+          [
+            -77.083076,
+            38.887632
+          ],
+          [
+            -77.082708,
+            38.887664
+          ],
+          [
+            -77.082705,
+            38.887664
+          ],
+          [
+            -77.082703,
+            38.887665
+          ],
+          [
+            -77.082701,
+            38.887666
+          ],
+          [
+            -77.0827,
+            38.887667
+          ],
+          [
+            -77.082699,
+            38.887669
+          ],
+          [
+            -77.082698,
+            38.88767
+          ],
+          [
+            -77.082697,
+            38.887672
+          ],
+          [
+            -77.082697,
+            38.887674
+          ],
+          [
+            -77.082723,
+            38.887863
+          ],
+          [
+            -77.082723,
+            38.887865
+          ],
+          [
+            -77.082724,
+            38.887867
+          ],
+          [
+            -77.082725,
+            38.887868
+          ],
+          [
+            -77.082727,
+            38.887869
+          ],
+          [
+            -77.082729,
+            38.88787
+          ],
+          [
+            -77.082731,
+            38.887871
+          ],
+          [
+            -77.082733,
+            38.887871
+          ],
+          [
+            -77.082735,
+            38.887871
+          ],
+          [
+            -77.083237,
+            38.88783
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 21.6,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 27 Mar 2023",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/wakefield-manor/staff-presentation-sprc-1.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 2025 Fairfax Drive - Wakefield Manor",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2025-Fairfax-Drive",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "FORTIS Companies"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "program.residentialUnits",
+      "status"
+    ]
+  },
+  "notes": "FORTIS proposes a major amendment to the 2011 site plan (SP #417). The two historic buildings (Wakefield Manor and Courthouse Manor, 84 units) stay; a new 12-story building is added for 166 new units (250 total), per the county page. The 2011 approval was for 104 new units and 125 ft in 12 stories; the amendment keeps 125 ft and adds 62 units and 0.45 FAR (the presentation gives 2.60 FAR; the county page 2.56). The county page still lists the amendment as under review; no Board action was found, and the 2011 plan (tracking layer: approved, not under construction) is separate. Where the new building sits within the site is not stated in the text of the presentation: the footprint here is an assumed block of about 1,300 sq m inside the largest of the three listed parcels, and the demolition area (a one-story house and surface parking) is approximated from it. Those are the weakest values in this record. Parking: 120 spaces (0.48 per unit) from the county page."
+}

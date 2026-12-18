@@ -1,0 +1,155 @@
+{
+  "id": "2801-columbia-pike",
+  "name": "2801 Columbia Pike (Elkins Building)",
+  "caseNumbers": [],
+  "address": "2801 Columbia Pike",
+  "neighborhood": "Columbia Pike",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-09",
+      "note": "First preliminary submission"
+    },
+    {
+      "status": "approved",
+      "date": "2024-11-14",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "filed": "2022-09",
+    "approved": "2024-11-14"
+  },
+  "program": {
+    "residentialUnits": 88,
+    "retailSqFt": 6593,
+    "parkingSpaces": 64
+  },
+  "stories": 7,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Staff presentation to Form Based Code Advisory Working Group, 17 Jul 2024",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/commissions/documents/fbc-awg/2801-columbia-pike_fbc-awg_staff-presentation_07172024.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "heightFt",
+      "retailSqFt",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Presentation (Jul 2024, RPC 25-016-001): 7 stories including a 1-story bonus, 88 units (63 one-bed, 25 two-bed), 6,113 sq ft ground-floor retail, 64 parking spaces, and the 2-story historic facade preserved. County tracking shows 6,593 sq ft retail; that figure is used. Height in feet is not given: 80 ft is an estimate for 7 stories. The mass is the parcel inset 1 m, not a traced plan; the preserved facade means part of the existing building stays, which the demolition outline does not show. Approval date from county tracking; the presentation said Planning Commission and County Board were anticipated September 2024.",
+  "heightFt": 80,
+  "masses": [
+    {
+      "name": "Mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.086639,
+              38.863147
+            ],
+            [
+              -77.086669,
+              38.863285
+            ],
+            [
+              -77.086989,
+              38.863199
+            ],
+            [
+              -77.086885,
+              38.862726
+            ],
+            [
+              -77.086877,
+              38.862715
+            ],
+            [
+              -77.086854,
+              38.862712
+            ],
+            [
+              -77.086557,
+              38.862791
+            ],
+            [
+              -77.086639,
+              38.863147
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.4,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.086616,
+            38.86315
+          ],
+          [
+            -77.086648,
+            38.863299
+          ],
+          [
+            -77.086657,
+            38.863306
+          ],
+          [
+            -77.087013,
+            38.863209
+          ],
+          [
+            -77.086907,
+            38.862722
+          ],
+          [
+            -77.08689,
+            38.8627
+          ],
+          [
+            -77.086876,
+            38.862694
+          ],
+          [
+            -77.086848,
+            38.862695
+          ],
+          [
+            -77.086533,
+            38.862781
+          ],
+          [
+            -77.086616,
+            38.86315
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 26.6
+}

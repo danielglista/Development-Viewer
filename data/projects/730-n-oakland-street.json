@@ -1,0 +1,171 @@
+{
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "id": "730-n-oakland-street",
+  "name": "Oakland Street Flats (730 N Oakland St)",
+  "caseNumbers": [
+    "SPLN25-00010",
+    "SP-382"
+  ],
+  "address": "730 N Oakland St",
+  "neighborhood": "Ashton Heights",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-03-27",
+      "note": "Site plan accepted; under review"
+    }
+  ],
+  "dates": {
+    "filed": "2026-03-27"
+  },
+  "program": {
+    "residentialUnits": 26,
+    "parkingSpaces": 18
+  },
+  "heightFt": 65.4,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "5-story building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.104278,
+              38.880631
+            ],
+            [
+              -77.104175,
+              38.881039
+            ],
+            [
+              -77.104157,
+              38.881049
+            ],
+            [
+              -77.104028,
+              38.880785
+            ],
+            [
+              -77.104021,
+              38.88071
+            ],
+            [
+              -77.104038,
+              38.880628
+            ],
+            [
+              -77.104278,
+              38.880631
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.9,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.104353,
+            38.880575
+          ],
+          [
+            -77.104362,
+            38.880578
+          ],
+          [
+            -77.104364,
+            38.880585
+          ],
+          [
+            -77.104242,
+            38.881071
+          ],
+          [
+            -77.104237,
+            38.881076
+          ],
+          [
+            -77.104134,
+            38.88113
+          ],
+          [
+            -77.104124,
+            38.881131
+          ],
+          [
+            -77.104117,
+            38.881125
+          ],
+          [
+            -77.103968,
+            38.880832
+          ],
+          [
+            -77.103956,
+            38.880797
+          ],
+          [
+            -77.103947,
+            38.880743
+          ],
+          [
+            -77.103949,
+            38.880698
+          ],
+          [
+            -77.103976,
+            38.880577
+          ],
+          [
+            -77.103981,
+            38.880572
+          ],
+          [
+            -77.103988,
+            38.88057
+          ],
+          [
+            -77.104353,
+            38.880575
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 51.4,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 730 N. Oakland Street (Oakland Street Flats)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/730-N.-Oakland-Street",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Sekas Homes, Ltd."
+  },
+  "notes": "Replaces a two-story, eight-unit apartment building from 1940. 26 units, 33,822 sq ft of residential floor area, 65.4 ft to the top. The footprint is the lot shrunk evenly to about 640 sq m, a guess from the floor area; the county gives no building outline. No hearing dates are set yet."
+}

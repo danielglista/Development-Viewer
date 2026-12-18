@@ -1,0 +1,383 @@
+{
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "status",
+      "heightFt",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "id": "one-virginia-square",
+  "name": "One Virginia Square (3601 Wilson Blvd)",
+  "caseNumbers": [
+    "SPLA25-00006",
+    "SP-293"
+  ],
+  "address": "3601 Wilson Blvd",
+  "neighborhood": "Virginia Square",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-07-19",
+      "note": "County Board hearing date on the project page"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-04-15",
+      "note": "Tracking layer: adaptive reuse under construction"
+    }
+  ],
+  "dates": {
+    "approved": "2025-07-19"
+  },
+  "program": {
+    "residentialUnits": 94,
+    "retailSqFt": 5639,
+    "parkingSpaces": 207
+  },
+  "heightFt": 88.6,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Existing building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.103013,
+              38.881972
+            ],
+            [
+              -77.103316,
+              38.881816
+            ],
+            [
+              -77.103332,
+              38.881848
+            ],
+            [
+              -77.103038,
+              38.882001
+            ],
+            [
+              -77.103013,
+              38.881972
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.1,
+      "use": "retail"
+    },
+    {
+      "name": "Existing building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.103309,
+              38.882147
+            ],
+            [
+              -77.103178,
+              38.882187
+            ],
+            [
+              -77.103103,
+              38.882045
+            ],
+            [
+              -77.103224,
+              38.88198
+            ],
+            [
+              -77.103309,
+              38.882147
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 26.6,
+      "use": "residential"
+    },
+    {
+      "name": "Existing building 3",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.103212,
+              38.8824
+            ],
+            [
+              -77.103227,
+              38.882393
+            ],
+            [
+              -77.103209,
+              38.882368
+            ],
+            [
+              -77.103516,
+              38.882207
+            ],
+            [
+              -77.103534,
+              38.882242
+            ],
+            [
+              -77.103216,
+              38.882406
+            ],
+            [
+              -77.103212,
+              38.8824
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.0,
+      "use": "retail"
+    },
+    {
+      "name": "Existing building 4",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.103178,
+              38.882187
+            ],
+            [
+              -77.103309,
+              38.882147
+            ],
+            [
+              -77.103348,
+              38.882221
+            ],
+            [
+              -77.103227,
+              38.882283
+            ],
+            [
+              -77.103178,
+              38.882187
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.0,
+      "use": "residential"
+    },
+    {
+      "name": "Existing building 5",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.103136,
+              38.882359
+            ],
+            [
+              -77.102995,
+              38.88208
+            ],
+            [
+              -77.10306,
+              38.882059
+            ],
+            [
+              -77.103037,
+              38.882025
+            ],
+            [
+              -77.103022,
+              38.882009
+            ],
+            [
+              -77.103332,
+              38.881848
+            ],
+            [
+              -77.103516,
+              38.882207
+            ],
+            [
+              -77.103194,
+              38.882376
+            ],
+            [
+              -77.103172,
+              38.882349
+            ],
+            [
+              -77.103136,
+              38.882359
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.4,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.103329,
+            38.881808
+          ],
+          [
+            -77.10355,
+            38.882237
+          ],
+          [
+            -77.103551,
+            38.882245
+          ],
+          [
+            -77.103544,
+            38.882253
+          ],
+          [
+            -77.103226,
+            38.882417
+          ],
+          [
+            -77.103213,
+            38.882419
+          ],
+          [
+            -77.103204,
+            38.882415
+          ],
+          [
+            -77.103195,
+            38.882403
+          ],
+          [
+            -77.103196,
+            38.882394
+          ],
+          [
+            -77.103203,
+            38.882388
+          ],
+          [
+            -77.103193,
+            38.88239
+          ],
+          [
+            -77.103184,
+            38.882387
+          ],
+          [
+            -77.103165,
+            38.882365
+          ],
+          [
+            -77.103135,
+            38.882372
+          ],
+          [
+            -77.103126,
+            38.88237
+          ],
+          [
+            -77.103121,
+            38.882365
+          ],
+          [
+            -77.102978,
+            38.882085
+          ],
+          [
+            -77.102978,
+            38.882075
+          ],
+          [
+            -77.102984,
+            38.882069
+          ],
+          [
+            -77.103036,
+            38.882052
+          ],
+          [
+            -77.103006,
+            38.882013
+          ],
+          [
+            -77.103006,
+            38.882004
+          ],
+          [
+            -77.103014,
+            38.881997
+          ],
+          [
+            -77.102998,
+            38.881978
+          ],
+          [
+            -77.102996,
+            38.881969
+          ],
+          [
+            -77.103004,
+            38.88196
+          ],
+          [
+            -77.103309,
+            38.881804
+          ],
+          [
+            -77.103319,
+            38.881803
+          ],
+          [
+            -77.103329,
+            38.881808
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 46.7,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 3601 Wilson Boulevard (One Virginia Square)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Adaptive-Reuse/3601-Wilson-Boulevard-One-Virginia-Square",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "GD 3601 (Gilbane Development Company)"
+  },
+  "notes": "Office-to-residential conversion. The six-story office building stays; 119,564 sq ft of vacant office and commercial space becomes 94 apartments and 5,639 sq ft of ground-floor retail, and the 207-space garage is kept. Height, footprint and density do not change, so the masses are the existing building outlines and heights from the county building layer. The county project page still says Approved; the tracking layer (April 2026) says under construction, which is used here. The tracking layer lists the building at 111 ft; the building layer measures at most 89 ft, which is used."
+}

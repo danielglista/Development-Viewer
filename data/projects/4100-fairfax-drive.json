@@ -1,0 +1,421 @@
+{
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "status",
+      "approved date",
+      "masses.topM",
+      "groundElevationM",
+      "program.parkingSpaces"
+    ]
+  },
+  "id": "4100-fairfax-drive",
+  "name": "4100 Fairfax Drive",
+  "caseNumbers": [
+    "SP-269",
+    "SPLA25-00009"
+  ],
+  "address": "4100 Fairfax Dr",
+  "neighborhood": "Ballston",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-10-18",
+      "note": "County Board hearing date on the project page"
+    }
+  ],
+  "dates": {
+    "approved": "2025-10-18"
+  },
+  "program": {
+    "residentialUnits": 269,
+    "retailSqFt": 6079,
+    "parkingSpaces": 721
+  },
+  "heightFt": 170.6,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Existing building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.109784,
+              38.881719
+            ],
+            [
+              -77.109579,
+              38.881743
+            ],
+            [
+              -77.109565,
+              38.881666
+            ],
+            [
+              -77.10977,
+              38.881643
+            ],
+            [
+              -77.109784,
+              38.881719
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 48.1,
+      "use": "residential"
+    },
+    {
+      "name": "Existing building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.109579,
+              38.881743
+            ],
+            [
+              -77.109784,
+              38.881719
+            ],
+            [
+              -77.10983,
+              38.881972
+            ],
+            [
+              -77.109625,
+              38.881995
+            ],
+            [
+              -77.109579,
+              38.881743
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 52.0,
+      "use": "residential"
+    },
+    {
+      "name": "Existing building 3",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.109654,
+              38.882217
+            ],
+            [
+              -77.109651,
+              38.8822
+            ],
+            [
+              -77.109602,
+              38.882205
+            ],
+            [
+              -77.109594,
+              38.882165
+            ],
+            [
+              -77.109572,
+              38.882167
+            ],
+            [
+              -77.109481,
+              38.881669
+            ],
+            [
+              -77.109502,
+              38.881667
+            ],
+            [
+              -77.109496,
+              38.88163
+            ],
+            [
+              -77.109487,
+              38.881631
+            ],
+            [
+              -77.109486,
+              38.881626
+            ],
+            [
+              -77.109808,
+              38.88159
+            ],
+            [
+              -77.109809,
+              38.881596
+            ],
+            [
+              -77.109804,
+              38.881596
+            ],
+            [
+              -77.10981,
+              38.881633
+            ],
+            [
+              -77.109835,
+              38.88163
+            ],
+            [
+              -77.109866,
+              38.881801
+            ],
+            [
+              -77.109853,
+              38.881802
+            ],
+            [
+              -77.109882,
+              38.881963
+            ],
+            [
+              -77.109872,
+              38.881965
+            ],
+            [
+              -77.109903,
+              38.882133
+            ],
+            [
+              -77.109886,
+              38.882135
+            ],
+            [
+              -77.109893,
+              38.882175
+            ],
+            [
+              -77.109838,
+              38.882181
+            ],
+            [
+              -77.109841,
+              38.882197
+            ],
+            [
+              -77.109654,
+              38.882217
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 48.6,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.109892,
+            38.881975
+          ],
+          [
+            -77.10992,
+            38.882133
+          ],
+          [
+            -77.109916,
+            38.882142
+          ],
+          [
+            -77.109905,
+            38.882147
+          ],
+          [
+            -77.10991,
+            38.882174
+          ],
+          [
+            -77.109906,
+            38.882184
+          ],
+          [
+            -77.109897,
+            38.882188
+          ],
+          [
+            -77.109858,
+            38.882192
+          ],
+          [
+            -77.109856,
+            38.882204
+          ],
+          [
+            -77.109845,
+            38.88221
+          ],
+          [
+            -77.109657,
+            38.882231
+          ],
+          [
+            -77.109643,
+            38.882227
+          ],
+          [
+            -77.109638,
+            38.882222
+          ],
+          [
+            -77.109636,
+            38.882215
+          ],
+          [
+            -77.109602,
+            38.882219
+          ],
+          [
+            -77.10959,
+            38.882215
+          ],
+          [
+            -77.109585,
+            38.882208
+          ],
+          [
+            -77.10958,
+            38.88218
+          ],
+          [
+            -77.109563,
+            38.882179
+          ],
+          [
+            -77.109555,
+            38.882169
+          ],
+          [
+            -77.109464,
+            38.881671
+          ],
+          [
+            -77.109468,
+            38.88166
+          ],
+          [
+            -77.109483,
+            38.881655
+          ],
+          [
+            -77.109481,
+            38.881644
+          ],
+          [
+            -77.109473,
+            38.881639
+          ],
+          [
+            -77.109469,
+            38.881633
+          ],
+          [
+            -77.109469,
+            38.881622
+          ],
+          [
+            -77.109474,
+            38.881616
+          ],
+          [
+            -77.109483,
+            38.881612
+          ],
+          [
+            -77.109805,
+            38.881577
+          ],
+          [
+            -77.109814,
+            38.881577
+          ],
+          [
+            -77.109821,
+            38.881581
+          ],
+          [
+            -77.109826,
+            38.881594
+          ],
+          [
+            -77.109823,
+            38.881604
+          ],
+          [
+            -77.109825,
+            38.881617
+          ],
+          [
+            -77.109842,
+            38.881618
+          ],
+          [
+            -77.109851,
+            38.881627
+          ],
+          [
+            -77.109883,
+            38.881799
+          ],
+          [
+            -77.10988,
+            38.881808
+          ],
+          [
+            -77.109873,
+            38.881813
+          ],
+          [
+            -77.1099,
+            38.881963
+          ],
+          [
+            -77.109898,
+            38.881969
+          ],
+          [
+            -77.109892,
+            38.881975
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 48.4,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, 4100 Fairfax Drive",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Adaptive-Reuse/4100-Fairfax-Drive",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Red Fox DC, LLC"
+  },
+  "notes": "Office-to-residential conversion. 254,474 sq ft of office and retail space becomes about 269 apartments and amenity space; the garage and the 6,079 sq ft of Fairfax Drive retail stay. A rooftop pool and gathering space adds 4,298 sq ft on the roof (not drawn); total floor area grows by 11,194 sq ft. Otherwise only the windows change. Masses are the existing building outlines and heights from the county building layer (the tracking layer lists 170 ft, 13 stories). The County Board date is the hearing date on the project page; no vote result was checked. The tracking layer shows it as approved, not under construction. Parking is the tracking layer's 721 existing spaces."
+}

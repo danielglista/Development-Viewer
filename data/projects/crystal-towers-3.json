@@ -1,0 +1,545 @@
+{
+  "id": "crystal-towers-3",
+  "name": "Crystal Towers 3 (1600 S Eads St)",
+  "caseNumbers": [
+    "SPLA22-00018",
+    "SP-13"
+  ],
+  "address": "1600 S Eads St",
+  "neighborhood": "Pentagon City",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-02-01",
+      "note": "Site Plan Review Committee, Feb 2023 (day not on the slides)"
+    },
+    {
+      "status": "approved",
+      "date": "2023-06-10",
+      "note": "Site plan date in county tracking"
+    }
+  ],
+  "dates": {
+    "approved": "2023-06-10"
+  },
+  "program": {
+    "residentialUnits": 209,
+    "retailSqFt": 28076
+  },
+  "heightFt": 132,
+  "stories": 10,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff slides, Site Plan Review Committee, Feb 2023 (Crystal Towers 3)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/crystal-towers-3/staff-slides.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "other",
+      "title": "County Development Tracking record: expired 30 Jun 2026",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "masses.topM",
+      "program.retailSqFt",
+      "masses (position inside the Crystal Towers block is a guess)"
+    ]
+  },
+  "notes": "EXPIRED: county tracking lists this site plan amendment as expired on 30 Jun 2026, so nothing is expected to be built as shown. The schema has no expired status, so it is recorded as approved. Proposal: a 10-story, about 132 ft residential building (209 units, 8,586 sf ground-floor retail) plus a one-story retail building 16-22 ft high (19,315 sf), added to the existing Crystal Towers complex, which stays. Tracking gives 205,101 sf of residential and about 28,076 sf of retail in total, which is used for retail. The slides do not say where on the block the new buildings go; the masses are placed on open ground (courtyard or parking) inside the two parcels and are a guess. Demolition is limited to those two footprints because the existing towers remain.",
+  "masses": [
+    {
+      "name": "Residential building (10 stories, to 132 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.053754,
+              38.858257
+            ],
+            [
+              -77.053845,
+              38.858156
+            ],
+            [
+              -77.053859,
+              38.858164
+            ],
+            [
+              -77.053868,
+              38.858156
+            ],
+            [
+              -77.053898,
+              38.858173
+            ],
+            [
+              -77.053905,
+              38.858166
+            ],
+            [
+              -77.054046,
+              38.85824
+            ],
+            [
+              -77.05404,
+              38.858249
+            ],
+            [
+              -77.054066,
+              38.858262
+            ],
+            [
+              -77.054135,
+              38.858185
+            ],
+            [
+              -77.05408,
+              38.858155
+            ],
+            [
+              -77.054196,
+              38.858024
+            ],
+            [
+              -77.054249,
+              38.858052
+            ],
+            [
+              -77.054317,
+              38.857975
+            ],
+            [
+              -77.054292,
+              38.857961
+            ],
+            [
+              -77.054286,
+              38.857969
+            ],
+            [
+              -77.054143,
+              38.857892
+            ],
+            [
+              -77.054149,
+              38.857885
+            ],
+            [
+              -77.054113,
+              38.857865
+            ],
+            [
+              -77.054121,
+              38.857856
+            ],
+            [
+              -77.054109,
+              38.85785
+            ],
+            [
+              -77.054214,
+              38.85773
+            ],
+            [
+              -77.054226,
+              38.857736
+            ],
+            [
+              -77.054236,
+              38.857725
+            ],
+            [
+              -77.054274,
+              38.857747
+            ],
+            [
+              -77.054281,
+              38.85774
+            ],
+            [
+              -77.054542,
+              38.85788
+            ],
+            [
+              -77.054536,
+              38.857887
+            ],
+            [
+              -77.054547,
+              38.857893
+            ],
+            [
+              -77.054557,
+              38.857882
+            ],
+            [
+              -77.054547,
+              38.857876
+            ],
+            [
+              -77.054723,
+              38.857677
+            ],
+            [
+              -77.054061,
+              38.857705
+            ],
+            [
+              -77.054077,
+              38.857933
+            ],
+            [
+              -77.053701,
+              38.857949
+            ],
+            [
+              -77.053754,
+              38.858257
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 40.2,
+      "use": "residential"
+    },
+    {
+      "name": "Retail building (1 story, to 22 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.054063,
+              38.857484
+            ],
+            [
+              -77.054074,
+              38.857645
+            ],
+            [
+              -77.054238,
+              38.857638
+            ],
+            [
+              -77.054333,
+              38.857529
+            ],
+            [
+              -77.054355,
+              38.85754
+            ],
+            [
+              -77.054372,
+              38.857521
+            ],
+            [
+              -77.054439,
+              38.857558
+            ],
+            [
+              -77.054452,
+              38.857547
+            ],
+            [
+              -77.054594,
+              38.857623
+            ],
+            [
+              -77.054848,
+              38.857612
+            ],
+            [
+              -77.054759,
+              38.857711
+            ],
+            [
+              -77.054914,
+              38.857793
+            ],
+            [
+              -77.054903,
+              38.857806
+            ],
+            [
+              -77.054923,
+              38.857817
+            ],
+            [
+              -77.05494,
+              38.857798
+            ],
+            [
+              -77.054922,
+              38.857788
+            ],
+            [
+              -77.055233,
+              38.857434
+            ],
+            [
+              -77.054063,
+              38.857484
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 6.7,
+      "use": "retail"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.054746,
+            38.857667
+          ],
+          [
+            -77.054049,
+            38.857696
+          ],
+          [
+            -77.054065,
+            38.857924
+          ],
+          [
+            -77.053689,
+            38.85794
+          ],
+          [
+            -77.053747,
+            38.85828
+          ],
+          [
+            -77.053847,
+            38.858169
+          ],
+          [
+            -77.053861,
+            38.858177
+          ],
+          [
+            -77.05387,
+            38.858169
+          ],
+          [
+            -77.053901,
+            38.858185
+          ],
+          [
+            -77.053907,
+            38.858179
+          ],
+          [
+            -77.054031,
+            38.858243
+          ],
+          [
+            -77.054024,
+            38.858251
+          ],
+          [
+            -77.054069,
+            38.858274
+          ],
+          [
+            -77.054151,
+            38.858182
+          ],
+          [
+            -77.054096,
+            38.858153
+          ],
+          [
+            -77.054199,
+            38.858036
+          ],
+          [
+            -77.054252,
+            38.858065
+          ],
+          [
+            -77.054333,
+            38.857972
+          ],
+          [
+            -77.05429,
+            38.857948
+          ],
+          [
+            -77.054283,
+            38.857956
+          ],
+          [
+            -77.054159,
+            38.857889
+          ],
+          [
+            -77.054165,
+            38.857882
+          ],
+          [
+            -77.054129,
+            38.857863
+          ],
+          [
+            -77.054137,
+            38.857854
+          ],
+          [
+            -77.054125,
+            38.857848
+          ],
+          [
+            -77.054217,
+            38.857743
+          ],
+          [
+            -77.054229,
+            38.857749
+          ],
+          [
+            -77.054239,
+            38.857738
+          ],
+          [
+            -77.054276,
+            38.857759
+          ],
+          [
+            -77.054283,
+            38.857752
+          ],
+          [
+            -77.054527,
+            38.857882
+          ],
+          [
+            -77.05452,
+            38.857889
+          ],
+          [
+            -77.05455,
+            38.857905
+          ],
+          [
+            -77.054572,
+            38.857881
+          ],
+          [
+            -77.054563,
+            38.857875
+          ],
+          [
+            -77.054746,
+            38.857667
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.055257,
+            38.857424
+          ],
+          [
+            -77.054051,
+            38.857476
+          ],
+          [
+            -77.054063,
+            38.857654
+          ],
+          [
+            -77.054244,
+            38.857647
+          ],
+          [
+            -77.054336,
+            38.857541
+          ],
+          [
+            -77.054358,
+            38.857553
+          ],
+          [
+            -77.054375,
+            38.857533
+          ],
+          [
+            -77.054441,
+            38.857571
+          ],
+          [
+            -77.054454,
+            38.857559
+          ],
+          [
+            -77.05459,
+            38.857632
+          ],
+          [
+            -77.054825,
+            38.857622
+          ],
+          [
+            -77.054743,
+            38.857713
+          ],
+          [
+            -77.054898,
+            38.857796
+          ],
+          [
+            -77.054888,
+            38.857809
+          ],
+          [
+            -77.054926,
+            38.857829
+          ],
+          [
+            -77.054955,
+            38.857797
+          ],
+          [
+            -77.054938,
+            38.857786
+          ],
+          [
+            -77.055257,
+            38.857424
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -18.0,
+  "kind": "new"
+}

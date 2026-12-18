@@ -1,0 +1,339 @@
+{
+  "id": "goodwill-site-10-s-glebe",
+  "name": "Goodwill Site (10 S Glebe Road)",
+  "caseNumbers": [
+    "SP-474",
+    "REZN23-00003",
+    "SPLN23-00008"
+  ],
+  "address": "10 S Glebe Road",
+  "neighborhood": "Arlington Heights",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-09-05",
+      "note": "Site plan acceptance"
+    },
+    {
+      "status": "approved",
+      "date": "2024-02-24",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "filed": "2023-09-05",
+    "approved": "2024-02-24"
+  },
+  "program": {
+    "residentialUnits": 128,
+    "retailSqFt": 31385,
+    "parkingSpaces": 168
+  },
+  "stories": 6,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 14 Dec 2023",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/goodwill-site/staff-presentation-sprc-1-v2.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "retailSqFt",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Presentation (Dec 2023, RPC 23-001-034): 6-story mixed use, main roof 70 ft and mechanical penthouse 80 ft, 2.95 FAR (1.95 bonus), 128 affordable units, a larger Goodwill retail and donation center, a 40-child childcare facility, 168 parking spaces. Retail 31,385 sq ft is from county tracking (the presentation gives none) and includes a 3,000 sq ft childcare space listed separately. Rezoned from R-6 and C-2 to C-O-1.0. Footprint is the parcel shrunk to about 55% coverage (the building is set back 73 ft from Glebe Road), not a traced plan. Approval date from county tracking (County Board date scheduled for 24 Feb 2024 in the presentation).",
+  "heightFt": 80,
+  "masses": [
+    {
+      "name": "Mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.100668,
+              38.869656
+            ],
+            [
+              -77.100243,
+              38.869921
+            ],
+            [
+              -77.100422,
+              38.870093
+            ],
+            [
+              -77.100477,
+              38.870144
+            ],
+            [
+              -77.100494,
+              38.870153
+            ],
+            [
+              -77.100518,
+              38.870157
+            ],
+            [
+              -77.100542,
+              38.870152
+            ],
+            [
+              -77.100691,
+              38.870071
+            ],
+            [
+              -77.100835,
+              38.87001
+            ],
+            [
+              -77.100943,
+              38.869976
+            ],
+            [
+              -77.101085,
+              38.869942
+            ],
+            [
+              -77.1012,
+              38.869925
+            ],
+            [
+              -77.101318,
+              38.86992
+            ],
+            [
+              -77.101436,
+              38.869926
+            ],
+            [
+              -77.101568,
+              38.869945
+            ],
+            [
+              -77.101721,
+              38.86977
+            ],
+            [
+              -77.100771,
+              38.869755
+            ],
+            [
+              -77.100742,
+              38.869746
+            ],
+            [
+              -77.100719,
+              38.86973
+            ],
+            [
+              -77.100668,
+              38.869656
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.3,
+      "use": "mixed"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.100639,
+              38.869769
+            ],
+            [
+              -77.100376,
+              38.869932
+            ],
+            [
+              -77.100523,
+              38.870073
+            ],
+            [
+              -77.10064,
+              38.870009
+            ],
+            [
+              -77.100761,
+              38.869956
+            ],
+            [
+              -77.100876,
+              38.869917
+            ],
+            [
+              -77.101024,
+              38.869878
+            ],
+            [
+              -77.10115,
+              38.869856
+            ],
+            [
+              -77.101279,
+              38.869847
+            ],
+            [
+              -77.101396,
+              38.869849
+            ],
+            [
+              -77.101523,
+              38.869863
+            ],
+            [
+              -77.101544,
+              38.869841
+            ],
+            [
+              -77.100777,
+              38.86983
+            ],
+            [
+              -77.100744,
+              38.869826
+            ],
+            [
+              -77.100699,
+              38.869812
+            ],
+            [
+              -77.10066,
+              38.869789
+            ],
+            [
+              -77.100639,
+              38.869769
+            ]
+          ]
+        ]
+      },
+      "baseM": 21.3,
+      "topM": 24.4,
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.100796,
+            38.86968
+          ],
+          [
+            -77.100704,
+            38.869549
+          ],
+          [
+            -77.100689,
+            38.869545
+          ],
+          [
+            -77.100112,
+            38.869904
+          ],
+          [
+            -77.100108,
+            38.869913
+          ],
+          [
+            -77.100413,
+            38.870203
+          ],
+          [
+            -77.100442,
+            38.870219
+          ],
+          [
+            -77.100474,
+            38.870229
+          ],
+          [
+            -77.100508,
+            38.870234
+          ],
+          [
+            -77.100543,
+            38.870232
+          ],
+          [
+            -77.100598,
+            38.870216
+          ],
+          [
+            -77.100734,
+            38.87014
+          ],
+          [
+            -77.100847,
+            38.870091
+          ],
+          [
+            -77.100966,
+            38.870051
+          ],
+          [
+            -77.101109,
+            38.870016
+          ],
+          [
+            -77.101223,
+            38.870001
+          ],
+          [
+            -77.101339,
+            38.869997
+          ],
+          [
+            -77.101434,
+            38.870004
+          ],
+          [
+            -77.101614,
+            38.870027
+          ],
+          [
+            -77.101895,
+            38.869706
+          ],
+          [
+            -77.101894,
+            38.8697
+          ],
+          [
+            -77.101886,
+            38.869696
+          ],
+          [
+            -77.100796,
+            38.86968
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 36.3
+}

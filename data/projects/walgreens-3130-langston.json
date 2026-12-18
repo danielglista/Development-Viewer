@@ -1,0 +1,290 @@
+{
+  "id": "walgreens-3130-langston",
+  "name": "Walgreens Site (3130 Langston Blvd)",
+  "caseNumbers": [
+    "GLPA24-00004",
+    "REZN24-00004",
+    "SPLN24-00004",
+    "SP #481"
+  ],
+  "address": "3130 Langston Blvd",
+  "neighborhood": "Lyon Village",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-07-24",
+      "note": "SPRC meeting #1"
+    },
+    {
+      "status": "approved",
+      "date": "2026-04-18",
+      "note": "County Board approval (GLUP amendment, rezoning, site plan)"
+    }
+  ],
+  "dates": {
+    "filed": "2024-11-26",
+    "approved": "2026-04-18"
+  },
+  "program": {
+    "residentialUnits": 310,
+    "retailSqFt": 8602,
+    "parkingSpaces": 360
+  },
+  "heightFt": 141,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Podium (assumed ~7 floors)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098712,
+              38.895172
+            ],
+            [
+              -77.098549,
+              38.895218
+            ],
+            [
+              -77.098375,
+              38.895252
+            ],
+            [
+              -77.09776,
+              38.895317
+            ],
+            [
+              -77.097289,
+              38.895757
+            ],
+            [
+              -77.0978,
+              38.89577
+            ],
+            [
+              -77.098156,
+              38.895791
+            ],
+            [
+              -77.098712,
+              38.895172
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Upper floors (to 136 ft main roof)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098682,
+              38.89519
+            ],
+            [
+              -77.098552,
+              38.895227
+            ],
+            [
+              -77.098377,
+              38.895261
+            ],
+            [
+              -77.097766,
+              38.895325
+            ],
+            [
+              -77.097313,
+              38.895749
+            ],
+            [
+              -77.0978,
+              38.895761
+            ],
+            [
+              -77.09815,
+              38.895782
+            ],
+            [
+              -77.098682,
+              38.89519
+            ]
+          ]
+        ]
+      },
+      "baseM": 24,
+      "topM": 41.5,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse (to 141 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098479,
+              38.895306
+            ],
+            [
+              -77.098387,
+              38.895323
+            ],
+            [
+              -77.097808,
+              38.895385
+            ],
+            [
+              -77.097481,
+              38.89569
+            ],
+            [
+              -77.097803,
+              38.895698
+            ],
+            [
+              -77.09811,
+              38.895716
+            ],
+            [
+              -77.098479,
+              38.895306
+            ]
+          ]
+        ]
+      },
+      "baseM": 41.5,
+      "topM": 43,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.098802,
+            38.895056
+          ],
+          [
+            -77.098611,
+            38.895122
+          ],
+          [
+            -77.098408,
+            38.895169
+          ],
+          [
+            -77.098262,
+            38.89519
+          ],
+          [
+            -77.097815,
+            38.895232
+          ],
+          [
+            -77.097707,
+            38.895249
+          ],
+          [
+            -77.097168,
+            38.895752
+          ],
+          [
+            -77.097166,
+            38.895823
+          ],
+          [
+            -77.09734,
+            38.895835
+          ],
+          [
+            -77.097793,
+            38.895846
+          ],
+          [
+            -77.098206,
+            38.895867
+          ],
+          [
+            -77.098867,
+            38.89513
+          ],
+          [
+            -77.098875,
+            38.895109
+          ],
+          [
+            -77.098864,
+            38.895077
+          ],
+          [
+            -77.09883,
+            38.895058
+          ],
+          [
+            -77.098802,
+            38.895056
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 22.4,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to SPRC, meeting #1, 24 Jul 2025",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/images/site-plan-projects/3130-langston-blvd/walgreens-sprc-1-presentation.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 3130 Langston Boulevard",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/3130-Langston-Boulevard",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County Board wrap-up, April 2026",
+      "url": "https://www.arlingtonva.us/About-Arlington/Newsroom/Articles/2026/April-2026-Arlington-County-Board-Wrap-up",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County parcel polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "Rooney Properties"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "program.residentialUnits",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "stories",
+      "dates.filed"
+    ]
+  },
+  "notes": "Replaces the closed Walgreens (closed Nov 2024) with a 12-story mixed-use building. The July 2025 presentation gives 310 units (185 base + 125 additional), 8,602 sf ground-floor retail, 360 parking spaces, main roof 136 ft and penthouse roof 141 ft. The headline in the same deck's application slide says 296 units; the density slide and later slides say 310, so 310 is used. News reports of the approval say \"up to 300 units\", so the approved count may be lower; check the county staff report. The deck notes a \"mezzanine parking level\"; if counted as a story the building would be 13 stories. Approval date is from the county's April 2026 Board wrap-up and press reports (reported 5-0). Site area is 73,254 sf in the deck (0.07 ac commercial); the pawn-shop parcel is not part of the site. The deck shows only a 2-ft stepback above the podium, so the upper mass is a 1 m inset of the podium; podium height (~7 floors) is assumed. The footprint is the parcel inset to about 62% of site area, not traced from plans. The plaza is on the south side per the area plan. Ground elevation: USGS median 54.4 m + GEOID18 -32.0 m."
+}

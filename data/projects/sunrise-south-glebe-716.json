@@ -1,0 +1,304 @@
+{
+  "id": "sunrise-south-glebe-716",
+  "name": "Sunrise Senior Living (716 S Glebe Road)",
+  "caseNumbers": [
+    "SP-473",
+    "REZN22-00005",
+    "SPLN22-00007"
+  ],
+  "address": "716 S Glebe Road",
+  "neighborhood": "Alcova Heights",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-02-06",
+      "note": "Site plan acceptance"
+    },
+    {
+      "status": "approved",
+      "date": "2023-10-14",
+      "note": "Date from county development tracking"
+    }
+  ],
+  "dates": {
+    "filed": "2023-02-06",
+    "approved": "2023-10-14"
+  },
+  "program": {
+    "residentialUnits": 108
+  },
+  "stories": 4,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 24 Apr 2023",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/sunrise-south-glebe/staff-presentation-sprc-1_2.pdf",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "Sunrise Senior Living"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "developer",
+      "residentialUnits",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Presentation (Apr 2023): 4 stories, main roof 46.7 ft plus 10 ft mechanical penthouse (56.7 ft), 108 units / 141 bedrooms, 93,306 sq ft (1.08 FAR), 59% lot coverage, about 41% open space. Replaces a house, a church building and Alcova House on six parcels (RPC 23-028-016, -026, -027, -028, -030, -031). It is a senior living facility; county tracking lists it as 96,291 sq ft of other space with 0 residential units. Footprint is the merged parcels shrunk to 59% coverage, not a traced plan. Developer name is assumed from the project title, not stated in the sources. Approval date from county tracking.",
+  "heightFt": 56.7,
+  "masses": [
+    {
+      "name": "Senior living building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.093765,
+              38.865008
+            ],
+            [
+              -77.093728,
+              38.864987
+            ],
+            [
+              -77.093705,
+              38.864958
+            ],
+            [
+              -77.093541,
+              38.864615
+            ],
+            [
+              -77.092729,
+              38.864852
+            ],
+            [
+              -77.092864,
+              38.865027
+            ],
+            [
+              -77.092996,
+              38.865174
+            ],
+            [
+              -77.093109,
+              38.865285
+            ],
+            [
+              -77.093303,
+              38.865455
+            ],
+            [
+              -77.093694,
+              38.865343
+            ],
+            [
+              -77.093601,
+              38.86515
+            ],
+            [
+              -77.093595,
+              38.865134
+            ],
+            [
+              -77.093596,
+              38.865099
+            ],
+            [
+              -77.093615,
+              38.865067
+            ],
+            [
+              -77.093648,
+              38.865043
+            ],
+            [
+              -77.093765,
+              38.865008
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.2,
+      "use": "residential"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.093521,
+              38.864953
+            ],
+            [
+              -77.093441,
+              38.864785
+            ],
+            [
+              -77.092979,
+              38.864921
+            ],
+            [
+              -77.093131,
+              38.865094
+            ],
+            [
+              -77.09324,
+              38.865201
+            ],
+            [
+              -77.093352,
+              38.8653
+            ],
+            [
+              -77.093474,
+              38.865265
+            ],
+            [
+              -77.09343,
+              38.865168
+            ],
+            [
+              -77.093425,
+              38.865142
+            ],
+            [
+              -77.093425,
+              38.865099
+            ],
+            [
+              -77.093435,
+              38.865056
+            ],
+            [
+              -77.093456,
+              38.865016
+            ],
+            [
+              -77.093487,
+              38.864979
+            ],
+            [
+              -77.093521,
+              38.864953
+            ]
+          ]
+        ]
+      },
+      "baseM": 14.2,
+      "topM": 17.3,
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.093916,
+            38.865068
+          ],
+          [
+            -77.093922,
+            38.865064
+          ],
+          [
+            -77.093923,
+            38.865057
+          ],
+          [
+            -77.093856,
+            38.864914
+          ],
+          [
+            -77.093846,
+            38.864908
+          ],
+          [
+            -77.093819,
+            38.864915
+          ],
+          [
+            -77.093619,
+            38.864497
+          ],
+          [
+            -77.093613,
+            38.864492
+          ],
+          [
+            -77.092563,
+            38.864796
+          ],
+          [
+            -77.092556,
+            38.864803
+          ],
+          [
+            -77.092604,
+            38.864878
+          ],
+          [
+            -77.092705,
+            38.865014
+          ],
+          [
+            -77.092873,
+            38.86521
+          ],
+          [
+            -77.092953,
+            38.865291
+          ],
+          [
+            -77.093074,
+            38.865404
+          ],
+          [
+            -77.093268,
+            38.865567
+          ],
+          [
+            -77.093879,
+            38.865393
+          ],
+          [
+            -77.093881,
+            38.865383
+          ],
+          [
+            -77.09381,
+            38.865306
+          ],
+          [
+            -77.093723,
+            38.865124
+          ],
+          [
+            -77.093916,
+            38.865068
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 33.1
+}

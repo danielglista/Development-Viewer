@@ -1,0 +1,194 @@
+{
+  "id": "potomac-yard-land-bay-c-west",
+  "name": "Potomac Yard Land Bay C-West (Mill Creek apartments)",
+  "caseNumbers": [
+    "SP-346",
+    "SPLA26-00026",
+    "SPLA26-00027"
+  ],
+  "address": "Block between Crystal Dr and Potomac Ave, 29th to 33rd St S",
+  "neighborhood": "Potomac Yard",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11-01",
+      "note": "Site plan accepted November 2026 (county project page); no day given"
+    }
+  ],
+  "dates": {
+    "filed": "2026-11-01"
+  },
+  "program": {
+    "residentialUnits": 394
+  },
+  "heightFt": 95,
+  "stories": 8,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County project page, Potomac Yard Land Bay C-West (PDSP Amendment and Site Plan Amendment)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/Potomac-Yard-PDSP-Amendment",
+      "retrieved": "2026-12-17"
+    }
+  ],
+  "credits": {
+    "developer": "Mill Creek Residential Trust LLC"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-17",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "demolition",
+      "groundElevationM",
+      "heightFt",
+      "masses.footprint",
+      "status"
+    ]
+  },
+  "notes": "Under review. The applicant asks to convert office density in Land Bay C-West to residential (PDSP amendment SPLA26-00027) and to build an 8-story, 394-unit apartment building, plus the other half of the mid-block park, next to the Hazel/Azure apartments. The county page gives no height in feet; 95 ft is an estimate for eight residential floors. Parcels were chosen as the open land west of Hazel, which the county page describes; the true site boundary and building shape are not known. Hearings are expected spring 2027.",
+  "masses": [
+    {
+      "name": "Apartment building (8 stories, about 95 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.052382,
+              38.845502
+            ],
+            [
+              -77.052372,
+              38.845493
+            ],
+            [
+              -77.052332,
+              38.845492
+            ],
+            [
+              -77.052333,
+              38.845466
+            ],
+            [
+              -77.051676,
+              38.845459
+            ],
+            [
+              -77.051662,
+              38.846147
+            ],
+            [
+              -77.051619,
+              38.84618
+            ],
+            [
+              -77.051606,
+              38.846817
+            ],
+            [
+              -77.05205,
+              38.846822
+            ],
+            [
+              -77.05219,
+              38.846474
+            ],
+            [
+              -77.052283,
+              38.84617
+            ],
+            [
+              -77.052376,
+              38.845793
+            ],
+            [
+              -77.052325,
+              38.845786
+            ],
+            [
+              -77.052382,
+              38.845502
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 29.0,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.05238,
+            38.845431
+          ],
+          [
+            -77.05163,
+            38.845422
+          ],
+          [
+            -77.051617,
+            38.846131
+          ],
+          [
+            -77.051573,
+            38.846164
+          ],
+          [
+            -77.05156,
+            38.846852
+          ],
+          [
+            -77.052082,
+            38.846858
+          ],
+          [
+            -77.052197,
+            38.846581
+          ],
+          [
+            -77.052268,
+            38.846385
+          ],
+          [
+            -77.052328,
+            38.846177
+          ],
+          [
+            -77.05243,
+            38.845763
+          ],
+          [
+            -77.052378,
+            38.845756
+          ],
+          [
+            -77.05243,
+            38.845497
+          ],
+          [
+            -77.052413,
+            38.845473
+          ],
+          [
+            -77.052379,
+            38.845457
+          ],
+          [
+            -77.05238,
+            38.845431
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -24.8,
+  "kind": "new"
+}

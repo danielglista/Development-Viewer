@@ -1,0 +1,311 @@
+{
+  "id": "nsta-1840-wilson",
+  "name": "NSTA Site (1840 Wilson Blvd)",
+  "caseNumbers": [
+    "SP-382",
+    "SPLN23-00010"
+  ],
+  "address": "1840 Wilson Blvd",
+  "neighborhood": "Courthouse",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-09-14",
+      "note": "County Board approval of site plan amendment"
+    }
+  ],
+  "dates": {
+    "filed": "2023-11-01",
+    "approved": "2024-09-14"
+  },
+  "program": {
+    "residentialUnits": 188,
+    "retailSqFt": 12000,
+    "parkingSpaces": 118
+  },
+  "heightFt": 85,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Residential building over ground-floor retail (8 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.080923,
+              38.892866
+            ],
+            [
+              -77.080914,
+              38.892853
+            ],
+            [
+              -77.080648,
+              38.892454
+            ],
+            [
+              -77.080627,
+              38.892422
+            ],
+            [
+              -77.080255,
+              38.892584
+            ],
+            [
+              -77.079946,
+              38.892718
+            ],
+            [
+              -77.08026,
+              38.893155
+            ],
+            [
+              -77.080558,
+              38.893025
+            ],
+            [
+              -77.08056,
+              38.893024
+            ],
+            [
+              -77.080562,
+              38.893023
+            ],
+            [
+              -77.080923,
+              38.892866
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.080581,
+            38.89304
+          ],
+          [
+            -77.080951,
+            38.892879
+          ],
+          [
+            -77.080953,
+            38.892878
+          ],
+          [
+            -77.080955,
+            38.892877
+          ],
+          [
+            -77.080956,
+            38.892875
+          ],
+          [
+            -77.080957,
+            38.892874
+          ],
+          [
+            -77.080957,
+            38.892872
+          ],
+          [
+            -77.080957,
+            38.89287
+          ],
+          [
+            -77.080957,
+            38.892868
+          ],
+          [
+            -77.080956,
+            38.892867
+          ],
+          [
+            -77.08094,
+            38.892842
+          ],
+          [
+            -77.080673,
+            38.892444
+          ],
+          [
+            -77.080644,
+            38.8924
+          ],
+          [
+            -77.080643,
+            38.892398
+          ],
+          [
+            -77.080641,
+            38.892397
+          ],
+          [
+            -77.080639,
+            38.892396
+          ],
+          [
+            -77.080637,
+            38.892395
+          ],
+          [
+            -77.080635,
+            38.892395
+          ],
+          [
+            -77.080632,
+            38.892395
+          ],
+          [
+            -77.08063,
+            38.892395
+          ],
+          [
+            -77.080628,
+            38.892396
+          ],
+          [
+            -77.080241,
+            38.892564
+          ],
+          [
+            -77.079917,
+            38.892705
+          ],
+          [
+            -77.079915,
+            38.892706
+          ],
+          [
+            -77.079913,
+            38.892707
+          ],
+          [
+            -77.079912,
+            38.892709
+          ],
+          [
+            -77.079911,
+            38.89271
+          ],
+          [
+            -77.079911,
+            38.892712
+          ],
+          [
+            -77.079911,
+            38.892714
+          ],
+          [
+            -77.079911,
+            38.892716
+          ],
+          [
+            -77.079912,
+            38.892717
+          ],
+          [
+            -77.080244,
+            38.893178
+          ],
+          [
+            -77.080245,
+            38.893179
+          ],
+          [
+            -77.080247,
+            38.89318
+          ],
+          [
+            -77.080249,
+            38.893181
+          ],
+          [
+            -77.080251,
+            38.893182
+          ],
+          [
+            -77.080253,
+            38.893182
+          ],
+          [
+            -77.080255,
+            38.893182
+          ],
+          [
+            -77.080257,
+            38.893182
+          ],
+          [
+            -77.080259,
+            38.893181
+          ],
+          [
+            -77.080577,
+            38.893043
+          ],
+          [
+            -77.080579,
+            38.893042
+          ],
+          [
+            -77.08058,
+            38.893041
+          ],
+          [
+            -77.080581,
+            38.89304
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 22.2,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "County staff presentation to Site Plan Review Committee, 22 Feb 2024",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/nsta/sprc-meeting-1-presentation.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "other",
+      "title": "County project page, 1840 Wilson Boulevard – NSTA Site",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/1840-Wilson-Boulevard-NSTA-Site",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "credits": {
+    "developer": "FORTIS Companies"
+  },
+  "extraction": {
+    "model": "hand-written with Claude from public sources",
+    "extractedAt": "2026-12-16",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM",
+      "program.parkingSpaces",
+      "status"
+    ]
+  },
+  "notes": "A new residential building with ground-floor retail replaces the Rhodeside Grill and Il Radicchio buildings and the surface parking lot, replacing the 2005 office plan (SP #382, 6 stories). The county page says 188 units, about 12,000 sf retail and eight stories; the February 2024 presentation said seven stories, and the tracking layer says 187 units and 11,948 sf retail. Height in feet is not given by any source: 85 ft is an estimate for eight stories (zoning allows 16). Parking: the county page says the existing underground garage stays with 118 spaces (0.54 per unit). The case number is SPLN23-00010 on the county page and SPLA23-00010 in the presentation. The massing fills the parcel less a small setback, as the policy guidance asks for a building at the back of the sidewalk. The tracking layer lists the project as approved and not under construction."
+}
