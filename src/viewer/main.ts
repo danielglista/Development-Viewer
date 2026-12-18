@@ -1,7 +1,7 @@
 import * as Cesium from 'cesium';
 import 'cesium/Build/Cesium/Widgets/widgets.css';
 import './style.css';
-import type { Project, Status } from '../shared/schema.ts';
+import type { Kind, Polygon, Project, Status } from '../shared/schema.ts';
 import { fallbackBasemap, googleBasemap, type Basemap } from './basemap.ts';
 
 const STATUS: Record<Exclude<Status, 'complete'>, { label: string; color: string }> = {
@@ -9,7 +9,16 @@ const STATUS: Record<Exclude<Status, 'complete'>, { label: string; color: string
   approved: { label: 'Approved', color: '#2f7de1' },
   under_construction: { label: 'Under construction', color: '#e8590c' },
 };
-const HOME = { lon: -77.0925, lat: 38.8885, range: 4200, heading: 0, pitch: -42 };
+const KIND: Record<Kind, string> = { new: 'New building', conversion: 'Conversion (office to residential)' };
+const HOME = { lon: -77.1025, lat: 38.8810, range: 9500, heading: 0, pitch: -42 };
+
+// Rings after the first are holes (courtyards).
+const positions = (ring: number[][]) => ring.map(([lon, lat]) => Cesium.Cartesian3.fromDegrees(lon, lat));
+const hierarchyOf = (polygon: Polygon) =>
+  new Cesium.PolygonHierarchy(
+    positions(polygon.coordinates[0]),
+    polygon.coordinates.slice(1).map((hole) => new Cesium.PolygonHierarchy(positions(hole))),
+  );
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -84,6 +93,7 @@ async function start() {
   let future = true;
   let selected: Project | null = null;
   const enabled = new Set<Status>(Object.keys(STATUS) as Status[]);
+  const enabledKinds = new Set<Kind>(Object.keys(KIND) as Kind[]);
   const entities = new Map<string, Cesium.Entity[]>();
   const owner = new Map<Cesium.Entity, Project>();
 
@@ -96,13 +106,11 @@ async function start() {
       p.masses.map((mass) => {
         const entity = viewer.entities.add({
           polygon: {
-            hierarchy: new Cesium.PolygonHierarchy(
-              mass.footprint.coordinates[0].map(([lon, lat]) => Cesium.Cartesian3.fromDegrees(lon, lat)),
-            ),
+            hierarchy: hierarchyOf(mass.footprint),
             height: ground + mass.baseM,
             extrudedHeight: ground + mass.topM,
             material: color.withAlpha(0.88),
-            outline: true,
+            outline: mass.outline !== false,
             outlineColor: Cesium.Color.BLACK.withAlpha(0.6),
           },
         });
@@ -112,7 +120,7 @@ async function start() {
     );
   }
 
-  const visible = () => projects.filter((p) => p.status !== 'complete' && enabled.has(p.status));
+  const visible = () => projects.filter((p) => p.status !== 'complete' && enabled.has(p.status) && enabledKinds.has(p.kind));
 
   function center(p: Project) {
     const ring = p.demolition[0].coordinates[0];
@@ -153,6 +161,7 @@ async function start() {
     };
     const number = (n?: number) => n?.toLocaleString('en-US');
     fact('Status', STATUS[p.status].label);
+    fact('Type', KIND[p.kind]);
     fact('Height', `${Math.round(p.heightFt)} ft, ${p.stories} stories`);
     fact('Homes', number(p.program.residentialUnits));
     fact('Retail', p.program.retailSqFt && `${number(p.program.retailSqFt)} sq ft`);
@@ -194,7 +203,7 @@ async function start() {
         const status = STATUS[p.status as keyof typeof STATUS];
         swatch.style.background = status.color;
         const text = el('span', p.name);
-        text.append(el('small', `${p.stories} stories · ${status.label}`));
+        text.append(el('small', `${p.kind === 'conversion' ? 'Conversion' : `${p.stories} stories`} · ${status.label}`));
         button.append(swatch, text);
         button.onclick = () => select(p, true);
         const item = el('li');
@@ -226,6 +235,18 @@ async function start() {
     const row = el('label');
     row.append(box, swatch, label);
     $('filters').append(row);
+  }
+
+  for (const [kind, label] of Object.entries(KIND)) {
+    const box = el('input', '', { type: 'checkbox', checked: true });
+    box.onchange = () => {
+      if (box.checked) enabledKinds.add(kind as Kind);
+      else enabledKinds.delete(kind as Kind);
+      apply();
+    };
+    const row = el('label');
+    row.append(box, label);
+    $('kinds').append(row);
   }
 
   const setFuture = (value: boolean) => {

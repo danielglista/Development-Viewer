@@ -52,65 +52,57 @@ export async function googleBasemap(viewer: Cesium.Viewer, key: string): Promise
   };
 }
 
-const BUILDINGS =
-  'https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Building_Height_Polygons/MapServer/0/query';
-// Ballston to Rosslyn along the Wilson/Clarendon corridor (west, south, east, north).
-const CORRIDOR_BBOX = '-77.1235,38.8735,-77.0640,38.9025';
-
-type Footprint = GeoJSON.Feature<GeoJSON.Polygon | GeoJSON.MultiPolygon, { Est_Building_Height_ft: number | null }>;
-
-async function fetchBuildings(): Promise<Footprint[]> {
-  const all: Footprint[] = [];
-  for (let offset = 0; ; ) {
-    const query = new URLSearchParams({
-      geometry: CORRIDOR_BBOX,
-      geometryType: 'esriGeometryEnvelope',
-      inSR: '4326',
-      outSR: '4326',
-      spatialRel: 'esriSpatialRelIntersects',
-      where: '1=1',
-      outFields: 'Est_Building_Height_ft',
-      orderByFields: 'OBJECTID',
-      resultOffset: String(offset),
-      f: 'geojson',
-    });
-    const response = await fetch(`${BUILDINGS}?${query}`);
-    if (!response.ok) throw new Error(`County building service returned ${response.status}`);
-    const page = await response.json();
-    if (!page.features) throw new Error('County building service returned no features');
-    all.push(...page.features);
-    offset += page.features.length;
-    const more = page.exceededTransferLimit ?? page.properties?.exceededTransferLimit;
-    if (!more || page.features.length === 0) return all;
-  }
+// County-wide footprints, downloaded by `npm run data:buildings` (see pipeline/buildings.ts).
+interface Footprint {
+  height: number; // metres
+  ring: [number, number][]; // [lon, lat]
 }
 
-function extrude(features: Footprint[]): Cesium.Primitive {
-  const instances = features.flatMap((f) => {
-    const height = (f.properties.Est_Building_Height_ft ?? 0) * 0.3048;
-    if (height < 2) return [];
-    const polygons = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
-    return polygons.map(
-      (rings) =>
+async function loadBuildings(): Promise<Footprint[]> {
+  const response = await fetch('/buildings.json');
+  if (!response.ok) throw new Error('buildings.json is missing. Run "npm run data:buildings".');
+  const data: { scale: number; heights: number[]; rings: number[][] } = await response.json();
+  return data.rings.map((deltas, i) => {
+    const ring: [number, number][] = [];
+    let x = 0;
+    let y = 0;
+    for (let j = 0; j < deltas.length; j += 2) {
+      x += deltas[j];
+      y += deltas[j + 1];
+      ring.push([x / data.scale, y / data.scale]);
+    }
+    return { height: data.heights[i] * 0.3048, ring };
+  });
+}
+
+const CHUNK = 6000;
+
+function extrude(features: Footprint[]): Cesium.Primitive[] {
+  const color = Cesium.ColorGeometryInstanceAttribute.fromColor(Cesium.Color.fromCssColorString('#c9ced4'));
+  const primitives: Cesium.Primitive[] = [];
+  for (let start = 0; start < features.length; start += CHUNK) {
+    const instances = features.slice(start, start + CHUNK).map(
+      (f) =>
         new Cesium.GeometryInstance({
           geometry: new Cesium.PolygonGeometry({
             polygonHierarchy: new Cesium.PolygonHierarchy(
-              rings[0].map(([lon, lat]) => Cesium.Cartesian3.fromDegrees(lon, lat)),
+              f.ring.map(([lon, lat]) => Cesium.Cartesian3.fromDegrees(lon, lat)),
             ),
             height: 0,
-            extrudedHeight: height,
+            extrudedHeight: f.height,
             vertexFormat: Cesium.PerInstanceColorAppearance.VERTEX_FORMAT,
           }),
-          attributes: {
-            color: Cesium.ColorGeometryInstanceAttribute.fromColor(Cesium.Color.fromCssColorString('#c9ced4')),
-          },
+          attributes: { color },
         }),
     );
-  });
-  return new Cesium.Primitive({
-    geometryInstances: instances,
-    appearance: new Cesium.PerInstanceColorAppearance({ translucent: false, closed: true }),
-  });
+    primitives.push(
+      new Cesium.Primitive({
+        geometryInstances: instances,
+        appearance: new Cesium.PerInstanceColorAppearance({ translucent: false, closed: true }),
+      }),
+    );
+  }
+  return primitives;
 }
 
 export async function fallbackBasemap(
@@ -120,30 +112,50 @@ export async function fallbackBasemap(
 ): Promise<Basemap> {
   let buildings: Footprint[] = [];
   try {
-    buildings = await fetchBuildings();
+    buildings = await loadBuildings();
   } catch (error) {
     console.error(error);
-    onError('Existing buildings could not be loaded from Arlington County GIS.');
+    onError('Existing buildings could not be loaded. Run "npm run data:buildings".');
   }
 
+  // Cheap bounding-box test first; the exact polygon test only runs for buildings near a site.
+  const sites = projects.map((p) => ({
+    project: p,
+    boxes: p.demolition.map((d) => ({ d, box: turf.bbox(d) })),
+  }));
   const onSite = new Map<string, Footprint[]>(projects.map((p) => [p.id, []]));
   const rest: Footprint[] = [];
   for (const building of buildings) {
-    const center = turf.centroid(building);
-    const site = projects.find((p) => p.demolition.some((d) => turf.booleanPointInPolygon(center, d)));
-    (site ? onSite.get(site.id)! : rest).push(building);
+    let lon = 0;
+    let lat = 0;
+    for (const [x, y] of building.ring) {
+      lon += x;
+      lat += y;
+    }
+    const center: [number, number] = [lon / building.ring.length, lat / building.ring.length];
+    const site = sites.find((s) =>
+      s.boxes.some(
+        ({ d, box }) =>
+          center[0] >= box[0] &&
+          center[0] <= box[2] &&
+          center[1] >= box[1] &&
+          center[1] <= box[3] &&
+          turf.booleanPointInPolygon(center, d),
+      ),
+    );
+    (site ? onSite.get(site.project.id)! : rest).push(building);
   }
-  if (rest.length) viewer.scene.primitives.add(extrude(rest));
-  const sitePrimitives = new Map<string, Cesium.Primitive>();
+  for (const primitive of extrude(rest)) viewer.scene.primitives.add(primitive);
+  const sitePrimitives = new Map<string, Cesium.Primitive[]>();
   for (const [id, features] of onSite) {
-    if (features.length) sitePrimitives.set(id, viewer.scene.primitives.add(extrude(features)));
+    if (features.length) sitePrimitives.set(id, extrude(features).map((p) => viewer.scene.primitives.add(p)));
   }
 
   return {
     groundFor: () => 0,
     clear(cleared) {
       const ids = new Set(cleared.map((p) => p.id));
-      for (const [id, primitive] of sitePrimitives) primitive.show = !ids.has(id);
+      for (const [id, primitives] of sitePrimitives) for (const p of primitives) p.show = !ids.has(id);
     },
   };
 }

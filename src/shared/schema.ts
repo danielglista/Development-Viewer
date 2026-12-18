@@ -9,6 +9,9 @@ export const Polygon = z.object({
 
 export const Status = z.enum(['proposed', 'approved', 'under_construction', 'complete']);
 
+/** `conversion`: an existing building is reused (adaptive reuse); its masses are the existing outlines and heights. */
+export const Kind = z.enum(['new', 'conversion']);
+
 export const Mass = z.object({
   name: z.string(),
   footprint: Polygon,
@@ -16,6 +19,8 @@ export const Mass = z.object({
   topM: z.number().positive().max(200),
   use: z.enum(['residential', 'office', 'retail', 'hotel', 'mixed', 'parking', 'civic']).optional(),
   roof: z.enum(['flat', 'mechanical_penthouse']).optional(),
+  /** Set false for thin slices that together form a curved surface, so the outline doesn't stripe it. */
+  outline: z.boolean().optional(),
 });
 
 export const Project = z.object({
@@ -24,6 +29,7 @@ export const Project = z.object({
   caseNumbers: z.array(z.string()),
   address: z.string(),
   neighborhood: z.string(),
+  kind: Kind.default('new'),
   status: Status,
   statusHistory: z.array(z.object({ status: Status, date: z.string(), note: z.string().optional() })),
   dates: z.object({
@@ -65,5 +71,6 @@ export const Project = z.object({
 });
 
 export type Project = z.infer<typeof Project>;
+export type Kind = z.infer<typeof Kind>;
 export type Status = z.infer<typeof Status>;
 export type Polygon = z.infer<typeof Polygon>;

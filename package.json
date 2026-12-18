@@ -4,7 +4,8 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "data": "node pipeline/build.ts",
+    "data": "node pipeline/build.ts && node pipeline/ensure-buildings.ts",
+    "data:buildings": "node pipeline/buildings.ts",
     "dev": "npm run data && vite",
     "dev:google": "npm run data && vite --mode google",
     "build": "npm run data && tsc --noEmit && vite build",
