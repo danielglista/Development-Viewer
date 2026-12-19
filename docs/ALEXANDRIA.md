@@ -224,12 +224,20 @@ with no construction found, so it may have lapsed. Found while screening: Virgin
 Peyton is three stories and eight units; 1000 Saint Stephens is athletic fields; 3830 Seminary is a fence. `draft.ts` stopped silently
 partway through a six-project spec (after Inova, then after 1604 King), so run it with a few projects at a time.
 
-**Left after batch 5.** 85 cases are kept. 45 now belong to a drafted project. Of the other 40, 28 are judged not to need one: finished or
-removed by the owner (Blake, Alate, the four above, probably 615 King), one-story or non-building cases, under the cutoff, townhouse-type,
-or extensions of a project already drafted (Braddock West). **12 are unchecked**, mostly 2017-2020 cases that are probably finished:
-Avanti 550 (two cases), 4 E Oak, Clarens Estates, Craddock (1201 N Royal), 880 S Pickett, the Bus Barn (600 N Royal), Le Glebe, Towne
-Motel Extension, 1500 Eisenhower, 1200 & 1230 N Henry and 2500 Oakville. The four North Potomac Yard office buildings (10, 14, 18, 20) in
-the batch-5 case are also not modeled.
+**Screening finished (2026-12-19).** The 12 cases left unchecked after batch 5 were read and none needs a model: Avanti 550 (two cases) is a
+one-story building and a private street; 4 E Oak is a church addition; Clarens Estates is six detached houses; Le Glebe is a three-level,
+10,700 sq ft building; Towne Motel Extension extends an approval for the site Whitley Phase 2 later replaced; 1500 Eisenhower is a sewer pumping
+station; 880 S Pickett is a self-storage building (no apartment phase was filed); Craddock was built as the 73-unit Muse condominiums
+(2021); the Bus Barn became Alexan Florence (not checked for opening, but nothing suggests it is unbuilt); 1200 N Henry (The Grayson)
+opened in 2023; and the Oakville Triangle blocks were due to finish in 2024 (Bozzuto's project page). The four North Potomac Yard office
+buildings (10, 14, 18, 20) were drafted, then Buildings 10 and 14 were removed on the owner's rule that expired approvals are not
+kept: their terms ended 2023-10-17 and 2025-10-17 and no construction or extension was found (not confirmed against an official source; a 2022
+amendment hearing for Blocks 10, 15 and 19 exists and its outcome was not read). Buildings 18 and 20 (terms to 2027) stay as one record. The batch 5
+record for Buildings 15 and 19 had listed DSUP2020-00013, which is Building 10's case; it now lists only -00015 and -00017. That record has the same issue: its five-year term also ended 2025-10-17.
+
+**Result:** all 85 kept cases are now either a drafted project or judged not to need one. 35 drafts await review (batches 2 to 5), plus the
+five approved pilot records. What remains is verification, not discovery: the owner's review of the drafts, and the monthly check (step 5),
+which would also catch new cases and construction starts.
 
 **Continue to the whole city if:**
 

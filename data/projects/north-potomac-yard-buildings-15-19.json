@@ -23,7 +23,6 @@
   ],
   "name": "North Potomac Yard residential Buildings 15 and 19",
   "caseNumbers": [
-    "DSUP2020-00013",
     "DSUP2020-00015",
     "DSUP2020-00017"
   ],
@@ -354,6 +353,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. The two multi-family buildings of the North Potomac Yard Phase 1 approval (Council 2020-10-17), seven stories with ground-floor retail: Building 15 (212 units, 95 ft, lot 3331 Exchange Ave) and Building 19 (262 units; its height is assumed to equal Building 15's 95 ft, which the report gives as the new limit for Blocks 15 and 19). Lots were matched to the city parcel layer by area (51,431 and 52,657 sq ft). The same approval covers four office buildings (Buildings 10, 14, 18 and 20) that are not modeled. The staff report's permit table gave a five-year term ending 2025-10-17 for these buildings; a 2022 news report said construction was on hold. Confirm whether the approval lapsed or was extended and whether construction has begun: status is a guess.",
+  "notes": "Unreviewed draft. The two multi-family buildings of the North Potomac Yard Phase 1 approval (Council 2020-10-17), seven stories with ground-floor retail: Building 15 (212 units, 95 ft, lot 3331 Exchange Ave) and Building 19 (262 units; its height is assumed to equal Building 15's 95 ft, which the report gives as the new limit for Blocks 15 and 19). Lots were matched to the city parcel layer by area (51,431 and 52,657 sq ft). The same approval covers four office buildings (Buildings 10, 14, 18 and 20), which are a separate record. The staff report's permit table gave a five-year term ending 2025-10-17 for these buildings; a 2022 news report said construction was on hold. Confirm whether the approval lapsed or was extended and whether construction has begun: status is a guess.",
   "groundElevationM": -22.7
 }

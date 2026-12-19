@@ -1,0 +1,362 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "JBG SMITH"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "heightFt",
+      "groundElevationM"
+    ]
+  },
+  "id": "north-potomac-yard-office-buildings-18-20",
+  "sourceIds": [
+    "11510",
+    "11741"
+  ],
+  "name": "North Potomac Yard office Buildings 18 and 20",
+  "caseNumbers": [
+    "DSUP2020-00016",
+    "DSUP2020-00018"
+  ],
+  "address": "3151 and 3150 Exchange Ave",
+  "neighborhood": "Potomac Yard",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2020-10-17",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 5-0 on 2020-10-06)"
+    }
+  ],
+  "dates": {
+    "approved": "2020-10-17"
+  },
+  "program": {
+    "officeSqFt": 318578
+  },
+  "heightFt": 115,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Building 18 (7 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.047771,
+              38.835007
+            ],
+            [
+              -77.047702,
+              38.834382
+            ],
+            [
+              -77.047705,
+              38.834362
+            ],
+            [
+              -77.04771,
+              38.834352
+            ],
+            [
+              -77.047726,
+              38.834337
+            ],
+            [
+              -77.047725,
+              38.834317
+            ],
+            [
+              -77.047732,
+              38.834266
+            ],
+            [
+              -77.047764,
+              38.834177
+            ],
+            [
+              -77.047384,
+              38.834204
+            ],
+            [
+              -77.047392,
+              38.834706
+            ],
+            [
+              -77.047409,
+              38.834719
+            ],
+            [
+              -77.047416,
+              38.834728
+            ],
+            [
+              -77.047421,
+              38.834747
+            ],
+            [
+              -77.047424,
+              38.83505
+            ],
+            [
+              -77.04749,
+              38.835036
+            ],
+            [
+              -77.047771,
+              38.835007
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 35,
+      "use": "office",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 20 (6 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.048397,
+              38.8348
+            ],
+            [
+              -77.048379,
+              38.834707
+            ],
+            [
+              -77.048357,
+              38.834615
+            ],
+            [
+              -77.04833,
+              38.834525
+            ],
+            [
+              -77.048298,
+              38.834434
+            ],
+            [
+              -77.048262,
+              38.834344
+            ],
+            [
+              -77.048223,
+              38.834258
+            ],
+            [
+              -77.048178,
+              38.83417
+            ],
+            [
+              -77.048129,
+              38.834085
+            ],
+            [
+              -77.048029,
+              38.834166
+            ],
+            [
+              -77.048002,
+              38.834194
+            ],
+            [
+              -77.04799,
+              38.834209
+            ],
+            [
+              -77.047975,
+              38.834239
+            ],
+            [
+              -77.047966,
+              38.834266
+            ],
+            [
+              -77.047964,
+              38.834313
+            ],
+            [
+              -77.048031,
+              38.834927
+            ],
+            [
+              -77.048407,
+              38.834893
+            ],
+            [
+              -77.048397,
+              38.8348
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.4,
+      "use": "office",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.0479,
+            38.834122
+          ],
+          [
+            -77.0479,
+            38.834112
+          ],
+          [
+            -77.047889,
+            38.834108
+          ],
+          [
+            -77.047317,
+            38.834149
+          ],
+          [
+            -77.047307,
+            38.834155
+          ],
+          [
+            -77.047316,
+            38.834748
+          ],
+          [
+            -77.047324,
+            38.834756
+          ],
+          [
+            -77.047344,
+            38.834757
+          ],
+          [
+            -77.047348,
+            38.835144
+          ],
+          [
+            -77.047351,
+            38.835197
+          ],
+          [
+            -77.047356,
+            38.835204
+          ],
+          [
+            -77.047365,
+            38.835205
+          ],
+          [
+            -77.047372,
+            38.835202
+          ],
+          [
+            -77.047405,
+            38.835144
+          ],
+          [
+            -77.047422,
+            38.835126
+          ],
+          [
+            -77.047459,
+            38.835104
+          ],
+          [
+            -77.047501,
+            38.835095
+          ],
+          [
+            -77.047779,
+            38.835068
+          ],
+          [
+            -77.047808,
+            38.835061
+          ],
+          [
+            -77.04783,
+            38.835048
+          ],
+          [
+            -77.047846,
+            38.835025
+          ],
+          [
+            -77.047848,
+            38.834999
+          ],
+          [
+            -77.047779,
+            38.834381
+          ],
+          [
+            -77.047801,
+            38.83436
+          ],
+          [
+            -77.047805,
+            38.834346
+          ],
+          [
+            -77.047802,
+            38.834322
+          ],
+          [
+            -77.047808,
+            38.834273
+          ],
+          [
+            -77.047836,
+            38.834197
+          ],
+          [
+            -77.047849,
+            38.834176
+          ],
+          [
+            -77.0479,
+            38.834122
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-00013 21-0320 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/a9c1d3d3-5ac1-4ab5-a77f-ba51e11a1682.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-00013 NPY Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/976f0351-c08c-495b-a10d-f07035bd7d0f.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. The two later office buildings of the North Potomac Yard Phase 1 approval (Council 2020-10-17), with ground-floor retail: Building 18 (7 stories, 162,568 sq ft, 115 ft) and Building 20 (6 stories, 156,010 sq ft, 90 ft). Lots were matched to the city parcel layer by area (46,332 and 37,370 sq ft). Their approval terms run to 2027-10-17. No construction was found, but the building layer is out of date for this area. Buildings 10 and 14 of the same approval were left out at the owner's direction because their terms (2023-10-17 and 2025-10-17) have passed with no construction or extension found; that was not confirmed against an official source, so they can be restored from the first version of this file in git history if they were extended.",
+  "groundElevationM": -22.4
+}
