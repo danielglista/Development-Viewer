@@ -1,0 +1,245 @@
+{
+  "id": "portals-iv-1301-maryland-ave-sw",
+  "jurisdiction": "dc",
+  "sourceIds": [
+    "B2206617",
+    "20427"
+  ],
+  "draft": true,
+  "name": "Portals IV (1301 Maryland Ave SW)",
+  "caseNumbers": [
+    "BZA 20427",
+    "B2206617"
+  ],
+  "address": "1301 Maryland Ave SW",
+  "neighborhood": "Southwest",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-05-12",
+      "note": "BZA 20427 decided (rooftop restaurant special exception); building permit B2206617 issued 2022-09-26"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-19",
+      "note": "The Washington, DC development inventory lists it as under construction; the permit feed shows a tower crane and shoring permits"
+    }
+  ],
+  "dates": {
+    "approved": "2022-09-26"
+  },
+  "program": {
+    "residentialUnits": 358
+  },
+  "heightFt": 112,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "South wing along Maryland Ave",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.031465,
+              38.884599
+            ],
+            [
+              -77.030462,
+              38.884315
+            ],
+            [
+              -77.030382,
+              38.884487
+            ],
+            [
+              -77.031385,
+              38.884771
+            ],
+            [
+              -77.031465,
+              38.884599
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 34.17,
+      "use": "residential"
+    },
+    {
+      "name": "North wing along D St",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.031065,
+              38.884738
+            ],
+            [
+              -77.030563,
+              38.884596
+            ],
+            [
+              -77.030482,
+              38.884768
+            ],
+            [
+              -77.030984,
+              38.88491
+            ],
+            [
+              -77.031065,
+              38.884738
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 34.17,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.031476,
+            38.884602
+          ],
+          [
+            -77.031476,
+            38.884595
+          ],
+          [
+            -77.031469,
+            38.88459
+          ],
+          [
+            -77.030464,
+            38.884306
+          ],
+          [
+            -77.030455,
+            38.884307
+          ],
+          [
+            -77.030451,
+            38.884311
+          ],
+          [
+            -77.03037,
+            38.884485
+          ],
+          [
+            -77.030372,
+            38.884492
+          ],
+          [
+            -77.030378,
+            38.884495
+          ],
+          [
+            -77.031383,
+            38.88478
+          ],
+          [
+            -77.03139,
+            38.884779
+          ],
+          [
+            -77.031396,
+            38.884774
+          ],
+          [
+            -77.031476,
+            38.884602
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.031076,
+            38.884741
+          ],
+          [
+            -77.031075,
+            38.884734
+          ],
+          [
+            -77.031069,
+            38.884729
+          ],
+          [
+            -77.030562,
+            38.884587
+          ],
+          [
+            -77.030552,
+            38.884593
+          ],
+          [
+            -77.030471,
+            38.884768
+          ],
+          [
+            -77.030478,
+            38.884776
+          ],
+          [
+            -77.030985,
+            38.884919
+          ],
+          [
+            -77.030995,
+            38.884913
+          ],
+          [
+            -77.031076,
+            38.884741
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20427 (Parcel 47E LLC): architectural plans (Ex. 29A), summary order (Ex. 60)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20427",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2206617 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "credits": {
+    "developer": "Republic Properties Corporation",
+    "architect": "WDG Architecture (sheet mark; confirm)"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "dates",
+      "masses.topM",
+      "groundElevationM",
+      "credits.architect"
+    ]
+  },
+  "notes": "Unreviewed draft. 13 stories and about 358 apartments (the 2021 BZA case says 353), delivery listed as Q2 2029 in the city inventory. Height is main roof 158.375 ft minus the Maryland Ave measuring point 46.25 ft = 112.1 ft; the penthouse reaches 178.375 ft and is not modeled. The plan shows a bent building along Maryland Ave and D St over an existing podium; the two rectangles are read from the roof plan (A-11.0) by eye (wing depths about 67 ft) and are placed from the northwest corner of the lot, so position and shape are approximate.",
+  "groundElevationM": -24.2
+}

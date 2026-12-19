@@ -1,0 +1,122 @@
+{
+  "id": "2384-champlain-st-nw",
+  "jurisdiction": "dc",
+  "sourceIds": [
+    "25-18"
+  ],
+  "draft": true,
+  "name": "2384 Champlain St NW (all-affordable apartments)",
+  "caseNumbers": [
+    "ZC 25-18"
+  ],
+  "address": "2384 Champlain St NW",
+  "neighborhood": "Adams Morgan / Mid-City",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-19",
+      "note": "DC zoning case layer lists ZC 25-18 as Approved (checked 2026-12-19); the Zoning Commission vote date was not confirmed"
+    }
+  ],
+  "dates": {
+    "filed": "2025-09-19"
+  },
+  "program": {
+    "residentialUnits": 44,
+    "parkingSpaces": 4
+  },
+  "heightFt": 50,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Apartment building (five stories, mechanical penthouse not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041762,
+              38.922053
+            ],
+            [
+              -77.041329,
+              38.922053
+            ],
+            [
+              -77.041329,
+              38.922184
+            ],
+            [
+              -77.041762,
+              38.922184
+            ],
+            [
+              -77.041762,
+              38.922053
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.041785,
+            38.922042
+          ],
+          [
+            -77.041306,
+            38.922042
+          ],
+          [
+            -77.041306,
+            38.922195
+          ],
+          [
+            -77.041785,
+            38.922195
+          ],
+          [
+            -77.041785,
+            38.922042
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 25-18 case record: architectural plans (Ex. 3G1, p. 10 zoning summary, p. 20 roof plan), OP report (Ex. 23)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=25-18",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "credits": {
+    "developer": "Champlain Street Partners LLC",
+    "architect": "Torti Gallas + Partners (the T\\W sheet mark; confirm)"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "dates",
+      "credits.architect",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Replaces a 32-unit building: 44 units, all affordable (32 replacement and 12 new). Height 50 ft and 5 stories with a 12 ft / 15 ft mechanical penthouse are from the plans (zoning summary p. 10; parapet 216.00 ft, mechanical top 222.50 ft on the roof plan p. 20). Lot occupancy 80% of a 7,348 sf lot; the footprint is a simple rectangle of that area, so the closed court and light courts are not shown. The lot was renumbered, so the outline follows the existing building.",
+  "groundElevationM": 18
+}

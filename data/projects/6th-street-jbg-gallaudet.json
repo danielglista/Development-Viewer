@@ -1,0 +1,428 @@
+{
+  "id": "6th-street-jbg-gallaudet",
+  "jurisdiction": "dc",
+  "sourceIds": [
+    "15-24B",
+    "15-24C"
+  ],
+  "draft": true,
+  "name": "6th Street NE (JBG Smith and Gallaudet University, Parcels 2 to 4)",
+  "caseNumbers": [
+    "ZC 15-24B",
+    "ZC 15-24C",
+    "ZC 15-24D",
+    "ZC 15-24E",
+    "ZC 15-24F"
+  ],
+  "address": "1251 6th St NE",
+  "neighborhood": "Florida Avenue Market",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-08-26",
+      "note": "Second-stage PUD for Parcels 2 and 3 effective (ZC 15-24B); a second time extension to file permits (ZC 15-24F) was pending as of 2026-09"
+    },
+    {
+      "status": "approved",
+      "date": "2025-12-15",
+      "note": "Second-stage PUD for Parcel 4 effective (ZC 15-24C); filing deadline extended to 2027-12-15 (ZC 15-24E)"
+    }
+  ],
+  "dates": {
+    "approved": "2022-08-26"
+  },
+  "program": {
+    "residentialUnits": 1487,
+    "retailSqFt": 110100
+  },
+  "heightFt": 120,
+  "stories": 12,
+  "structures": [
+    {
+      "name": "Parcel 4 (1331 5th St NE)",
+      "heightFt": 120,
+      "stories": 12
+    },
+    {
+      "name": "Parcel 3 (between 5th and 6th Streets)",
+      "heightFt": 120,
+      "stories": 11
+    },
+    {
+      "name": "Parcel 2, two buildings",
+      "heightFt": 70,
+      "stories": 6
+    }
+  ],
+  "masses": [
+    {
+      "name": "Parcel 4 building (12 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997833,
+              38.908634
+            ],
+            [
+              -76.997115,
+              38.908329
+            ],
+            [
+              -76.996652,
+              38.908961
+            ],
+            [
+              -76.997387,
+              38.909274
+            ],
+            [
+              -76.997833,
+              38.908634
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "mixed"
+    },
+    {
+      "name": "Parcel 3 building (11 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997703,
+              38.907507
+            ],
+            [
+              -76.997172,
+              38.908231
+            ],
+            [
+              -76.99791,
+              38.908545
+            ],
+            [
+              -76.998263,
+              38.908039
+            ],
+            [
+              -76.99787,
+              38.907872
+            ],
+            [
+              -76.997851,
+              38.90786
+            ],
+            [
+              -76.99784,
+              38.907843
+            ],
+            [
+              -76.997837,
+              38.907834
+            ],
+            [
+              -76.99784,
+              38.907815
+            ],
+            [
+              -76.997973,
+              38.907622
+            ],
+            [
+              -76.997703,
+              38.907507
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "mixed"
+    },
+    {
+      "name": "Parcel 2 building A (6 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997624,
+              38.906894
+            ],
+            [
+              -76.997286,
+              38.906743
+            ],
+            [
+              -76.99717,
+              38.906902
+            ],
+            [
+              -76.99717,
+              38.907513
+            ],
+            [
+              -76.997624,
+              38.906894
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed"
+    },
+    {
+      "name": "Parcel 2 building B (6 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.996894,
+              38.907278
+            ],
+            [
+              -76.996441,
+              38.907897
+            ],
+            [
+              -76.99678,
+              38.908044
+            ],
+            [
+              -76.996894,
+              38.907889
+            ],
+            [
+              -76.996894,
+              38.907278
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.997717,
+            38.908943
+          ],
+          [
+            -76.997946,
+            38.908615
+          ],
+          [
+            -76.997944,
+            38.908605
+          ],
+          [
+            -76.997086,
+            38.908241
+          ],
+          [
+            -76.997076,
+            38.908245
+          ],
+          [
+            -76.996536,
+            38.908985
+          ],
+          [
+            -76.996542,
+            38.908992
+          ],
+          [
+            -76.997418,
+            38.909363
+          ],
+          [
+            -76.997428,
+            38.909358
+          ],
+          [
+            -76.997717,
+            38.908943
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.997665,
+            38.907442
+          ],
+          [
+            -76.997076,
+            38.908245
+          ],
+          [
+            -76.997075,
+            38.908252
+          ],
+          [
+            -76.997081,
+            38.908257
+          ],
+          [
+            -76.99793,
+            38.908619
+          ],
+          [
+            -76.997939,
+            38.908619
+          ],
+          [
+            -76.997946,
+            38.908615
+          ],
+          [
+            -76.998359,
+            38.908019
+          ],
+          [
+            -76.998353,
+            38.908012
+          ],
+          [
+            -76.997915,
+            38.907826
+          ],
+          [
+            -76.998068,
+            38.907607
+          ],
+          [
+            -76.998067,
+            38.907597
+          ],
+          [
+            -76.997684,
+            38.907434
+          ],
+          [
+            -76.997674,
+            38.907434
+          ],
+          [
+            -76.997665,
+            38.907442
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.996938,
+            38.907091
+          ],
+          [
+            -76.996334,
+            38.907916
+          ],
+          [
+            -76.99634,
+            38.907925
+          ],
+          [
+            -76.996805,
+            38.908126
+          ],
+          [
+            -76.996817,
+            38.908122
+          ],
+          [
+            -76.997728,
+            38.906878
+          ],
+          [
+            -76.997729,
+            38.906871
+          ],
+          [
+            -76.997724,
+            38.906866
+          ],
+          [
+            -76.997266,
+            38.906662
+          ],
+          [
+            -76.997257,
+            38.906661
+          ],
+          [
+            -76.99725,
+            38.906665
+          ],
+          [
+            -76.996938,
+            38.907091
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 15-24B: second-stage PUD for Parcels 2 and 3 (order, plans)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-24B",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 15-24C: second-stage PUD for Parcel 4 (order, OP report, plans)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-24C",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 15-24F: OP report on the second extension for Parcels 2 and 3 (2026-09-25)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-24F",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "credits": {
+    "developer": "JBG SMITH and Gallaudet University",
+    "architect": "Eric Colbert & Associates (sheet marks; confirm)"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "structures",
+      "masses.topM",
+      "program.retailSqFt",
+      "demolition",
+      "groundElevationM",
+      "credits.architect"
+    ]
+  },
+  "notes": "Unreviewed draft. Three parcels of a four-parcel PUD: about 600 units in an 11-story building on Parcel 3, about 647 in a 12-story building on Parcel 4, about 240 in two 6-story buildings on Parcel 2 (1,487 in all; the orders allow plus or minus 10%). Heights are the approved 120 ft maximum for Parcels 3 and 4, and 70 ft (the first-stage maximum) for Parcel 2, whose plan height was not read. Which lot is which parcel was matched by area and is not confirmed. Footprints are the lots shrunk to the stated lot occupancy (Parcel 3: 74% of 78,369 sf); the rest are guesses. Parcel 1 (a university building) is not shown. The city's affordable housing list repeats this project as a separate entry, which is not added.",
+  "groundElevationM": -5.4
+}

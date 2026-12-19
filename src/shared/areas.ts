@@ -20,4 +20,9 @@ export const AREAS: Record<Jurisdiction, Area> = {
     home: { lon: -77.07, lat: 38.81, range: 9000 },
     buildingsCredit: 'City of Alexandria GIS',
   },
+  dc: {
+    label: 'Washington, DC',
+    home: { lon: -77.015, lat: 38.9, range: 12000 },
+    buildingsCredit: 'DC Office of the Chief Technology Officer',
+  },
 };

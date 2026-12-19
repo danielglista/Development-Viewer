@@ -1,0 +1,166 @@
+{
+  "id": "howard-east-towers",
+  "jurisdiction": "dc",
+  "sourceIds": [
+    "B2401838"
+  ],
+  "draft": true,
+  "name": "Howard East Towers (2250 8th St NW)",
+  "caseNumbers": [
+    "B2401838"
+  ],
+  "address": "2250 8th St NW",
+  "neighborhood": "Howard University / Pleasant Plains",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-19",
+      "note": "Building permit B2401838 issued 2026-06-11; permits for foundation, shoring and a tower crane also exist, but construction start is not confirmed"
+    }
+  ],
+  "dates": {
+    "approved": "2026-06-11",
+    "expectedCompletion": "2027-05"
+  },
+  "program": {
+    "residentialUnits": 504
+  },
+  "heightFt": 112,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Apartment building with ground-floor retail (outline is a placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.023756,
+              38.919983
+            ],
+            [
+              -77.023704,
+              38.919617
+            ],
+            [
+              -77.023704,
+              38.919294
+            ],
+            [
+              -77.023161,
+              38.919227
+            ],
+            [
+              -77.023161,
+              38.91982
+            ],
+            [
+              -77.023196,
+              38.920039
+            ],
+            [
+              -77.023756,
+              38.919983
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 34.14,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.023439,
+            38.919155
+          ],
+          [
+            -77.023041,
+            38.919108
+          ],
+          [
+            -77.023033,
+            38.919109
+          ],
+          [
+            -77.023028,
+            38.919115
+          ],
+          [
+            -77.023028,
+            38.919825
+          ],
+          [
+            -77.023078,
+            38.920146
+          ],
+          [
+            -77.023084,
+            38.920153
+          ],
+          [
+            -77.023891,
+            38.920074
+          ],
+          [
+            -77.023901,
+            38.920068
+          ],
+          [
+            -77.023837,
+            38.919607
+          ],
+          [
+            -77.023836,
+            38.919209
+          ],
+          [
+            -77.023827,
+            38.919204
+          ],
+          [
+            -77.023439,
+            38.919155
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2401838 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Howard East Towers (504 units, pipeline, 2027-05)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "dates",
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft, no public plans found (a by-right project). The permit describes a 10-story plus penthouse mixed-use building, 504 units (42 affordable), two levels of below-grade garage, courtyard roofs and a rooftop pool, 502,065 gross sf. Height is estimated at 112 ft (10 stories with a tall ground floor), and the footprint is the lot shrunk to about 4,000 m2, which only matches the floor area roughly. The lot may hold more than the building.",
+  "groundElevationM": -1
+}

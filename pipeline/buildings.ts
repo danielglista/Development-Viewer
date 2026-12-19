@@ -5,6 +5,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { basename } from 'node:path';
 import type { Jurisdiction } from '../src/shared/schema.ts';
+import { loadDcFootprints } from './dc/footprints.ts';
 
 const SCALE = 1e6; // coordinates are stored as integer micro-degrees, delta-encoded
 const FT_PER_STORY = 3.2 / 0.3048; // Alexandria: 3.2 m per story
@@ -16,6 +17,8 @@ interface Source {
   fields: string;
   /** Height in feet, or 0 to skip the building. */
   feet(attributes: Record<string, number | string | null>): number;
+  /** Replaces the download above when the outlines and heights come from different places. */
+  load?: () => Promise<Feature[]>;
 }
 
 export const SOURCES: Record<Jurisdiction, Source> = {
@@ -37,6 +40,15 @@ export const SOURCES: Record<Jurisdiction, Source> = {
       return (stories > 0 ? stories : 1) * FT_PER_STORY;
     },
   },
+  dc: {
+    // Outlines and lidar heights are separate layers; pipeline/dc/footprints.ts joins them. Height is the highest roof
+    // point (MAX_Z), so spires and antennas make a few buildings taller than their roofs.
+    url: '',
+    page: 0,
+    fields: '',
+    feet: (a) => Number(a.feet ?? 0),
+    load: loadDcFootprints,
+  },
 };
 
 async function get(source: Source, params: Record<string, string>) {
@@ -54,41 +66,53 @@ async function get(source: Source, params: Record<string, string>) {
   }
 }
 
-type Feature = { attributes: Record<string, number | string | null>; geometry?: { rings: number[][][] } };
+type Feature = {
+  attributes: Record<string, number | string | null>;
+  geometry?: { rings: number[][][] };
+};
 
 async function download(area: Jurisdiction) {
   const source = SOURCES[area];
-  const { count } = await get(source, { where: '1=1', returnCountOnly: 'true' });
-  const pages = Math.ceil(count / source.page);
-  console.log(`${area}: ${count} footprints, ${pages} pages`);
+  let features: Feature[];
+  if (source.load) {
+    features = await source.load();
+  } else {
+    const { count } = await get(source, {
+      where: '1=1',
+      returnCountOnly: 'true',
+    });
+    const pages = Math.ceil(count / source.page);
+    console.log(`${area}: ${count} footprints, ${pages} pages`);
 
-  const results: Feature[][] = new Array(pages);
-  let next = 0;
-  async function worker() {
-    while (next < pages) {
-      const page = next++;
-      const body = await get(source, {
-        where: '1=1',
-        outFields: source.fields,
-        orderByFields: 'OBJECTID',
-        resultOffset: String(page * source.page),
-        resultRecordCount: String(source.page),
-        outSR: '4326',
-        geometryPrecision: '6',
-        maxAllowableOffset: '0.000003',
-        returnGeometry: 'true',
-      });
-      results[page] = body.features;
-      process.stdout.write(`\r${page + 1}/${pages}`);
+    const results: Feature[][] = new Array(pages);
+    let next = 0;
+    async function worker() {
+      while (next < pages) {
+        const page = next++;
+        const body = await get(source, {
+          where: '1=1',
+          outFields: source.fields,
+          orderByFields: 'OBJECTID',
+          resultOffset: String(page * source.page),
+          resultRecordCount: String(source.page),
+          outSR: '4326',
+          geometryPrecision: '6',
+          maxAllowableOffset: '0.000003',
+          returnGeometry: 'true',
+        });
+        results[page] = body.features;
+        process.stdout.write(`\r${page + 1}/${pages}`);
+      }
     }
+    await Promise.all(Array.from({ length: 4 }, worker));
+    console.log();
+    features = results.flat();
   }
-  await Promise.all(Array.from({ length: 4 }, worker));
-  console.log();
 
   // heights[i] is the height in feet of rings[i]; rings[i] = [x0, y0, dx1, dy1, ...] in micro-degrees.
   const heights: number[] = [];
   const rings: number[][] = [];
-  for (const feature of results.flat()) {
+  for (const feature of features) {
     const feet = source.feet(feature.attributes);
     if (feet * 0.3048 < 2 || !feature.geometry) continue;
     // Each ring in the ArcGIS output is either an outer ring (clockwise) or a hole; keep only outer rings.

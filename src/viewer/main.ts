@@ -15,7 +15,7 @@ const KIND: Record<Kind, string> = { new: 'New building', conversion: 'Conversio
 const DRAFT = 'Unreviewed draft';
 const HOME = { ...AREAS.arlington.home, heading: 0, pitch: -42 };
 const AREA_IDS = Object.keys(AREAS) as Jurisdiction[];
-const ALL_AREAS_VIEW = { lon: -77.085, lat: 38.845, range: 19000 };
+const ALL_AREAS_VIEW = { lon: -77.05, lat: 38.875, range: 26000 };
 
 // Rings after the first are holes (courtyards).
 const positions = (ring: number[][]) => ring.map(([lon, lat]) => Cesium.Cartesian3.fromDegrees(lon, lat));

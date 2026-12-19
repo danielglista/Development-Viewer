@@ -1,0 +1,684 @@
+[
+ {
+  "id": "2384-champlain-st-nw",
+  "jurisdiction": "dc",
+  "sourceIds": [
+   "25-18"
+  ],
+  "draft": true,
+  "name": "2384 Champlain St NW (all-affordable apartments)",
+  "caseNumbers": [
+   "ZC 25-18"
+  ],
+  "address": "2384 Champlain St NW",
+  "neighborhood": "Adams Morgan / Mid-City",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-12-19",
+    "note": "DC zoning case layer lists ZC 25-18 as Approved (checked 2026-12-19); the Zoning Commission vote date was not confirmed"
+   }
+  ],
+  "dates": {
+   "filed": "2025-09-19"
+  },
+  "program": {
+   "residentialUnits": 44,
+   "parkingSpaces": 4
+  },
+  "heightFt": 50,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Apartment building (five stories, mechanical penthouse not modeled)",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": {
+        "bldg": 62741
+       },
+       "w": 37.5,
+       "d": 14.5
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": {
+       "bldg": 62741
+      },
+      "w": 41.5,
+      "d": 17
+     }
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 62741
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 25-18 case record: architectural plans (Ex. 3G1, p. 10 zoning summary, p. 20 roof plan), OP report (Ex. 23)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=25-18",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "credits": {
+   "developer": "Champlain Street Partners LLC",
+   "architect": "Torti Gallas + Partners (the T\\W sheet mark; confirm)"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "dates",
+    "credits.architect",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Replaces a 32-unit building: 44 units, all affordable (32 replacement and 12 new). Height 50 ft and 5 stories with a 12 ft / 15 ft mechanical penthouse are from the plans (zoning summary p. 10; parapet 216.00 ft, mechanical top 222.50 ft on the roof plan p. 20). Lot occupancy 80% of a 7,348 sf lot; the footprint is a simple rectangle of that area, so the closed court and light courts are not shown. The lot was renumbered, so the outline follows the existing building."
+ },
+ {
+  "id": "howard-east-towers",
+  "jurisdiction": "dc",
+  "sourceIds": [
+   "B2401838"
+  ],
+  "draft": true,
+  "name": "Howard East Towers (2250 8th St NW)",
+  "caseNumbers": [
+   "B2401838"
+  ],
+  "address": "2250 8th St NW",
+  "neighborhood": "Howard University / Pleasant Plains",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-12-19",
+    "note": "Building permit B2401838 issued 2026-06-11; permits for foundation, shoring and a tower crane also exist, but construction start is not confirmed"
+   }
+  ],
+  "dates": {
+   "approved": "2026-06-11",
+   "expectedCompletion": "2027-05"
+  },
+  "program": {
+   "residentialUnits": 504
+  },
+  "heightFt": 112,
+  "stories": 10,
+  "masses": [
+   {
+    "name": "Apartment building with ground-floor retail (outline is a placeholder)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5198762
+      ],
+      "steps": [
+       {
+        "insetToArea": 4000
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 34.14,
+    "use": "mixed"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5198762
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5198762
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2401838 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC affordable housing layer: Howard East Towers (504 units, pipeline, 2027-05)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "dates",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "demolition",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft, no public plans found (a by-right project). The permit describes a 10-story plus penthouse mixed-use building, 504 units (42 affordable), two levels of below-grade garage, courtyard roofs and a rooftop pool, 502,065 gross sf. Height is estimated at 112 ft (10 stories with a tall ground floor), and the footprint is the lot shrunk to about 4,000 m2, which only matches the floor area roughly. The lot may hold more than the building."
+ },
+ {
+  "id": "1250-maryland-ave-sw",
+  "jurisdiction": "dc",
+  "sourceIds": [
+   "B2501362"
+  ],
+  "draft": true,
+  "name": "1250 Maryland Ave SW (office-to-residential conversion)",
+  "caseNumbers": [
+   "B2501362"
+  ],
+  "address": "1250 Maryland Ave SW",
+  "neighborhood": "Southwest",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-12-19",
+    "note": "Building permit B2501362 issued 2025-09-09; a tower crane permit exists but construction start is not confirmed"
+   }
+  ],
+  "dates": {
+   "approved": "2025-09-09"
+  },
+  "program": {
+   "residentialUnits": 428
+  },
+  "heightFt": 162,
+  "stories": 11,
+  "masses": [
+   {
+    "name": "Existing eight-story office building (kept)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       73011
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential"
+   },
+   {
+    "name": "Three new stories on top",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       73011
+      ],
+      "steps": [
+       {
+        "inset": 1.5
+       }
+      ]
+     }
+    },
+    "baseM": 39.62,
+    "topM": 49.38,
+    "use": "residential"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      73011
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 73011
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2501362 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "heightFt",
+    "masses.topM",
+    "masses.baseM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft, no public plans found. The permit describes converting an 8-story office building to 428 apartments with 3 new stories above the existing structure (4-level garage kept), 881,144 sf. Heights are estimated: the existing roof is taken as 130 ft (the city lidar shows 142.5 ft at the highest point, including rooftop equipment) and each new story as about 10.7 ft. The addition is drawn inside the existing outline."
+ },
+ {
+  "id": "6th-street-jbg-gallaudet",
+  "jurisdiction": "dc",
+  "sourceIds": [
+   "15-24B",
+   "15-24C"
+  ],
+  "draft": true,
+  "name": "6th Street NE (JBG Smith and Gallaudet University, Parcels 2 to 4)",
+  "caseNumbers": [
+   "ZC 15-24B",
+   "ZC 15-24C",
+   "ZC 15-24D",
+   "ZC 15-24E",
+   "ZC 15-24F"
+  ],
+  "address": "1251 6th St NE",
+  "neighborhood": "Florida Avenue Market",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-08-26",
+    "note": "Second-stage PUD for Parcels 2 and 3 effective (ZC 15-24B); a second time extension to file permits (ZC 15-24F) was pending as of 2026-09"
+   },
+   {
+    "status": "approved",
+    "date": "2025-12-15",
+    "note": "Second-stage PUD for Parcel 4 effective (ZC 15-24C); filing deadline extended to 2027-12-15 (ZC 15-24E)"
+   }
+  ],
+  "dates": {
+   "approved": "2022-08-26"
+  },
+  "program": {
+   "residentialUnits": 1487,
+   "retailSqFt": 110100
+  },
+  "heightFt": 120,
+  "stories": 12,
+  "structures": [
+   {
+    "name": "Parcel 4 (1331 5th St NE)",
+    "heightFt": 120,
+    "stories": 12
+   },
+   {
+    "name": "Parcel 3 (between 5th and 6th Streets)",
+    "heightFt": 120,
+    "stories": 11
+   },
+   {
+    "name": "Parcel 2, two buildings",
+    "heightFt": 70,
+    "stories": 6
+   }
+  ],
+  "masses": [
+   {
+    "name": "Parcel 4 building (12 stories)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5180251
+      ],
+      "steps": [
+       {
+        "insetToArea": 5800
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 36.58,
+    "use": "mixed"
+   },
+   {
+    "name": "Parcel 3 building (11 stories)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5144226
+      ],
+      "steps": [
+       {
+        "insetToArea": 5390
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 36.58,
+    "use": "mixed"
+   },
+   {
+    "name": "Parcel 2 building A (6 stories)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5090340
+      ],
+      "steps": [
+       {
+        "band": {
+         "axis": "lon",
+         "from": 0,
+         "to": 0.45
+        }
+       },
+       {
+        "inset": 6
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 21.34,
+    "use": "mixed"
+   },
+   {
+    "name": "Parcel 2 building B (6 stories)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5090340
+      ],
+      "steps": [
+       {
+        "band": {
+         "axis": "lon",
+         "from": 0.55,
+         "to": 1
+        }
+       },
+       {
+        "inset": 6
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 21.34,
+    "use": "mixed"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5180251
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "parcels": [
+      5144226
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "parcels": [
+      5090340
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5144226,
+   5090340
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 15-24B: second-stage PUD for Parcels 2 and 3 (order, plans)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-24B",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "staff_report",
+    "title": "ZC 15-24C: second-stage PUD for Parcel 4 (order, OP report, plans)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-24C",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "staff_report",
+    "title": "ZC 15-24F: OP report on the second extension for Parcels 2 and 3 (2026-09-25)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-24F",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "credits": {
+   "developer": "JBG SMITH and Gallaudet University",
+   "architect": "Eric Colbert & Associates (sheet marks; confirm)"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "structures",
+    "masses.topM",
+    "program.retailSqFt",
+    "demolition",
+    "groundElevationM",
+    "credits.architect"
+   ]
+  },
+  "notes": "Unreviewed draft. Three parcels of a four-parcel PUD: about 600 units in an 11-story building on Parcel 3, about 647 in a 12-story building on Parcel 4, about 240 in two 6-story buildings on Parcel 2 (1,487 in all; the orders allow plus or minus 10%). Heights are the approved 120 ft maximum for Parcels 3 and 4, and 70 ft (the first-stage maximum) for Parcel 2, whose plan height was not read. Which lot is which parcel was matched by area and is not confirmed. Footprints are the lots shrunk to the stated lot occupancy (Parcel 3: 74% of 78,369 sf); the rest are guesses. Parcel 1 (a university building) is not shown. The city's affordable housing list repeats this project as a separate entry, which is not added."
+ },
+ {
+  "id": "portals-iv-1301-maryland-ave-sw",
+  "jurisdiction": "dc",
+  "sourceIds": [
+   "B2206617",
+   "20427"
+  ],
+  "draft": true,
+  "name": "Portals IV (1301 Maryland Ave SW)",
+  "caseNumbers": [
+   "BZA 20427",
+   "B2206617"
+  ],
+  "address": "1301 Maryland Ave SW",
+  "neighborhood": "Southwest",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-05-12",
+    "note": "BZA 20427 decided (rooftop restaurant special exception); building permit B2206617 issued 2022-09-26"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-12-19",
+    "note": "The Washington, DC development inventory lists it as under construction; the permit feed shows a tower crane and shoring permits"
+   }
+  ],
+  "dates": {
+   "approved": "2022-09-26"
+  },
+  "program": {
+   "residentialUnits": 358
+  },
+  "heightFt": 112,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "South wing along Maryland Ave",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.031766,
+        38.88492
+       ],
+       "dx": 73,
+       "dy": -42,
+       "w": 92.5,
+       "d": 20.4,
+       "angle": 20
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 34.17,
+    "use": "residential"
+   },
+   {
+    "name": "North wing along D St",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.031766,
+        38.88492
+       ],
+       "dx": 86,
+       "dy": -18.6,
+       "w": 46.3,
+       "d": 20.4,
+       "angle": 20
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 34.17,
+    "use": "residential"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.031766,
+       38.88492
+      ],
+      "dx": 73,
+      "dy": -42,
+      "w": 92.5,
+      "d": 20.4,
+      "angle": 20
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.031766,
+       38.88492
+      ],
+      "dx": 86,
+      "dy": -18.6,
+      "w": 46.3,
+      "d": 20.4,
+      "angle": 20
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5180429
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "BZA 20427 (Parcel 47E LLC): architectural plans (Ex. 29A), summary order (Ex. 60)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20427",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2206617 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "credits": {
+   "developer": "Republic Properties Corporation",
+   "architect": "WDG Architecture (sheet mark; confirm)"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "dates",
+    "masses.topM",
+    "groundElevationM",
+    "credits.architect"
+   ]
+  },
+  "notes": "Unreviewed draft. 13 stories and about 358 apartments (the 2021 BZA case says 353), delivery listed as Q2 2029 in the city inventory. Height is main roof 158.375 ft minus the Maryland Ave measuring point 46.25 ft = 112.1 ft; the penthouse reaches 178.375 ft and is not modeled. The plan shows a bent building along Maryland Ave and D St over an existing podium; the two rectangles are read from the roof plan (A-11.0) by eye (wing depths about 67 ft) and are placed from the northwest corner of the lot, so position and shape are approximate."
+ }
+]

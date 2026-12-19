@@ -1,6 +1,6 @@
 # DC Area Development Tracker
 
-A 3D map of planned development in Arlington County, with Alexandria planned next ([docs/ALEXANDRIA.md](docs/ALEXANDRIA.md)). See `docs/` for the feature and architecture specs.
+A 3D map of planned development in Arlington County, plus Alexandria ([docs/ALEXANDRIA.md](docs/ALEXANDRIA.md)), with Washington, DC next ([docs/DC.md](docs/DC.md)). See `docs/` for the feature and architecture specs.
 
 ## Run
 
