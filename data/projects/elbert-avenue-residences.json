@@ -1,0 +1,275 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Community Lodgings, Inc."
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "elbert-avenue-residences",
+  "sourceIds": [
+    "15471",
+    "15672",
+    "18840",
+    "19011"
+  ],
+  "name": "Elbert Avenue Residences (3908-3910 Elbert Ave)",
+  "caseNumbers": [
+    "DSUP2026-10002",
+    "DSUP2022-10022"
+  ],
+  "address": "3908 Elbert Ave",
+  "neighborhood": "Arlandria",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-02-25",
+      "note": "City Council approved DSUP2022-10022 (PC voted 7-0 on 2023-02-07)"
+    },
+    {
+      "status": "approved",
+      "date": "2026-04-18",
+      "note": "City Council approved a three-year extension, DSUP2026-10002 (PC voted 7-0 on 2026-04-07)"
+    }
+  ],
+  "dates": {
+    "approved": "2023-02-25"
+  },
+  "program": {
+    "residentialUnits": 91
+  },
+  "heightFt": 69,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story all-affordable building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.06489,
+              38.842091
+            ],
+            [
+              -77.065284,
+              38.842232
+            ],
+            [
+              -77.065482,
+              38.841832
+            ],
+            [
+              -77.065108,
+              38.841712
+            ],
+            [
+              -77.06489,
+              38.842091
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.065249,
+            38.841751
+          ],
+          [
+            -77.065111,
+            38.8417
+          ],
+          [
+            -77.065038,
+            38.841821
+          ],
+          [
+            -77.065042,
+            38.841822
+          ],
+          [
+            -77.065025,
+            38.841853
+          ],
+          [
+            -77.065028,
+            38.841854
+          ],
+          [
+            -77.065013,
+            38.841882
+          ],
+          [
+            -77.065007,
+            38.84188
+          ],
+          [
+            -77.064968,
+            38.841948
+          ],
+          [
+            -77.064974,
+            38.841951
+          ],
+          [
+            -77.064958,
+            38.841978
+          ],
+          [
+            -77.064954,
+            38.841978
+          ],
+          [
+            -77.064939,
+            38.842007
+          ],
+          [
+            -77.064935,
+            38.842006
+          ],
+          [
+            -77.064884,
+            38.842099
+          ],
+          [
+            -77.064887,
+            38.8421
+          ],
+          [
+            -77.06487,
+            38.84213
+          ],
+          [
+            -77.065138,
+            38.84223
+          ],
+          [
+            -77.06514,
+            38.842226
+          ],
+          [
+            -77.065247,
+            38.842266
+          ],
+          [
+            -77.065246,
+            38.84227
+          ],
+          [
+            -77.065305,
+            38.842293
+          ],
+          [
+            -77.065321,
+            38.842264
+          ],
+          [
+            -77.065325,
+            38.842264
+          ],
+          [
+            -77.065442,
+            38.842055
+          ],
+          [
+            -77.065428,
+            38.84205
+          ],
+          [
+            -77.06548,
+            38.841958
+          ],
+          [
+            -77.065489,
+            38.841962
+          ],
+          [
+            -77.06554,
+            38.841871
+          ],
+          [
+            -77.065537,
+            38.84187
+          ],
+          [
+            -77.065553,
+            38.841841
+          ],
+          [
+            -77.065501,
+            38.841821
+          ],
+          [
+            -77.065497,
+            38.841825
+          ],
+          [
+            -77.065326,
+            38.841761
+          ],
+          [
+            -77.065317,
+            38.841776
+          ],
+          [
+            -77.065249,
+            38.841751
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2026-10002 26-0874_DSUP2026-10002_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/8bb5f9d5-708e-4d77-8df3-90b663409613.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2026-10002 26-0874_DSUP2026-10002_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/4cc3aa43-de61-4407-bd77-73daf41171b9.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10022 23-0804_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/7368f8ed-997e-4340-a971-6778bccd24c3.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria building footprints",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxBuildingsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Replaces a 28-unit affordable building with 91 deeply affordable units (63 net new) in six stories and 69 ft. The triage script read 2,000 units and 90 ft from the original case; those are zoning figures. The footprint is the parcel shrunk to about 1,700 sq m, so shape and position are placeholders; the city layer shows only the 3908 Elbert parcel, and the case also covers 3910. The demolition outline is the 3-story building on the parcel, which is probably the existing 28 units. Construction status was not checked.",
+  "groundElevationM": -27.7
+}

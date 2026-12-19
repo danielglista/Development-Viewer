@@ -1,0 +1,260 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "potomac-yard-landbays-g-h",
+  "sourceIds": [
+    "18443",
+    "18668"
+  ],
+  "name": "Potomac Yard Landbay G (mixed-use and affordable buildings)",
+  "caseNumbers": [
+    "DSUP2025-10023",
+    "DSUP2025-10024",
+    "DSUP2025-10025",
+    "ENC2025-00008"
+  ],
+  "address": "2901 Main Line Blvd",
+  "neighborhood": "Potomac Yard",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-12-13",
+      "note": "City Council approved the Planning Commission recommendations (PC voted 6-0-1 on 2025-12-02 for the first two permits)"
+    }
+  ],
+  "dates": {
+    "approved": "2025-12-13"
+  },
+  "program": {
+    "residentialUnits": 520,
+    "retailSqFt": 13000
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "Mixed-use building (Blocks B and E)",
+      "heightFt": 85,
+      "stories": 7
+    },
+    {
+      "name": "Affordable building (Block G)",
+      "heightFt": 82,
+      "stories": 6
+    }
+  ],
+  "masses": [
+    {
+      "name": "Mixed-use building, 432 units (Blocks B and E)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0495,
+              38.832311
+            ],
+            [
+              -77.049434,
+              38.831817
+            ],
+            [
+              -77.048116,
+              38.831914
+            ],
+            [
+              -77.048086,
+              38.832396
+            ],
+            [
+              -77.048494,
+              38.832364
+            ],
+            [
+              -77.048528,
+              38.832364
+            ],
+            [
+              -77.048562,
+              38.83237
+            ],
+            [
+              -77.0486,
+              38.832383
+            ],
+            [
+              -77.0495,
+              38.832311
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "All-affordable building, 88 units (Block G)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050955,
+              38.832538
+            ],
+            [
+              -77.050952,
+              38.832532
+            ],
+            [
+              -77.050943,
+              38.832528
+            ],
+            [
+              -77.049972,
+              38.832603
+            ],
+            [
+              -77.049997,
+              38.832791
+            ],
+            [
+              -77.05098,
+              38.832716
+            ],
+            [
+              -77.050955,
+              38.832538
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.049692,
+            38.832432
+          ],
+          [
+            -77.049592,
+            38.831669
+          ],
+          [
+            -77.047951,
+            38.831789
+          ],
+          [
+            -77.047931,
+            38.832039
+          ],
+          [
+            -77.047903,
+            38.832547
+          ],
+          [
+            -77.048512,
+            38.8325
+          ],
+          [
+            -77.048515,
+            38.832527
+          ],
+          [
+            -77.049692,
+            38.832432
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050975,
+            38.832537
+          ],
+          [
+            -77.050973,
+            38.832528
+          ],
+          [
+            -77.050965,
+            38.832519
+          ],
+          [
+            -77.050943,
+            38.832512
+          ],
+          [
+            -77.049949,
+            38.832588
+          ],
+          [
+            -77.049979,
+            38.832808
+          ],
+          [
+            -77.051002,
+            38.83273
+          ],
+          [
+            -77.050975,
+            38.832537
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10023 26-0526_DSUP2025-10023 & ENC2025-0008 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/56ea6a57-68d7-41c6-a5b5-c08219eba352.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10023 26-0526_DSUP2025-10024 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/8722438d-5c51-4f4c-b99f-6830689aed7d.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10023 26-0526_Potomac Yard Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/bccd74c0-2d09-444f-8715-17731aa25f5e.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Three permits went to Council together: a 432-unit mixed-use building (85 ft, seven stories, 13,000 sq ft retail, 20,000 sq ft Town Green), an 88-unit all-affordable building (82 ft, six stories) and 120 townhouses in Landbay H (DSUP2025-10025, not modeled as townhouse-only). The parcels for the mixed-use building are matched by area: 2901 Main Line Blvd plus 2900 Potomac Ave is 136,144 sq ft, and the report puts open space (34,036 sq ft) at 25 percent of the site. Footprints are the parcels shrunk to a floor-area estimate, so shape and position are placeholders. The site is vacant, so the demolition outlines are the parcels. Construction status was not checked.",
+  "groundElevationM": -21
+}

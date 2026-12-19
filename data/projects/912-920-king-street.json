@@ -1,0 +1,137 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "912-920-king-street",
+  "sourceIds": [
+    "11315",
+    "11627",
+    "18004",
+    "18176"
+  ],
+  "name": "912-920 King St",
+  "caseNumbers": [
+    "DSUP2025-10006",
+    "DSUP2019-00032"
+  ],
+  "address": "912 King St",
+  "neighborhood": "Old Town",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2020-09-12",
+      "note": "City Council approved DSUP2019-00032 (PC voted 5-0 on 2020-09-01)"
+    },
+    {
+      "status": "approved",
+      "date": "2025-06-14",
+      "note": "City Council approved a five-year extension, DSUP2025-10006, on its consent calendar (PC voted 7-0 on 2025-06-04)"
+    }
+  ],
+  "dates": {
+    "approved": "2020-09-12"
+  },
+  "program": {
+    "residentialUnits": 31
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050141,
+              38.805114
+            ],
+            [
+              -77.049821,
+              38.805073
+            ],
+            [
+              -77.049768,
+              38.805324
+            ],
+            [
+              -77.050089,
+              38.805366
+            ],
+            [
+              -77.050141,
+              38.805114
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050154,
+            38.805107
+          ],
+          [
+            -77.049811,
+            38.805062
+          ],
+          [
+            -77.049755,
+            38.805331
+          ],
+          [
+            -77.050098,
+            38.805376
+          ],
+          [
+            -77.050154,
+            38.805107
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10006 DSUP2025-10006 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/ef45b5ae-f12f-4fda-9525-d2bf03ac5c00.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10006 DSUP2025-10006 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/fecf6901-f9ff-4d2d-a34e-d659b6f737c0.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 31 units over ground-floor retail, four stories at 50 ft, on a city parking lot, with resident parking off site in the Henry Street garage. The 2025 case extends the 2020 approval with no design changes; the triage script listed both. It is close to the 20-unit cutoff but qualifies. The three parcels total 924 sq m and the footprint is shrunk to about 800 sq m, a placeholder. The demolition outline is the parcels (surface parking). No construction start was found.",
+  "groundElevationM": -18.9
+}

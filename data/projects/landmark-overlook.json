@@ -1,0 +1,273 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "landmark-overlook",
+  "sourceIds": [
+    "18124",
+    "18217",
+    "13939",
+    "14211",
+    "14442"
+  ],
+  "name": "Landmark Overlook (5901-5999 Stevenson Ave)",
+  "caseNumbers": [
+    "DSUP2025-10009",
+    "DSUP2025-10010",
+    "DSP2021-00004"
+  ],
+  "address": "5951 Stevenson Ave",
+  "neighborhood": "Alexandria West",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-07-01",
+      "note": "City Council approved the Planning Commission recommendation to extend the approvals (PC voted 7-0 on 2025-06-23); the original site plan (DSP2021-00004) was approved earlier, around 2022"
+    }
+  ],
+  "dates": {
+    "approved": "2025-07-01"
+  },
+  "program": {
+    "residentialUnits": 362,
+    "retailSqFt": 6900
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "Building A (west)",
+      "heightFt": 81.5,
+      "stories": 7
+    },
+    {
+      "name": "Building B (east)",
+      "heightFt": 85,
+      "stories": 7
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building A, 174 units",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.136933,
+              38.813155
+            ],
+            [
+              -77.13678,
+              38.813139
+            ],
+            [
+              -77.136567,
+              38.813123
+            ],
+            [
+              -77.136202,
+              38.81308
+            ],
+            [
+              -77.136105,
+              38.813538
+            ],
+            [
+              -77.136671,
+              38.813608
+            ],
+            [
+              -77.136864,
+              38.813324
+            ],
+            [
+              -77.13689,
+              38.813275
+            ],
+            [
+              -77.136914,
+              38.81322
+            ],
+            [
+              -77.136933,
+              38.813155
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.8,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Building B, 188 units",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.13552,
+              38.813824
+            ],
+            [
+              -77.134271,
+              38.813665
+            ],
+            [
+              -77.134228,
+              38.81387
+            ],
+            [
+              -77.134525,
+              38.813907
+            ],
+            [
+              -77.134815,
+              38.813951
+            ],
+            [
+              -77.1351,
+              38.814002
+            ],
+            [
+              -77.135466,
+              38.814081
+            ],
+            [
+              -77.13552,
+              38.813824
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.135844,
+            38.812913
+          ],
+          [
+            -77.135106,
+            38.812822
+          ],
+          [
+            -77.134819,
+            38.812779
+          ],
+          [
+            -77.134816,
+            38.812776
+          ],
+          [
+            -77.134544,
+            38.812743
+          ],
+          [
+            -77.134503,
+            38.812742
+          ],
+          [
+            -77.134462,
+            38.812747
+          ],
+          [
+            -77.134424,
+            38.812758
+          ],
+          [
+            -77.134389,
+            38.812775
+          ],
+          [
+            -77.134356,
+            38.812798
+          ],
+          [
+            -77.134331,
+            38.812825
+          ],
+          [
+            -77.134175,
+            38.813549
+          ],
+          [
+            -77.13416,
+            38.813547
+          ],
+          [
+            -77.134076,
+            38.813958
+          ],
+          [
+            -77.134503,
+            38.814009
+          ],
+          [
+            -77.134786,
+            38.814052
+          ],
+          [
+            -77.135206,
+            38.814131
+          ],
+          [
+            -77.135478,
+            38.814192
+          ],
+          [
+            -77.135572,
+            38.814217
+          ],
+          [
+            -77.135844,
+            38.812913
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10009 25-3350_DSUP2025-10009 & DSUP2025-10010 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/9e2b0281-667f-43d8-9588-7c370e00d6fe.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSP2021-00004 22-0612_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/6949b3a2-cfc7-4e5a-b088-8d3d95ba6983.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Two seven-story buildings with 362 units and 6,900 sq ft of retail (A is 81.5 ft with 174 units, B is 85 ft with 188), from the 2022 staff report; the 2025 extension keeps the design. The 88 four-story stacked townhouses in Landbays A and B (DSUP2025-10010) are not modeled as townhouse-type. Footprints are two parcels shrunk to floor-area estimates, so shape and position are placeholders; which parcels hold which landbay was not checked. The 2025 presentation lists the site plan as \"under construction\", which is unclear (a site plan is not a building), so status stays approved until a source reports a start. The 2025 staff reports are 310 MB and were not downloaded.",
+  "groundElevationM": 40
+}

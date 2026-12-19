@@ -1,0 +1,336 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Jair Lynch Real Estate Partners"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "heritage-at-old-town",
+  "sourceIds": [
+    "11918",
+    "12152"
+  ],
+  "name": "The Heritage at Old Town (S Patrick St)",
+  "caseNumbers": [
+    "DSUP2020-10032",
+    "REZ2020-00006",
+    "SUP2020-00084"
+  ],
+  "address": "431 S Columbus St",
+  "neighborhood": "Old Town",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-02-20",
+      "note": "City Council approved the Planning Commission recommendation, with condition 140 deleted (PC voted 7-0 on 2021-02-02)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-06-20",
+      "note": "ALXnow reported officials broke ground on the first phase (Block 4)"
+    }
+  ],
+  "dates": {
+    "approved": "2021-02-20",
+    "constructionStart": "2025-06"
+  },
+  "program": {
+    "residentialUnits": 750
+  },
+  "heightFt": 74,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "Block 1",
+      "heightFt": 74,
+      "stories": 7
+    },
+    {
+      "name": "Block 2",
+      "heightFt": 74,
+      "stories": 7
+    },
+    {
+      "name": "Block 4",
+      "heightFt": 74,
+      "stories": 7
+    }
+  ],
+  "masses": [
+    {
+      "name": "Block 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050377,
+              38.801021
+            ],
+            [
+              -77.050219,
+              38.801777
+            ],
+            [
+              -77.050723,
+              38.801841
+            ],
+            [
+              -77.050758,
+              38.801601
+            ],
+            [
+              -77.050769,
+              38.8015
+            ],
+            [
+              -77.050844,
+              38.801081
+            ],
+            [
+              -77.050377,
+              38.801021
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.6,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Block 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.049942,
+              38.800924
+            ],
+            [
+              -77.049256,
+              38.800836
+            ],
+            [
+              -77.049198,
+              38.801093
+            ],
+            [
+              -77.049515,
+              38.801133
+            ],
+            [
+              -77.049546,
+              38.801142
+            ],
+            [
+              -77.049559,
+              38.801149
+            ],
+            [
+              -77.049578,
+              38.80117
+            ],
+            [
+              -77.049586,
+              38.801195
+            ],
+            [
+              -77.049535,
+              38.801443
+            ],
+            [
+              -77.04982,
+              38.801479
+            ],
+            [
+              -77.049942,
+              38.800924
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.6,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Block 4",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050617,
+              38.799873
+            ],
+            [
+              -77.050439,
+              38.800651
+            ],
+            [
+              -77.050935,
+              38.800713
+            ],
+            [
+              -77.051107,
+              38.799936
+            ],
+            [
+              -77.050617,
+              38.799873
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050267,
+            38.800902
+          ],
+          [
+            -77.050067,
+            38.801862
+          ],
+          [
+            -77.050838,
+            38.80196
+          ],
+          [
+            -77.050889,
+            38.801611
+          ],
+          [
+            -77.0509,
+            38.801514
+          ],
+          [
+            -77.050969,
+            38.801119
+          ],
+          [
+            -77.050996,
+            38.800996
+          ],
+          [
+            -77.050267,
+            38.800902
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050039,
+            38.800871
+          ],
+          [
+            -77.049188,
+            38.800761
+          ],
+          [
+            -77.049101,
+            38.801147
+          ],
+          [
+            -77.049502,
+            38.801197
+          ],
+          [
+            -77.049439,
+            38.801497
+          ],
+          [
+            -77.049889,
+            38.801554
+          ],
+          [
+            -77.050039,
+            38.800871
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.050524,
+            38.79977
+          ],
+          [
+            -77.050305,
+            38.800725
+          ],
+          [
+            -77.051029,
+            38.800816
+          ],
+          [
+            -77.05124,
+            38.799862
+          ],
+          [
+            -77.050524,
+            38.79977
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-10032 21-0731 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/baa0d71d-6dd1-4be1-aa7f-cb39a20e12eb.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-10032 DSUP2020-10032 Presentation (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/003305f8-10bb-4411-aaf5-02f66336b5dc.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Officials break ground on The Heritage at Old Town (ALXnow)",
+      "url": "https://www.alxnow.com/2025/06/20/officials-break-ground-on-the-heritage-at-old-town/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Three buildings with 750 units in all, 195 of them committed affordable (140 existing HUD-subsidized units preserved). Search results say Block 4 (310 units) started in 2025 and topped out in 2026, and the city lists its building permit; a second 288-unit building was reported but its start date conflicted with the calendar, so check it. The documents read give no heights: the plan sheet marks 6 and 7 stories, and 74 ft is an estimate for seven stories at about 3.2 m. Block 1, 2 and 4 are matched to parcels by size and street, and footprints are those parcels shrunk to floor-area estimates, so they are placeholders. The demolition outlines are the parcels.",
+  "groundElevationM": -22
+}

@@ -1,0 +1,199 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Wesley Housing"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "parcview-ii",
+  "sourceIds": [
+    "14045",
+    "14440"
+  ],
+  "name": "ParcView II (5380 Holmes Run Pkwy)",
+  "caseNumbers": [
+    "DSUP2021-10029",
+    "REZ2021-00007",
+    "SUP2021-00088"
+  ],
+  "address": "5380 Holmes Run Pkwy",
+  "neighborhood": "Alexandria West",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-02-12",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 6-0 on 2022-02-01)"
+    }
+  ],
+  "dates": {
+    "approved": "2022-02-12"
+  },
+  "program": {
+    "residentialUnits": 227
+  },
+  "heightFt": 104,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Building B, nine stories",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.125344,
+              38.816425
+            ],
+            [
+              -77.125297,
+              38.815986
+            ],
+            [
+              -77.125257,
+              38.815953
+            ],
+            [
+              -77.125151,
+              38.816034
+            ],
+            [
+              -77.125118,
+              38.81605
+            ],
+            [
+              -77.125099,
+              38.816055
+            ],
+            [
+              -77.12508,
+              38.816056
+            ],
+            [
+              -77.125041,
+              38.816049
+            ],
+            [
+              -77.125024,
+              38.816041
+            ],
+            [
+              -77.124991,
+              38.816016
+            ],
+            [
+              -77.124991,
+              38.816425
+            ],
+            [
+              -77.125344,
+              38.816425
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 31.6,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building C, nine stories",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.124861,
+              38.815907
+            ],
+            [
+              -77.124389,
+              38.816478
+            ],
+            [
+              -77.124861,
+              38.816478
+            ],
+            [
+              -77.124861,
+              38.815907
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 31.6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.125452,
+            38.816503
+          ],
+          [
+            -77.125392,
+            38.815952
+          ],
+          [
+            -77.12526,
+            38.815842
+          ],
+          [
+            -77.125082,
+            38.815979
+          ],
+          [
+            -77.124893,
+            38.815823
+          ],
+          [
+            -77.124333,
+            38.816503
+          ],
+          [
+            -77.125452,
+            38.816503
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2021-10029 22-0841_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/cc3c13a0-4484-4cf9-9af9-4c23f78d5f5d.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2021-10029 22-0841_Presentation_Updated (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/f9897f6b-dd65-42a3-a9f8-4e39e6d13771.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Two nine-story buildings (B and C, 103.7 ft) on surface parking beside the existing 14-story ParcView building (A, 139 ft), which stays. The report counts 373 affordable units in all, 146 existing plus about 227 new, and 227 is used here. The triage script read 373. The footprints are the south 40 percent of the parcel split east and west and shrunk to about 1,300 sq m each, so they are placeholders. A city housing page said the project was approved and pursuing financing; no groundbreaking was found.",
+  "groundElevationM": -6.6
+}

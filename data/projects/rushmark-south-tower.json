@@ -1,0 +1,260 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "rushmark-south-tower",
+  "sourceIds": [
+    "17019",
+    "17176"
+  ],
+  "name": "Rushmark South Tower (2927-2957 Eisenhower Ave)",
+  "caseNumbers": [
+    "DSUP2024-10002",
+    "DSUP2015-0001"
+  ],
+  "address": "2927 Eisenhower Ave",
+  "neighborhood": "Eisenhower East",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-07-02",
+      "note": "City Council approved a three-year extension of DSUP2015-0001 (PC voted 5-0 on 2024-06-27); the original approval dates from 2015"
+    }
+  ],
+  "dates": {
+    "approved": "2024-07-02"
+  },
+  "program": {
+    "residentialUnits": 197,
+    "retailSqFt": 9000,
+    "parkingSpaces": 248
+  },
+  "heightFt": 150,
+  "stories": 14,
+  "masses": [
+    {
+      "name": "Fourteen-story residential tower with parking garage",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.083613,
+              38.802986
+            ],
+            [
+              -77.082357,
+              38.802868
+            ],
+            [
+              -77.082349,
+              38.802951
+            ],
+            [
+              -77.082344,
+              38.802971
+            ],
+            [
+              -77.082309,
+              38.803023
+            ],
+            [
+              -77.082268,
+              38.80344
+            ],
+            [
+              -77.082548,
+              38.803457
+            ],
+            [
+              -77.082636,
+              38.803357
+            ],
+            [
+              -77.08269,
+              38.803308
+            ],
+            [
+              -77.082739,
+              38.803269
+            ],
+            [
+              -77.082804,
+              38.803224
+            ],
+            [
+              -77.082859,
+              38.80319
+            ],
+            [
+              -77.08293,
+              38.803151
+            ],
+            [
+              -77.083007,
+              38.803115
+            ],
+            [
+              -77.083151,
+              38.803062
+            ],
+            [
+              -77.08332,
+              38.803017
+            ],
+            [
+              -77.083395,
+              38.803003
+            ],
+            [
+              -77.083473,
+              38.802993
+            ],
+            [
+              -77.083613,
+              38.802986
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 45.7,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.08532,
+            38.803315
+          ],
+          [
+            -77.085122,
+            38.80306
+          ],
+          [
+            -77.08425,
+            38.802955
+          ],
+          [
+            -77.08225,
+            38.802767
+          ],
+          [
+            -77.082233,
+            38.802944
+          ],
+          [
+            -77.082195,
+            38.802995
+          ],
+          [
+            -77.082142,
+            38.803523
+          ],
+          [
+            -77.082612,
+            38.803551
+          ],
+          [
+            -77.082674,
+            38.803472
+          ],
+          [
+            -77.082751,
+            38.803391
+          ],
+          [
+            -77.082805,
+            38.803346
+          ],
+          [
+            -77.082864,
+            38.803303
+          ],
+          [
+            -77.082978,
+            38.803235
+          ],
+          [
+            -77.083101,
+            38.803179
+          ],
+          [
+            -77.083231,
+            38.803135
+          ],
+          [
+            -77.083384,
+            38.803098
+          ],
+          [
+            -77.083523,
+            38.80308
+          ],
+          [
+            -77.083629,
+            38.803077
+          ],
+          [
+            -77.083735,
+            38.803082
+          ],
+          [
+            -77.083839,
+            38.803096
+          ],
+          [
+            -77.084025,
+            38.803132
+          ],
+          [
+            -77.084504,
+            38.803177
+          ],
+          [
+            -77.08532,
+            38.803315
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10002 24-2307_DSUP2024-10002 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/7209faf7-6bc7-412c-9822-c40ace9ab4c9.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10002 DSUP2024-10002 Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/629b7e63-9fd3-4d55-ad24-ddb53c6f43f1.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. A three-year extension of a 2015 approval (DSUP2015-0001) for 197 units, 9,000 sq ft of commercial space and a 248-space garage, 14 stories and up to 150 ft, with 335,107 net sq ft. The two parcels are 9,880 sq m together and the footprint is shrunk to about 3,500 sq m, so shape and position are placeholders. The 2024 extension was approved on the Council consent calendar. News searches found nothing on a construction start. The demolition outline is the two parcels.",
+  "groundElevationM": -24.1
+}

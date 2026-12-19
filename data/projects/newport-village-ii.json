@@ -1,0 +1,162 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "UDR"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "newport-village-ii",
+  "sourceIds": [
+    "11938",
+    "12154",
+    "16363",
+    "16625"
+  ],
+  "name": "Newport Village II (4898 W Braddock Rd)",
+  "caseNumbers": [
+    "DSUP2023-10018",
+    "DSUP2020-10026",
+    "SUP2023-00093"
+  ],
+  "address": "4898 W Braddock Rd",
+  "neighborhood": "Alexandria West",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-02-20",
+      "note": "City Council approved DSUP2020-10026 (PC voted 7-0 on 2021-02-02)"
+    },
+    {
+      "status": "approved",
+      "date": "2024-01-20",
+      "note": "City Council approved a three-year extension, DSUP2023-10018, on its consent calendar (PC voted 7-0 on 2024-01-04)"
+    }
+  ],
+  "dates": {
+    "approved": "2021-02-20"
+  },
+  "program": {
+    "residentialUnits": 383
+  },
+  "heightFt": 92,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Seven- and eight-story multifamily building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.108878,
+              38.836825
+            ],
+            [
+              -77.107782,
+              38.836825
+            ],
+            [
+              -77.107782,
+              38.837275
+            ],
+            [
+              -77.108878,
+              38.837275
+            ],
+            [
+              -77.108878,
+              38.836825
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 28,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.10874,
+            38.837297
+          ],
+          [
+            -77.108697,
+            38.837168
+          ],
+          [
+            -77.108703,
+            38.837167
+          ],
+          [
+            -77.1087,
+            38.837157
+          ],
+          [
+            -77.108395,
+            38.837219
+          ],
+          [
+            -77.108444,
+            38.837359
+          ],
+          [
+            -77.108473,
+            38.837353
+          ],
+          [
+            -77.108472,
+            38.837351
+          ],
+          [
+            -77.10874,
+            38.837297
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2023-10018 24-1757 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/52b2786d-2934-4b5c-9fcf-b197599911ff.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-10026 21-0733 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/417380f1-0d74-4706-beac-298373bd40e9.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria building footprints",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxBuildingsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. One 383-unit building replacing 24 units in two garden-style buildings (the demolition outlines, 3 stories each), at up to 92 ft above average finished grade, described as seven and eight stories. The 2023 case is a three-year extension of the 2020 case, so they are one project; the triage script listed both. The footprint is a 95 by 50 m rectangle centred between the two garden buildings, a placeholder: the 4.2-acre project site sits inside a 20-acre lot and its true outline and orientation were not checked. Construction status was not found.",
+  "groundElevationM": 25.7
+}

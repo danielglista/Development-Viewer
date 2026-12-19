@@ -1,0 +1,181 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Community Housing Partners"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "witter-place",
+  "sourceIds": [
+    "15237",
+    "15351"
+  ],
+  "name": "Witter Place (2712 Duke St)",
+  "caseNumbers": [
+    "DSUP2022-10013",
+    "MPA2021-00013",
+    "REZ2022-00009"
+  ],
+  "address": "2712 Duke St",
+  "neighborhood": "Taylor Run",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-11-12",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 6-0 on 2022-11-01)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-05-20",
+      "note": "Groundbreaking ceremony reported by the developer and builder"
+    }
+  ],
+  "dates": {
+    "approved": "2022-11-12",
+    "constructionStart": "2025-05-20"
+  },
+  "program": {
+    "residentialUnits": 94
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story all-affordable building (two sections)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.077602,
+              38.806675
+            ],
+            [
+              -77.077668,
+              38.806397
+            ],
+            [
+              -77.076361,
+              38.806317
+            ],
+            [
+              -77.076357,
+              38.80632
+            ],
+            [
+              -77.076327,
+              38.806524
+            ],
+            [
+              -77.076743,
+              38.806565
+            ],
+            [
+              -77.077037,
+              38.806599
+            ],
+            [
+              -77.077602,
+              38.806675
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.07636,
+            38.806256
+          ],
+          [
+            -77.076334,
+            38.806259
+          ],
+          [
+            -77.07631,
+            38.806269
+          ],
+          [
+            -77.076292,
+            38.806284
+          ],
+          [
+            -77.076281,
+            38.806303
+          ],
+          [
+            -77.076239,
+            38.806578
+          ],
+          [
+            -77.076734,
+            38.806626
+          ],
+          [
+            -77.077025,
+            38.80666
+          ],
+          [
+            -77.077665,
+            38.806746
+          ],
+          [
+            -77.077762,
+            38.806341
+          ],
+          [
+            -77.07636,
+            38.806256
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10013 23-0483_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/d1a824e2-2f4f-4223-8d76-7f269a51be46.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10013 DSUP2022-10013 Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/25311886-05e1-4049-b613-bf957a9da3bc.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Officials break ground on CHP's Witter Place Apartments in Alexandria",
+      "url": "https://www.communityhousingpartners.org/officials-break-ground-on-chps-witter-place-apartments-in-alexandria/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 94 affordable units (40 to 60 percent of area median income) in a five-story building of two sections, up to 60 ft (it reads as four stories from Duke Street). The developer reported a groundbreaking on 2025-05-20, and a 2026 lease-up lottery listed the community as \"Coming Late Summer 2026\", so it may have opened: no opening report was found, so it stays under construction until one is. The footprint is the parcel shrunk to about 3,000 sq m, a placeholder, and the demolition outline is the parcel (a car dealership).",
+  "groundElevationM": -16.2
+}

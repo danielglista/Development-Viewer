@@ -10,7 +10,7 @@
 //   {"buffer": metres}                                        grow
 // "rect": {"at": [lon, lat] | {"bldg": id}, "dx", "dy", "w", "d", "angle"} makes a w x d metre rectangle (angle in degrees
 // clockwise from north) centred dx metres east and dy metres north of the anchor.
-// Ground elevation is computed from a project's "groundFrom" (a list of parcel OBJECTIDs) when it has no "groundElevationM".
+// Ground elevation is computed from a project's "groundFrom" (a list of parcel OBJECTIDs, or {"bldg": id} for a building) when it has no "groundElevationM".
 // Footprints are approximate: list them in extraction.lowConfidenceFields.
 import { readFileSync, writeFileSync } from 'node:fs';
 import * as turf from '@turf/turf';
@@ -132,8 +132,8 @@ async function walk(node: any): Promise<any> {
   return node;
 }
 
-async function groundElevation(parcelIds: number[]): Promise<number> {
-  const shapes = await Promise.all(parcelIds.map((id) => load(PARCELS, id)));
+async function groundElevation(parcelIds: (number | { bldg: number })[]): Promise<number> {
+  const shapes = await Promise.all(parcelIds.map((id: any) => (typeof id === "number" ? load(PARCELS, id) : load(BUILDINGS, id.bldg))));
   const fc = turf.featureCollection(shapes);
   const [lon, lat] = turf.centroid(fc).geometry.coordinates;
   const box = turf.bbox(fc);
@@ -156,7 +156,7 @@ const outDir = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'data/
 if (!specFile) throw new Error('usage: node pipeline/alexandria/draft.ts <spec.json> [--out dir]');
 
 for (const spec of JSON.parse(readFileSync(specFile, 'utf8'))) {
-  const groundFrom: number[] | undefined = spec.groundFrom;
+  const groundFrom: (number | { bldg: number })[] | undefined = spec.groundFrom;
   delete spec.groundFrom;
   const project = await walk(spec);
   if (project.groundElevationM === undefined && groundFrom) project.groundElevationM = await groundElevation(groundFrom);
