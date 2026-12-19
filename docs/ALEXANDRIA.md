@@ -53,9 +53,21 @@ An extension of an approved DSUP keeps the project `approved`; record it in `sta
 when an official source says the approval lapsed. A withdrawn or denied project is taken to the owner, because the
 schema has no status for it.
 
-Construction status is the weakest part of this plan. The pilot should find out whether the city's permit portal (APEX)
-can be searched by address. If it can't, the monthly check searches city pages and news for each approved project and
-reports what it finds for the owner to confirm.
+Construction status is the weakest part of this plan. **APEX can be searched by address (tested 2026-12-19).** The
+public site at `apexselfservice.alexandriava.gov/EnerGov_Prod/SelfService#/search` needs no login. Searching "5801 DUKE
+ST" with the type set to Permit returned 1,909 permits, and sorting by Issued Date, descending, put the 2026 permits
+first. Permit type and unit label tell the story: "Commercial Building - New" permits for BLDG E1 and G (Blocks E and
+G) were issued 2026-06-24 and 2026-07-28, followed by hauling, excavation, fire and utility permits. That is good
+evidence that construction has started. Caveats:
+
+- A new-building permit shows the city allowed work to begin, not that work began. The monthly check should report it
+  for the owner to confirm, not set `under_construction` by itself.
+- Search by street number and name only (no "Drive" or "Road"); results include every unit and decades of old permits,
+  so filter to "New" building types issued after approval.
+- The "Exact Phrase" box did not narrow results. The page is a single-page app that posts to an internal JSON endpoint
+  (`/energov_prod/selfservice/api/energov/search/search`); a guessed request body returned 500, so a script needs the
+  real body (or a headless browser) worked out first.
+- The monthly check still searches city pages and news as a second source.
 
 ## 4. Changes to the code
 
@@ -83,6 +95,12 @@ heights (2015 and 2018 surveys are available) wait until after the pilot.
 1. **Find** (script, `npm run alexandria:find`): list dockets since the last run, group matters by case number, drop anything outside section 1,
    and write the candidates to `data/watch/alexandria.json` with a reason for each one kept or dropped. Matters and
    attachment lists are cached in `data/cache/` (not committed), so a rerun takes about a second; `--refresh` starts over.
+1b. **Triage** (script, `npm run alexandria:triage`): for each kept case, read the presentation (the staff report if the presentation gives
+   no size) with `pdftotext` and record units, stories and height in `data/watch/alexandria-triage.json`, each with the
+   sentences it came from. Verdicts: `qualifies`, `under`, `townhouse` or `unknown`. It is a screen, not a record:
+   `flags` mark verdicts to look at twice (a title naming a pump station or garage, a unit count that covers a whole
+   district, no size found). It skips cases already triaged, saves as it goes, and can be stopped and resumed;
+   `--refresh` redoes all, and `--max-mb` sets the largest staff report it will download (default 120).
 2. **Decide** (script, `npm run alexandria:decisions -- <case numbers>`): print the hearing minutes, the Planning
    Commission action and a suggested status for each case, and say so when a case is missing from its agenda date's
    events (as Eisenhower East Block 3 is). Where an item has no decision text it links the action docket to read.
@@ -134,9 +152,9 @@ most kept cases (size not in the title) still need their documents read against 
 | Project | Status | What the drafting found |
 |---|---|---|
 | WestEnd Block D | `approved` (Council 2025-10-18) | 275 units, 82 ft. The report has no story count; 7 is read from a rendering. |
-| Eisenhower East Block 3 | `proposed` | 767 units, 32 stories, 362 ft (numbers are on plan sheet C101; the text layer is unreadable, so they were read from page images). It is on no Planning Commission or Council action docket after September 2025, though Legistar lists it for 2026-01-06 and 2026-02-03: deferred or withdrawn? |
+| Eisenhower East Block 3 | `proposed` | 767 units, 32 stories, 362 ft (numbers are on plan sheet C101; the text layer is unreadable, so they were read from page images). It is on no Planning Commission or Council action docket after September 2025, though Legistar lists it for 2026-01-06 and 2026-02-03. Owner decision 2026-12-19: keep as `proposed`. |
 | PRGS Blocks B and C | `approved` (Council 2026-06-13) | 321 + 494 units, towers up to 16 stories and 172 ft. The Council matter (19228) is separate from the Planning Commission ones; the lots do not exist in the parcel layer yet, so placement is the weakest part. |
-| 2051 Jamieson Ave | `approved` (Council 2025-11-15) | 82 ft to 146 ft, 187 units. Drawn as the existing footprint plus a four-story cap; `conversion` still fits but its schema comment ("existing heights") is out of date. |
+| 2051 Jamieson Ave | `approved` (Council 2025-11-15) | 82 ft to 146 ft, 187 units. Drawn as the existing footprint plus a four-story cap; `conversion` still fits, and its schema comment now covers added floors. |
 | WestEnd Blocks E and G | `under_construction` | The pilot's "5801 Duke" project is DSUP2022-10017 (Blocks E and G), amended by DSUP2023-10008. News reports construction started in 2026 and delivery in early 2028; confirm the dates. Block E's lot in the city layer is smaller than in the plan. |
 
 Lessons for the scripts: Legistar returns CRLF line breaks in some titles; a docket item can cover several cases (open
@@ -144,6 +162,13 @@ space cases were split from building cases by their label); and the Council matt
 until the title parser handles those line breaks. Decisions come from `events/{id}/eventitems` minutes notes, found by each
 matter's agenda date; the Planning Commission's own items usually have no note, so the Council item's title is the
 better record of what the Commission did.
+
+**Triage and parser fixes (2026-12-19).** The title parser now reads case lines with a parenthesized label
+("(Building 10)") or no `#`, which it had skipped; the find script keeps 85 cases, up from 81. The first triage run read all 85: 63 qualify (47 with
+no flags), 6 are under the cutoff, 1 is townhouse-only and 15 are unknown. Unknowns are mostly image-only PDFs or staff reports over 120 MB, and
+a presentation that is not a PDF falls back to the staff report. On the pilot five it matched the pages you checked (187 units for Jamieson, 275
+for Block D; Eisenhower East Block 3 is unknown because its text layer is unreadable). The remaining work is reading the flagged and unknown
+cases against section 1; several kept cases are visibly not buildings (a pump station, a garage, a swimming pool).
 
 **Continue to the whole city if:**
 
@@ -160,7 +185,7 @@ If not, fix the process and repeat with other projects before adding more.
 1. **Done 2026-12-19.** Schema changes and Arlington backfill, new site name, draft label.
 2. **Done 2026-12-19.** Alexandria buildings (`public/buildings-<area>.json`) and viewer area filter.
 3. **Done 2026-12-19.** Find and fetch scripts in `pipeline/alexandria/`.
-4. Pilot drafted 2026-12-19 (five records, all `draft: true`); owner review is next.
+4. **Done 2026-12-19.** Pilot drafted and approved by the owner (five records, `draft` removed, `reviewedAt` set).
 5. Monthly check, run by hand for both areas.
 6. Remaining Alexandria projects, in batches of about ten.
 

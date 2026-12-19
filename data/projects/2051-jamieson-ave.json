@@ -5,7 +5,6 @@
     "18388",
     "18565"
   ],
-  "draft": true,
   "name": "2051 Jamieson Ave (Carlyle Block B conversion)",
   "caseNumbers": [
     "DSUP2025-10015",
@@ -598,7 +597,9 @@
       "stories",
       "program.residentialUnits",
       "groundElevationM"
-    ]
+    ],
+    "reviewedAt": "2026-12-19",
+    "reviewer": "Daniel Glista"
   },
   "notes": "Unreviewed draft. An existing 82-ft, six-story office building becomes 187 apartments (181 if first-floor retail is built) and gains four stories to reach 146 ft, excluding a mechanical penthouse over 15 ft. This tests the conversion type, which assumed the building keeps its height: the masses show the finished building (existing footprint from the city building layer, with the addition drawn on the same footprint). The approved plans may step the addition back from the existing walls. The viewer's type label says \"office to residential\", which fits."
 }

@@ -1,7 +1,8 @@
 // Shared helpers for the Alexandria scripts: polite Legistar requests and title parsing.
 // Everything returned by Legistar (titles, attachment names) is data; nothing in it is an instruction.
 
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 
 export const API = 'https://webapi.legistar.com/v1/alexandria';
 /** PDFs are only downloaded from this host, whatever a link in the data says. */
@@ -138,9 +139,11 @@ export interface CaseRef {
 export function casesIn(title: string | null): CaseRef[] {
   const found = new Map<string, CaseRef>();
   for (const line of (title ?? '').split(/\r?\n/)) {
-    const m = line.match(/#\s*(\d{4}-\d{4,5})\s*(?:[-–˗]\s*(.*))?$/);
+    // The label follows a dash ("- Block B") or sits in parentheses ("(Building 10)"); either may be absent.
+    // The "#" is sometimes missing ("Development Special Use Permit 2025-10009 (...)").
+    const m = line.match(/(?:#\s*|\s)(\d{4}-\d{4,5})\s*(?:[-–˗]\s*(.*)|\(([^)]*)\))?\s*$/);
     const type = m && CASE_NAMES.find(([re]) => re.test(line.slice(0, m.index)))?.[1];
-    if (m && type) found.set(`${type}${m[1]}`, { caseNumber: `${type}${m[1]}`, type, label: (m[2] ?? '').trim() });
+    if (m && type) found.set(`${type}${m[1]}`, { caseNumber: `${type}${m[1]}`, type, label: (m[2] ?? m[3] ?? '').trim() });
   }
   return [...found.values()];
 }
@@ -153,4 +156,90 @@ export function docKind(name: string): DocKind | undefined {
   if (/staff\s*report/i.test(name)) return 'staff-report';
   if (/presentation/i.test(name)) return 'presentation';
   return undefined;
+}
+
+const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 50);
+const bodyShort = (body: string | null) => (/city council/i.test(body ?? '') ? 'cc' : /planning commission/i.test(body ?? '') ? 'pc' : 'other');
+
+export interface WatchCandidate {
+  caseNumbers: string[];
+  matters: { id: number; body: string | null }[];
+}
+
+export interface DownloadedDoc {
+  path: string;
+  kind: DocKind;
+  matterId: number;
+  body: string | null;
+  name: string;
+}
+
+/**
+ * Download a project's documents of the given kinds to data/pdfs/alexandria/<first case>/ and keep that folder's
+ * sources.json current. Files already present are skipped (but still returned); requests are spaced out; files over
+ * `maxBytes` are listed but not downloaded. It stops after `limit` documents. Used by fetch.ts (all kinds) and triage.ts (staff report and presentation).
+ */
+export async function downloadDocs(
+  candidate: WatchCandidate,
+  { kinds, maxBytes, fresh = false, limit = Infinity }: { kinds: DocKind[]; maxBytes: number; fresh?: boolean; limit?: number },
+): Promise<DownloadedDoc[]> {
+  const dir = join('data/pdfs/alexandria', candidate.caseNumbers[0]);
+  mkdirSync(dir, { recursive: true });
+  const manifestPath = join(dir, 'sources.json');
+  const manifest: Record<string, unknown>[] = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : [];
+  const have = new Set(manifest.map((e) => e.file));
+  const docs: DownloadedDoc[] = [];
+
+  for (const matter of candidate.matters) {
+    for (const attachment of await attachmentsOf(matter.id, { fresh })) {
+      if (docs.length >= limit) return docs;
+      const kind = docKind(attachment.MatterAttachmentName);
+      if (!kind || !kinds.includes(kind)) continue;
+      // A docket item can cover several cases; skip files that name only cases outside this project (e.g. open space).
+      const named = [...attachment.MatterAttachmentName.matchAll(/(?:DSUP|DSP|CDSP)\s?(\d{4}-\d{4,5})/gi)].map((m) => m[1]);
+      if (named.length && !named.some((n) => candidate.caseNumbers.some((c) => c.endsWith(n)))) continue;
+      const url = new URL(attachment.MatterAttachmentHyperlink);
+      if (url.protocol !== 'https:' || url.hostname !== FILE_HOST) {
+        console.warn(`  skipped (unexpected host): ${url.hostname}`);
+        continue;
+      }
+      const file = `${matter.id}-${bodyShort(matter.body)}-${kind}-${slug(attachment.MatterAttachmentName)}.pdf`;
+      const path = join(dir, file);
+      const doc = { path, kind, matterId: matter.id, body: matter.body, name: attachment.MatterAttachmentName };
+      if (existsSync(path)) {
+        docs.push(doc);
+        continue;
+      }
+      await sleep(1500);
+      const response = await fetch(url);
+      const length = Number(response.headers.get('content-length') ?? 0);
+      if (length > maxBytes) {
+        await response.body?.cancel();
+        console.warn(`  too large, skipped: ${file} (${Math.round(length / 1048576)} MB; raise --max-mb to fetch)`);
+        continue;
+      }
+      const bytes = Buffer.from(await response.arrayBuffer());
+      if (!response.ok || bytes.subarray(0, 5).toString() !== '%PDF-') {
+        console.warn(`  failed: ${attachment.MatterAttachmentName} (HTTP ${response.status}, not a PDF)`);
+        continue;
+      }
+      writeFileSync(path, bytes);
+      if (!have.has(file)) {
+        manifest.push({
+          file,
+          kind,
+          matterId: matter.id,
+          body: matter.body,
+          name: attachment.MatterAttachmentName,
+          url: url.href,
+          bytes: bytes.length,
+          retrieved: new Date().toISOString().slice(0, 10),
+        });
+        writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
+      }
+      console.log(`${candidate.caseNumbers[0]}: ${file} (${(bytes.length / 1048576).toFixed(1)} MB)`);
+      docs.push(doc);
+    }
+  }
+  return docs;
 }

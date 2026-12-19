@@ -1,7 +1,7 @@
 {
   "since": "2019-01-01",
   "counts": {
-    "keep": 81,
+    "keep": 85,
     "watch": 0,
     "related": 11,
     "drop": 68
@@ -227,6 +227,56 @@
           "body": "Planning Commission Public Hearing",
           "introduced": "2021-02-19",
           "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2021-00004",
+        "DSUP2021-10013",
+        "DSUP2021-10014"
+      ],
+      "headline": "5901, 5951, and 5999 Stevenson Avenue and 2 South Whiting Street - Landmark Overlook",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 13939,
+          "file": "22-0340",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-10-04",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 14211,
+          "file": "22-0612",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-12-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0 (MPA2021-00001 & REZ2021-00002); Recommended Approval 6-1 (DSUP2021-10013, DSUP2021-10014, TMP SUP2021-00025, TMP SUP2021-00108, and SUP2021-00059)",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 14442,
+          "file": "22-0843",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-02-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0 (MPA2021-00001 & REZ2021-00002); Recommended Approval 6-1 (DSUP2021-10013, DSUP2021-10014, TMP SUP2021-00025, TMP SUP2021-00108, and SUP2021-00059)",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
         }
       ]
     },
@@ -1676,6 +1726,46 @@
     },
     {
       "caseNumbers": [
+        "DSUP2020-00013",
+        "DSUP2020-00014",
+        "DSUP2020-00015",
+        "DSUP2020-00016",
+        "DSUP2020-00017",
+        "DSUP2020-00018"
+      ],
+      "headline": "3601 Potomac Avenue and 3251 Potomac Avenue - North Potomac Yard",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11510,
+          "file": "20-1059",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-07-24",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 6,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11741,
+          "file": "21-0320",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-10-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0 (MPA2020-00005, CDD2020-00004, DSUP2020-00013, DSUP2020-00014, DSUP2020-00015, DSUP2020-00016, DSUP2020-00017, DSUP2020-00018, ENC2020-00004, ENC2020-00005, TMP SUP2020-00042); Approved 5-0 (SUB2020-00004, SNC2020-00003)",
+          "documents": {
+            "site-plan": 6,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
         "DSUP2020-10019"
       ],
       "headline": "1511 North Quaker Lane, 1707 Osage Street, and 1525 Kenwood Avenue - Lindsay Company Campus",
@@ -1937,6 +2027,42 @@
             "presentation": 1,
             "site-plan": 1,
             "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10028",
+        "DSUP2020-10030"
+      ],
+      "headline": "2500 Oakville Street, 2412, 2514, 2610 Richmond Highway, and 420 Swann Avenue",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11807,
+          "file": "21-0386",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-11-03",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 2,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 12055,
+          "file": "21-0634",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-01-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "site-plan": 2,
+            "staff-report": 1,
+            "presentation": 1
           }
         }
       ]
@@ -3994,6 +4120,40 @@
           "introduced": "2025-09-05",
           "status": "Agenda Ready",
           "planningCommissionAction": "Recommend Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10009",
+        "DSUP2025-10010"
+      ],
+      "headline": "5901, 5951 & 5999 Stevenson Avenue and 2 S Whiting Street - Landmark Overlook",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18124,
+          "file": "25-3257",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-05-27",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18217,
+          "file": "25-3350",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-25",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0 [ROLL-CALL VOTE]",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
         }
       ]
     },

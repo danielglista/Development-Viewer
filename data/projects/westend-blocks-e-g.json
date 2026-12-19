@@ -7,7 +7,6 @@
     "16158",
     "16277"
   ],
-  "draft": true,
   "name": "WestEnd Blocks E and G (Aspect)",
   "caseNumbers": [
     "DSUP2022-10017",
@@ -761,7 +760,9 @@
       "stories",
       "program.retailSqFt",
       "groundElevationM"
-    ]
+    ],
+    "reviewedAt": "2026-12-19",
+    "reviewer": "Daniel Glista"
   },
   "notes": "Unreviewed draft. Three buildings: two on Block E (residential, and a medical office building) and one on Block G, 390 apartments in all, about 80,400 sf retail and 119,500 sf medical office. Heights are from the site plan (E west 91.9 ft, E east 80 ft, G 84.5 ft, rooftop penthouse on G 18 ft not modeled): about 7 stories, with the medical office building at 6. News reports the project is named Aspect and expects delivery in the first quarter of 2028; the start date of 2026-03-17 was seen only in a search-result summary of the developer's announcement, and the ALXnow article was not opened, so confirm both. The lots are the city layer's 5801 and 5825 Duke St parcels, matched to the site plan by area and position (Block G 61,205 sf against 62,083 in the plan; Block E layer parcel is 79,901 sf against 108,575 in the plan), so Block E in particular may be the wrong size. Masses are the lots inset by setbacks."
 }

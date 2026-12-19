@@ -1,0 +1,1370 @@
+{
+  "updated": "2026-12-19",
+  "results": {
+    "DSUP2022-10017": {
+      "caseNumbers": [
+        "DSUP2022-10017"
+      ],
+      "headline": "West End (Landmark) Blocks E & G - 5801 Duke Street",
+      "verdict": "qualifies",
+      "units": 1117,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10017\\15454-cc-presentation-23-0586-presentation.pdf",
+      "evidence": [
+        "Benefits � Ongoing redevelopment of former Landmark Mall site � 1,117 new apartments (45 committed affordable) � 217,400+ sq."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "very large unit count: probably the whole district plan, not this case"
+      ]
+    },
+    "DSUP2025-10011": {
+      "caseNumbers": [
+        "DSUP2025-10011",
+        "DSUP2025-10012"
+      ],
+      "headline": "1300 N. Royal Street - PRGS Redevelopment Blocks B&C and Open Spaces",
+      "verdict": "qualifies",
+      "units": 823,
+      "stories": 16,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10011\\19228-cc-staff-report-26-1087-dsup2025-10011-10012-staff-report.pdf",
+      "evidence": [
+        "Staff recommend approval of the proposal to construct two mixed-use buildings on Blocks B & C of the former Potomac River Generating Station (PRGS) site with up to 823 dwelling units and approximately 90,000 square fe...",
+        "Blocks B and C are proposed to each have buildings with two towers of up to 16 stories.",
+        "DSUP#2025-10012 (PRGS Block C) Block B The approximately 454,000 square-foot building proposed for Block B fills a triangular block footprint with two tower elements that rise up to 16 stories each in portions.",
+        "The southern tower fronting the future Rail Corridor Park and Road A will contain 204 rental apartment units."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10015": {
+      "caseNumbers": [
+        "DSUP2025-10015"
+      ],
+      "headline": "2051 Jamieson Avenue",
+      "verdict": "qualifies",
+      "units": 187,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10015\\18565-cc-presentation-26-0423-dsup2025-10015-presentation.pdf",
+      "evidence": [
+        "DSUP Amendment � Conversion office to residential with 187-units (optional first floor retail) � Increase floor area and building height with four-story rooftop addition* � Modifications to canopy coverage & height-to..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10017": {
+      "caseNumbers": [
+        "DSUP2025-10017"
+      ],
+      "headline": "2425 Mill Road",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2025-10020": {
+      "caseNumbers": [
+        "DSUP2025-10020"
+      ],
+      "headline": "6025 Duke Street ˗ WestEnd Block D",
+      "verdict": "qualifies",
+      "units": 275,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10020\\18479-cc-presentation-dsup2025-10020-6025-duke-street-cc-presentation.pdf",
+      "evidence": [
+        "� DSUP for new multi-unit building with 275 units;",
+        "� 275 new apartments incl."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSP2020-00005": {
+      "caseNumbers": [
+        "DSP2020-00005"
+      ],
+      "headline": "318 South Whiting Street (Parcel Address: 296 South Whiting Street) - Alexandria Station Clubhouse",
+      "verdict": "qualifies",
+      "units": 286,
+      "source": "data\\pdfs\\alexandria\\DSP2020-00005\\11483-pc-staff-report-dsp2020-00005-staff-report.pdf",
+      "evidence": [
+        "The apartment complex is comprised of 25 three-story buildings and 286 units."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSP2020-00021": {
+      "caseNumbers": [
+        "DSP2020-00021"
+      ],
+      "headline": "550 South Pickett Street - Avanti 550 Warehouse/Retail Building",
+      "verdict": "qualifies",
+      "stories": 15,
+      "heightFt": 26,
+      "source": "data\\pdfs\\alexandria\\DSP2020-00021\\11750-pc-staff-report-dsp2020-00021-staff-report.pdf",
+      "evidence": [
+        "The SAP recommends that that the property ultimately be redeveloped with residential/retail mixed-use in buildings measuring between five and 15 stories in height.",
+        "The proposed 14,667 square-foot building would measure 26 feet in height.",
+        "Land-Use Recommendations The proposal for a one-story retail/warehouse building differs from the ultimate land-use vision for the subject property, which is for residential/mixed-use buildings measuring between five a..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"warehouse\": may not be a qualifying building",
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSP2021-00004": {
+      "caseNumbers": [
+        "DSP2021-00004",
+        "DSUP2021-10013",
+        "DSUP2021-10014"
+      ],
+      "headline": "5901, 5951, and 5999 Stevenson Avenue and 2 South Whiting Street - Landmark Overlook",
+      "verdict": "qualifies",
+      "units": 450,
+      "heightFt": 250,
+      "source": "data\\pdfs\\alexandria\\DSP2021-00004\\14442-cc-staff-report-22-0843-staff-report.pdf",
+      "evidence": [
+        "Purpose of Application The applicant requests approval of a Master Plan Amendment, map amendment (rezoning), two Development Special Use Permits, a Development Site Plan, and other land-use requests in order to constr...",
+        "Seven new stacked townhouse buildings (also known as sticks or strings) and two new multifamily buildings would be constructed on four of the five new blocks, resulting in a total of 450 new residential units on the s...",
+        "Maximum building heights recommended for the site ranged from 250 feet on the northern half of the site to 85 feet on the southern half.",
+        "An additional 362 residential units would be constructed in two new multifamily buildings, one at Landbay C and the other at Landbay D in the south-central and southeastern portions of Landmark Overlook."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSP2021-00016": {
+      "caseNumbers": [
+        "DSP2021-00016"
+      ],
+      "headline": "4 East Oak Street and 7 East Chapman Street",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSP2023-00012": {
+      "caseNumbers": [
+        "DSP2023-00012"
+      ],
+      "headline": "550 South Pickett Street - Avanti 550 Retail Building",
+      "verdict": "qualifies",
+      "stories": 15,
+      "heightFt": 20,
+      "source": "data\\pdfs\\alexandria\\DSP2023-00012\\16455-cc-staff-report-24-1587-staff-report.pdf",
+      "evidence": [
+        "The newer SAP recommends that this property ultimately be redeveloped with residential/retail mixed-use in buildings measuring between five and 15 stories in height.",
+        "A 9,250 square-foot building is proposed that would measure 20 feet in height.",
+        "Land-Use Recommendations The proposal for a one-story retail building is not the ultimate land-use vision for the subject property as put forth in the SAP, which is for residential/mixed-use buildings measuring betwee..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"retail building\": may not be a qualifying building",
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSP2024-00016": {
+      "caseNumbers": [
+        "DSP2024-00016"
+      ],
+      "headline": "Clarens Estates - 1 & 2 N. Clarens Street",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSP2025-00003": {
+      "caseNumbers": [
+        "DSP2025-00003"
+      ],
+      "headline": "3830 Seminary Road",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSP2025-00013": {
+      "caseNumbers": [
+        "DSP2025-00013"
+      ],
+      "headline": "600 President Ford Lane - Residential Swimming Pool",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"swimming pool\": may not be a qualifying building",
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2017-0025": {
+      "caseNumbers": [
+        "DSUP2017-0025"
+      ],
+      "headline": "1201 North Royal Street - Craddock Site Redevelopment",
+      "verdict": "qualifies",
+      "units": 90,
+      "heightFt": 89,
+      "source": "data\\pdfs\\alexandria\\DSUP2017-0025\\9702-cc-staff-report-19-1629-staff-report.pdf",
+      "evidence": [
+        "Purpose of Application Consideration of a request for a Development Special Use Permit with Site Plan to construct a mixed-use building with 90 multifamily residential units and ground-floor arts and cultural anchor.",
+        "Staff recommends approval of the request to construct a mixed-use development with 90 multifamily units and a 5,732 square-foot arts and cultural anchor with a Development Special Use Permit (DSUP) and associated requ...",
+        "Royal Street, LLC, requests approval for an eight-story mixed-use building with 90 multifamily units and an arts and cultural anchor at the corner.",
+        "Included with the density bonus request is a request for an additional 12 feet in height (up to 89 feet) which allows for the enclosure of the rooftop amenity space."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2018-0006": {
+      "caseNumbers": [
+        "DSUP2018-0006"
+      ],
+      "headline": "880 and 890 South Pickett Street and 620 Burnside Place - Public Storage/BoatUS",
+      "verdict": "qualifies",
+      "stories": 15,
+      "heightFt": 175,
+      "source": "data\\pdfs\\alexandria\\DSUP2018-0006\\9781-pc-staff-report-dsup2018-0006-staff-report.pdf",
+      "evidence": [
+        "� Reduction in the overall height of the building from six to five stories (from 78 to 68 feet);",
+        "The new building would be consistent with the 0.85 maximum FAR and 50-foot height limit in the current I / Industrial zone.",
+        "The building would be approximately 15-stories or about 175 feet in height, with a net floor area of approximately 473,000 square feet."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSUP2018-0014": {
+      "caseNumbers": [
+        "DSUP2018-0014"
+      ],
+      "headline": "600 North Royal Street - Bus Barn",
+      "verdict": "qualifies",
+      "units": 287,
+      "stories": 6,
+      "heightFt": 70,
+      "source": "data\\pdfs\\alexandria\\DSUP2018-0014\\9826-cc-staff-report-19-1753-staff-report.pdf",
+      "evidence": [
+        "Consideration of requests for a Rezoning from RM to CRMU-X and a Development Special Use Permit with site plan to construct a multifamily residential building with 287 units.",
+        "Staff recommends approval of the request for a rezoning and Development Special Use Permit (DSUP) with site plan and associated applications to construct a multifamily residential apartment building with 287 units, su...",
+        "Royal Street with 287 multifamily residential apartment units (including 12 affordable units) within a four to six story building with two levels of below-grade parking and one off-street loading space.",
+        "As such, a maximum building height of 50 feet is proposed along Pendleton Street and N."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"bus barn\": may not be a qualifying building"
+      ]
+    },
+    "DSUP2018-0028": {
+      "caseNumbers": [
+        "DSUP2018-0028"
+      ],
+      "headline": "2393, 2395, 2403, 2415, and 2421 Mill Road - Eisenhower East Small Area Plan Amendment and WMATA Office Building - Block 15A",
+      "verdict": "qualifies",
+      "stories": 20,
+      "heightFt": 270,
+      "source": "data\\pdfs\\alexandria\\DSUP2018-0028\\10345-cc-staff-report-19-2273-staff-report.pdf",
+      "evidence": [
+        "Purpose of Application The applicant requests approval of a new 14-story, approximately 408,767 square foot (net) office building with parking for 218 vehicles.",
+        "The applicant, Washington Metro Area Transit Authority (WMATA), represented by McGuire Woods LLP, is requesting rezoning to Coordinated Development District (CDD) #2 in order to accommodate a new 14-story, approximate...",
+        "Blocks 4 and 5 are currently a surface parking lot, with approval for construction of a mixed-use development consisting of three residential buildings atop a podium building with parking and retail uses, proposed to ...",
+        "The ten- story towers above the podium consist of an open office concept, for a total of 14 stories measuring a maximum 200 feet in height."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"amendment\": may not be a qualifying building",
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSUP2019-00007": {
+      "caseNumbers": [
+        "DSUP2019-00007"
+      ],
+      "headline": "1112 First Street - Aspire Alexandria",
+      "verdict": "qualifies",
+      "units": 133,
+      "heightFt": 90,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-00007\\11032-cc-staff-report-20-0580-staff-report.pdf",
+      "evidence": [
+        "The applicant, BRG Tony's Gulf, LLC, is proposing to construct an age-restricted multifamily building containing 133 apartment units (including 9 affordable units) and an approximately 4,550 square feet restaurant on ...",
+        "The applicant, BRG Tony's Gulf, LLC, proposes to demolish an existing one-story automobile repair shop located at 1112 First Street to construct an age-restricted multifamily building with a 4550 square feet ground fl...",
+        "Automobile Repair FAR Mixed Use - Residential and Restaurant Gross Floor Area Net Floor Area Permitted/Required Proposed Height 3.25 3.04* N/A 141,413 square feet 135,746 square feet 127,126 square feet 90 feet 71 feet",
+        "The proposed maximum height of 71 feet is in compliance with the maximums prescribed by the plan (page 93)."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2019-0001": {
+      "caseNumbers": [
+        "DSUP2019-0001"
+      ],
+      "headline": "1300 & 1310 King Street",
+      "verdict": "qualifies",
+      "units": 31,
+      "heightFt": 50,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-0001\\10540-cc-staff-report-20-0086-staff-report.pdf",
+      "evidence": [
+        "Staff stated that the applicant provided the number of required parking spaces based on the Zoning Ordinance and that the parking-to-unit ratio (26 spaces for 31 residential units) provided is adequate based on proxim...",
+        "Staff recommends approval of the request to construct a mixed-use development with 31 multifamily units and over 6,000 square feet of ground-floor commercial with a Development Special Use Permit (DSUP) and associated...",
+        "The applicant, 1300 King LLC, requests approval for a mixed-use building with 31 multifamily units and 6,393 square feet of new ground-floor commercial space and 2,962 square feet of commercial space in the rehabilita...",
+        "The new building is comprised of two distinct building typologies and is predominantly four stories with a height of 50 feet."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2019-00016": {
+      "caseNumbers": [
+        "DSUP2019-00016"
+      ],
+      "headline": "226 and 228 West Glebe Road - Le Glebe",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2019-00017": {
+      "caseNumbers": [
+        "DSUP2019-00017"
+      ],
+      "headline": "5143, 5165, 5173, and 5183 Seminary Road; 5066, 5105, 5106, 5115, 5118, 5121, and 5129 Fairbanks Avenue; 2618, 2623, 2627, 2638, 2641 2648 and 2658 Foster Avenue - Upland Park",
+      "verdict": "townhouse",
+      "units": 92,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-00017\\12251-cc-staff-report-21-0830-staff-report.pdf",
+      "evidence": [
+        "The project is comprised of three new townhouse blocks, with 33 units each in two blocks and 26 units in the third block.",
+        "Transportation Management Plan SUP #2021-0005 Section 11-700 of the City's Zoning Ordinance requires development projects with more than 20 units to participate in a Transportation Management Plan (TMP) to encourage r...",
+        "As the applicant is proposing a development with 92 units in the first phase, the applicant is subject to the requirements of a Tier 1 TMP."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2019-0002": {
+      "caseNumbers": [
+        "DSUP2019-0002"
+      ],
+      "headline": "802 & 808 North Washington Street - Towne Motel Extension",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"extension\": may not be a qualifying building",
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2019-00028": {
+      "caseNumbers": [
+        "DSUP2019-00028"
+      ],
+      "headline": "701 North Henry Street",
+      "verdict": "qualifies",
+      "units": 94,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-00028\\11387-pc-presentation-dsup2019-00028-presentation.pdf",
+      "evidence": [
+        "Henry Street residential building with Ground-level CourtyardTerrace 94 units residential (rental or condominium) entrances Potential Ground- Floor Retail Space � 1 level of below-grade Main Lobby parking with 85 spac..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2019-0003": {
+      "caseNumbers": [
+        "DSUP2019-0003"
+      ],
+      "headline": "2000 North Beauregard Street - 2000 Beauregard, LLC",
+      "verdict": "qualifies",
+      "units": 300,
+      "heightFt": 110,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-0003\\10178-cc-staff-report-19-2106-staff-report.pdf",
+      "evidence": [
+        "Purpose of Application The applicant requests an amendment to DSUP #2017-0019 to request approval of a Development Special Use Permit (DSUP #2019-0003) with subdivision, site plan and modifications, and associated Spe...",
+        "Office CDD #21 Proposed Parcel Area Multi-Family Redevelopment Existing N/A 143,285 SF (3.29 AC) FAR Conditions Max 110 Feet (After Dedications) Height 181,088 SF (4.16 2.15 Setbacks AC) 98 Feet 0.56 75 Feet 10 Feet f...",
+        "As part of the original October 2018 approval (DSUP2017-0019) the applicant team committed to providing five dedicated affordable units in the building, while remaining under a total unit count of 300 units.",
+        "To accommodate the additional affordable units, the applicant team has added vertical stacks of units in the building to bring the total unit count to 300 units."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2019-00032": {
+      "caseNumbers": [
+        "DSUP2019-00032"
+      ],
+      "headline": "912, 916 and 920 King Street - GCP King Street",
+      "verdict": "qualifies",
+      "units": 30,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-00032\\11627-cc-presentation-21-0206-presentation.pdf",
+      "evidence": [
+        "Pedestrian Four-story building with 912-920 King Street - DSUP#2019-0032 alley 30 multifamily units with ground-floor commercial Loading Retail-ready and \"retail-ready\" units Entrances High-quality design reviewed by ..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2019-00033": {
+      "caseNumbers": [
+        "DSUP2019-00033"
+      ],
+      "headline": "116 South Henry Street - GCP Henry Street",
+      "verdict": "under",
+      "units": 19,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-00033\\11626-cc-staff-report-21-0205-staff-report.pdf",
+      "evidence": [
+        "Staff recommends approval of the request to construct a mixed-use development with 19 multifamily units in two buildings (one fronting S.",
+        "The applicant, Galena Capital Partners, requests approval for a mixed-use project with two multifamily buildings (19 units total), including two ground-floor retail-ready units and approximately 1,500 square feet of d..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2019-0013": {
+      "caseNumbers": [
+        "DSUP2019-0013"
+      ],
+      "headline": "1500 Eisenhower Avenue - Alexandria Renew Enterprises",
+      "verdict": "qualifies",
+      "stories": 5,
+      "heightFt": 50,
+      "source": "data\\pdfs\\alexandria\\DSUP2019-0013\\10542-cc-staff-report-20-0088-staff-report.pdf",
+      "evidence": [
+        "� A Special Use Permit for an increase in building height up to 50 feet;",
+        "soccer field and the 800 Carlyle, which is a 5-story residential building on Block 27, northwest of the headquarters building.",
+        "* SUP requested for additional height above 35 feet ** SUP requested for a parking reduction",
+        "Special Use Permit for Increase in Building Height The Utilities and Transportation (UT) zone permits building heights up to 35 feet."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSUP2020-00001": {
+      "caseNumbers": [
+        "DSUP2020-00001"
+      ],
+      "headline": "1200 & 1230 North Henry Street - Amendment",
+      "verdict": "qualifies",
+      "units": 119,
+      "stories": 7,
+      "heightFt": 85,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-00001\\11391-cc-staff-report-20-0940-staff-report.pdf",
+      "evidence": [
+        "Staff recommends approval of the Development Special Use Permit with site plan and associated applications and modifications to construct a 7-story, multifamily residential building with ground- floor daycare and reta...",
+        "In September 2018, the applicant received approval to construct a 115 unit multifamily residential apartment (including 11 affordable units), 17,000 square feet of ground floor retail and a 10,000 square foot daycare ...",
+        "The Applicant proposes a 7-story mixed-use building with 119 residential apartments, 6,166 square feet of ground-floor retail and 11,600 square feet of day care uses at 1200 N.",
+        "The building height then steps down to the east, measuring approximately 72 feet above grade with an \"L\" shaped form."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"amendment\": may not be a qualifying building"
+      ]
+    },
+    "DSUP2020-00012": {
+      "caseNumbers": [
+        "DSUP2020-00012"
+      ],
+      "headline": "3601 Potomac Avenue - North Potomac Yard, Blocks 4 and 7",
+      "verdict": "qualifies",
+      "stories": 11,
+      "heightFt": 180,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-00012\\11743-cc-staff-report-21-0322-staff-report.pdf",
+      "evidence": [
+        "Purpose of Application The applicant requests approval of a new 11-story academic building with two levels of below grade parking, a central campus and two temporary surface parking lots.",
+        "The applicant, The Virginia Tech Foundation (Virginia Tech) and Virginia Tech (Virginia Tech), represented by Kenneth Wire, Wire | Gill LLP, is requesting a development special use permit (DSUP) to accommodate a new 1...",
+        "Block 4 is approved for 150,000 gross square feet and a height of up to 110 feet.",
+        "Block 7 is approved for 450,000 gross square feet with 300,000 gross square feet allocated to Building 7W and 150,000 gross square feet for Building 7E with heights of up to 180 feet and 80 feet, respectively."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSUP2020-00013": {
+      "caseNumbers": [
+        "DSUP2020-00013",
+        "DSUP2020-00014",
+        "DSUP2020-00015",
+        "DSUP2020-00016",
+        "DSUP2020-00017",
+        "DSUP2020-00018"
+      ],
+      "headline": "3601 Potomac Avenue and 3251 Potomac Avenue - North Potomac Yard",
+      "verdict": "qualifies",
+      "units": 474,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-00013\\11741-cc-staff-report-21-0320-staff-report.pdf",
+      "evidence": [
+        "If approved, the six buildings would deliver 1.2 million square feet of net new construction, with approximately 474 new residential units, approximately 753,000 net square feet of office space and approximately 91,00..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2020-10022": {
+      "caseNumbers": [
+        "DSUP2020-10022"
+      ],
+      "headline": "5001 Eisenhower Avenue - Victory Center Retail Building",
+      "verdict": "qualifies",
+      "stories": 15,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-10022\\11839-cc-presentation-21-0418-presentation.pdf",
+      "evidence": [
+        "� Ultimate vision is mixed-use residential/office/ ground-level retail in 5 to 15-story building"
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"retail building\": may not be a qualifying building",
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSUP2020-10024": {
+      "caseNumbers": [
+        "DSUP2020-10024"
+      ],
+      "headline": "3601 Potomac Avenue - Potomac Yard Pump Station Building",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"pump station\": may not be a qualifying building",
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2020-10026": {
+      "caseNumbers": [
+        "DSUP2020-10026"
+      ],
+      "headline": "4898 West Braddock Road - Newport Village",
+      "verdict": "qualifies",
+      "units": 383,
+      "heightFt": 150,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-10026\\12154-cc-staff-report-21-0733-staff-report.pdf",
+      "evidence": [
+        "The proposal consists of the demolition of 24 existing multifamily units in two garden-style buildings, and construction of a new multifamily residential building with a total of 383 units.",
+        "The new building would measure just under 392,000 net square feet and have a maximum building height of 92 feet above average finished grade.",
+        "The maximum allowable FAR is 0.75 and the maximum allowable building height is generally 45 feet.",
+        "The applicant has requested approval of a Master Plan Amendment to the height map in the Plan to allow a maximum building height of 92 feet."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2020-10027": {
+      "caseNumbers": [
+        "DSUP2020-10027"
+      ],
+      "headline": "1352, 1356, 1360, and 1362 Madison Street; 711, 715, 719, and 727 North West Street; 1319, 1321, 1323, 1325, 1327, and 1329 Wythe Street - Braddock West",
+      "verdict": "qualifies",
+      "units": 180,
+      "stories": 7,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-10027\\12485-cc-presentation-21-1064-presentation.pdf",
+      "evidence": [
+        "Mixed-use building with 7 stories, Braddock West - DSUP2020-10027 180 units, ground-floor commercial and \"retail-ready\" units",
+        "� Applicant is providing 2 of its 14 affordable units with increase of base density from 2.5 to 3.0 FAR"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2020-10028": {
+      "caseNumbers": [
+        "DSUP2020-10028",
+        "DSUP2020-10030"
+      ],
+      "headline": "2500 Oakville Street, 2412, 2514, 2610 Richmond Highway, and 420 Swann Avenue",
+      "verdict": "qualifies",
+      "units": 48,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-10028\\12055-cc-presentation-21-0634-presentation.pdf",
+      "evidence": [
+        "� 48 Affordable Units provided - 37 studio (Block A1) - 9 studio, 2 - 2BR (Block B)"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2020-10032": {
+      "caseNumbers": [
+        "DSUP2020-10032"
+      ],
+      "headline": "416 South Alfred Street, 431 South Columbus Street, 901 Gibbon Street, 450 and 510 South Patrick Street, and 900 Wolfe Street - Heritage at Old Town",
+      "verdict": "qualifies",
+      "units": 750,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-10032\\12152-cc-presentation-21-0731-presentation.pdf",
+      "evidence": [
+        "3 buildings with 750 units, including 195 committed affordable units",
+        "� Preserves 140 deeply $270,000 affordable units (averaging (assuming land 40% AMI) and competitive tax credit equity � Long-term extension of HUD are secured) or rental subsidy contract $38M for 140 units � Creates 5...",
+        "� Preserved long-term affordability of 140 HUD-subsidized units � Providing additional 55 units of committed affordable housing to"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2020-10035": {
+      "caseNumbers": [
+        "DSUP2020-10035"
+      ],
+      "headline": "4901 Eisenhower Avenue - Tri Pointe Homes",
+      "verdict": "qualifies",
+      "units": 139,
+      "source": "data\\pdfs\\alexandria\\DSUP2020-10035\\12250-cc-presentation-21-0829-presentation.pdf",
+      "evidence": [
+        "� 139 residences that meet 2019 Green Building Policy"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2021-10017": {
+      "caseNumbers": [
+        "DSUP2021-10017"
+      ],
+      "headline": "1033, 1055 and 1111 North Fairfax Street - Tidelock",
+      "verdict": "qualifies",
+      "units": 234,
+      "stories": 9,
+      "heightFt": 25,
+      "source": "data\\pdfs\\alexandria\\DSUP2021-10017\\14314-cc-presentation-22-0715-presentation.pdf",
+      "evidence": [
+        "Reuse of office site with construction of three buildings with 234 units, 6,600 SF of DSUP 2021-10017 commercial and 5,000 SF arts and cultural anchor (with performance space)",
+        "Buildings A and B are 9 stories, Building C is 3 stories Site plan includes publicly accessible open space throughout site Widened sidewalks along N.",
+        "outdoor recreation and entertainment uses in CRMU-X zone Increase to 2.5 FAR in the CRMU-X zone Bonus density (30%) and bonus height (up to 25 feet) for:"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2021-10018": {
+      "caseNumbers": [
+        "DSUP2021-10018"
+      ],
+      "headline": "4300 King Street, 3101 Park Center Drive, and 4401 Ford Avenue - Park Center",
+      "verdict": "qualifies",
+      "units": 393,
+      "stories": 14,
+      "source": "data\\pdfs\\alexandria\\DSUP2021-10018\\13857-cc-presentation-22-0258-presentation.pdf",
+      "evidence": [
+        "� Convert two 14-story office buildings into 393 residences & retain Xsport Gymnasium building"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2021-10020": {
+      "caseNumbers": [
+        "DSUP2021-10020"
+      ],
+      "headline": "805, 809, 811, 815 and 823 North Columbus Street - Columbus Flats",
+      "verdict": "qualifies",
+      "units": 78,
+      "heightFt": 50,
+      "source": "data\\pdfs\\alexandria\\DSUP2021-10020\\13977-cc-staff-report-22-0378-staff-report.pdf",
+      "evidence": [
+        "The proposed residential building will locate 78 dwelling units of in a transit-rich and walkable neighborhood which offers multiple bus lines, proximity to Metro and Capital Bikeshare, encouraging multimodal transpor...",
+        "Staff supports the applicant's request to amend the SAP to increase the building height from 45 feet to 50 feet and to change the land use from Residential Medium (RM) to Residential High (RH), finding it consistent w..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2021-10024": {
+      "caseNumbers": [
+        "DSUP2021-10024"
+      ],
+      "headline": "221 West Glebe Road and 3606, 3610, 3612 and 3700 Mount Vernon Avenue - AHDC Glebe/Mt. Vernon",
+      "verdict": "qualifies",
+      "units": 475,
+      "heightFt": 88.5,
+      "source": "data\\pdfs\\alexandria\\DSUP2021-10024\\14312-cc-staff-report-22-0713-staff-report.pdf",
+      "evidence": [
+        "� A new, 100% committed affordable housing development, including 475 units between 40% and 80% AMI.",
+        "The Applicant is proposing to construct an all-affordable mixed-use development consisting of 475 units and 38,288 square feet of commercial space with related site improvements including a 16,600 square-foot courtyar...",
+        "Building #1 Building #1 is the largest of the two buildings, with 417 residential units and 4,019 square feet of commercial space along Mt.",
+        "Building #2 Building #2 contains 58 residential units on the third through seventh floor, along with 34,269 square-feet of commercial space on the first two floors of the building."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2021-10027": {
+      "caseNumbers": [
+        "DSUP2021-10027"
+      ],
+      "headline": "4547, 4555, and 4575 Seminary Road - AHDC Seminary Road",
+      "verdict": "under",
+      "units": 3,
+      "source": "data\\pdfs\\alexandria\\DSUP2021-10027\\14210-cc-presentation-22-0611-presentation.pdf",
+      "evidence": [
+        "SHA Units � Owned by Sheltered Homes of Alexandria, staffed by DCHS (3 units) � Expands housing opportunity for City residents with intellectual and/or developmental disabilities � Unit design reflects current best pr..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2021-10029": {
+      "caseNumbers": [
+        "DSUP2021-10029"
+      ],
+      "headline": "5380 Holmes Run Parkway - ParcView II",
+      "verdict": "qualifies",
+      "units": 373,
+      "source": "data\\pdfs\\alexandria\\DSUP2021-10029\\14440-cc-presentation-22-0841-presentation-updated.pdf",
+      "evidence": [
+        "* The proposed scenario is 373 units plus a 5,125 sq."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2021-10030": {
+      "caseNumbers": [
+        "DSUP2021-10030"
+      ],
+      "headline": "901 North Pitt Street",
+      "verdict": "qualifies",
+      "stories": 8,
+      "source": "data\\pdfs\\alexandria\\DSUP2021-10030\\14718-cc-presentation-22-1120-presentation.pdf",
+      "evidence": [
+        "Pitt Street crossing � 8-story multi- Public open space family building 4"
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSUP2022-10011": {
+      "caseNumbers": [
+        "DSUP2022-10011"
+      ],
+      "headline": "615, 615A and 621 King Street",
+      "verdict": "qualifies",
+      "units": 24,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10011\\15137-cc-staff-report-23-0269-staff-report.pdf",
+      "evidence": [
+        "Staff recommends approval of the request for a map amendment (rezoning), to construct a mixed- use development with 24 multifamily units behind two existing historic building and over 6,000 square feet of ground-floor...",
+        "The applicant, The Silverman Group, requests approval for a mixed-use building with 24 multifamily units (18,908 square feet) above 6,414 square feet of ground-floor commercial space in the rehabilitated historic buil..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2022-10012": {
+      "caseNumbers": [
+        "DSUP2022-10012"
+      ],
+      "headline": "221 West Glebe Road and 3606, 3608, 3610, 3612 and 3700 Mount Vernon Avenue - AHDC Glebe/Mt. Vernon",
+      "verdict": "qualifies",
+      "units": 474,
+      "heightFt": 65,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10012\\14953-cc-staff-report-22-1355-staff-report.pdf",
+      "evidence": [
+        "� A new, 100% committed affordable/workforce housing development, including 474 units between 40% and 80% AMI.",
+        "65-feet Building #1 Building #2 Height:"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2022-10013": {
+      "caseNumbers": [
+        "DSUP2022-10013"
+      ],
+      "headline": "2712 Duke Street - Witter Place",
+      "verdict": "qualifies",
+      "units": 94,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10013\\15351-cc-presentation-23-0483-presentation.pdf",
+      "evidence": [
+        "� 136,087 GSF residential Site Witter Place | DSUP 2022-10013 building Witter Field � All 94 units are affordable at 40% - 60% AMI"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2022-10015": {
+      "caseNumbers": [
+        "DSUP2022-10015"
+      ],
+      "headline": "West End (Landmark) Block I - 5801 Duke Street",
+      "verdict": "qualifies",
+      "units": 1117,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10015\\15452-cc-presentation-23-0584-presentation.pdf",
+      "evidence": [
+        "Benefits � Ongoing redevelopment of former Landmark Mall site � 1,117 new apartments (45 committed affordable) � 217,400+ sq."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "very large unit count: probably the whole district plan, not this case"
+      ]
+    },
+    "DSUP2022-10016": {
+      "caseNumbers": [
+        "DSUP2022-10016"
+      ],
+      "headline": "West End (Landmark) Block K - 5801 Duke Street",
+      "verdict": "qualifies",
+      "units": 1117,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10016\\15453-cc-presentation-23-0585-presentation.pdf",
+      "evidence": [
+        "Benefits � Ongoing redevelopment of former Landmark Mall site � 1,117 new apartments (45 committed affordable) � 217,400+ sq."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "very large unit count: probably the whole district plan, not this case"
+      ]
+    },
+    "DSUP2022-10018": {
+      "caseNumbers": [
+        "DSUP2022-10018"
+      ],
+      "headline": "4600 Eisenhower Avenue",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2022-10020": {
+      "caseNumbers": [
+        "DSUP2022-10020"
+      ],
+      "headline": "899 and 999 North Henry Street - Samuel Madden Homes",
+      "verdict": "qualifies",
+      "units": 326,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10020\\15671-cc-presentation-23-0803-presentation.pdf",
+      "evidence": [
+        "� 532 proposed units (326 affordable units of which 291 are committed affordable units)",
+        "Benefits � Substantial increase in affordable housing units (326 units) � Enhanced streetscapes with consistent street trees and wider sidewalks � Exceeding Green Building Policy requirement for N building � High qual..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2022-10021": {
+      "caseNumbers": [
+        "DSUP2022-10021"
+      ],
+      "headline": "300, 312, 320 Montgomery St.; 805, 807, 809, 815 N. Royal St.; 806 & 816 N. Fairfax St. - Montgomery Center",
+      "verdict": "qualifies",
+      "units": 327,
+      "heightFt": 108,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10021\\15853-cc-staff-report-23-0985-staff-report.pdf",
+      "evidence": [
+        "The arts venue will have an interior height of 31 feet clear and provides more than twice the square footage required by the Zoning Ordinance.",
+        "The project will include 327 residential units and ground floor retail space fronting the two at-grade plazas which will provide areas for public gathering and outdoor seating for restaurants and visitors.",
+        "� Amendment to the Old Town North Small Area Plan to update the Recommended Height District Limits map to allow up to 53 feet at the northern portion of the building;",
+        "The applicant proposes to demolish the existing Montgomery Center to construct a new 348,719 square feet four-to-eight story building with 327 residential units, 25,273 square feet of retail and a 13,321 square foot m..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2022-10022": {
+      "caseNumbers": [
+        "DSUP2022-10022"
+      ],
+      "headline": "3908 Elbert Avenue - Elbert Avenue Residences",
+      "verdict": "qualifies",
+      "units": 2000,
+      "heightFt": 90,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10022\\15672-cc-staff-report-23-0804-staff-report.pdf",
+      "evidence": [
+        "The new six-story building would measure 115,401 net square feet in size and rise to a maximum height of 69 feet.",
+        "Of the proposed 91 units, 18 would be one-bedroom units, 55 would be two- bedroom units, and 18 would be three-bedroom units.",
+        "The maximum allowable FAR is 0.75 and the maximum allowable building height is generally 45 feet.",
+        "The lowest maximum building height, applicable to properties without any committed affordable housing, is 45 feet."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "very large unit count: probably the whole district plan, not this case"
+      ]
+    },
+    "DSUP2022-10023": {
+      "caseNumbers": [
+        "DSUP2022-10023"
+      ],
+      "headline": "Inova West End (Landmark) - 6001 Duke Street",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2022-10027": {
+      "caseNumbers": [
+        "DSUP2022-10027"
+      ],
+      "headline": "The Rutherford- 5000 Seminary Road",
+      "verdict": "qualifies",
+      "units": 420,
+      "heightFt": 100,
+      "source": "data\\pdfs\\alexandria\\DSUP2022-10027\\16097-cc-staff-report-23-1229-staff-report.pdf",
+      "evidence": [
+        "Purpose of Application The applicant requests a Development Special Use Permit to construct a multi-family building with 367 units.",
+        "The seven-story building will have 367 residential units, 25 of which will be affordable, and a three-story garage that is predominately at or below grade.",
+        "The amendment allowed residential, office, commercial, hotel, and continuum of care uses at both sites, increased the allowed building height at the Hilton site to 100 feet, and granted the Hilton site 2.5 FAR and up ...",
+        "Office CDD #4 Proposed Multi-Family Redevelopment Parcel Area Existing Conditions 193,298 SF (4.43 AC After Dedications) FAR 198,829 SF 2.5 FAR (497,072 (4.56 AC) SF) 2.3 FAR (457,307 SF) Height 0.30 FAR Max 100 ft Se..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2023-10009": {
+      "caseNumbers": [
+        "DSUP2023-10009"
+      ],
+      "headline": "301 N. Fairfax Street",
+      "verdict": "qualifies",
+      "units": 48,
+      "source": "data\\pdfs\\alexandria\\DSUP2023-10009\\16630-cc-staff-report-24-1762-staff-report.pdf",
+      "evidence": [
+        "Staff recommends approval of the requested Master Plan Amendment, Rezoning, Development Special Use Permit (DSUP), and associated requests to construct a multifamily building containing 48 units, subject to compliance...",
+        "The applicant, 301 N Fairfax Project Owner LLC, requests approval for a 97,556 square-foot multifamily building with 48 units with one level of below-grade parking.",
+        "Upon redevelopment, the new multifamily building will have 48 units and a below- grade parking garage with 67 parking spaces that will be accessed on Queen Street."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2023-10011": {
+      "caseNumbers": [
+        "DSUP2023-10011"
+      ],
+      "headline": "300 Wythe Street and 600 N. Fairfax Street - The Ladrey",
+      "verdict": "qualifies",
+      "units": 270,
+      "stories": 11,
+      "heightFt": 85,
+      "source": "data\\pdfs\\alexandria\\DSUP2023-10011\\16626-cc-staff-report-24-1758-staff-report.pdf",
+      "evidence": [
+        "the 11-story concrete Ladrey Senior building (1978) and the Colonial Revival style brick building (1969) constructed as the Housing Authority's headquarters.",
+        "The building will have 270 units, including 252 one-bedrooms and 18 two-bedrooms.",
+        "FAR .75 3.0 Height 3.0 with SUP2 +.93 3.9 FAR (3.81 FAR provided)4 50' Maximum height:",
+        "5 MPA requested to increase the height to no more than 85 feet."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2023-10012": {
+      "caseNumbers": [
+        "DSUP2023-10012"
+      ],
+      "headline": "1201 East Abingdon Drive",
+      "verdict": "qualifies",
+      "units": 144,
+      "source": "data\\pdfs\\alexandria\\DSUP2023-10012\\16732-pc-presentation-24-1864-presentation.pdf",
+      "evidence": [
+        "� 136-144 rental units in multi-unit building"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2023-10018": {
+      "caseNumbers": [
+        "DSUP2023-10018"
+      ],
+      "headline": "4898 West Braddock Road - Newport Village II (NVII)",
+      "verdict": "qualifies",
+      "units": 383,
+      "source": "data\\pdfs\\alexandria\\DSUP2023-10018\\16625-cc-staff-report-24-1757-staff-report.pdf",
+      "evidence": [
+        "The proposal consists of the demolition of 24 existing multifamily units in two garden-style buildings, and construction of a new multifamily residential building with a total of 383 units."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2023-10019": {
+      "caseNumbers": [
+        "DSUP2023-10019"
+      ],
+      "headline": "5001 and 4991 Eisenhower Avenue - 5001 Eisenhower Avenue Conversion",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2024-10001": {
+      "caseNumbers": [
+        "DSUP2024-10001"
+      ],
+      "headline": "6101 and 6125 Stevenson Avenue",
+      "verdict": "qualifies",
+      "units": 270,
+      "heightFt": 85,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10001\\16915-other-staff-report-dsup2024-10001-staff-report.pdf",
+      "evidence": [
+        "Proposed Use Multi-unit Residential 6101 & 6125 Stevenson Dwelling Units 270 units Avenue 300,462 SF Gross Floor Area 272,889 SF Net Floor Area Landmark/Van Dorn Small Area Plan N/A Applicant:",
+        "Development Special Use Permit with site plan for up to a 2.5 FAR to construct a new multi- unit residential building with 270 units and:",
+        "An existing office building and surface parking lots would be demolished and a new seven (7) story building with 270 units would be constructed.",
+        "Consistent with the CRMU-H and Section 7-700 zoning regulations, the Applicant requests a Special Use Permit to increase the residential FAR from 2.5 to 3.18 and to increase the permitted height from 77 feet to 85 fee..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2024-10002": {
+      "caseNumbers": [
+        "DSUP2024-10002"
+      ],
+      "headline": "2927 & 2957 Eisenhower Avenue",
+      "verdict": "qualifies",
+      "stories": 14,
+      "heightFt": 150,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10002\\17176-cc-presentation-24-2307-dsup2024-10002-presentation.pdf",
+      "evidence": [
+        "� 3-year extension request � New 197-unit multiunit residential (8 affordable) � 9,000 square feet commercial � 335,107 net square feet, 2.73 FAR � 248-space above-grade parking garage � Max height 150 feet, 14 stories"
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "qualifies on stories alone: may be a neighbouring or existing building"
+      ]
+    },
+    "DSUP2024-10003": {
+      "caseNumbers": [
+        "DSUP2024-10003"
+      ],
+      "headline": "1604-1614 King Street, 1604 Dechantal Street",
+      "verdict": "qualifies",
+      "units": 44,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10003\\17177-cc-staff-report-dsup2024-10003-staff-report.pdf",
+      "evidence": [
+        "o The construction of a midrise residential multi-unit building and the rehabilitation and conversion of five existing townhouses into 10 multifamily units, including requests for a Special Use Permit (SUP) to increas...",
+        "The applicant is proposing 54 multi-unit dwellings5 through the construction of a 44-unit building and the conversion of the existing townhouses fronting King Street into 10 dwelling units.",
+        "The eight-story midrise building will be located on the southern half of the site and will contain 44 dwelling units.",
+        "The applicant has proposed 10 multifamily units to be located in the townhouses fronting King Street."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2024-10007": {
+      "caseNumbers": [
+        "DSUP2024-10007"
+      ],
+      "headline": "2200 and 2250 Dock Lane",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2024-10009": {
+      "caseNumbers": [
+        "DSUP2024-10009"
+      ],
+      "headline": "500 and 501 North Union Street - Robinson Terminal North",
+      "verdict": "qualifies",
+      "units": 73,
+      "heightFt": 50,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10009\\18181-cc-presentation-dsup2024-10009-presentation-revised.pdf",
+      "evidence": [
+        "� Redevelop the 3.2 acre, two-block site with two mixed-use buildings with 73 dwelling units and 3 restaurant spaces and the creation of over 1 acre of open space along the Potomac River waterfront",
+        "� To construct two mixed-use buildings with 73 dwelling units and 3 restaurant spaces",
+        "� Increase in height from 30 to 50 feet in the Potomac River Vicinity Height District for East Building � Increase in penthouse height for elevator overrun for West Building � Parking reduction of 4 residential and 12..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2024-10010": {
+      "caseNumbers": [
+        "DSUP2024-10010"
+      ],
+      "headline": "126 Longview Drive & 2921 Nob Hill Court - Westridge Towns",
+      "verdict": "qualifies",
+      "units": 44,
+      "heightFt": 35,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10010\\17708-pc-staff-report-dsup-2024-10010-staff-report.pdf",
+      "evidence": [
+        "42,345 SF (0.97 acres) Current Zone R-8 / Residential Single Proposed Zone RA / Multi-Unit Proposed Use Multi-Unit Residential 19 Multi-Unit Dwellings and 1 Dwelling Units Unit Dwelling = 20 Total Units Location:",
+        "buildings with 19 units and one single-unit dwelling, including:",
+        "The property is located in the Taylor Run / Duke Street Small Area Plan, which designates the property for low-density residential uses and recommends maximum building heights of 35 feet.",
+        "The applicant is proposing to construct a total of 20 units, one of which is a single-unit dwelling and 19 of which are townhome style units in three buildings."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2024-10011": {
+      "caseNumbers": [
+        "DSUP2024-10011"
+      ],
+      "headline": "1900 N. Beauregard Street - Adams Neighborhood",
+      "verdict": "qualifies",
+      "units": 345,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10011\\17922-cc-presentation-dsup2024-10011-presentation.pdf",
+      "evidence": [
+        "� DSUP to construct a residential building with 345 new units in CDD#21 with a setback modification and parking reduction"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2024-10014": {
+      "caseNumbers": [
+        "DSUP2024-10014"
+      ],
+      "headline": "2111 & 2121 Eisenhower Avenue",
+      "verdict": "qualifies",
+      "units": 802,
+      "stories": 28,
+      "heightFt": 290,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10014\\17733-cc-staff-report-dsup2024-10014-eisenhower-east-block-23-extension-.pdf",
+      "evidence": [
+        "Although the previous 2003 EESAP called for office uses with a maximum building height of 200 feet for Block 23, the 2020 ESAP calls for a mix of residential and commercial uses and a maximum height of 250 feet with a...",
+        "The applicant continues to propose 802 residential units on Block 23 with a mix of studio, one bedroom, and two-bedroom units.",
+        "The height of the towers varies from 20- 28 stories (including the podium), resulting in a 290-foot overall maximum building height for the project.",
+        "Phase One is located on the eastern half of the block and includes 367-units."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2024-10017": {
+      "caseNumbers": [
+        "DSUP2024-10017"
+      ],
+      "headline": "802 and 808 N. Washington Street - The Whitley Phase 2",
+      "verdict": "qualifies",
+      "units": 49,
+      "source": "data\\pdfs\\alexandria\\DSUP2024-10017\\17921-cc-staff-report-dsup2024-10017-staff-report.pdf",
+      "evidence": [
+        "Purpose of Application Proposed rezoning and consideration of a major amendment to DSUP2019-0002 for a Development Special Use Permit with Site Plan to convert a previously approved hotel to a multi- unit dwelling wit...",
+        "Staff recommends approval of the request to construct a multi-unit dwelling with 49 residences at 802- 808 N.",
+        "The proposed multi-unit dwelling will have 48 residential units in the main building, including a one-bedroom affordable unit, and a 49th condominium unit in the rehabilitated historic townhouse.",
+        "� Development Special Use Permit and Site Plan to construct a residential project with 49 units;"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10003": {
+      "caseNumbers": [
+        "DSUP2025-10003"
+      ],
+      "headline": "5000 Fairbanks Avenue and 5101 Fillmore Avenue - The View",
+      "verdict": "qualifies",
+      "units": 257,
+      "stories": 6,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10003\\18180-cc-presentation-dsup2025-10003-presentation.pdf",
+      "evidence": [
+        "� Retain the 6-story, 126-unit building and replace the 5-story nursing home building",
+        "building with 257 dwelling units* SUPs � For bonus height and density associated with � 7-700 � For a parking reduction | 1.15 spaces/unit � For mechanical penthouses taller than 15-ft.",
+        "� 257 new apartments incl."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10004": {
+      "caseNumbers": [
+        "DSUP2025-10004"
+      ],
+      "headline": "727 North West Street (Parcel Address: 1319 Wythe Street) - Braddock West Extension",
+      "verdict": "under",
+      "units": 14,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10004\\18179-cc-presentation-dsup2025-10004-braddock-west-extension-cc-presenta.pdf",
+      "evidence": [
+        "� More housing provided, including 14 affordable units"
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"extension\": may not be a qualifying building"
+      ]
+    },
+    "DSUP2025-10005": {
+      "caseNumbers": [
+        "DSUP2025-10005"
+      ],
+      "headline": "116 South Henry Street",
+      "verdict": "under",
+      "units": 19,
+      "heightFt": 50,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10005\\18177-cc-staff-report-dsup2025-10005-staff-report.pdf",
+      "evidence": [
+        "The automated garage, located at the interior of the site, will accommodate up to 142 vehicles within six levels (average floor-to-ceiling clearance is 6'8\") but will not exceed the height limit of 50 feet.",
+        "Henry Street building, with 16 residential units, will include two flexible retail-ready units (also known as live/work units), a small commercial space on the corner of S.",
+        "When the project was first approved the student generation rate for the 19 residential units in a market- rate, mid-rise building was .03 students per unit, or one student."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10006": {
+      "caseNumbers": [
+        "DSUP2025-10006"
+      ],
+      "headline": "912, 916 and 920 King Street",
+      "verdict": "qualifies",
+      "units": 31,
+      "heightFt": 50,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10006\\18176-cc-staff-report-dsup2025-10006-staff-report.pdf",
+      "evidence": [
+        "� DSUP with site plan for a mixed-use building (31 units)",
+        "The building will have a maximum height of 50 feet, and completes the street wall along the 900 block of King Street with a variable-height front fa�ade with a setback at the fourth floor on the west half of the build...",
+        "When the project was first approved the student generation rate for the 31 residential units in a market- rate, mid-rise building was .03 students per unit, or one student.",
+        "The unit count may increase to 31 units subject to the applicant providing the required additional 150 square feet of open space as shown on the memo from the applicant's attorney dated August 24, 2020, as well as sat..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10007": {
+      "caseNumbers": [
+        "DSUP2025-10007"
+      ],
+      "headline": "4880 Mark Center Drive",
+      "verdict": "qualifies",
+      "units": 402,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10007\\18564-cc-presentation-26-0422-dsup2025-10007-presentation-revised-11-14-.pdf",
+      "evidence": [
+        "� DSUP for new multi-unit building with 402 units � SUP for 99-space parking reduction",
+        "building with 402 dwelling units � SUP 99 space parking reduction"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10009": {
+      "caseNumbers": [
+        "DSUP2025-10009",
+        "DSUP2025-10010"
+      ],
+      "headline": "5901, 5951 & 5999 Stevenson Avenue and 2 S Whiting Street - Landmark Overlook",
+      "verdict": "qualifies",
+      "units": 450,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10009\\18217-cc-presentation-25-3350-dsup2025-10009-dsup2025-10010-presentation.pdf",
+      "evidence": [
+        "� Extension of two DSUPs to construct a total of 450 residential units across stacked townhouses and two multiunit residential buildings with 6,900 SF ground-level commercial space",
+        "Walker St Stacked TH Multiunit A Multiunit B � Two seven-story multiunit buildings � 362 units in total � 6,900 SF of ground-level retail/commercial � Skybridge connection � Wrapped, above-grade parking"
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10021": {
+      "caseNumbers": [
+        "DSUP2025-10021"
+      ],
+      "headline": "3120 Colvin Street - Colvin Street Garage",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"garage\": may not be a qualifying building",
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2025-10022": {
+      "caseNumbers": [
+        "DSUP2025-10022"
+      ],
+      "headline": "598 S Alfred Street - Old Towne West",
+      "verdict": "qualifies",
+      "units": 220,
+      "heightFt": 55,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10022\\18486-pc-staff-report-dsup2025-10022-staff-report.pdf",
+      "evidence": [
+        "The proposed project entails the construction of a multi-unit building with 145 units total, all of which are affordable.",
+        "residential building with 145 affordable units including:",
+        "The applicant's request includes Rezoning #2025-00004 to rezone the site from RB to RMF, as anticipated in the SPSHAS, and Development Special Use Permit #2025-10022 with a Site Plan for the redevelopment of Olde Town...",
+        "2 The applicant did not utilize the full allowable height due to the number of units and the proposed building being four stories providing challenges to incorporating building step backs and a height variation betwee..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10023": {
+      "caseNumbers": [
+        "DSUP2025-10023",
+        "DSUP2025-10024",
+        "DSUP2025-10025"
+      ],
+      "headline": "2901 and 2601 Main Line Boulevard, 2900 Potomac Avenue, and 601 E Glebe Road - Potomac Yard Landbays G & H",
+      "verdict": "qualifies",
+      "units": 3000,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10023\\18668-cc-staff-report-26-0526-dsup2025-10024-staff-report.pdf",
+      "evidence": [
+        "The proposed six-story affordable multi-unit residential building will comprise 88 dwelling units and above-grade parking.",
+        "Affordable Housing Wesley Housing, the applicant, is a non-profit affordable housing developer which owns and operates over 3,000 affordable units across 42 properties in Washington, DC, and Northern Virginia;",
+        "The project proposes 88 units with affordability levels ranging from 30 to 80 percent AMI."
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "very large unit count: probably the whole district plan, not this case"
+      ]
+    },
+    "DSUP2025-10028": {
+      "caseNumbers": [
+        "DSUP2025-10028"
+      ],
+      "headline": "727 North West Street (Parcel Address: 1319 Wythe Street) - Braddock West Extension",
+      "verdict": "under",
+      "units": 14,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10028\\18571-cc-presentation-26-0429-dsup2025-10028-727-n-west-st-presentation-.pdf",
+      "evidence": [
+        "Staff proposes an alternative condition that incorporates a locally-based non-profit, maintains all 14 affordable units, and allows for a partial reduction of other monetary contributions:"
+      ],
+      "triaged": "2026-12-19",
+      "flags": [
+        "title names \"extension\": may not be a qualifying building"
+      ]
+    },
+    "DSUP2025-10030": {
+      "caseNumbers": [
+        "DSUP2025-10030"
+      ],
+      "headline": "220 & 224 South Peyton Street",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    },
+    "DSUP2025-10031": {
+      "caseNumbers": [
+        "DSUP2025-10031"
+      ],
+      "headline": "11 and 21 North Quaker Lane and 3369 Duke Street - Duke & Quaker Townhomes",
+      "verdict": "under",
+      "units": 11,
+      "heightFt": 279,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10031\\18837-cc-staff-report-26-0696-dsup2025-10031-staff-report.pdf",
+      "evidence": [
+        "buildings with 11 units, including:",
+        "Special Use Permit to increase building height to 45 feet;",
+        "The townhouses measure approximately 2,200 net square feet each, 45 feet in height, and would feature rear-facing garages and roof decks.",
+        "Right-of-way dedication along Duke Street Rezoning to remove an existing proffer Consistency with the Taylor Run/Duke Street Small Area Plan, other City policies Building design, including requests for setback modific..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2025-10033": {
+      "caseNumbers": [
+        "DSUP2025-10033"
+      ],
+      "headline": "4701 & 4801 Eisenhower Avenue - Eisenhower Pointe Phase 2",
+      "verdict": "qualifies",
+      "units": 80,
+      "source": "data\\pdfs\\alexandria\\DSUP2025-10033\\19013-cc-staff-report-26-0876-dsup2025-10033-staff-report.pdf",
+      "evidence": [
+        "The applicant proposes demolishing the Eisenhower Business Park and constructing 6 townhouse sticks with 37 residences and 7 back-to-back, multi-unit residential buildings with 80 residences."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2026-10002": {
+      "caseNumbers": [
+        "DSUP2026-10002"
+      ],
+      "headline": "3908 & 3910 Elbert Avenue - Elbert Avenue Residences",
+      "verdict": "qualifies",
+      "units": 100,
+      "stories": 6,
+      "source": "data\\pdfs\\alexandria\\DSUP2026-10002\\19011-cc-staff-report-26-0874-dsup2026-10002-staff-report.pdf",
+      "evidence": [
+        "The applicant, Community Lodgings Inc., is requesting a three-year extension of a previously- approved Development Special Use Permit (DSUP) (DSUP#2022-10022) to demolish an existing 28-unit all-affordable residential...",
+        "Post information on the City of Alexandria's Reuse Directory in a public place near trash collection area for residents of multifamily buildings that exceed 100 units and send proof to T&ES staff prior to the issuance..."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2026-10005": {
+      "caseNumbers": [
+        "DSUP2026-10005"
+      ],
+      "headline": "5050 Mark Center Drive",
+      "verdict": "qualifies",
+      "units": 367,
+      "source": "data\\pdfs\\alexandria\\DSUP2026-10005\\19142-cc-staff-report-dsup2026-10005-staff-report.pdf",
+      "evidence": [
+        "� 367 new units, including 25 on-site committed affordable units, that meet the City's 2019 Green Building Policy;",
+        "The seven-story building will have 367 residential units, 25 of which will be committed affordable, and a three-story garage that is predominately at or below grade."
+      ],
+      "triaged": "2026-12-19",
+      "flags": []
+    },
+    "DSUP2026-10008": {
+      "caseNumbers": [
+        "DSUP2026-10008"
+      ],
+      "headline": "1000 Saint Stephens Road",
+      "verdict": "unknown",
+      "evidence": [],
+      "triaged": "2026-12-19",
+      "flags": [
+        "no size found: scanned PDF, or file too large to fetch (see --max-mb)"
+      ]
+    }
+  }
+}

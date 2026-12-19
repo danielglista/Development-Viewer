@@ -6,7 +6,6 @@
     "18307",
     "19228"
   ],
-  "draft": true,
   "name": "PRGS Blocks B and C (Potomac River Generating Station)",
   "caseNumbers": [
     "DSUP2025-10011",
@@ -637,7 +636,9 @@
       "program.retailSqFt",
       "structures",
       "stories"
-    ]
+    ],
+    "reviewedAt": "2026-12-19",
+    "reviewer": "Daniel Glista"
   },
   "notes": "Unreviewed draft. Block B: 321 units (204 rental in the south tower, 117 condominium in the north tower), over 60,000 sf commercial, 412 parking spaces. Block C: 494 units, over 25,000 sf commercial. Heights are at most 172 ft and 16 stories for each tower; the Block B south tower is 12 stories in its north-west wing. The report does not say how the 321 and 494 split between the two towers on Block C. Footprints are traced by eye from Figure 1 of the staff report and placed using the lot outline of the whole 1300 N Royal St parcel (the blocks are not yet separate lots in the city layer), so position and size are the least certain part. Podium heights are assumed (Block B two stories, Block C one). Council also approved the subdivision for Road A and the open-space cases (DSUP2025-10013, -10014), which are not modeled. Retail figure adds the two blocks' commercial space."
 }

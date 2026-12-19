@@ -5,7 +5,6 @@
     "18327",
     "18479"
   ],
-  "draft": true,
   "name": "WestEnd Block D",
   "caseNumbers": [
     "DSUP2025-10020"
@@ -386,7 +385,9 @@
       "masses.topM",
       "groundElevationM",
       "dates.expectedCompletion"
-    ]
+    ],
+    "reviewedAt": "2026-12-19",
+    "reviewer": "Daniel Glista"
   },
   "notes": "Unreviewed draft. Staff report gives 82 ft and 275 units but no story count or drawings with dimensions; 7 stories is read from the rendering in the Council presentation (two garage levels under about five residential levels). There is no separate site plan file for this case. The two masses stand in for the cantilevered upper volume. The footprint is the lot (63,315 sf, matching the report) inset by assumed setbacks. Construction was not started as of the Oct 2025 report (blocks E, G, H, I, L2 and M were expected to start first)."
 }

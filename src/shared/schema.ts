@@ -12,7 +12,7 @@ export const Status = z.enum(['proposed', 'approved', 'under_construction', 'com
 
 export const Jurisdiction = z.enum(['arlington', 'alexandria']);
 
-/** `conversion`: an existing building is reused (adaptive reuse); its masses are the existing outlines and heights. */
+/** `conversion`: an existing building is reused (adaptive reuse); its masses start from the existing outlines, at the existing height or, where the project adds floors (e.g. 2051 Jamieson Ave), the new height. */
 export const Kind = z.enum(['new', 'conversion']);
 
 export const Mass = z.object({
