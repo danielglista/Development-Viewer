@@ -1,0 +1,414 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2025-06-14"
+  },
+  "credits": {
+    "developer": "Goodwin Living"
+  },
+  "id": "the-view-alexandria",
+  "sourceIds": [
+    "18010",
+    "18180"
+  ],
+  "name": "The View (5000 Fairbanks Ave & 5101 Fillmore Ave)",
+  "caseNumbers": [
+    "DSUP2025-10003"
+  ],
+  "address": "5000 Fairbanks Ave",
+  "neighborhood": "Alexandria West",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-06-14",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2025-06-04)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 257
+  },
+  "heightFt": 175,
+  "stories": 16,
+  "structures": [
+    {
+      "name": "South tower (L-shaped)",
+      "heightFt": 175,
+      "stories": 16
+    },
+    {
+      "name": "North tower (square)",
+      "heightFt": 156,
+      "stories": 14
+    }
+  ],
+  "masses": [
+    {
+      "name": "Two-story podium connecting the towers",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.116258,
+              38.836427
+            ],
+            [
+              -77.115369,
+              38.836175
+            ],
+            [
+              -77.115274,
+              38.836378
+            ],
+            [
+              -77.116163,
+              38.83663
+            ],
+            [
+              -77.116258,
+              38.836427
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.5,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "South tower (L-shaped, 16 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.115803,
+              38.836414
+            ],
+            [
+              -77.115852,
+              38.836379
+            ],
+            [
+              -77.115863,
+              38.836368
+            ],
+            [
+              -77.115868,
+              38.836354
+            ],
+            [
+              -77.115861,
+              38.836334
+            ],
+            [
+              -77.115581,
+              38.836086
+            ],
+            [
+              -77.115566,
+              38.836078
+            ],
+            [
+              -77.115549,
+              38.836074
+            ],
+            [
+              -77.115523,
+              38.836079
+            ],
+            [
+              -77.115466,
+              38.836117
+            ],
+            [
+              -77.115446,
+              38.836125
+            ],
+            [
+              -77.115375,
+              38.836175
+            ],
+            [
+              -77.115363,
+              38.836189
+            ],
+            [
+              -77.115309,
+              38.836228
+            ],
+            [
+              -77.115301,
+              38.83624
+            ],
+            [
+              -77.115302,
+              38.836261
+            ],
+            [
+              -77.115311,
+              38.836273
+            ],
+            [
+              -77.11552,
+              38.836457
+            ],
+            [
+              -77.115435,
+              38.836516
+            ],
+            [
+              -77.115421,
+              38.836533
+            ],
+            [
+              -77.11542,
+              38.836547
+            ],
+            [
+              -77.115428,
+              38.836563
+            ],
+            [
+              -77.115426,
+              38.836579
+            ],
+            [
+              -77.115429,
+              38.836594
+            ],
+            [
+              -77.115439,
+              38.836607
+            ],
+            [
+              -77.115454,
+              38.836615
+            ],
+            [
+              -77.115492,
+              38.836619
+            ],
+            [
+              -77.115515,
+              38.83661
+            ],
+            [
+              -77.1157,
+              38.836482
+            ],
+            [
+              -77.115723,
+              38.836473
+            ],
+            [
+              -77.115791,
+              38.836426
+            ],
+            [
+              -77.115803,
+              38.836414
+            ]
+          ]
+        ]
+      },
+      "baseM": 9.5,
+      "topM": 53.3,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "North tower (square, 14 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.116243,
+              38.836374
+            ],
+            [
+              -77.115983,
+              38.8363
+            ],
+            [
+              -77.115888,
+              38.836503
+            ],
+            [
+              -77.116148,
+              38.836576
+            ],
+            [
+              -77.116243,
+              38.836374
+            ]
+          ]
+        ]
+      },
+      "baseM": 9.5,
+      "topM": 47.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.115783,
+            38.836403
+          ],
+          [
+            -77.11584,
+            38.836363
+          ],
+          [
+            -77.115845,
+            38.836353
+          ],
+          [
+            -77.115842,
+            38.836343
+          ],
+          [
+            -77.115556,
+            38.836094
+          ],
+          [
+            -77.115543,
+            38.836092
+          ],
+          [
+            -77.115534,
+            38.836094
+          ],
+          [
+            -77.115477,
+            38.836134
+          ],
+          [
+            -77.115462,
+            38.836139
+          ],
+          [
+            -77.11539,
+            38.836188
+          ],
+          [
+            -77.115383,
+            38.836199
+          ],
+          [
+            -77.11533,
+            38.836236
+          ],
+          [
+            -77.115323,
+            38.836245
+          ],
+          [
+            -77.115324,
+            38.836255
+          ],
+          [
+            -77.115328,
+            38.836261
+          ],
+          [
+            -77.115552,
+            38.836458
+          ],
+          [
+            -77.115445,
+            38.836535
+          ],
+          [
+            -77.115444,
+            38.836548
+          ],
+          [
+            -77.115451,
+            38.836557
+          ],
+          [
+            -77.115449,
+            38.836584
+          ],
+          [
+            -77.115455,
+            38.836594
+          ],
+          [
+            -77.115463,
+            38.836599
+          ],
+          [
+            -77.115484,
+            38.836602
+          ],
+          [
+            -77.115499,
+            38.836597
+          ],
+          [
+            -77.115691,
+            38.836464
+          ],
+          [
+            -77.115708,
+            38.83646
+          ],
+          [
+            -77.115776,
+            38.836413
+          ],
+          [
+            -77.115783,
+            38.836403
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 36.4,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10003 DSUP2025-10003 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/8ba669f6-2f02-4ec9-87af-1dd4ef3790cc.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10003 DSUP2025-10003 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/b617d616-28f3-43ff-ae3a-7217a21d6dea.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. A 257-unit age-restricted building (independent living, assisted living and memory care) replaces the five-story nursing home; the existing six-story 126-unit building stays. Two towers (14 and 16 stories) on a two-story podium; the report gives bonus heights of +6 ft on the north tower and +25 ft on the south tower over the 150-ft limit, so 156 and 175 ft. The nursing home was identified as the five-story building in the city layer south of the retained building; the L-shaped south tower is drawn as that footprint grown by 4 m, and the square north tower and podium are placed by eye from the Council presentation layout slide (slide 6). Position and shape are the weakest part. The 2-story podium height and 16-story stories count are from the report; the report counts the retained building separately (383 total units).",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "stories",
+      "groundElevationM"
+    ]
+  }
+}

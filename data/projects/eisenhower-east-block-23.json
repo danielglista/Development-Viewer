@@ -1,0 +1,329 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2025-02-22"
+  },
+  "credits": {
+    "developer": "Mid-Atlantic Realty Partners"
+  },
+  "id": "eisenhower-east-block-23",
+  "sourceIds": [
+    "17577",
+    "17733"
+  ],
+  "name": "Eisenhower East Block 23 (2111 & 2121 Eisenhower Ave)",
+  "caseNumbers": [
+    "DSUP2024-10014",
+    "DSUP2021-10028"
+  ],
+  "address": "2111 & 2121 Eisenhower Ave",
+  "neighborhood": "Eisenhower East",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-02-22",
+      "note": "City Council approved a three-year extension of DSUP2021-10028 (Planning Commission 7-0 on 2025-02-04). The permit now lapses 2028-07-14 unless substantial construction has begun."
+    }
+  ],
+  "program": {
+    "residentialUnits": 802
+  },
+  "heightFt": 290,
+  "stories": 28,
+  "structures": [
+    {
+      "name": "East tower (Phase 1): 20 to 24 stories, 367 units",
+      "heightFt": 250,
+      "stories": 24
+    },
+    {
+      "name": "West tower (Phase 2): 24 to 28 stories, 435 units",
+      "heightFt": 290,
+      "stories": 28
+    }
+  ],
+  "masses": [
+    {
+      "name": "Shared podium (five levels of parking and loft units)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.067259,
+              38.801552
+            ],
+            [
+              -77.067209,
+              38.801124
+            ],
+            [
+              -77.067195,
+              38.801118
+            ],
+            [
+              -77.067187,
+              38.80111
+            ],
+            [
+              -77.06718,
+              38.801071
+            ],
+            [
+              -77.067173,
+              38.801064
+            ],
+            [
+              -77.067142,
+              38.80106
+            ],
+            [
+              -77.067127,
+              38.80105
+            ],
+            [
+              -77.066474,
+              38.801007
+            ],
+            [
+              -77.066419,
+              38.801495
+            ],
+            [
+              -77.067259,
+              38.801552
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.5,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "East tower (Phase 1, 250 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.066301,
+              38.801415
+            ],
+            [
+              -77.066343,
+              38.801044
+            ],
+            [
+              -77.065915,
+              38.801014
+            ],
+            [
+              -77.065869,
+              38.801414
+            ],
+            [
+              -77.066243,
+              38.801439
+            ],
+            [
+              -77.066268,
+              38.801424
+            ],
+            [
+              -77.066301,
+              38.801415
+            ]
+          ]
+        ]
+      },
+      "baseM": 16.5,
+      "topM": 76.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "West tower (Phase 2, 290 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.067154,
+              38.801149
+            ],
+            [
+              -77.067135,
+              38.80113
+            ],
+            [
+              -77.067126,
+              38.801103
+            ],
+            [
+              -77.067101,
+              38.801093
+            ],
+            [
+              -77.066527,
+              38.801056
+            ],
+            [
+              -77.066482,
+              38.801454
+            ],
+            [
+              -77.067196,
+              38.801502
+            ],
+            [
+              -77.067154,
+              38.801149
+            ]
+          ]
+        ]
+      },
+      "baseM": 16.5,
+      "topM": 88.4,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.067297,
+            38.80159
+          ],
+          [
+            -77.067305,
+            38.801588
+          ],
+          [
+            -77.067309,
+            38.801581
+          ],
+          [
+            -77.067252,
+            38.801095
+          ],
+          [
+            -77.067244,
+            38.801088
+          ],
+          [
+            -77.067228,
+            38.801088
+          ],
+          [
+            -77.067224,
+            38.801057
+          ],
+          [
+            -77.067196,
+            38.80103
+          ],
+          [
+            -77.067168,
+            38.801027
+          ],
+          [
+            -77.067167,
+            38.80102
+          ],
+          [
+            -77.067158,
+            38.801016
+          ],
+          [
+            -77.065832,
+            38.800927
+          ],
+          [
+            -77.065826,
+            38.800928
+          ],
+          [
+            -77.06582,
+            38.800934
+          ],
+          [
+            -77.065758,
+            38.801478
+          ],
+          [
+            -77.065764,
+            38.801487
+          ],
+          [
+            -77.066307,
+            38.801524
+          ],
+          [
+            -77.066318,
+            38.80152
+          ],
+          [
+            -77.066322,
+            38.801496
+          ],
+          [
+            -77.066372,
+            38.8015
+          ],
+          [
+            -77.066371,
+            38.801522
+          ],
+          [
+            -77.066381,
+            38.801529
+          ],
+          [
+            -77.067297,
+            38.80159
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10014 DSUP2024-10014 Eisenhower East Block 23 Extension Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/a353cd38-4f47-4e24-be19-ff829b17fe2b.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10014 DSUP2024-10014 Eisenhower Block 23 Extension Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/ecdf8458-9860-45bd-a350-3f417fa55dca.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. This is the 2025 extension of DSUP2021-10028, which was approved in 2022; the original approval date was not read. Staff report: 802 units in two interlocking L-shaped towers on a shared podium (five levels above grade plus one below), 20 to 24 stories and 250 ft in Phase 1 (east, 367 units) and 24 to 28 stories and 290 ft in Phase 2 (west, 435 units). The towers are drawn as the east and west parcels inset by 8 m, not as L-shapes, and the 16.5 m podium height is assumed. No construction report was checked; the extension says the permit lapses 2028-07-14 unless work starts.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "groundElevationM": -26.6
+}

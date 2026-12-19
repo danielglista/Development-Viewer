@@ -1,0 +1,367 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2025-11-15"
+  },
+  "credits": {
+    "developer": "Bozzuto Development Company"
+  },
+  "id": "4880-mark-center-drive",
+  "sourceIds": [
+    "18395",
+    "18564"
+  ],
+  "name": "4880 Mark Center Drive (Bozzuto multi-unit building)",
+  "caseNumbers": [
+    "DSUP2025-10007"
+  ],
+  "address": "4880 Mark Center Dr",
+  "neighborhood": "Mark Center",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-11-15",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 6-0 on 2025-11-06)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 402
+  },
+  "heightFt": 93,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story residential building (two parking levels in the slope)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.119459,
+              38.832412
+            ],
+            [
+              -77.11936,
+              38.832246
+            ],
+            [
+              -77.119244,
+              38.832087
+            ],
+            [
+              -77.119113,
+              38.831935
+            ],
+            [
+              -77.118733,
+              38.83153
+            ],
+            [
+              -77.118671,
+              38.831471
+            ],
+            [
+              -77.118603,
+              38.831415
+            ],
+            [
+              -77.11853,
+              38.831363
+            ],
+            [
+              -77.118423,
+              38.831295
+            ],
+            [
+              -77.118399,
+              38.831268
+            ],
+            [
+              -77.118383,
+              38.83123
+            ],
+            [
+              -77.118382,
+              38.831198
+            ],
+            [
+              -77.118392,
+              38.831164
+            ],
+            [
+              -77.118412,
+              38.831136
+            ],
+            [
+              -77.11844,
+              38.831112
+            ],
+            [
+              -77.119164,
+              38.830738
+            ],
+            [
+              -77.119069,
+              38.830617
+            ],
+            [
+              -77.117617,
+              38.830617
+            ],
+            [
+              -77.118061,
+              38.831181
+            ],
+            [
+              -77.118183,
+              38.831114
+            ],
+            [
+              -77.118197,
+              38.831112
+            ],
+            [
+              -77.118211,
+              38.831114
+            ],
+            [
+              -77.118228,
+              38.831123
+            ],
+            [
+              -77.119012,
+              38.831941
+            ],
+            [
+              -77.119159,
+              38.832103
+            ],
+            [
+              -77.119255,
+              38.83218
+            ],
+            [
+              -77.119334,
+              38.832255
+            ],
+            [
+              -77.119398,
+              38.832327
+            ],
+            [
+              -77.119458,
+              38.832415
+            ],
+            [
+              -77.119459,
+              38.832412
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 28.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.11922,
+            38.830754
+          ],
+          [
+            -77.119225,
+            38.830749
+          ],
+          [
+            -77.119224,
+            38.830742
+          ],
+          [
+            -77.118452,
+            38.829762
+          ],
+          [
+            -77.118445,
+            38.829758
+          ],
+          [
+            -77.118436,
+            38.829759
+          ],
+          [
+            -77.117321,
+            38.830297
+          ],
+          [
+            -77.117316,
+            38.830302
+          ],
+          [
+            -77.117318,
+            38.830309
+          ],
+          [
+            -77.11804,
+            38.831227
+          ],
+          [
+            -77.118048,
+            38.831231
+          ],
+          [
+            -77.118057,
+            38.83123
+          ],
+          [
+            -77.118196,
+            38.831153
+          ],
+          [
+            -77.118974,
+            38.831963
+          ],
+          [
+            -77.119121,
+            38.832127
+          ],
+          [
+            -77.119219,
+            38.832205
+          ],
+          [
+            -77.119309,
+            38.832293
+          ],
+          [
+            -77.119381,
+            38.83238
+          ],
+          [
+            -77.119418,
+            38.832437
+          ],
+          [
+            -77.119455,
+            38.832511
+          ],
+          [
+            -77.119466,
+            38.832515
+          ],
+          [
+            -77.119476,
+            38.832509
+          ],
+          [
+            -77.119509,
+            38.832412
+          ],
+          [
+            -77.119509,
+            38.832406
+          ],
+          [
+            -77.119403,
+            38.832229
+          ],
+          [
+            -77.119285,
+            38.832067
+          ],
+          [
+            -77.119153,
+            38.831914
+          ],
+          [
+            -77.118771,
+            38.831507
+          ],
+          [
+            -77.118707,
+            38.831445
+          ],
+          [
+            -77.118637,
+            38.831388
+          ],
+          [
+            -77.118561,
+            38.831334
+          ],
+          [
+            -77.118459,
+            38.83127
+          ],
+          [
+            -77.118443,
+            38.831252
+          ],
+          [
+            -77.118431,
+            38.831223
+          ],
+          [
+            -77.11843,
+            38.831201
+          ],
+          [
+            -77.118437,
+            38.831178
+          ],
+          [
+            -77.11845,
+            38.831158
+          ],
+          [
+            -77.118477,
+            38.831137
+          ],
+          [
+            -77.11922,
+            38.830754
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10007 26-0422_DSUP2025-10007 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/0ae7385b-8e99-4de7-9440-8e4795e7fa7a.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10007 26-0422_DSUP2025-10007 Presentation REVISED 11.14.25 (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/36efa3c3-7921-41f6-98cd-0d50fded99b5.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Seven stories, 93 ft and up to 402 units on a wooded 4.07-acre lot beside the Del Pepper building; a 99-space parking reduction was also approved. The lot slopes more than 30 ft from southeast to northwest. The footprint is a guess: the northern 70% of the lot, shrunk until it is about 6,200 sq m (the floor area in the report divided by the story count). The site plan PDF was fetched but not read.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "groundElevationM": 37.9
+}

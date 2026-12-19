@@ -1,0 +1,306 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2023-04-15"
+  },
+  "credits": {
+    "developer": "Carr City Centers (MC Property LLC)"
+  },
+  "id": "montgomery-center",
+  "sourceIds": [
+    "15606",
+    "15853"
+  ],
+  "name": "Montgomery Center (300 Montgomery St)",
+  "caseNumbers": [
+    "DSUP2022-10021",
+    "MPA2023-00001"
+  ],
+  "address": "300, 312 & 320 Montgomery St; 805-815 N Royal St; 806 & 816 N Fairfax St",
+  "neighborhood": "Old Town North",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-04-15",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 6-0 on 2023-03-30)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 327,
+    "retailSqFt": 25273
+  },
+  "heightFt": 108,
+  "stories": 8,
+  "structures": [
+    {
+      "name": "Madison, Fairfax and Royal Street frontages: eight stories",
+      "heightFt": 108,
+      "stories": 8
+    },
+    {
+      "name": "Mid-block: six stories (some 89 ft)",
+      "heightFt": 74,
+      "stories": 6
+    },
+    {
+      "name": "Montgomery Street frontage: four stories",
+      "heightFt": 53,
+      "stories": 4
+    }
+  ],
+  "masses": [
+    {
+      "name": "Eight-story mass (south, Madison St side)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041759,
+              38.812687
+            ],
+            [
+              -77.040952,
+              38.812587
+            ],
+            [
+              -77.04087,
+              38.812976
+            ],
+            [
+              -77.041699,
+              38.812976
+            ],
+            [
+              -77.041759,
+              38.812687
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 32.9,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "One-story arts and cultural anchor",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041691,
+              38.813012
+            ],
+            [
+              -77.040863,
+              38.813012
+            ],
+            [
+              -77.040848,
+              38.813083
+            ],
+            [
+              -77.041676,
+              38.813083
+            ],
+            [
+              -77.041691,
+              38.813012
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10,
+      "use": "civic",
+      "roof": "flat"
+    },
+    {
+      "name": "Six-story mass (mid-block)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041669,
+              38.813119
+            ],
+            [
+              -77.040996,
+              38.813119
+            ],
+            [
+              -77.041039,
+              38.813126
+            ],
+            [
+              -77.041047,
+              38.813134
+            ],
+            [
+              -77.04105,
+              38.813141
+            ],
+            [
+              -77.041013,
+              38.813318
+            ],
+            [
+              -77.041627,
+              38.813318
+            ],
+            [
+              -77.041669,
+              38.813119
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.6,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Four-story mass (north, Montgomery St side)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041619,
+              38.813354
+            ],
+            [
+              -77.041005,
+              38.813354
+            ],
+            [
+              -77.040967,
+              38.813541
+            ],
+            [
+              -77.041564,
+              38.813615
+            ],
+            [
+              -77.041619,
+              38.813354
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.2,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.041797,
+            38.812674
+          ],
+          [
+            -77.041795,
+            38.812667
+          ],
+          [
+            -77.041788,
+            38.812663
+          ],
+          [
+            -77.040935,
+            38.812558
+          ],
+          [
+            -77.040924,
+            38.812562
+          ],
+          [
+            -77.040807,
+            38.813115
+          ],
+          [
+            -77.04081,
+            38.813122
+          ],
+          [
+            -77.040816,
+            38.813124
+          ],
+          [
+            -77.041013,
+            38.813149
+          ],
+          [
+            -77.040929,
+            38.813554
+          ],
+          [
+            -77.040931,
+            38.813561
+          ],
+          [
+            -77.040938,
+            38.813565
+          ],
+          [
+            -77.041582,
+            38.813644
+          ],
+          [
+            -77.041593,
+            38.81364
+          ],
+          [
+            -77.041797,
+            38.812674
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10021 23-0985_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/9b910164-a7cf-467e-a4f3-de670d0dd927.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10021 23-0985_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/a1966951-5e8d-4a54-a37a-6b68e7bd3cb5.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. One building of four to eight stories with 327 units, 25,273 sq ft of retail and a one-story arts anchor with a 31-ft clear interior (a venue for about 600 people), over two levels of underground garage. The Master Plan amendment raised the height limit on the northern third to 53 ft. The report gives heights of 53 ft on Montgomery St, 108 ft on Madison, Fairfax and Royal Sts, and mostly 74 ft (some 89 ft) mid-block. The masses are drawn as north-south slices of the eight lots (low in the north, rising to the south), which ignores the courtyards and the real outline. The lots add up to 77,711 sq ft against a plan area of 87,187 sq ft. The arts anchor height of 10 m is assumed. The status is from the 2023 approval and no construction report was checked.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "structures",
+      "groundElevationM"
+    ]
+  },
+  "groundElevationM": -23.9
+}

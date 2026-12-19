@@ -1,0 +1,352 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2023-02-25",
+    "constructionStart": "2025-11-12"
+  },
+  "credits": {
+    "developer": "Alexandria Redevelopment and Housing Authority; Fairstead; The Communities Group"
+  },
+  "id": "samuel-madden-homes",
+  "sourceIds": [
+    "15461",
+    "15671"
+  ],
+  "name": "Samuel Madden Homes redevelopment (899 & 999 N. Henry St)",
+  "caseNumbers": [
+    "DSUP2022-10020",
+    "MPA2022-00006",
+    "REZ2022-00009"
+  ],
+  "address": "899 & 999 N Henry St",
+  "neighborhood": "Braddock",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-02-25",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2023-02-07)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-11-12",
+      "note": "News and city reports: groundbreaking ceremony for phase one (the north building) on 2025-11-12"
+    }
+  ],
+  "program": {
+    "residentialUnits": 532,
+    "retailSqFt": 13336
+  },
+  "heightFt": 77,
+  "stories": 6,
+  "structures": [
+    {
+      "name": "North building (999 N. Henry): all affordable, phase one",
+      "heightFt": 77,
+      "stories": 6
+    },
+    {
+      "name": "South building (899 N. Henry): retail, day care and mixed income",
+      "heightFt": 77,
+      "stories": 6
+    }
+  ],
+  "masses": [
+    {
+      "name": "South building (899 N. Henry)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.048755,
+              38.813633
+            ],
+            [
+              -77.048585,
+              38.81444
+            ],
+            [
+              -77.049251,
+              38.814524
+            ],
+            [
+              -77.049419,
+              38.81372
+            ],
+            [
+              -77.048755,
+              38.813633
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 23.5,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "North building (999 N. Henry)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.049041,
+              38.815771
+            ],
+            [
+              -77.049067,
+              38.815632
+            ],
+            [
+              -77.049237,
+              38.814821
+            ],
+            [
+              -77.048481,
+              38.814727
+            ],
+            [
+              -77.048479,
+              38.814797
+            ],
+            [
+              -77.048481,
+              38.814852
+            ],
+            [
+              -77.048497,
+              38.814961
+            ],
+            [
+              -77.048509,
+              38.81501
+            ],
+            [
+              -77.048534,
+              38.815084
+            ],
+            [
+              -77.048583,
+              38.815192
+            ],
+            [
+              -77.048645,
+              38.815293
+            ],
+            [
+              -77.048952,
+              38.815691
+            ],
+            [
+              -77.048974,
+              38.815722
+            ],
+            [
+              -77.048998,
+              38.815767
+            ],
+            [
+              -77.049041,
+              38.815771
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 23.5,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.048677,
+            38.813537
+          ],
+          [
+            -77.048668,
+            38.813538
+          ],
+          [
+            -77.048664,
+            38.813544
+          ],
+          [
+            -77.048464,
+            38.814506
+          ],
+          [
+            -77.048472,
+            38.814511
+          ],
+          [
+            -77.04933,
+            38.814619
+          ],
+          [
+            -77.049338,
+            38.814618
+          ],
+          [
+            -77.049343,
+            38.814612
+          ],
+          [
+            -77.049541,
+            38.813655
+          ],
+          [
+            -77.049532,
+            38.813649
+          ],
+          [
+            -77.048677,
+            38.813537
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.048949,
+            38.815795
+          ],
+          [
+            -77.048962,
+            38.815805
+          ],
+          [
+            -77.048982,
+            38.815813
+          ],
+          [
+            -77.049037,
+            38.815819
+          ],
+          [
+            -77.049074,
+            38.815813
+          ],
+          [
+            -77.04909,
+            38.815805
+          ],
+          [
+            -77.049097,
+            38.815795
+          ],
+          [
+            -77.049127,
+            38.815639
+          ],
+          [
+            -77.049304,
+            38.814785
+          ],
+          [
+            -77.049295,
+            38.81478
+          ],
+          [
+            -77.048431,
+            38.814675
+          ],
+          [
+            -77.048425,
+            38.814682
+          ],
+          [
+            -77.048418,
+            38.814778
+          ],
+          [
+            -77.048419,
+            38.814835
+          ],
+          [
+            -77.048427,
+            38.814912
+          ],
+          [
+            -77.04845,
+            38.81502
+          ],
+          [
+            -77.048475,
+            38.815097
+          ],
+          [
+            -77.048499,
+            38.815154
+          ],
+          [
+            -77.048537,
+            38.815228
+          ],
+          [
+            -77.048592,
+            38.815316
+          ],
+          [
+            -77.0489,
+            38.815715
+          ],
+          [
+            -77.048919,
+            38.815742
+          ],
+          [
+            -77.048949,
+            38.815795
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10020 23-0803_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/a9d10097-0341-4535-a5b4-6d207fe13006.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10020 23-0803_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/7152d47b-be19-4acf-8400-e3ac5bf358a2.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 532 apartments in two six-story buildings (326 of them deeply affordable); the 326 the triage script read is the affordable count. Heights are 72 to 77 ft for the north building and 75 ft or so for the south; 77 ft is used for both. The staff report also lists 13,336 sq ft of retail, a 13,540 sq ft day care, a restaurant, a medical care facility and a fitness center in the south building. Construction status is from news reports of the 2025-11-12 groundbreaking for phase one (a roughly 207-unit north building); the south building may not have started, and the staff report said the permit expired 2026-02-25 if work had not begun. Confirm with the permit search. The footprints are each lot shrunk to about 4,500 to 5,300 sq m, so they are placeholders; the north-building lot is one of several 999 N. Henry records in the city layer, chosen because its area fits the plan.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "status",
+      "dates.constructionStart",
+      "groundElevationM"
+    ]
+  },
+  "groundElevationM": -18.1
+}

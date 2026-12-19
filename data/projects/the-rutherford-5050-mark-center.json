@@ -1,0 +1,324 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2023-06-17"
+  },
+  "credits": {
+    "developer": "Mark Center Residential, LLC"
+  },
+  "id": "the-rutherford-5050-mark-center",
+  "sourceIds": [
+    "15769",
+    "16097",
+    "18885",
+    "19142"
+  ],
+  "name": "The Rutherford (5050 Mark Center Dr, formerly 5000 Seminary Rd)",
+  "caseNumbers": [
+    "DSUP2022-10027",
+    "DSUP2026-10005"
+  ],
+  "address": "5050 Mark Center Dr",
+  "neighborhood": "Mark Center",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-06-17",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2023-06-06)"
+    },
+    {
+      "status": "approved",
+      "date": "2026-05-05",
+      "note": "Planning Commission recommended a three-year extension (DSUP2026-10005) on the consent calendar; the Council action of 2026-05-16 was not read. If approved, the permit expires 2029-05-16."
+    }
+  ],
+  "program": {
+    "residentialUnits": 367
+  },
+  "heightFt": 86,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story residential building over a mostly below-grade garage",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.119066,
+              38.832749
+            ],
+            [
+              -77.118911,
+              38.832508
+            ],
+            [
+              -77.118853,
+              38.832428
+            ],
+            [
+              -77.118764,
+              38.832316
+            ],
+            [
+              -77.118476,
+              38.832021
+            ],
+            [
+              -77.11819,
+              38.831733
+            ],
+            [
+              -77.118172,
+              38.831723
+            ],
+            [
+              -77.11813,
+              38.831714
+            ],
+            [
+              -77.118087,
+              38.83172
+            ],
+            [
+              -77.117448,
+              38.832059
+            ],
+            [
+              -77.117589,
+              38.832059
+            ],
+            [
+              -77.117635,
+              38.832063
+            ],
+            [
+              -77.117679,
+              38.832074
+            ],
+            [
+              -77.117719,
+              38.832091
+            ],
+            [
+              -77.117755,
+              38.832114
+            ],
+            [
+              -77.117784,
+              38.832142
+            ],
+            [
+              -77.118342,
+              38.83281
+            ],
+            [
+              -77.118983,
+              38.832745
+            ],
+            [
+              -77.119027,
+              38.832744
+            ],
+            [
+              -77.119066,
+              38.832749
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 26.2,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.116822,
+            38.832145
+          ],
+          [
+            -77.116816,
+            38.832151
+          ],
+          [
+            -77.116818,
+            38.832157
+          ],
+          [
+            -77.116978,
+            38.832358
+          ],
+          [
+            -77.116985,
+            38.832362
+          ],
+          [
+            -77.116993,
+            38.832361
+          ],
+          [
+            -77.117233,
+            38.832249
+          ],
+          [
+            -77.117582,
+            38.832249
+          ],
+          [
+            -77.118222,
+            38.833012
+          ],
+          [
+            -77.11901,
+            38.832934
+          ],
+          [
+            -77.119109,
+            38.83299
+          ],
+          [
+            -77.11913,
+            38.833106
+          ],
+          [
+            -77.119135,
+            38.833112
+          ],
+          [
+            -77.119141,
+            38.833114
+          ],
+          [
+            -77.119535,
+            38.833025
+          ],
+          [
+            -77.119543,
+            38.833019
+          ],
+          [
+            -77.119537,
+            38.833003
+          ],
+          [
+            -77.119501,
+            38.832937
+          ],
+          [
+            -77.119458,
+            38.832873
+          ],
+          [
+            -77.11941,
+            38.832812
+          ],
+          [
+            -77.119341,
+            38.832735
+          ],
+          [
+            -77.119286,
+            38.832665
+          ],
+          [
+            -77.119125,
+            38.832417
+          ],
+          [
+            -77.119063,
+            38.832332
+          ],
+          [
+            -77.118964,
+            38.832207
+          ],
+          [
+            -77.11867,
+            38.831905
+          ],
+          [
+            -77.118373,
+            38.831606
+          ],
+          [
+            -77.118321,
+            38.831572
+          ],
+          [
+            -77.118258,
+            38.831545
+          ],
+          [
+            -77.118184,
+            38.831528
+          ],
+          [
+            -77.118112,
+            38.831524
+          ],
+          [
+            -77.118036,
+            38.831533
+          ],
+          [
+            -77.117964,
+            38.831556
+          ],
+          [
+            -77.117548,
+            38.831778
+          ],
+          [
+            -77.117131,
+            38.831996
+          ],
+          [
+            -77.116822,
+            38.832145
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10027 23-1229_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/d4e6ab5e-e49f-47fe-bfab-415f001a9034.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2026-10005 DSUP2026-10005 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/5eb19e7c-be05-40f3-850e-1bb33426728c.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. One project with two cases: DSUP2022-10027 (approved 2023) and its 2026 extension DSUP2026-10005, which the triage script listed separately; the 420 units it read for the first case is the zoning cap on the site, and the report gives 367 (25 committed affordable). Seven stories, no more than 86 ft (the zone allows 100 ft), with 18-ft penthouses, on a lot behind the Hilton. The site drops about 20 ft. The existing 82,750 sq ft of buildings on the lot are shown as demolished. The footprint is the lot shrunk until it is about 7,500 sq m, so shape and position are placeholders. No construction report was checked.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "groundElevationM": 38.4
+}

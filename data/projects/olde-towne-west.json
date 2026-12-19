@@ -1,0 +1,158 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2025-12-13"
+  },
+  "credits": {},
+  "id": "olde-towne-west",
+  "sourceIds": [
+    "18486",
+    "18667"
+  ],
+  "name": "Olde Towne West (598 S. Alfred St)",
+  "caseNumbers": [
+    "DSUP2025-10022",
+    "REZ2025-00004"
+  ],
+  "address": "598 S Alfred St",
+  "neighborhood": "Old Town",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-12-13",
+      "note": "City Council approved the Planning Commission recommendations for the rezoning and the DSUP (PC voted 7-0 on 2025-12-02)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 145
+  },
+  "heightFt": 44.8,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story multi-unit building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.04945,
+              38.800076
+            ],
+            [
+              -77.049357,
+              38.800509
+            ],
+            [
+              -77.049984,
+              38.800589
+            ],
+            [
+              -77.050078,
+              38.800151
+            ],
+            [
+              -77.04945,
+              38.800076
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.049358,
+            38.799965
+          ],
+          [
+            -77.04935,
+            38.799967
+          ],
+          [
+            -77.049345,
+            38.799973
+          ],
+          [
+            -77.049215,
+            38.800581
+          ],
+          [
+            -77.049217,
+            38.800588
+          ],
+          [
+            -77.049224,
+            38.800591
+          ],
+          [
+            -77.050076,
+            38.8007
+          ],
+          [
+            -77.050086,
+            38.800697
+          ],
+          [
+            -77.050221,
+            38.800078
+          ],
+          [
+            -77.050219,
+            38.800071
+          ],
+          [
+            -77.050211,
+            38.800068
+          ],
+          [
+            -77.049358,
+            38.799965
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10022 26-0525_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/fcc44bf8-beb7-4982-8dbc-b851a2207333.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10022 26-0525_ Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/8c1cd059-c3d3-4742-8496-2067b3e1b554.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. All 145 units are affordable; the existing 34 apartments are replaced. Four stories at 44 ft 10 in (the zone allows 45 to 55 ft). The triage script read 220 units from this case; the staff report says 145, which is used here. The footprint is the lot shrunk until it is about 2,700 sq m, so shape and position are placeholders. The staff report also describes phasing with the Heritage at Old Town blocks nearby (DSUP2020-10032), which is not modeled. The city layer shows one 56,096 sq ft parcel at this address, and the report says the project covers three lots, so the site may be larger.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "groundElevationM": -24.1
+}

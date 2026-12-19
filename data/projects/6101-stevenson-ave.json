@@ -1,0 +1,262 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2024-06-15"
+  },
+  "credits": {
+    "developer": "SP Stevenson, LLC"
+  },
+  "id": "6101-stevenson-ave",
+  "sourceIds": [
+    "16915",
+    "17123"
+  ],
+  "name": "6101 & 6125 Stevenson Ave (Stevenson multi-unit)",
+  "caseNumbers": [
+    "DSUP2024-10001",
+    "MPA2024-00001",
+    "REZ2024-00002"
+  ],
+  "address": "6101 & 6125 Stevenson Ave",
+  "neighborhood": "Landmark/Van Dorn",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-06-15",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2024-06-04); the Council minutes list items by number, and this one was taken on a separate motion"
+    }
+  ],
+  "program": {
+    "residentialUnits": 270,
+    "parkingSpaces": 340
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story residential building with garage",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.139451,
+              38.813221
+            ],
+            [
+              -77.138115,
+              38.813158
+            ],
+            [
+              -77.138097,
+              38.813376
+            ],
+            [
+              -77.138135,
+              38.813387
+            ],
+            [
+              -77.138164,
+              38.813401
+            ],
+            [
+              -77.138377,
+              38.813532
+            ],
+            [
+              -77.138391,
+              38.813547
+            ],
+            [
+              -77.138401,
+              38.813564
+            ],
+            [
+              -77.13843,
+              38.813632
+            ],
+            [
+              -77.139091,
+              38.813593
+            ],
+            [
+              -77.139136,
+              38.813597
+            ],
+            [
+              -77.139156,
+              38.813554
+            ],
+            [
+              -77.139188,
+              38.813497
+            ],
+            [
+              -77.139226,
+              38.813441
+            ],
+            [
+              -77.139258,
+              38.813399
+            ],
+            [
+              -77.139343,
+              38.81331
+            ],
+            [
+              -77.139395,
+              38.813264
+            ],
+            [
+              -77.139451,
+              38.813221
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.139829,
+            38.813151
+          ],
+          [
+            -77.139835,
+            38.813142
+          ],
+          [
+            -77.139833,
+            38.813137
+          ],
+          [
+            -77.139825,
+            38.813134
+          ],
+          [
+            -77.137999,
+            38.813048
+          ],
+          [
+            -77.137991,
+            38.813052
+          ],
+          [
+            -77.137989,
+            38.813056
+          ],
+          [
+            -77.137957,
+            38.81344
+          ],
+          [
+            -77.137965,
+            38.813447
+          ],
+          [
+            -77.138083,
+            38.813484
+          ],
+          [
+            -77.138275,
+            38.8136
+          ],
+          [
+            -77.138334,
+            38.813735
+          ],
+          [
+            -77.138342,
+            38.813741
+          ],
+          [
+            -77.139099,
+            38.813697
+          ],
+          [
+            -77.139216,
+            38.813729
+          ],
+          [
+            -77.139224,
+            38.813723
+          ],
+          [
+            -77.139273,
+            38.813606
+          ],
+          [
+            -77.139317,
+            38.813529
+          ],
+          [
+            -77.13937,
+            38.813456
+          ],
+          [
+            -77.139445,
+            38.813377
+          ],
+          [
+            -77.139518,
+            38.813315
+          ],
+          [
+            -77.139614,
+            38.813252
+          ],
+          [
+            -77.139706,
+            38.813204
+          ],
+          [
+            -77.139829,
+            38.813151
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10001 DSUP2024-10001 Staff Report (Board of Architectural Review Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/08c6b17e-76e9-46d4-90dc-1c2377bd8205.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10001 24-2254_DSUP2024-10001 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/dd361deb-388d-4817-9c00-44eb55a06629.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Seven stories, 85 ft (a height increase from 77 ft by special use permit), 270 units and a 340-space garage on two lots (1.97 acres) that now hold an office building. The lots fall about 36 ft from east to west. The triage script listed this without a story count; the staff report gives seven. The footprint is the two lots shrunk until it is about 4,300 sq m, so it is a placeholder.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "groundElevationM": 30.3
+}

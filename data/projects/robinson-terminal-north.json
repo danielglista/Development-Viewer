@@ -1,0 +1,485 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2025-06-14"
+  },
+  "credits": {},
+  "id": "robinson-terminal-north",
+  "sourceIds": [
+    "17576",
+    "18181"
+  ],
+  "name": "Robinson Terminal North (500 & 501 N. Union St)",
+  "caseNumbers": [
+    "DSUP2024-10009"
+  ],
+  "address": "500 & 501 N Union St",
+  "neighborhood": "Old Town",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-06-14",
+      "note": "City Council approved the Planning Commission recommendation with changes to several conditions (PC voted 7-0 on 2025-06-04)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 73,
+    "retailSqFt": 15000
+  },
+  "heightFt": 50,
+  "stories": 5,
+  "structures": [
+    {
+      "name": "West Building (500 N. Union): five stories, 38 units",
+      "heightFt": 50,
+      "stories": 5
+    },
+    {
+      "name": "East Building (501 N. Union): two four-story wings, 35 units",
+      "heightFt": 50,
+      "stories": 4
+    }
+  ],
+  "masses": [
+    {
+      "name": "West Building (five stories, on the existing slab)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039758,
+              38.808949
+            ],
+            [
+              -77.039425,
+              38.808905
+            ],
+            [
+              -77.039239,
+              38.809757
+            ],
+            [
+              -77.039244,
+              38.809774
+            ],
+            [
+              -77.039258,
+              38.809788
+            ],
+            [
+              -77.039279,
+              38.809795
+            ],
+            [
+              -77.039562,
+              38.809832
+            ],
+            [
+              -77.039758,
+              38.808949
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "East Building, north wing (four stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.03903,
+              38.809423
+            ],
+            [
+              -77.038657,
+              38.809423
+            ],
+            [
+              -77.038657,
+              38.809827
+            ],
+            [
+              -77.038774,
+              38.809862
+            ],
+            [
+              -77.038823,
+              38.809863
+            ],
+            [
+              -77.038903,
+              38.809851
+            ],
+            [
+              -77.038944,
+              38.809857
+            ],
+            [
+              -77.03903,
+              38.809423
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East Building, south wing (four stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039142,
+              38.808858
+            ],
+            [
+              -77.038657,
+              38.808798
+            ],
+            [
+              -77.038657,
+              38.809234
+            ],
+            [
+              -77.039067,
+              38.809234
+            ],
+            [
+              -77.039142,
+              38.808858
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East Building, one-story entry hyphen",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039057,
+              38.809288
+            ],
+            [
+              -77.038657,
+              38.809288
+            ],
+            [
+              -77.038657,
+              38.809369
+            ],
+            [
+              -77.039041,
+              38.809369
+            ],
+            [
+              -77.039057,
+              38.809288
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 4.6,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.039421,
+            38.808857
+          ],
+          [
+            -77.039403,
+            38.808859
+          ],
+          [
+            -77.039386,
+            38.808866
+          ],
+          [
+            -77.039374,
+            38.808876
+          ],
+          [
+            -77.039366,
+            38.80889
+          ],
+          [
+            -77.039178,
+            38.809752
+          ],
+          [
+            -77.039179,
+            38.809769
+          ],
+          [
+            -77.039188,
+            38.809792
+          ],
+          [
+            -77.039204,
+            38.809813
+          ],
+          [
+            -77.039225,
+            38.809827
+          ],
+          [
+            -77.039252,
+            38.809839
+          ],
+          [
+            -77.039604,
+            38.809885
+          ],
+          [
+            -77.039613,
+            38.809878
+          ],
+          [
+            -77.039826,
+            38.808916
+          ],
+          [
+            -77.039817,
+            38.808909
+          ],
+          [
+            -77.039421,
+            38.808857
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.038763,
+            38.809898
+          ],
+          [
+            -77.038826,
+            38.809899
+          ],
+          [
+            -77.038907,
+            38.809887
+          ],
+          [
+            -77.038971,
+            38.809897
+          ],
+          [
+            -77.038977,
+            38.809896
+          ],
+          [
+            -77.038983,
+            38.809891
+          ],
+          [
+            -77.039187,
+            38.808869
+          ],
+          [
+            -77.039192,
+            38.808832
+          ],
+          [
+            -77.039183,
+            38.808827
+          ],
+          [
+            -77.038204,
+            38.808707
+          ],
+          [
+            -77.03818,
+            38.808738
+          ],
+          [
+            -77.038161,
+            38.808776
+          ],
+          [
+            -77.03808,
+            38.808894
+          ],
+          [
+            -77.038048,
+            38.808912
+          ],
+          [
+            -77.03802,
+            38.80895
+          ],
+          [
+            -77.038016,
+            38.808988
+          ],
+          [
+            -77.038018,
+            38.809059
+          ],
+          [
+            -77.038031,
+            38.809109
+          ],
+          [
+            -77.038016,
+            38.809165
+          ],
+          [
+            -77.037999,
+            38.809273
+          ],
+          [
+            -77.037999,
+            38.809311
+          ],
+          [
+            -77.037981,
+            38.809346
+          ],
+          [
+            -77.037949,
+            38.809387
+          ],
+          [
+            -77.03794,
+            38.809425
+          ],
+          [
+            -77.03794,
+            38.809448
+          ],
+          [
+            -77.037929,
+            38.809465
+          ],
+          [
+            -77.037932,
+            38.809487
+          ],
+          [
+            -77.03794,
+            38.809511
+          ],
+          [
+            -77.03798,
+            38.809559
+          ],
+          [
+            -77.037982,
+            38.809619
+          ],
+          [
+            -77.037992,
+            38.809659
+          ],
+          [
+            -77.038009,
+            38.809696
+          ],
+          [
+            -77.038018,
+            38.809702
+          ],
+          [
+            -77.038272,
+            38.809731
+          ],
+          [
+            -77.038281,
+            38.809743
+          ],
+          [
+            -77.038334,
+            38.809789
+          ],
+          [
+            -77.038383,
+            38.809811
+          ],
+          [
+            -77.038413,
+            38.809834
+          ],
+          [
+            -77.038468,
+            38.809844
+          ],
+          [
+            -77.038615,
+            38.809854
+          ],
+          [
+            -77.038763,
+            38.809898
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10009 DSUP2024-10009 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/19749f39-9541-4764-9c3c-c3f490f67b4d.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10009 DSUP2024-10009 Presentation_Revised (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/775064fb-0145-4a46-8814-413d07b5270a.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Two mixed-use buildings with 73 units (38 west, 35 east) and three restaurants on a 3.2-acre waterfront site, plus over an acre of open space. The East Building needed a height increase from 30 to 50 ft; the West Building has a rooftop elevator overrun up to 20 ft. The triage script read 50 ft as the height of the whole project; the west is five stories and the east two four-story wings. The wings and hyphen are drawn in the western 45% of the east lot (nearest N. Union St), which is a guess from the description, as the 214 MB site plan was too large to fetch. Restaurant area is 11,000 sq ft west plus about 4,000 sq ft east.",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "program.retailSqFt",
+      "groundElevationM"
+    ]
+  },
+  "groundElevationM": -29.7
+}

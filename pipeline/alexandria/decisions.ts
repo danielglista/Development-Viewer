@@ -91,7 +91,7 @@ for (const caseNumber of wanted) {
     const outcome = note.startsWith('(item found') ? 'no-record' : outcomeOf(note);
     if (isCouncil) council = outcome;
     console.log(`  ${date ?? 'no agenda date'}  ${body}  matter ${m.MatterId}`);
-    console.log(`    ${note ? `minutes: ${note.slice(0, 300)}` : date ? 'not found in the events on its agenda date: deferred, rescheduled or not yet heard' : 'never given an agenda date'}`);
+    console.log(`    ${note ? `minutes: ${note.slice(0, Number(process.env.NOTE_CHARS ?? 300))}` : date ? 'not found in the events on its agenda date: deferred, rescheduled or not yet heard' : 'never given an agenda date'}`);
     if (quoted && isCouncil) console.log(`    Planning Commission action (from the Council item): ${quoted}`);
     if (docket) console.log(`    docket: ${docket}`);
     report.push({ caseNumber, matter: m.MatterId, body, date, outcome, minutes: note || null, planningCommission: isCouncil ? quoted || null : null, docket: docket || null });

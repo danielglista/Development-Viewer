@@ -1,0 +1,331 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "dates": {
+    "approved": "2025-04-26"
+  },
+  "credits": {},
+  "id": "1900-n-beauregard-adams-neighborhood",
+  "sourceIds": [
+    "17738",
+    "17922"
+  ],
+  "name": "1900 N. Beauregard St (Adams Neighborhood)",
+  "caseNumbers": [
+    "DSUP2024-10011",
+    "ENC2024-00007"
+  ],
+  "address": "1900 N Beauregard St",
+  "neighborhood": "Alexandria West",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-04-26",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2025-04-01)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 345
+  },
+  "heightFt": 85,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story residential building (three connected masses)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.121502,
+              38.833798
+            ],
+            [
+              -77.121224,
+              38.833858
+            ],
+            [
+              -77.12105,
+              38.833889
+            ],
+            [
+              -77.120882,
+              38.833914
+            ],
+            [
+              -77.120798,
+              38.833947
+            ],
+            [
+              -77.120739,
+              38.833962
+            ],
+            [
+              -77.120434,
+              38.834001
+            ],
+            [
+              -77.120425,
+              38.83402
+            ],
+            [
+              -77.120403,
+              38.834048
+            ],
+            [
+              -77.120375,
+              38.834072
+            ],
+            [
+              -77.12034,
+              38.834091
+            ],
+            [
+              -77.120302,
+              38.834105
+            ],
+            [
+              -77.120253,
+              38.834113
+            ],
+            [
+              -77.120262,
+              38.834156
+            ],
+            [
+              -77.120323,
+              38.834153
+            ],
+            [
+              -77.120363,
+              38.834157
+            ],
+            [
+              -77.120401,
+              38.834168
+            ],
+            [
+              -77.120436,
+              38.834184
+            ],
+            [
+              -77.120466,
+              38.834205
+            ],
+            [
+              -77.120491,
+              38.83423
+            ],
+            [
+              -77.120512,
+              38.834268
+            ],
+            [
+              -77.120542,
+              38.834297
+            ],
+            [
+              -77.120559,
+              38.834325
+            ],
+            [
+              -77.12057,
+              38.834356
+            ],
+            [
+              -77.120597,
+              38.834486
+            ],
+            [
+              -77.121741,
+              38.834386
+            ],
+            [
+              -77.121719,
+              38.834271
+            ],
+            [
+              -77.121502,
+              38.833798
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.120411,
+            38.834667
+          ],
+          [
+            -77.120415,
+            38.834673
+          ],
+          [
+            -77.120424,
+            38.834674
+          ],
+          [
+            -77.121981,
+            38.834538
+          ],
+          [
+            -77.121989,
+            38.834534
+          ],
+          [
+            -77.121992,
+            38.834528
+          ],
+          [
+            -77.121934,
+            38.834228
+          ],
+          [
+            -77.12164,
+            38.833588
+          ],
+          [
+            -77.121635,
+            38.833585
+          ],
+          [
+            -77.121626,
+            38.833585
+          ],
+          [
+            -77.12142,
+            38.833638
+          ],
+          [
+            -77.121172,
+            38.833691
+          ],
+          [
+            -77.121006,
+            38.833721
+          ],
+          [
+            -77.120813,
+            38.833749
+          ],
+          [
+            -77.1207,
+            38.833793
+          ],
+          [
+            -77.120415,
+            38.83383
+          ],
+          [
+            -77.120308,
+            38.833812
+          ],
+          [
+            -77.120209,
+            38.833826
+          ],
+          [
+            -77.120202,
+            38.83383
+          ],
+          [
+            -77.120201,
+            38.833836
+          ],
+          [
+            -77.120223,
+            38.833942
+          ],
+          [
+            -77.12001,
+            38.833962
+          ],
+          [
+            -77.120003,
+            38.833965
+          ],
+          [
+            -77.12,
+            38.833972
+          ],
+          [
+            -77.120073,
+            38.834322
+          ],
+          [
+            -77.120085,
+            38.834336
+          ],
+          [
+            -77.120108,
+            38.834346
+          ],
+          [
+            -77.120303,
+            38.834326
+          ],
+          [
+            -77.120317,
+            38.834391
+          ],
+          [
+            -77.120326,
+            38.834395
+          ],
+          [
+            -77.120354,
+            38.834392
+          ],
+          [
+            -77.120411,
+            38.834667
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10011 DSUP2024-10011 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/09222084-f970-4be2-8f31-6267aa37c025.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10011 DSUP2024-10011 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/32356604-2719-46ff-828f-bcd3d528e48f.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. A six-story, 345-unit building replaces an office building. The zoning limit is 85 ft (110 ft was allowed for the south part under the old plan), and the proposed height row in the staff report did not extract cleanly, so 85 ft is the limit, not a confirmed proposed height. The report describes three masses (A, B and a more industrial C at the west end) joined by a glass bridge; the footprint is a single shape, the lot shrunk until it is about 6,200 sq m (residential floor area over six stories plus garage).",
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "heightFt",
+      "groundElevationM"
+    ]
+  },
+  "groundElevationM": 42.9
+}
