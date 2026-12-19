@@ -1,5 +1,9 @@
 {
   "id": "crystal-towers-3",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19608"
+  ],
   "name": "Crystal Towers 3 (1600 S Eads St)",
   "caseNumbers": [
     "SPLA22-00018",
@@ -7,7 +11,7 @@
   ],
   "address": "1600 S Eads St",
   "neighborhood": "Pentagon City",
-  "status": "approved",
+  "status": "expired",
   "statusHistory": [
     {
       "status": "proposed",
@@ -18,6 +22,11 @@
       "status": "approved",
       "date": "2023-06-10",
       "note": "Site plan date in county tracking"
+    },
+    {
+      "status": "expired",
+      "date": "2026-06-30",
+      "note": "County tracking: site plan amendment expired"
     }
   ],
   "dates": {
@@ -63,7 +72,7 @@
       "masses (position inside the Crystal Towers block is a guess)"
     ]
   },
-  "notes": "EXPIRED: county tracking lists this site plan amendment as expired on 30 Jun 2026, so nothing is expected to be built as shown. The schema has no expired status, so it is recorded as approved. Proposal: a 10-story, about 132 ft residential building (209 units, 8,586 sf ground-floor retail) plus a one-story retail building 16-22 ft high (19,315 sf), added to the existing Crystal Towers complex, which stays. Tracking gives 205,101 sf of residential and about 28,076 sf of retail in total, which is used for retail. The slides do not say where on the block the new buildings go; the masses are placed on open ground (courtyard or parking) inside the two parcels and are a guess. Demolition is limited to those two footprints because the existing towers remain.",
+  "notes": "EXPIRED: county tracking lists this site plan amendment as expired on 30 Jun 2026, so nothing is expected to be built as shown. Proposal: a 10-story, about 132 ft residential building (209 units, 8,586 sf ground-floor retail) plus a one-story retail building 16-22 ft high (19,315 sf), added to the existing Crystal Towers complex, which stays. Tracking gives 205,101 sf of residential and about 28,076 sf of retail in total, which is used for retail. The slides do not say where on the block the new buildings go; the masses are placed on open ground (courtyard or parking) inside the two parcels and are a guess. Demolition is limited to those two footprints because the existing towers remain.",
   "structures": [
     {
       "name": "Residential building",

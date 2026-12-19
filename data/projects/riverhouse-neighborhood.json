@@ -1,5 +1,12 @@
 {
   "id": "riverhouse-neighborhood",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25381",
+    "25382",
+    "25383",
+    "25384"
+  ],
   "name": "RiverHouse Neighborhood (Pentagon City)",
   "caseNumbers": [
     "REZN22-00007",

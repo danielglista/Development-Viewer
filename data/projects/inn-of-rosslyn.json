@@ -1,5 +1,9 @@
 {
   "id": "inn-of-rosslyn",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25554"
+  ],
   "name": "Inn of Rosslyn (1601 Fairfax Dr)",
   "caseNumbers": [
     "SP-471",

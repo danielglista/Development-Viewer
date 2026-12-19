@@ -1,5 +1,9 @@
 {
   "id": "air-space-force-association",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "26010"
+  ],
   "name": "Air & Space Force Association Site (1501 Langston Blvd)",
   "caseNumbers": [
     "SPLA25-00018",

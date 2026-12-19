@@ -1,7 +1,12 @@
-// Fetches the county building footprints only when they have not been downloaded yet.
-import { existsSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+// Fetches the building footprints for each area only when they have not been downloaded yet.
+import { existsSync, renameSync } from 'node:fs';
+import type { Jurisdiction } from '../src/shared/schema.ts';
+import { downloadBuildings, SOURCES } from './buildings.ts';
 
-if (!existsSync('public/buildings.json')) {
-  execFileSync(process.execPath, ['pipeline/buildings.ts'], { stdio: 'inherit' });
+// The single-area file from before Alexandria was Arlington's.
+if (existsSync('public/buildings.json') && !existsSync('public/buildings-arlington.json')) {
+  renameSync('public/buildings.json', 'public/buildings-arlington.json');
 }
+
+const missing = (Object.keys(SOURCES) as Jurisdiction[]).filter((a) => !existsSync(`public/buildings-${a}.json`));
+if (missing.length) await downloadBuildings(missing);

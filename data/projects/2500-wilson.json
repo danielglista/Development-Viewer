@@ -1,5 +1,9 @@
 {
   "id": "2500-wilson",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25274"
+  ],
   "name": "2500 Wilson Boulevard",
   "caseNumbers": [
     "SPLA24-00034",

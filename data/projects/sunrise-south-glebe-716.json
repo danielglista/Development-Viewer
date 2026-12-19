@@ -1,5 +1,9 @@
 {
   "id": "sunrise-south-glebe-716",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19778"
+  ],
   "name": "Sunrise Senior Living (716 S Glebe Road)",
   "caseNumbers": [
     "SP-473",

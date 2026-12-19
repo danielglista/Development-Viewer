@@ -3,6 +3,9 @@
 Projects are added by asking Claude Code to write the file, then checking its facts yourself. There is no
 extraction script or editor.
 
+This page covers Arlington. Alexandria will use the same record and review steps with its own sources; see
+[ALEXANDRIA.md](ALEXANDRIA.md) (pilot built).
+
 ## 1. Gather sources (you)
 
 Download the county staff report or presentation into `data/pdfs/` (not committed) and note the page you got it

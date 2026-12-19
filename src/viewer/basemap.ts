@@ -1,8 +1,9 @@
 // Two base maps: Google photorealistic tiles (opt-in) or a keyless fallback built from
-// OpenStreetMap imagery and Arlington County building-height polygons.
+// OpenStreetMap imagery and each area's building polygons (heights estimated).
 import * as Cesium from 'cesium';
 import * as turf from '@turf/turf';
 import type { Project, Polygon } from '../shared/schema.ts';
+import { AREAS } from '../shared/areas.ts';
 
 export interface Basemap {
   /** Height that "grade" sits at on this base map. */
@@ -52,15 +53,15 @@ export async function googleBasemap(viewer: Cesium.Viewer, key: string): Promise
   };
 }
 
-// County-wide footprints, downloaded by `npm run data:buildings` (see pipeline/buildings.ts).
+// Footprints for every area, downloaded by `npm run data:buildings` (see pipeline/buildings.ts).
 interface Footprint {
   height: number; // metres
   ring: [number, number][]; // [lon, lat]
 }
 
-async function loadBuildings(): Promise<Footprint[]> {
-  const response = await fetch('/buildings.json');
-  if (!response.ok) throw new Error('buildings.json is missing. Run "npm run data:buildings".');
+async function loadArea(area: string): Promise<Footprint[]> {
+  const response = await fetch(`/buildings-${area}.json`);
+  if (!response.ok) throw new Error(`buildings-${area}.json is missing. Run "npm run data:buildings".`);
   const data: { scale: number; heights: number[]; rings: number[][] } = await response.json();
   return data.rings.map((deltas, i) => {
     const ring: [number, number][] = [];
@@ -73,6 +74,10 @@ async function loadBuildings(): Promise<Footprint[]> {
     }
     return { height: data.heights[i] * 0.3048, ring };
   });
+}
+
+async function loadBuildings(): Promise<Footprint[]> {
+  return (await Promise.all(Object.keys(AREAS).map(loadArea))).flat();
 }
 
 const CHUNK = 6000;

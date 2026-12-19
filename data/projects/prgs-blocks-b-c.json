@@ -1,0 +1,643 @@
+{
+  "id": "prgs-blocks-b-c",
+  "jurisdiction": "alexandria",
+  "sourceIds": [
+    "18306",
+    "18307",
+    "19228"
+  ],
+  "draft": true,
+  "name": "PRGS Blocks B and C (Potomac River Generating Station)",
+  "caseNumbers": [
+    "DSUP2025-10011",
+    "DSUP2025-10012"
+  ],
+  "address": "1300 N Royal St",
+  "neighborhood": "Old Town North",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-13",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2026-06-02), with added conditions on deconstruction sequence and phasing"
+    }
+  ],
+  "dates": {
+    "approved": "2026-06-13"
+  },
+  "program": {
+    "residentialUnits": 815,
+    "retailSqFt": 85000
+  },
+  "heightFt": 172,
+  "stories": 16,
+  "structures": [
+    {
+      "name": "Block B south (rental) tower: 12-story NW wing, 16-story SE wing",
+      "heightFt": 172,
+      "stories": 16
+    },
+    {
+      "name": "Block B north (condominium) tower",
+      "heightFt": 172,
+      "stories": 16
+    },
+    {
+      "name": "Block C rental tower (L-shaped)",
+      "heightFt": 172,
+      "stories": 16
+    },
+    {
+      "name": "Block C condominium tower (oval)",
+      "heightFt": 172,
+      "stories": 16
+    }
+  ],
+  "masses": [
+    {
+      "name": "Block B podium (2 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039654,
+              38.818971
+            ],
+            [
+              -77.039536,
+              38.818916
+            ],
+            [
+              -77.039518,
+              38.818533
+            ],
+            [
+              -77.039622,
+              38.817951
+            ],
+            [
+              -77.039725,
+              38.81789
+            ],
+            [
+              -77.040361,
+              38.818368
+            ],
+            [
+              -77.04028,
+              38.818468
+            ],
+            [
+              -77.039654,
+              38.818971
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9,
+      "use": "mixed"
+    },
+    {
+      "name": "Block B north tower (condominium)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039654,
+              38.818971
+            ],
+            [
+              -77.039536,
+              38.818916
+            ],
+            [
+              -77.039518,
+              38.818533
+            ],
+            [
+              -77.039744,
+              38.818535
+            ],
+            [
+              -77.039799,
+              38.818666
+            ],
+            [
+              -77.039935,
+              38.818746
+            ],
+            [
+              -77.039654,
+              38.818971
+            ]
+          ]
+        ]
+      },
+      "baseM": 9,
+      "topM": 52.4,
+      "use": "residential"
+    },
+    {
+      "name": "Block B south tower, NW wing (12 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.040166,
+              38.818561
+            ],
+            [
+              -77.039975,
+              38.818451
+            ],
+            [
+              -77.039962,
+              38.818252
+            ],
+            [
+              -77.040124,
+              38.81819
+            ],
+            [
+              -77.040361,
+              38.818368
+            ],
+            [
+              -77.040166,
+              38.818561
+            ]
+          ]
+        ]
+      },
+      "baseM": 9,
+      "topM": 39.3,
+      "use": "residential"
+    },
+    {
+      "name": "Block B south tower, SE wing (16 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039975,
+              38.818451
+            ],
+            [
+              -77.039684,
+              38.818199
+            ],
+            [
+              -77.039622,
+              38.817951
+            ],
+            [
+              -77.039725,
+              38.81789
+            ],
+            [
+              -77.040124,
+              38.81819
+            ],
+            [
+              -77.039962,
+              38.818252
+            ],
+            [
+              -77.039975,
+              38.818451
+            ]
+          ]
+        ]
+      },
+      "baseM": 9,
+      "topM": 52.4,
+      "use": "residential"
+    },
+    {
+      "name": "Block C podium, north part (1 story)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.040379,
+              38.819673
+            ],
+            [
+              -77.039758,
+              38.819177
+            ],
+            [
+              -77.040214,
+              38.818804
+            ],
+            [
+              -77.040668,
+              38.819145
+            ],
+            [
+              -77.040577,
+              38.819452
+            ],
+            [
+              -77.040379,
+              38.819673
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 6,
+      "use": "mixed"
+    },
+    {
+      "name": "Block C podium, south part (1 story)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.040921,
+              38.81923
+            ],
+            [
+              -77.040296,
+              38.81876
+            ],
+            [
+              -77.040577,
+              38.818531
+            ],
+            [
+              -77.041201,
+              38.819
+            ],
+            [
+              -77.040921,
+              38.81923
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 6,
+      "use": "mixed"
+    },
+    {
+      "name": "Block C rental tower (L-shaped)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041034,
+              38.819125
+            ],
+            [
+              -77.041194,
+              38.818994
+            ],
+            [
+              -77.040577,
+              38.818531
+            ],
+            [
+              -77.040296,
+              38.81876
+            ],
+            [
+              -77.040467,
+              38.818889
+            ],
+            [
+              -77.040588,
+              38.81879
+            ],
+            [
+              -77.041034,
+              38.819125
+            ]
+          ]
+        ]
+      },
+      "baseM": 6,
+      "topM": 52.4,
+      "use": "residential"
+    },
+    {
+      "name": "Block C condominium tower (oval)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.040639,
+              38.819244
+            ],
+            [
+              -77.040634,
+              38.819235
+            ],
+            [
+              -77.040599,
+              38.819201
+            ],
+            [
+              -77.040554,
+              38.819175
+            ],
+            [
+              -77.040501,
+              38.81916
+            ],
+            [
+              -77.040442,
+              38.819155
+            ],
+            [
+              -77.040379,
+              38.819162
+            ],
+            [
+              -77.040318,
+              38.819179
+            ],
+            [
+              -77.040259,
+              38.819206
+            ],
+            [
+              -77.040207,
+              38.819241
+            ],
+            [
+              -77.040164,
+              38.819284
+            ],
+            [
+              -77.040132,
+              38.819331
+            ],
+            [
+              -77.040113,
+              38.81938
+            ],
+            [
+              -77.040107,
+              38.819429
+            ],
+            [
+              -77.040113,
+              38.81946
+            ],
+            [
+              -77.040278,
+              38.819592
+            ],
+            [
+              -77.04033,
+              38.819596
+            ],
+            [
+              -77.040392,
+              38.819589
+            ],
+            [
+              -77.040454,
+              38.819572
+            ],
+            [
+              -77.040481,
+              38.81956
+            ],
+            [
+              -77.040577,
+              38.819452
+            ],
+            [
+              -77.040639,
+              38.819244
+            ]
+          ]
+        ]
+      },
+      "baseM": 6,
+      "topM": 52.4,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.039669,
+            38.817833
+          ],
+          [
+            -77.039566,
+            38.817894
+          ],
+          [
+            -77.039553,
+            38.817904
+          ],
+          [
+            -77.039542,
+            38.817915
+          ],
+          [
+            -77.039535,
+            38.817928
+          ],
+          [
+            -77.03953,
+            38.817941
+          ],
+          [
+            -77.039427,
+            38.818523
+          ],
+          [
+            -77.039426,
+            38.818536
+          ],
+          [
+            -77.039444,
+            38.818918
+          ],
+          [
+            -77.039446,
+            38.818931
+          ],
+          [
+            -77.039451,
+            38.818944
+          ],
+          [
+            -77.039459,
+            38.818955
+          ],
+          [
+            -77.039682,
+            38.819217
+          ],
+          [
+            -77.039692,
+            38.819227
+          ],
+          [
+            -77.040313,
+            38.819723
+          ],
+          [
+            -77.040327,
+            38.819732
+          ],
+          [
+            -77.040344,
+            38.819739
+          ],
+          [
+            -77.040361,
+            38.819743
+          ],
+          [
+            -77.04038,
+            38.819745
+          ],
+          [
+            -77.040398,
+            38.819743
+          ],
+          [
+            -77.040416,
+            38.819739
+          ],
+          [
+            -77.040432,
+            38.819732
+          ],
+          [
+            -77.040446,
+            38.819722
+          ],
+          [
+            -77.041268,
+            38.819049
+          ],
+          [
+            -77.041279,
+            38.819038
+          ],
+          [
+            -77.041287,
+            38.819026
+          ],
+          [
+            -77.041292,
+            38.819012
+          ],
+          [
+            -77.041294,
+            38.818998
+          ],
+          [
+            -77.041291,
+            38.818984
+          ],
+          [
+            -77.041286,
+            38.818971
+          ],
+          [
+            -77.041277,
+            38.818959
+          ],
+          [
+            -77.041265,
+            38.818948
+          ],
+          [
+            -77.039789,
+            38.817838
+          ],
+          [
+            -77.039775,
+            38.817829
+          ],
+          [
+            -77.039758,
+            38.817823
+          ],
+          [
+            -77.03974,
+            38.817819
+          ],
+          [
+            -77.039721,
+            38.817818
+          ],
+          [
+            -77.039703,
+            38.81782
+          ],
+          [
+            -77.039685,
+            38.817825
+          ],
+          [
+            -77.039669,
+            38.817833
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -22.5,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10011 and -10012, PRGS Blocks B and C, staff report",
+      "url": "https://legistar.granicus.com/alexandria/attachments/70e697a0-f95d-4732-9d57-8011c52010e8.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "PRGS DSUP2025-10011 to -10014 presentation",
+      "url": "https://legistar.granicus.com/alexandria/attachments/1aceba65-e9cd-45cf-b5b1-9329fbf94454.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "other",
+      "title": "City Council action docket, 2026-06-13",
+      "url": "https://legistar.granicus.com/alexandria/meetings/2026/6/2692_M_City_Council_Public_Hearing_26-06-13_Action_Docket.pdf",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "credits": {
+    "developer": "HRP Potomac LLC"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "demolition",
+      "groundElevationM",
+      "program.retailSqFt",
+      "structures",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Block B: 321 units (204 rental in the south tower, 117 condominium in the north tower), over 60,000 sf commercial, 412 parking spaces. Block C: 494 units, over 25,000 sf commercial. Heights are at most 172 ft and 16 stories for each tower; the Block B south tower is 12 stories in its north-west wing. The report does not say how the 321 and 494 split between the two towers on Block C. Footprints are traced by eye from Figure 1 of the staff report and placed using the lot outline of the whole 1300 N Royal St parcel (the blocks are not yet separate lots in the city layer), so position and size are the least certain part. Podium heights are assumed (Block B two stories, Block C one). Council also approved the subdivision for Road A and the open-space cases (DSUP2025-10013, -10014), which are not modeled. Retail figure adds the two blocks' commercial space."
+}

@@ -1,6 +1,6 @@
-# Arlington Development Viewer
+# DC Area Development Tracker
 
-A 3D map of planned development in Arlington County, starting with Ballston and the Pentagon City / Crystal City area. See `docs/` for the feature and architecture specs.
+A 3D map of planned development in Arlington County, with Alexandria planned next ([docs/ALEXANDRIA.md](docs/ALEXANDRIA.md)). See `docs/` for the feature and architecture specs.
 
 ## Run
 

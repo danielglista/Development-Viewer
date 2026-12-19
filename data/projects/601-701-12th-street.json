@@ -1,5 +1,9 @@
 {
   "id": "601-701-12th-street",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "26008"
+  ],
   "name": "601 & 701 12th St S (elder care amendment)",
   "caseNumbers": [
     "SP-105",

@@ -18,6 +18,9 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
   for (const m of p.masses) {
     if (m.topM <= m.baseM) errors.push(`${file}: mass "${m.name}" has topM <= baseM`);
   }
+  for (const field of p.ownerSet ?? []) {
+    if (!(field in Project.shape)) errors.push(`${file}: ownerSet names an unknown field "${field}"`);
+  }
   const tallestFt = Math.max(...p.masses.map((m) => m.topM)) / 0.3048;
   if (Math.abs(tallestFt - p.heightFt) / p.heightFt > 0.05) {
     errors.push(`${file}: tallest mass is ${tallestFt.toFixed(0)} ft but heightFt is ${p.heightFt}`);

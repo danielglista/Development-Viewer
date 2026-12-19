@@ -1,16 +1,21 @@
 import * as Cesium from 'cesium';
 import 'cesium/Build/Cesium/Widgets/widgets.css';
 import './style.css';
-import type { Kind, Polygon, Project, Status } from '../shared/schema.ts';
+import type { Jurisdiction, Kind, Polygon, Project, Status } from '../shared/schema.ts';
+import { AREAS } from '../shared/areas.ts';
 import { fallbackBasemap, googleBasemap, type Basemap } from './basemap.ts';
 
 const STATUS: Record<Exclude<Status, 'complete'>, { label: string; color: string }> = {
   proposed: { label: 'Proposed', color: '#f2c200' },
   approved: { label: 'Approved', color: '#2f7de1' },
   under_construction: { label: 'Under construction', color: '#e8590c' },
+  expired: { label: 'Expired', color: '#7d848c' },
 };
 const KIND: Record<Kind, string> = { new: 'New building', conversion: 'Conversion (office to residential)' };
-const HOME = { lon: -77.1025, lat: 38.8810, range: 9500, heading: 0, pitch: -42 };
+const DRAFT = 'Unreviewed draft';
+const HOME = { ...AREAS.arlington.home, heading: 0, pitch: -42 };
+const AREA_IDS = Object.keys(AREAS) as Jurisdiction[];
+const ALL_AREAS_VIEW = { lon: -77.085, lat: 38.845, range: 19000 };
 
 // Rings after the first are holes (courtyards).
 const positions = (ring: number[][]) => ring.map(([lon, lat]) => Cesium.Cartesian3.fromDegrees(lon, lat));
@@ -76,7 +81,10 @@ async function loadBasemap(projects: Project[]): Promise<Basemap> {
   viewer.imageryLayers.addImageryProvider(
     new Cesium.OpenStreetMapImageryProvider({
       url: 'https://tile.openstreetmap.org/',
-      credit: new Cesium.Credit('© OpenStreetMap contributors · Buildings: Arlington County GIS', true),
+      credit: new Cesium.Credit(
+        `© OpenStreetMap contributors · Buildings: ${AREA_IDS.map((a) => AREAS[a].buildingsCredit).join(', ')}`,
+        true,
+      ),
     }),
   );
   return fallbackBasemap(viewer, projects, banner);
@@ -91,8 +99,9 @@ async function start() {
   const basemap = await loadBasemap(projects);
 
   let selected: Project | null = null;
-  const enabled = new Set<Status>(Object.keys(STATUS) as Status[]);
+  const enabled = new Set<Status>((Object.keys(STATUS) as Status[]).filter((s) => s !== 'expired')); // off by default: not expected to be built
   const enabledKinds = new Set<Kind>(Object.keys(KIND) as Kind[]);
+  const enabledAreas = new Set<Jurisdiction>(AREA_IDS);
   const entities = new Map<string, Cesium.Entity[]>();
   const owner = new Map<Cesium.Entity, Project>();
 
@@ -119,7 +128,7 @@ async function start() {
     );
   }
 
-  const visible = () => projects.filter((p) => p.status !== 'complete' && enabled.has(p.status) && enabledKinds.has(p.kind));
+  const visible = () => projects.filter((p) => p.status !== 'complete' && enabled.has(p.status) && enabledKinds.has(p.kind) && enabledAreas.has(p.jurisdiction));
 
   function center(p: Project) {
     const ring = p.demolition[0].coordinates[0];
@@ -212,6 +221,7 @@ async function start() {
       fly,
       el('h2', p.name),
       el('div', `${p.address} · ${p.caseNumbers.join(', ')}`),
+      ...(p.draft ? [el('p', `${DRAFT}: details and shape may be wrong.`, { className: 'draft' })] : []),
       facts,
       ...(parts ? [el('strong', 'Buildings'), structures] : []),
       el('strong', 'Sources'),
@@ -230,6 +240,7 @@ async function start() {
         swatch.style.background = status.color;
         const text = el('span', p.name);
         text.append(el('small', `${p.kind === 'conversion' ? 'Conversion' : `${heightSummary(p).stories ?? heightSummary(p).ft}`} · ${status.label}`));
+        if (p.draft) text.append(el('small', DRAFT, { className: 'draft' }));
         button.append(swatch, text);
         button.onclick = () => {
           cardVisible = true;
@@ -252,7 +263,7 @@ async function start() {
   }
 
   for (const [status, { label, color }] of Object.entries(STATUS)) {
-    const box = el('input', '', { type: 'checkbox', checked: true });
+    const box = el('input', '', { type: 'checkbox', checked: enabled.has(status as Status) });
     box.onchange = () => {
       if (box.checked) enabled.add(status as Status);
       else enabled.delete(status as Status);
@@ -263,6 +274,24 @@ async function start() {
     const row = el('label');
     row.append(box, swatch, label);
     $('filters').append(row);
+  }
+
+  // Choosing a single area also moves the camera there.
+  const viewAreas = () => {
+    const only = enabledAreas.size === 1 ? AREAS[[...enabledAreas][0]].home : ALL_AREAS_VIEW;
+    flyTo(only.lon, only.lat, 0, only.range);
+  };
+  for (const id of AREA_IDS) {
+    const box = el('input', '', { type: 'checkbox', checked: true });
+    box.onchange = () => {
+      if (box.checked) enabledAreas.add(id);
+      else enabledAreas.delete(id);
+      apply();
+      if (enabledAreas.size) viewAreas();
+    };
+    const row = el('label');
+    row.append(box, AREAS[id].label);
+    $('areas').append(row);
   }
 
   for (const [kind, label] of Object.entries(KIND)) {
@@ -282,7 +311,7 @@ async function start() {
     $('panel-toggle').setAttribute('aria-expanded', String(open));
   };
   $('panel-toggle').onclick = () => setPanel(!$('panel').classList.contains('open'));
-  $('reset').onclick = () => flyTo(HOME.lon, HOME.lat, 0, HOME.range);
+  $('reset').onclick = () => (enabledAreas.size ? viewAreas() : flyTo(HOME.lon, HOME.lat, 0, HOME.range));
   new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas).setInputAction(
     (click: Cesium.ScreenSpaceEventHandler.PositionedEvent) => {
       const picked = viewer.scene.pick(click.position);

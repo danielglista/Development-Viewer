@@ -1,5 +1,9 @@
 {
   "id": "goodwill-site-10-s-glebe",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19866"
+  ],
   "name": "Goodwill Site (10 S Glebe Road)",
   "caseNumbers": [
     "SP-474",

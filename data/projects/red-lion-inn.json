@@ -1,5 +1,9 @@
 {
   "id": "red-lion-inn",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19865"
+  ],
   "name": "Red Lion Inn site (1501 Arlington Blvd)",
   "caseNumbers": [
     "SP-233",

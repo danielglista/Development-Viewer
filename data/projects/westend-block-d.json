@@ -1,0 +1,392 @@
+{
+  "id": "westend-block-d",
+  "jurisdiction": "alexandria",
+  "sourceIds": [
+    "18327",
+    "18479"
+  ],
+  "draft": true,
+  "name": "WestEnd Block D",
+  "caseNumbers": [
+    "DSUP2025-10020"
+  ],
+  "address": "6025 Duke St",
+  "neighborhood": "Landmark/Van Dorn",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-10-18",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 6-0-1 on 2025-10-09)"
+    }
+  ],
+  "dates": {
+    "approved": "2025-10-18"
+  },
+  "program": {
+    "residentialUnits": 275,
+    "parkingSpaces": 210
+  },
+  "heightFt": 82,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Garage podium (levels 1-2, assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.132864,
+              38.814478
+            ],
+            [
+              -77.132827,
+              38.814705
+            ],
+            [
+              -77.132826,
+              38.814707
+            ],
+            [
+              -77.132776,
+              38.814817
+            ],
+            [
+              -77.132722,
+              38.815101
+            ],
+            [
+              -77.13358,
+              38.815202
+            ],
+            [
+              -77.133709,
+              38.814512
+            ],
+            [
+              -77.133642,
+              38.814503
+            ],
+            [
+              -77.133396,
+              38.814486
+            ],
+            [
+              -77.13325,
+              38.814478
+            ],
+            [
+              -77.133101,
+              38.814474
+            ],
+            [
+              -77.132864,
+              38.814478
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9,
+      "use": "residential"
+    },
+    {
+      "name": "Residential levels (assumed 7 stories total)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.13289,
+              38.8145
+            ],
+            [
+              -77.132856,
+              38.814708
+            ],
+            [
+              -77.132854,
+              38.814715
+            ],
+            [
+              -77.132804,
+              38.814822
+            ],
+            [
+              -77.132755,
+              38.815082
+            ],
+            [
+              -77.133556,
+              38.815177
+            ],
+            [
+              -77.133677,
+              38.814531
+            ],
+            [
+              -77.133638,
+              38.814526
+            ],
+            [
+              -77.133394,
+              38.814508
+            ],
+            [
+              -77.133249,
+              38.814501
+            ],
+            [
+              -77.133101,
+              38.814496
+            ],
+            [
+              -77.13289,
+              38.8145
+            ]
+          ]
+        ]
+      },
+      "baseM": 9,
+      "topM": 25,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.132854,
+            38.81446
+          ],
+          [
+            -77.132852,
+            38.81446
+          ],
+          [
+            -77.132849,
+            38.814461
+          ],
+          [
+            -77.132847,
+            38.814462
+          ],
+          [
+            -77.132846,
+            38.814463
+          ],
+          [
+            -77.132844,
+            38.814464
+          ],
+          [
+            -77.132843,
+            38.814466
+          ],
+          [
+            -77.132843,
+            38.814468
+          ],
+          [
+            -77.132804,
+            38.814702
+          ],
+          [
+            -77.132754,
+            38.814812
+          ],
+          [
+            -77.132753,
+            38.814813
+          ],
+          [
+            -77.132697,
+            38.815107
+          ],
+          [
+            -77.132697,
+            38.815109
+          ],
+          [
+            -77.132697,
+            38.815111
+          ],
+          [
+            -77.132698,
+            38.815113
+          ],
+          [
+            -77.132699,
+            38.815114
+          ],
+          [
+            -77.132701,
+            38.815115
+          ],
+          [
+            -77.132703,
+            38.815117
+          ],
+          [
+            -77.132705,
+            38.815117
+          ],
+          [
+            -77.132707,
+            38.815118
+          ],
+          [
+            -77.133588,
+            38.815221
+          ],
+          [
+            -77.13359,
+            38.815222
+          ],
+          [
+            -77.133592,
+            38.815221
+          ],
+          [
+            -77.133595,
+            38.815221
+          ],
+          [
+            -77.133597,
+            38.81522
+          ],
+          [
+            -77.133598,
+            38.815219
+          ],
+          [
+            -77.1336,
+            38.815217
+          ],
+          [
+            -77.133601,
+            38.815216
+          ],
+          [
+            -77.133601,
+            38.815214
+          ],
+          [
+            -77.133734,
+            38.814506
+          ],
+          [
+            -77.133734,
+            38.814504
+          ],
+          [
+            -77.133734,
+            38.814503
+          ],
+          [
+            -77.133733,
+            38.814501
+          ],
+          [
+            -77.133732,
+            38.8145
+          ],
+          [
+            -77.13373,
+            38.814498
+          ],
+          [
+            -77.133728,
+            38.814497
+          ],
+          [
+            -77.133726,
+            38.814497
+          ],
+          [
+            -77.133724,
+            38.814496
+          ],
+          [
+            -77.133645,
+            38.814486
+          ],
+          [
+            -77.133644,
+            38.814486
+          ],
+          [
+            -77.133398,
+            38.814468
+          ],
+          [
+            -77.133398,
+            38.814468
+          ],
+          [
+            -77.133252,
+            38.81446
+          ],
+          [
+            -77.133251,
+            38.81446
+          ],
+          [
+            -77.133102,
+            38.814456
+          ],
+          [
+            -77.133101,
+            38.814456
+          ],
+          [
+            -77.132854,
+            38.81446
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 31.1,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10020 WestEnd Block D, City Council staff report",
+      "url": "https://legistar.granicus.com/alexandria/attachments/48ce4321-c59c-44cd-84a3-27ff05cdfa8e.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2025-10020 Block D, City Council presentation (2025-10-18)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/b0191187-c29f-4a6e-9873-4a322b960427.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "other",
+      "title": "City Council action docket, 2025-10-18",
+      "url": "https://legistar.granicus.com/alexandria/meetings/2025/10/2658_M_City_Council_Public_Hearing_25-10-18_Action_Docket.pdf",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "credits": {
+    "developer": "Landmark Land Holdings LLC (Foulger-Pratt)"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "groundElevationM",
+      "dates.expectedCompletion"
+    ]
+  },
+  "notes": "Unreviewed draft. Staff report gives 82 ft and 275 units but no story count or drawings with dimensions; 7 stories is read from the rendering in the Council presentation (two garage levels under about five residential levels). There is no separate site plan file for this case. The two masses stand in for the cantilevered upper volume. The footprint is the lot (63,315 sf, matching the report) inset by assumed setbacks. Construction was not started as of the Oct 2025 report (blocks E, G, H, I, L2 and M were expected to start first)."
+}

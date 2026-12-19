@@ -1,6 +1,6 @@
 # Arlington Development Viewer — Architecture & Technology Spec
 
-**Status:** Draft v0.1 · **Last updated:** 2026-12-12
+**Status:** Draft v0.1 · **Last updated:** 2026-12-19
 
 ## 1. Purpose
 
@@ -18,7 +18,7 @@ This document covers the technology choices, system structure, data model and da
 - Architectural detail (windows, balconies, materials) beyond optional facade images.
 - By-right and small infill projects that don't go through site plan review.
 - Native mobile apps. Mobile browsers should work, but they aren't a design target.
-- Automatically scraping county websites. The owner downloads PDFs by hand.
+- Scraping Arlington County's website, which refuses scripted requests: the owner downloads its PDFs by hand. Other areas may use scripts where the source allows it (see [ALEXANDRIA.md](ALEXANDRIA.md)).
 - Making money from the project.
 
 ## 2. System overview
@@ -92,7 +92,7 @@ Project {
   caseNumbers: string[]         // county site plan numbers, e.g. "SP-123"
   address: string
   neighborhood: string          // e.g. "Ballston", "Rosslyn", "Crystal City"
-  status: "proposed" | "approved" | "under_construction" | "complete"
+  status: "proposed" | "approved" | "under_construction" | "complete" | "expired"
   statusHistory: { status, date, note? }[]
   dates: { filed?, approved?, constructionStart?, expectedCompletion? }  // ISO dates; year-only OK
   program: {                    // as stated in the staff report
@@ -131,6 +131,8 @@ Mass {
 
 ### 6.1 Add a project
 The owner downloads a staff report into `data/pdfs/`, and Claude Code writes `data/projects/<id>.json` from it: facts from the county documents, footprints placed inside county parcel outlines. The owner checks the facts and the result in the viewer before the record is marked reviewed. The steps are in [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md).
+
+For Alexandria, scripts will find the cases and fetch the PDFs, and records are labeled as drafts until reviewed. This is planned, not built: see [ALEXANDRIA.md](ALEXANDRIA.md).
 
 ### 6.2 Build — `pipeline/build.ts`
 - Validates every project against the schema and checks geometry: footprints are valid polygons inside or near the demolition area, and heights are in range. The checked numbers must match the report: if the tallest mass's `topM` differs from `heightFt` by more than 5%, it fails with a warning.
@@ -187,6 +189,7 @@ The owner downloads a staff report into `data/pdfs/`, and Claude Code writes `da
 2. **Coverage:** add projects with the written process; cover one full neighborhood, then decide whether going county-wide needs more tooling.
 3. **Fidelity:** GLB builder, mechanical penthouses, facade textures, shadows and time of day.
 4. **Extras:** Street View before/after composites, phase timelines.
+5. **Expansion:** other DC-area jurisdictions, starting with [Alexandria](ALEXANDRIA.md), and a monthly status check. This doesn't wait for phases 3 and 4.
 
 ## 13. Open questions
 - Which neighborhood is the proof of concept? (Ballston and Rosslyn have the most site plan activity.)

@@ -1,5 +1,9 @@
 {
   "id": "ballston-holiday-inn",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19682"
+  ],
   "name": "Ballston Holiday Inn redevelopment",
   "caseNumbers": [
     "SP-57",

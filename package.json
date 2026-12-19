@@ -9,7 +9,9 @@
     "dev": "npm run data && vite",
     "dev:google": "npm run data && vite --mode google",
     "build": "npm run data && tsc --noEmit && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "alexandria:find": "node pipeline/alexandria/find.ts",
+    "alexandria:fetch": "node pipeline/alexandria/fetch.ts"
   },
   "dependencies": {
     "@turf/turf": "^7.5.1",

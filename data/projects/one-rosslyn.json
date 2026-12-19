@@ -1,5 +1,9 @@
 {
   "id": "one-rosslyn",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25269"
+  ],
   "name": "One Rosslyn (1901 & 1911 Fort Myer Dr)",
   "caseNumbers": [
     "SP-419",

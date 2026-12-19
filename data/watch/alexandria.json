@@ -1,0 +1,4703 @@
+{
+  "since": "2019-01-01",
+  "counts": {
+    "keep": 81,
+    "watch": 0,
+    "related": 11,
+    "drop": 68
+  },
+  "candidates": [
+    {
+      "caseNumbers": [
+        "DSP2018-0021"
+      ],
+      "headline": "1300, 1302, 1310, and 1320 West Braddock Road, 2300 and 2310 Scroggins Road, and 1303, 1305, and 1307 Roosevelt Street - Alexandria Presbyterian Church",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 10509,
+          "file": "20-0055",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-08-29",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2018-0022"
+      ],
+      "headline": "2903 Mount Vernon Avenue - Bonaventure Offices",
+      "decision": "drop",
+      "reason": "Small addition to an existing building",
+      "matters": [
+        {
+          "id": 9996,
+          "file": "19-1924",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-03-27",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2018-0026"
+      ],
+      "headline": "2300 Richmond Highway and 300 Block of East Raymond Avenue - Mount Jefferson Park Improvements",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 10376,
+          "file": "19-2304",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-07-22",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2019-00031"
+      ],
+      "headline": "110 and 150 Callahan Drive - VRE Pedestrian Accessibility Improvements at Alexandria Union Station",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11464,
+          "file": "20-1013",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-06-23",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2019-00043",
+        "DSUP2020-00008"
+      ],
+      "headline": "3601 Potomac Avenue & 3601 Richmond Highway- North Potomac Yard",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11163,
+          "file": "20-0712",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-03-12",
+          "status": "Passed"
+        },
+        {
+          "id": 11397,
+          "file": "20-0946",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-06-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2019-0010"
+      ],
+      "headline": "1709 Russell Road - First Church of Christ, Scientist",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 10091,
+          "file": "19-2019",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-04-24",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2020-00005"
+      ],
+      "headline": "318 South Whiting Street (Parcel Address: 296 South Whiting Street) - Alexandria Station Clubhouse",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11483,
+          "file": "20-1032",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-06-30",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2020-00010"
+      ],
+      "headline": "845 North Howard Street and 1021 North Gaillard Street - St. Andrew’s United Methodist Church",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11801,
+          "file": "21-0380",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-11-02",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2020-00021"
+      ],
+      "headline": "550 South Pickett Street - Avanti 550 Warehouse/Retail Building",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11750,
+          "file": "21-0329",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-10-16",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2020-00027"
+      ],
+      "headline": "4200 Eisenhower Avenue - Joseph Hensley Park Renovation",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11870,
+          "file": "21-0449",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-11-13",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2020-00031"
+      ],
+      "headline": "2412, 2514, and 2610 Richmond Highway, 2500 Oakville Street, 400 Fannon Street, 400 Calvert Avenue, 300, 403, 405, and 420 Swann Avenue - Oakville Triangle Infrastructure Plan",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11808,
+          "file": "21-0387",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-11-03",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2021-00001"
+      ],
+      "headline": "114 North Alfred Street - Mechanics Hall",
+      "decision": "drop",
+      "reason": "Small addition to an existing building",
+      "matters": [
+        {
+          "id": 12195,
+          "file": "21-0774",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-02-19",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2021-00006"
+      ],
+      "headline": "205, 205A, and 207 Duncan Avenue - Darden Towns by MSG Properties",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 13815,
+          "file": "22-0216",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-09-02",
+          "status": "Passed"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2021-00012"
+      ],
+      "headline": "5801 and 6001 Duke Street - Landmark Mall Infrastructure",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 14681,
+          "file": "22-1082",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-04-05",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2021-00015"
+      ],
+      "headline": "4901, 4915 Polk Avenue, and unimproved public right-of-way - Alexandria Free Methodist Church",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 14592,
+          "file": "22-0993",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-03-07",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2021-00016"
+      ],
+      "headline": "4 East Oak Street and 7 East Chapman Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 15429,
+          "file": "23-0561",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-12-05",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2022-00004"
+      ],
+      "headline": "6336 Stevenson Avenue - Edgewood Towns",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 14976,
+          "file": "23-0108",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-07-06",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2022-00005"
+      ],
+      "headline": "951 North Fairfax Street - Perfect Pita addition",
+      "decision": "drop",
+      "reason": "Small addition to an existing building",
+      "matters": [
+        {
+          "id": 14734,
+          "file": "22-1136",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-04-14",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2022-00025"
+      ],
+      "headline": "Discovery Time Learning Center - 417 Hume Avenue",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 15414,
+          "file": "23-0546",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-12-01",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2023-00001"
+      ],
+      "headline": "Potomac River Generating Station (PRGS) Infrastructure - 1300 North Royal Street",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 15842,
+          "file": "23-0974",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-03-29",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2023-00012"
+      ],
+      "headline": "550 South Pickett Street - Avanti 550 Retail Building",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 16268,
+          "file": "24-1400",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-09-06",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 16455,
+          "file": "24-1587",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-11-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2023-00013"
+      ],
+      "headline": "Vulcan Site Redevelopment - 701 S Van Dorn Street and 698 Burnside Place",
+      "decision": "drop",
+      "reason": "Open space, infrastructure or similar case",
+      "matters": [
+        {
+          "id": 16645,
+          "file": "24-1777",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-01-08",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16908,
+          "file": "24-2042",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-04-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2023-00014"
+      ],
+      "headline": "Vulcan Site Redevelopment - 701 S Van Dorn Street and 698 Burnside Place",
+      "decision": "drop",
+      "reason": "Open space, infrastructure or similar case",
+      "matters": [
+        {
+          "id": 16645,
+          "file": "24-1777",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-01-08",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16908,
+          "file": "24-2042",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-04-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2024-00016"
+      ],
+      "headline": "Clarens Estates - 1 & 2 N. Clarens Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17603,
+          "file": "25-2734",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-12-17",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 17735,
+          "file": "25-2867",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-02-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2025-00003"
+      ],
+      "headline": "3830 Seminary Road",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17730,
+          "file": "25-2862",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-02-07",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 17838,
+          "file": "25-2970",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-03-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Approved 4-3",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2025-00005"
+      ],
+      "headline": "301 King Street and 108 N Fairfax Street - City Hall, Market Square Plaza and Garage Renovation",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 18123,
+          "file": "25-3256",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-05-27",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 18220,
+          "file": "25-3353",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-25",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Approved 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2025-00013"
+      ],
+      "headline": "600 President Ford Lane - Residential Swimming Pool",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18133,
+          "file": "25-3266",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-05-27",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18218,
+          "file": "25-3351",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-25",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Approved 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2025-00021",
+        "DSUP2025-10016"
+      ],
+      "headline": "2618, 2623, 2627, 2638, 2641, 2648, 2658 Foster Ave; 5143, 5165, 5173, 5183 Seminary Road, & 5066, 5105, 5106, 5115, 5118, 5121, 5129 Fairbanks Avenue - Upland Park",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 18485,
+          "file": "CDD2025-00001",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-10-14",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 18833,
+          "file": "26-0692",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-02-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "CDD #2025-00001 Recommend Approval 7-0; DSUP #2025-10016 Recommend Approval 7-0; DSP #2025-00021 Approved 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2025-00030"
+      ],
+      "headline": "806 North Columbus Street - Townhomes",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 18681,
+          "file": "DSP2025-00030",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-12-09",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 18838,
+          "file": "26-0697",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-02-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Deferred 7-0"
+        },
+        {
+          "id": 18907,
+          "file": "26-0768",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-03-06",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2026-00003"
+      ],
+      "headline": "415 North Alfred Street - Townhouses",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 19303,
+          "file": "DSP2026-00003",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-07-01",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19428,
+          "file": "27-1310",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-09-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "SUB #2026-00006 Approved 6-0; DSP #2026-00003 Approved 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSP2026-00015"
+      ],
+      "headline": "201 Cambridge Road - Bishop Ireton Field Improvements",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 19448,
+          "file": "DSP2026-00015",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-09-14",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19622,
+          "file": "27-1503",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-11-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Approved 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2012-0011"
+      ],
+      "headline": "1501 Cameron Street (additional addresses include 1605 and 1609 Cameron Street)",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 1746,
+          "file": null,
+          "body": "City Council Public Hearing",
+          "introduced": "2024-03-13",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "MPA #2012-0008 Adopted 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2017-0025"
+      ],
+      "headline": "1201 North Royal Street - Craddock Site Redevelopment",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 9702,
+          "file": "19-1629",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-01-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval for Rezoning #2018-0006: 7-0; Recommended Approval for Development Special Use Permit #2017-0025 & Transportation Management Plan Special Use Permit #2018-0078: 6-1.",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-00030"
+      ],
+      "headline": "1000 Saint Stephen’s Road - St. Stephen’s and St. Agnes School Upper School Expansion",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 11937,
+          "file": "21-0516",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-12-02",
+          "status": "Passed"
+        },
+        {
+          "id": 12153,
+          "file": "21-0732",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-02-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-0006"
+      ],
+      "headline": "880 and 890 South Pickett Street and 620 Burnside Place - Public Storage/BoatUS",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 9781,
+          "file": "19-1708",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-01-31",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 9937,
+          "file": "19-1864",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-03-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "All motions carried on a vote of 5-2 with Vice Chair Wasowski and Commissioner Lyle voting against",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-0012"
+      ],
+      "headline": "1101 and 1102 Finley Lane - Pickett’s Ridge Phase II - Fourth Extension",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 10390,
+          "file": "19-2318",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-07-29",
+          "status": "Unfinished Business"
+        },
+        {
+          "id": 10674,
+          "file": "20-0220",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-10-10",
+          "status": "Passed"
+        },
+        {
+          "id": 10772,
+          "file": "20-0318",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-11-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-0014"
+      ],
+      "headline": "600 North Royal Street - Bus Barn",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 9826,
+          "file": "19-1753",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-02-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-0019"
+      ],
+      "headline": "1200 North Quaker Lane (Parcel Address: 4200 West Braddock Road)- Episcopal High School Hoxton Field",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 9816,
+          "file": "19-1743",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-02-07",
+          "status": "Passed"
+        },
+        {
+          "id": 10180,
+          "file": "19-2108",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-05-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-0020"
+      ],
+      "headline": "100 Madison Street, 501 North Union Street, 100 Jones Point Drive, 1460 & 1500 Duke Street, 370, 500, 590, 600, & 800 Holland Lane, and 1500 & 1600 Eisenhower Avenue- RiverRenew Combined Sewer Remediation Project",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 10134,
+          "file": "19-2062",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-04-30",
+          "status": "Passed"
+        },
+        {
+          "id": 10344,
+          "file": "19-2272",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-06-27",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-0024"
+      ],
+      "headline": "5740 Edsall Road - Edsall Shell",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 9704,
+          "file": "19-1631",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-01-03",
+          "status": "Passed"
+        },
+        {
+          "id": 9819,
+          "file": "19-1746",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-02-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2018-0028"
+      ],
+      "headline": "2393, 2395, 2403, 2415, and 2421 Mill Road - Eisenhower East Small Area Plan Amendment and WMATA Office Building - Block 15A",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 10112,
+          "file": "19-2040",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-04-29",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 10345,
+          "file": "19-2273",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-06-27",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 4-0",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00004"
+      ],
+      "headline": "400 and 400A Green Street - Basilica School of Saint Mary Addition and Site Improvements",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 12129,
+          "file": "21-0708",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-02-01",
+          "status": "Passed"
+        },
+        {
+          "id": 12376,
+          "file": "21-0955",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-04-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00007"
+      ],
+      "headline": "1112 First Street - Aspire Alexandria",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 10851,
+          "file": "20-0398",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-12-05",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 11032,
+          "file": "20-0580",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-02-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0001"
+      ],
+      "headline": "1300 & 1310 King Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 10324,
+          "file": "19-2252",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-06-25",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 10540,
+          "file": "20-0086",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-09-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00016"
+      ],
+      "headline": "226 and 228 West Glebe Road - Le Glebe",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 10929,
+          "file": "20-0476",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-01-03",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 11145,
+          "file": "20-0694",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-03-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00017"
+      ],
+      "headline": "5143, 5165, 5173, and 5183 Seminary Road; 5066, 5105, 5106, 5115, 5118, 5121, and 5129 Fairbanks Avenue; 2618, 2623, 2627, 2638, 2641 2648 and 2658 Foster Avenue - Upland Park",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 12020,
+          "file": "21-0599",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-12-24",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 12251,
+          "file": "21-0830",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-03-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0002"
+      ],
+      "headline": "802 & 808 North Washington Street - Towne Motel Extension",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 9775,
+          "file": "19-1702",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-01-29",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 10174,
+          "file": "19-2102",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-05-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00026"
+      ],
+      "headline": "1200 North Quaker Lane and 4200 West Braddock Road - Episcopal High School Dorms and Wellness Center",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11811,
+          "file": "21-0390",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-11-03",
+          "status": "Passed"
+        },
+        {
+          "id": 12038,
+          "file": "21-0617",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-01-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00028"
+      ],
+      "headline": "701 North Henry Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11217,
+          "file": "20-0766",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-03-26",
+          "status": "Unfinished Business",
+          "documents": {
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 11387,
+          "file": "20-0936",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-06-04",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11480,
+          "file": "20-1029",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-06-29",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-1",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0003"
+      ],
+      "headline": "2000 North Beauregard Street - 2000 Beauregard, LLC",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 9913,
+          "file": "19-1840",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-03-05",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 2
+          }
+        },
+        {
+          "id": 10178,
+          "file": "19-2106",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-05-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00032"
+      ],
+      "headline": "912, 916 and 920 King Street - GCP King Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11315,
+          "file": "20-0864",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-05-06",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11627,
+          "file": "21-0206",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-09-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00033"
+      ],
+      "headline": "116 South Henry Street - GCP Henry Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11463,
+          "file": "20-1012",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-06-23",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11626,
+          "file": "21-0205",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-09-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-00040"
+      ],
+      "headline": "1701 and 1705 North Beauregard Street - Ferdinand T. Day School Gymnasium Addition",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 10896,
+          "file": "20-0443",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-12-23",
+          "status": "Passed"
+        },
+        {
+          "id": 11141,
+          "file": "20-0690",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-03-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0009"
+      ],
+      "headline": "2331 Mill Road - Eisenhower Center III Amendment",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 10002,
+          "file": "19-1930",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-03-29",
+          "status": "Passed"
+        },
+        {
+          "id": 10270,
+          "file": "19-2198",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-06-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0013"
+      ],
+      "headline": "1500 Eisenhower Avenue - Alexandria Renew Enterprises",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 10351,
+          "file": "19-2279",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-06-28",
+          "status": "Passed",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 10542,
+          "file": "20-0088",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-09-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0018"
+      ],
+      "headline": "2410 and 2460 Mill Road - Hoffman Blocks 4 & 5 Amendment",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 10198,
+          "file": "19-2126",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-05-15",
+          "status": "Passed"
+        },
+        {
+          "id": 10341,
+          "file": "19-2269",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-06-27",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0019"
+      ],
+      "headline": "200 Stovall Street - Hoffman Town Center Block 6A",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 10347,
+          "file": "19-2275",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-06-28",
+          "status": "Passed"
+        },
+        {
+          "id": 10541,
+          "file": "20-0087",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-09-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0021"
+      ],
+      "headline": "650 South Van Dorn Street - Modera Tempo",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 10480,
+          "file": "20-0026",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-08-21",
+          "status": "Passed"
+        },
+        {
+          "id": 10773,
+          "file": "20-0319",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-11-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0022"
+      ],
+      "headline": "4643 Taney Avenue - Patrick Henry School Amendment",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 10474,
+          "file": "20-0020",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-08-20",
+          "status": "Passed"
+        },
+        {
+          "id": 10776,
+          "file": "20-0322",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-11-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2019-0024"
+      ],
+      "headline": "760 John Carlyle Street, 1700 & 1800 Eisenhower Avenue, 800 Bartholomew Street - Carlyle Plaza Two",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 10469,
+          "file": "20-0015",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2019-08-20",
+          "status": "Passed"
+        },
+        {
+          "id": 10775,
+          "file": "20-0321",
+          "body": "City Council Public Hearing",
+          "introduced": "2019-11-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-00001"
+      ],
+      "headline": "1200 & 1230 North Henry Street - Amendment",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11012,
+          "file": "20-0560",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-02-03",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11391,
+          "file": "20-0940",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-06-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-00003"
+      ],
+      "headline": "2602 Main Line Boulevard - Potomac Yard Landbay H West - Silverstone",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 11094,
+          "file": "20-0642",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-02-27",
+          "status": "Passed"
+        },
+        {
+          "id": 11392,
+          "file": "20-0941",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-06-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-00009"
+      ],
+      "headline": "3425 North Beauregard Street - Benchmark at West Alex",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 11493,
+          "file": "20-1042",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-07-07",
+          "status": "Passed"
+        },
+        {
+          "id": 11844,
+          "file": "21-0423",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-11-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-00010"
+      ],
+      "headline": "1009, 1101,1201 & 1203 Janney’s Lane and 1099 Francis Hammond Parkway - Douglas MacArthur Elementary School",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 11435,
+          "file": "20-0984",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-06-16",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 11622,
+          "file": "21-0201",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-09-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-00012"
+      ],
+      "headline": "3601 Potomac Avenue - North Potomac Yard, Blocks 4 and 7",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11511,
+          "file": "20-1060",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-07-24",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11743,
+          "file": "21-0322",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-10-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10019"
+      ],
+      "headline": "1511 North Quaker Lane, 1707 Osage Street, and 1525 Kenwood Avenue - Lindsay Company Campus",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11806,
+          "file": "21-0385",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-11-03",
+          "status": "Passed"
+        },
+        {
+          "id": 12056,
+          "file": "21-0635",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-01-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10020"
+      ],
+      "headline": "2401 and 3251 Potomac Avenue- Potomac Yard Metro Station - South Pavilion",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 11596,
+          "file": "21-0175",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-09-01",
+          "status": "Passed"
+        },
+        {
+          "id": 11842,
+          "file": "21-0421",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-11-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10022"
+      ],
+      "headline": "5001 Eisenhower Avenue - Victory Center Retail Building",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11598,
+          "file": "21-0177",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-09-01",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11839,
+          "file": "21-0418",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-11-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10024"
+      ],
+      "headline": "3601 Potomac Avenue - Potomac Yard Pump Station Building",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11706,
+          "file": "21-0285",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-09-29",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11943,
+          "file": "21-0522",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-12-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10025"
+      ],
+      "headline": "3601, 3701, and 3901 Potomac Avenue - Potomac Yard Park",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 11707,
+          "file": "21-0286",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-09-29",
+          "status": "Passed"
+        },
+        {
+          "id": 11942,
+          "file": "21-0521",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-12-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10026"
+      ],
+      "headline": "4898 West Braddock Road - Newport Village",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11938,
+          "file": "21-0517",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-12-03",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 12154,
+          "file": "21-0733",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-02-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10027"
+      ],
+      "headline": "1352, 1356, 1360, and 1362 Madison Street; 711, 715, 719, and 727 North West Street; 1319, 1321, 1323, 1325, 1327, and 1329 Wythe Street - Braddock West",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11681,
+          "file": "21-0260",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-09-21",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 11944,
+          "file": "21-0523",
+          "body": "City Council Public Hearing",
+          "introduced": "2020-12-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-1",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 12070,
+          "file": "21-0649",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-01-12",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-1",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 12155,
+          "file": "21-0734",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-02-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-1",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 12252,
+          "file": "21-0831",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-03-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-1",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 12485,
+          "file": "21-1064",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-05-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-1",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10031"
+      ],
+      "headline": "2412 and 2514 Richmond Highway and 2500 Oakville Street - Oakville Triangle A2 (Inova Healthplex)",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 11810,
+          "file": "21-0389",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-11-03",
+          "status": "Passed"
+        },
+        {
+          "id": 12054,
+          "file": "21-0633",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-01-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10032"
+      ],
+      "headline": "416 South Alfred Street, 431 South Columbus Street, 901 Gibbon Street, 450 and 510 South Patrick Street, and 900 Wolfe Street - Heritage at Old Town",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 750,
+      "matters": [
+        {
+          "id": 11918,
+          "file": "21-0497",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-12-01",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 12152,
+          "file": "21-0731",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-02-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2020-10035"
+      ],
+      "headline": "4901 Eisenhower Avenue - Tri Pointe Homes",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 11701,
+          "file": "21-0280",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2020-09-25",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 12250,
+          "file": "21-0829",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-03-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10012"
+      ],
+      "headline": "101 Duke Street - South Union Street Townhouses",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 12688,
+          "file": "21-1267",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-07-06",
+          "status": "Passed"
+        },
+        {
+          "id": 13863,
+          "file": "22-0264",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-09-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-1"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10015"
+      ],
+      "headline": "345 Swann Avenue (formerly part of 403 and 300 Swann Avenue) - Oakville Triangle Block C2 - Park",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 14212,
+          "file": "22-0613",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-12-10",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 14558,
+          "file": "22-0959",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-03-02",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0-1"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10017"
+      ],
+      "headline": "1033, 1055 and 1111 North Fairfax Street - Tidelock",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 234,
+      "matters": [
+        {
+          "id": 14056,
+          "file": "22-0457",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-10-29",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 14314,
+          "file": "22-0715",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-01-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10018"
+      ],
+      "headline": "4300 King Street, 3101 Park Center Drive, and 4401 Ford Avenue - Park Center",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 12687,
+          "file": "21-1266",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-07-06",
+          "status": "Passed",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 13857,
+          "file": "22-0258",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-09-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10019"
+      ],
+      "headline": "760 John Carlyle Street, 1700 & 1800 Eisenhower Avenue, 800 Bartholomew Street - Eisenhower East Block 32 / Carlyle Plaza Two Amendment",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 12457,
+          "file": "21-1036",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-04-28",
+          "status": "Passed"
+        },
+        {
+          "id": 12669,
+          "file": "21-1248",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-06-25",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10020"
+      ],
+      "headline": "805, 809, 811, 815 and 823 North Columbus Street - Columbus Flats",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 12722,
+          "file": "22-0122",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-07-29",
+          "status": "Passed",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 13977,
+          "file": "22-0378",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-10-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-1",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10021"
+      ],
+      "headline": "220 South Union Street - Hotel Indigo",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 12680,
+          "file": "21-1259",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-07-01",
+          "status": "Passed"
+        },
+        {
+          "id": 13862,
+          "file": "22-0263",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-09-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10022"
+      ],
+      "headline": "3120 Colvin Street - Colvin Street Garage",
+      "decision": "drop",
+      "reason": "Under 20 units and under 4 stories in the title",
+      "stories": 2,
+      "matters": [
+        {
+          "id": 14535,
+          "file": "22-0936",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-02-28",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 14927,
+          "file": "22-1329",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-06-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10024"
+      ],
+      "headline": "221 West Glebe Road and 3606, 3610, 3612 and 3700 Mount Vernon Avenue - AHDC Glebe/Mt. Vernon",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 14214,
+          "file": "22-0615",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-12-10",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 14312,
+          "file": "22-0713",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-01-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10025"
+      ],
+      "headline": "2610 Richmond Highway, 420 and 300 Swann Avenue - Oakville Townhomes, Block D",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 13845,
+          "file": "22-0246",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-09-08",
+          "status": "Passed"
+        },
+        {
+          "id": 14098,
+          "file": "22-0499",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-11-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10026"
+      ],
+      "headline": "3701 West Braddock Road - Alexandria City High School Project, Minnie Howard Campus",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 14047,
+          "file": "22-0448",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-10-28",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 14311,
+          "file": "22-0712",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-01-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10027"
+      ],
+      "headline": "4547, 4555, and 4575 Seminary Road - AHDC Seminary Road",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 39,
+      "matters": [
+        {
+          "id": 13936,
+          "file": "22-0337",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-10-01",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 14210,
+          "file": "22-0611",
+          "body": "City Council Public Hearing",
+          "introduced": "2021-12-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10028"
+      ],
+      "headline": "2121 and 2111 Eisenhower Avenue - Eisenhower East Block 23",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 14594,
+          "file": "22-0995",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-03-07",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 14793,
+          "file": "22-1195",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-05-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10029"
+      ],
+      "headline": "5380 Holmes Run Parkway - ParcView II",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 227,
+      "matters": [
+        {
+          "id": 14045,
+          "file": "22-0446",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2021-10-28",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 14440,
+          "file": "22-0841",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-02-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0 (REZ2021-00007); Recommended Approval 6-0 (DSUP2021-10029, TMP SUP2021-00088)",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2021-10030"
+      ],
+      "headline": "901 North Pitt Street",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 250,
+      "matters": [
+        {
+          "id": 14454,
+          "file": "22-0855",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-02-07",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 14718,
+          "file": "22-1120",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-04-11",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10007"
+      ],
+      "headline": "1707 Osage Street and 1525 Kenwood Avenue - Lindsay Company Campus Amendment",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 14670,
+          "file": "22-1071",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-04-04",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10010"
+      ],
+      "headline": "3451, 3331 and 3330 Exchange Avenue - North Potomac Yard Blocks 10, 15 and 19",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 14741,
+          "file": "22-1143",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-04-15",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10011"
+      ],
+      "headline": "615, 615A and 621 King Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 14975,
+          "file": "23-0107",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-07-06",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 15137,
+          "file": "23-0269",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-09-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10012"
+      ],
+      "headline": "221 West Glebe Road and 3606, 3608, 3610, 3612 and 3700 Mount Vernon Avenue - AHDC Glebe/Mt. Vernon",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 14859,
+          "file": "22-1261",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-05-24",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 14953,
+          "file": "22-1355",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-06-27",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10013"
+      ],
+      "headline": "2712 Duke Street - Witter Place",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 15237,
+          "file": "23-0369",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-10-04",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 15351,
+          "file": "23-0483",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-11-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10014"
+      ],
+      "headline": "2729 King Street - Woodbine Rehabilitation and Healthcare Facility Addition",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 15017,
+          "file": "23-0149",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-08-05",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 15250,
+          "file": "23-0382",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-10-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10015"
+      ],
+      "headline": "West End (Landmark) Block I - 5801 Duke Street",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 390,
+      "matters": [
+        {
+          "id": 15155,
+          "file": "23-0287",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-09-14",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 15452,
+          "file": "23-0584",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-12-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-1",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 2,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10016"
+      ],
+      "headline": "West End (Landmark) Block K - 5801 Duke Street",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 337,
+      "matters": [
+        {
+          "id": 15156,
+          "file": "23-0288",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-09-14",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 15453,
+          "file": "23-0585",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-12-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-1",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10017"
+      ],
+      "headline": "West End (Landmark) Blocks E & G - 5801 Duke Street",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 390,
+      "matters": [
+        {
+          "id": 15157,
+          "file": "23-0289",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-09-14",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 15454,
+          "file": "23-0586",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-12-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-1",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10018"
+      ],
+      "headline": "4600 Eisenhower Avenue",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 15153,
+          "file": "23-0285",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-09-14",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 15342,
+          "file": "23-0474",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-11-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10019"
+      ],
+      "headline": "2424 Mill Road, 2403 Mandeville Lane",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "matters": [
+        {
+          "id": 15098,
+          "file": "23-0230",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-09-01",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 15339,
+          "file": "23-0471",
+          "body": "City Council Public Hearing",
+          "introduced": "2022-11-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10020"
+      ],
+      "headline": "899 and 999 North Henry Street - Samuel Madden Homes",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 532,
+      "matters": [
+        {
+          "id": 15461,
+          "file": "23-0593",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-12-12",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 15671,
+          "file": "23-0803",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-02-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10021"
+      ],
+      "headline": "300, 312, 320 Montgomery St.; 805, 807, 809, 815 N. Royal St.; 806 & 816 N. Fairfax St. - Montgomery Center",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 327,
+      "matters": [
+        {
+          "id": 15606,
+          "file": "23-0738",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-01-30",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 15853,
+          "file": "23-0985",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-03-31",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10022"
+      ],
+      "headline": "3908 Elbert Avenue - Elbert Avenue Residences",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 15471,
+          "file": "23-0603",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-12-15",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 15672,
+          "file": "23-0804",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-02-09",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10023"
+      ],
+      "headline": "Inova West End (Landmark) - 6001 Duke Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 15487,
+          "file": "23-0619",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2022-12-21",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 15793,
+          "file": "23-0925",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-03-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2022-10027"
+      ],
+      "headline": "The Rutherford- 5000 Seminary Road",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "units": 367,
+      "matters": [
+        {
+          "id": 15769,
+          "file": "23-0901",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-03-01",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "site-plan": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 16097,
+          "file": "23-1229",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-06-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10003"
+      ],
+      "headline": "426 East Monroe Avenue - Simpson Stadium Park renovation",
+      "decision": "drop",
+      "reason": "Infrastructure, open space, school, park or similar facility",
+      "matters": [
+        {
+          "id": 15883,
+          "file": "23-1015",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-04-06",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16095,
+          "file": "23-1227",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-06-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10004"
+      ],
+      "headline": "West End (Landmark) Open Spaces - 5801 Duke Street",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 16065,
+          "file": "23-1197",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-05-31",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16275,
+          "file": "24-1407",
+          "body": "City Council Legislative Meeting",
+          "introduced": "2023-09-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10006"
+      ],
+      "headline": "801 S. Payne Street - Alexandria Fire Department Burn Building",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 16190,
+          "file": "24-1322",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-08-08",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16357,
+          "file": "24-1489",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-10-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10007",
+        "DSUP2023-10013",
+        "DSUP2023-10014"
+      ],
+      "headline": "Vulcan Site Redevelopment - 701 S Van Dorn Street and 698 Burnside Place",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 16645,
+          "file": "24-1777",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-01-08",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16908,
+          "file": "24-2042",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-04-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10008"
+      ],
+      "headline": "West End (Landmark) Blocks E & G Major Amendment- 5801 Duke Street",
+      "decision": "related",
+      "reason": "Extension or amendment: attach to the original case and record in statusHistory",
+      "units": 390,
+      "matters": [
+        {
+          "id": 16158,
+          "file": "23-1290",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-07-06",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16277,
+          "file": "24-1409",
+          "body": "City Council Legislative Meeting",
+          "introduced": "2023-09-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10009"
+      ],
+      "headline": "301 N. Fairfax Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 16550,
+          "file": "24-1682",
+          "body": "City Council Public Hearing",
+          "introduced": "2023-12-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 4-3",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 16630,
+          "file": "24-1762",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-01-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 4-3",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 2
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10011"
+      ],
+      "headline": "300 Wythe Street and 600 N. Fairfax Street - The Ladrey",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 16422,
+          "file": "24-1554",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-10-31",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 16626,
+          "file": "24-1758",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-01-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10012"
+      ],
+      "headline": "1201 East Abingdon Drive",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 16566,
+          "file": "24-1698",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-12-12",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 16732,
+          "file": "24-1864",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-02-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10017"
+      ],
+      "headline": "S Alfred Street Townhomes - 816-820 Gibbon Street and 608-614 South Alfred Street",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 16411,
+          "file": "24-1543",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-10-26",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 16629,
+          "file": "24-1761",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-01-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10018"
+      ],
+      "headline": "4898 West Braddock Road - Newport Village II (NVII)",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 16363,
+          "file": "24-1495",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2023-10-06",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 16625,
+          "file": "24-1757",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-01-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2023-10019"
+      ],
+      "headline": "5001 and 4991 Eisenhower Avenue - 5001 Eisenhower Avenue Conversion",
+      "decision": "keep",
+      "reason": "Meets the size cutoff in the title",
+      "stories": 10,
+      "matters": [
+        {
+          "id": 16689,
+          "file": "24-1821",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-01-31",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 2
+          }
+        },
+        {
+          "id": 17413,
+          "file": "25-2544",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-10-17",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 17561,
+          "file": "25-2692",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-12-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10001"
+      ],
+      "headline": "6101 and 6125 Stevenson Avenue",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 16915,
+          "file": "24-2049",
+          "body": "Board of Architectural Review Public Hearing",
+          "introduced": "2024-04-05",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 17123,
+          "file": "24-2254",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-06-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "MPA - Recommended Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10002"
+      ],
+      "headline": "2927 & 2957 Eisenhower Avenue",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17019,
+          "file": "24-2153",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-05-12",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 17176,
+          "file": "24-2307",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-06-24",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10003"
+      ],
+      "headline": "1604-1614 King Street, 1604 Dechantal Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 16951,
+          "file": "24-2085",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-04-19",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 17177,
+          "file": "24-2308",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-06-24",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10004"
+      ],
+      "headline": "107 and 125 North West Street - North West Street Townhomes",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 16975,
+          "file": "24-2109",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-04-29",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 17180,
+          "file": "24-2311",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-06-24",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-1"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10005"
+      ],
+      "headline": "201 Cambridge Road",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 17020,
+          "file": "24-2154",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-05-12",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 17178,
+          "file": "24-2309",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-06-24",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 5-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10006"
+      ],
+      "headline": "5725 and 5755 Duke Street",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 17208,
+          "file": "25-2339",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-07-17",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 17380,
+          "file": "25-2511",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-10-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Approved 6-0, with Commissioner Ramirez recusing herself"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10007"
+      ],
+      "headline": "2200 and 2250 Dock Lane",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17418,
+          "file": "25-2549",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-10-21",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 17562,
+          "file": "25-2693",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-12-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Approved 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10008"
+      ],
+      "headline": "5216 Seminary Road - 5216 Seminary Road Townhomes",
+      "decision": "drop",
+      "reason": "Townhouse or small housing only",
+      "matters": [
+        {
+          "id": 17273,
+          "file": "25-2404",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-09-03",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 17485,
+          "file": "25-2616",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-11-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10009"
+      ],
+      "headline": "500 and 501 North Union Street - Robinson Terminal North",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17576,
+          "file": "25-2707",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-12-09",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18181,
+          "file": "25-3314",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10010"
+      ],
+      "headline": "126 Longview Drive & 2921 Nob Hill Court - Westridge Towns",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17708,
+          "file": "25-2839",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-02-04",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 17920,
+          "file": "25-3052",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-04-04",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 17966,
+          "file": "25-3098",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-04-17",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 18060,
+          "file": "25-3192",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-05-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-1",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10011"
+      ],
+      "headline": "1900 N. Beauregard Street - Adams Neighborhood",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17738,
+          "file": "25-2870",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-02-07",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 17922,
+          "file": "25-3054",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-04-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10014"
+      ],
+      "headline": "2111 & 2121 Eisenhower Avenue",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17577,
+          "file": "25-2708",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-12-09",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 17733,
+          "file": "25-2865",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-02-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10015"
+      ],
+      "headline": "Silverado Alexandria Memory Care",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 17207,
+          "file": "25-2338",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-07-17",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 17479,
+          "file": "25-2610",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2024-11-08",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 17560,
+          "file": "25-2691",
+          "body": "City Council Public Hearing",
+          "introduced": "2024-12-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0-1"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2024-10017"
+      ],
+      "headline": "802 and 808 N. Washington Street - The Whitley Phase 2",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 17711,
+          "file": "25-2842",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-02-04",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 17921,
+          "file": "25-3053",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-04-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10001"
+      ],
+      "headline": "2601 Cameron Mills Road - George Mason Elementary School Reconstruction",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 17854,
+          "file": "25-2986",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-03-13",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 18065,
+          "file": "25-3197",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-05-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-1"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10003"
+      ],
+      "headline": "5000 Fairbanks Avenue and 5101 Fillmore Avenue - The View",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18010,
+          "file": "25-3142",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-04-29",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18180,
+          "file": "25-3313",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10004"
+      ],
+      "headline": "727 North West Street (Parcel Address: 1319 Wythe Street) - Braddock West Extension",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18096,
+          "file": "25-3228",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-05-14",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 2,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18179,
+          "file": "25-3312",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0-1",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10005"
+      ],
+      "headline": "116 South Henry Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18005,
+          "file": "25-3137",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-04-29",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 2,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18177,
+          "file": "25-3310",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-06",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10006"
+      ],
+      "headline": "912, 916 and 920 King Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18004,
+          "file": "25-3136",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-04-29",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 2,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18176,
+          "file": "25-3309",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-06-06",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10007"
+      ],
+      "headline": "4880 Mark Center Drive",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18395,
+          "file": "DSUP2025-10007",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-09-18",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 18564,
+          "file": "26-0422",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-11-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10008"
+      ],
+      "headline": "3000 Business Center Drive - DASH Bus Facility",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 18253,
+          "file": "DSUP25-10008",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-07-24",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 18361,
+          "file": "26-0218",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-09-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10011",
+        "DSUP2025-10012"
+      ],
+      "headline": "1300 N. Royal Street - PRGS Redevelopment Blocks B&C and Open Spaces",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18306,
+          "file": "DSUP2025-10011",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-08-20",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 4,
+            "staff-report": 2,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18307,
+          "file": "DSUP2025-10012",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-08-20",
+          "status": "Agenda Ready",
+          "documents": {}
+        },
+        {
+          "id": 19228,
+          "file": "26-1087",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-06-05",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 4,
+            "staff-report": 2,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10013"
+      ],
+      "headline": "1300 N. Royal Street - PRGS Redevelopment Blocks B&C and Open Spaces",
+      "decision": "drop",
+      "reason": "Open space, infrastructure or similar case",
+      "matters": [
+        {
+          "id": 18306,
+          "file": "DSUP2025-10011",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-08-20",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19228,
+          "file": "26-1087",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-06-05",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10014"
+      ],
+      "headline": "1300 N. Royal Street - PRGS Redevelopment Blocks B&C and Open Spaces",
+      "decision": "drop",
+      "reason": "Open space, infrastructure or similar case",
+      "matters": [
+        {
+          "id": 18306,
+          "file": "DSUP2025-10011",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-08-20",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19228,
+          "file": "26-1087",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-06-05",
+          "status": "Agenda Ready"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10015"
+      ],
+      "headline": "2051 Jamieson Avenue",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18388,
+          "file": "DSUP2025-10015",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-09-17",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18565,
+          "file": "26-0423",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-11-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval as amended 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10017"
+      ],
+      "headline": "2425 Mill Road",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18390,
+          "file": "DSUP2025-10017",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-09-17",
+          "status": "Agenda Ready",
+          "documents": {}
+        },
+        {
+          "id": 18680,
+          "file": "MPA2025-00002",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-12-09",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10020"
+      ],
+      "headline": "6025 Duke Street ˗ WestEnd Block D",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18327,
+          "file": "DSUP2025-10020",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-08-28",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18479,
+          "file": "26-0336",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-10-10",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10021"
+      ],
+      "headline": "3120 Colvin Street - Colvin Street Garage",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18581,
+          "file": "DSUP2025-10021",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-11-10",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18754,
+          "file": "26-0612",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-01-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10022"
+      ],
+      "headline": "598 S Alfred Street - Old Towne West",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18486,
+          "file": "REZ2025-00004",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-10-14",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18667,
+          "file": "26-0525",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-12-05",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10023",
+        "DSUP2025-10024",
+        "DSUP2025-10025"
+      ],
+      "headline": "2901 and 2601 Main Line Boulevard, 2900 Potomac Avenue, and 601 E Glebe Road - Potomac Yard Landbays G & H",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18443,
+          "file": "DSUP2025-10023",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-10-02",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 3,
+            "site-plan": 3,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18668,
+          "file": "26-0526",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-12-05",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 3,
+            "staff-report": 3,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10027"
+      ],
+      "headline": "2729 King Street - Woodbine Rehabilitation Healthcare Facility Addition - Extension",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 18532,
+          "file": "DSUP2025-10027",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-10-30",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 18664,
+          "file": "26-0522",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-12-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10028"
+      ],
+      "headline": "727 North West Street (Parcel Address: 1319 Wythe Street) - Braddock West Extension",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18375,
+          "file": "DSUP25-10028",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-09-09",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18477,
+          "file": "26-0334",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-10-10",
+          "status": "Agenda Ready",
+          "documents": {
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 18571,
+          "file": "26-0429",
+          "body": "City Council Public Hearing",
+          "introduced": "2025-11-07",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0-1",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10030"
+      ],
+      "headline": "220 & 224 South Peyton Street",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18580,
+          "file": "DSUP2025-10030",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-11-10",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "site-plan": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 18755,
+          "file": "26-0613",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-01-08",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10031"
+      ],
+      "headline": "11 and 21 North Quaker Lane and 3369 Duke Street - Duke & Quaker Townhomes",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18683,
+          "file": "REZ2025-00007",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2025-12-09",
+          "status": "Agenda Ready",
+          "documents": {
+            "staff-report": 1,
+            "presentation": 1,
+            "site-plan": 1
+          }
+        },
+        {
+          "id": 18837,
+          "file": "26-0696",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-02-05",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "REZ #2025-00007 Recommend Approval 7-0; DSUP #2025-10031 Recommend Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10032"
+      ],
+      "headline": "300 North Lee Street and 333 North Fairfax Street",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 18813,
+          "file": "DSUP2025-10032",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-02-02",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19014,
+          "file": "26-0877",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-04-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2025-10033"
+      ],
+      "headline": "4701 & 4801 Eisenhower Avenue - Eisenhower Pointe Phase 2",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18810,
+          "file": "DSUP2025-10033",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-02-02",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 19013,
+          "file": "26-0876",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-04-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 6-1",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2026-10001"
+      ],
+      "headline": "1019 Cameron Street",
+      "decision": "drop",
+      "reason": "Small addition to an existing building",
+      "matters": [
+        {
+          "id": 18962,
+          "file": "DSUP2026-10001",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-03-31",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19220,
+          "file": "26-1079",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-06-04",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2026-10002"
+      ],
+      "headline": "3908 & 3910 Elbert Avenue - Elbert Avenue Residences",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18840,
+          "file": "DSUP2026-10002",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-02-10",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 19011,
+          "file": "26-0874",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-04-10",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommended Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2026-10003"
+      ],
+      "headline": "1609 Cameron Street (Parcel Address: 1501 Cameron Street) - Old Town Pool Replacement",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 18883,
+          "file": "DSUP2026-10003",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-03-02",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19145,
+          "file": "26-1004",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-05-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2026-10005"
+      ],
+      "headline": "5050 Mark Center Drive",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 18885,
+          "file": "DSUP2026-10005",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-03-02",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        },
+        {
+          "id": 19142,
+          "file": "26-1001",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-05-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2026-10007"
+      ],
+      "headline": "724, 726, and 728 North Patrick Street - Townhouses",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 19304,
+          "file": "DSUP2026-10007",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-07-01",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19429,
+          "file": "27-1311",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-09-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0"
+        },
+        {
+          "id": 19538,
+          "file": "27-1419",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-10-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0"
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2026-10008"
+      ],
+      "headline": "1000 Saint Stephens Road",
+      "decision": "keep",
+      "reason": "Building project; size is not in the title, so check the documents against the cutoff",
+      "matters": [
+        {
+          "id": 19325,
+          "file": "DSUP26-08",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-08-04",
+          "status": "Agenda Ready",
+          "documents": {
+            "site-plan": 1,
+            "presentation": 1,
+            "staff-report": 1
+          }
+        },
+        {
+          "id": 19535,
+          "file": "27-1416",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-10-08",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 7-0",
+          "documents": {
+            "site-plan": 1,
+            "staff-report": 1,
+            "presentation": 1
+          }
+        }
+      ]
+    },
+    {
+      "caseNumbers": [
+        "DSUP2026-10009"
+      ],
+      "headline": "Merion Row - 330 North Washington Street",
+      "decision": "drop",
+      "reason": "No new or converted building in the request",
+      "matters": [
+        {
+          "id": 19579,
+          "file": "DSUP26-10009",
+          "body": "Planning Commission Public Hearing",
+          "introduced": "2026-10-19",
+          "status": "Agenda Ready"
+        },
+        {
+          "id": 19732,
+          "file": "27-1614",
+          "body": "City Council Public Hearing",
+          "introduced": "2026-12-03",
+          "status": "Agenda Ready",
+          "planningCommissionAction": "Recommend Approval 6-0"
+        }
+      ]
+    }
+  ]
+}

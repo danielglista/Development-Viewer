@@ -1,13 +1,16 @@
 import { z } from 'zod';
 
-const lonLat = z.tuple([z.number().min(-77.2).max(-77.0), z.number().min(38.8).max(38.95)]);
+const lonLat = z.tuple([z.number().min(-77.2).max(-77.0), z.number().min(38.78).max(38.95)]);
 
 export const Polygon = z.object({
   type: z.literal('Polygon'),
   coordinates: z.array(z.array(lonLat).min(4)).min(1),
 });
 
-export const Status = z.enum(['proposed', 'approved', 'under_construction', 'complete']);
+/** `expired`: the approval lapsed or was discontinued, so nothing is expected to be built as shown. */
+export const Status = z.enum(['proposed', 'approved', 'under_construction', 'complete', 'expired']);
+
+export const Jurisdiction = z.enum(['arlington', 'alexandria']);
 
 /** `conversion`: an existing building is reused (adaptive reuse); its masses are the existing outlines and heights. */
 export const Kind = z.enum(['new', 'conversion']);
@@ -32,6 +35,13 @@ export const Structure = z.object({
 
 export const Project = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
+  jurisdiction: Jurisdiction,
+  /** The source system's own IDs, used to match updates (Arlington: tracker project IDs; Alexandria: Legistar matter IDs). */
+  sourceIds: z.array(z.string()).optional(),
+  /** Fields the owner has set by hand; automated updates must not change them. */
+  ownerSet: z.array(z.string()).optional(),
+  /** Written by the automated process and not reviewed yet; the viewer labels it. */
+  draft: z.boolean().optional(),
   name: z.string(),
   caseNumbers: z.array(z.string()),
   address: z.string(),
@@ -80,6 +90,7 @@ export const Project = z.object({
 });
 
 export type Project = z.infer<typeof Project>;
+export type Jurisdiction = z.infer<typeof Jurisdiction>;
 export type Kind = z.infer<typeof Kind>;
 export type Status = z.infer<typeof Status>;
 export type Polygon = z.infer<typeof Polygon>;

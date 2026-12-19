@@ -1,5 +1,9 @@
 {
   "id": "ames-center",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "9864"
+  ],
   "name": "Ames Center (1820 N Fort Myer Dr)",
   "caseNumbers": [
     "SP-1",

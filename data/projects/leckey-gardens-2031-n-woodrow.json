@@ -1,5 +1,9 @@
 {
   "id": "leckey-gardens-2031-n-woodrow",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25555"
+  ],
   "name": "Leckey Gardens Site (2031 N Woodrow St)",
   "caseNumbers": [
     "GLPA25-00002",
@@ -9,16 +13,22 @@
   ],
   "address": "2031 N Woodrow St",
   "neighborhood": "Lee Heights / Waverly Hills",
-  "status": "proposed",
+  "status": "approved",
   "statusHistory": [
     {
       "status": "proposed",
       "date": "2025-11-13",
-      "note": "SPRC meeting #1; County Board took the item up on 2026-02-21 and continued it (a county dashboard suggests it was later approved; not confirmed)"
+      "note": "SPRC meeting #1; County Board took the item up on 2026-02-21 and continued it to 2026-02-24"
+    },
+    {
+      "status": "approved",
+      "date": "2026-02-24",
+      "note": "Site plan date in county tracking"
     }
   ],
   "dates": {
-    "filed": "2025-09-23"
+    "filed": "2025-09-23",
+    "approved": "2026-02-24"
   },
   "program": {
     "residentialUnits": 249,
@@ -167,7 +177,6 @@
     "model": "Claude Sonnet 5.5",
     "extractedAt": "2026-12-16",
     "lowConfidenceFields": [
-      "status",
       "dates.filed",
       "stories",
       "masses.footprint",
@@ -177,5 +186,5 @@
       "groundElevationM"
     ]
   },
-  "notes": "100% committed-affordable building: 249 units (68 one-bed, 144 two-bed, 35 three-bed, 2 four-bed), replacing about 40 garden apartments. Site 59,369 sf (1.36 ac); 183 du/ac vs 72 du/ac base; parking 222 spaces, revised to 218 on 7 Nov 2025 (0.83/unit). Height 11 stories / 110.8 ft by the zoning ordinance's measure; because of the steep grade, the P1 parking level counts as a story, but only 10 stories show above grade at the tallest side. The deck shows tapering step-backs (about 10 ft above ~80 ft, 32 ft at the top) that are modeled only as one 3 m inset above 80 ft. STATUS IS UNCERTAIN: the Planning Commission voted 9-2 on 9 Feb 2026 to support it, the Board took it up on 21 Feb 2026 and continued it, and a county affordable-housing dashboard implies site plan approval, but no approval date was found, so it stays \"proposed\" until checked. The two parcels (07-010-001/-002) are 0.4 acre in the layer, which is less than the 1.36 ac site, so other parcels of the Leckey Gardens complex may be missing from the outline. Footprint is not traced from plans. Ground elevation: USGS median 110.7 m + GEOID18 -32.0 m."
+  "notes": "100% committed-affordable building: 249 units (68 one-bed, 144 two-bed, 35 three-bed, 2 four-bed), replacing about 40 garden apartments. Site 59,369 sf (1.36 ac); 183 du/ac vs 72 du/ac base; parking 222 spaces, revised to 218 on 7 Nov 2025 (0.83/unit). Height 11 stories / 110.8 ft by the zoning ordinance's measure; because of the steep grade, the P1 parking level counts as a story, but only 10 stories show above grade at the tallest side. The deck shows tapering step-backs (about 10 ft above ~80 ft, 32 ft at the top) that are modeled only as one 3 m inset above 80 ft. The Planning Commission voted 9-2 on 9 Feb 2026 to support it, and the Board continued it from 21 to 24 Feb 2026. County tracking lists it as approved with a site plan date of 24 Feb 2026. The two parcels (07-010-001/-002) are 0.4 acre in the layer, which is less than the 1.36 ac site, so other parcels of the Leckey Gardens complex may be missing from the outline. Footprint is not traced from plans. Ground elevation: USGS median 110.7 m + GEOID18 -32.0 m."
 }

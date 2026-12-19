@@ -1,5 +1,10 @@
 {
   "id": "2100-2200-crystal-drive",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25271",
+    "25272"
+  ],
   "name": "2100 & 2200 Crystal Drive (office to hotel and residential)",
   "caseNumbers": [
     "SPLA24-00047",

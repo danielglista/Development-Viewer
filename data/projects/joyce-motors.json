@@ -1,5 +1,12 @@
 {
   "id": "joyce-motors",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19477"
+  ],
+  "ownerSet": [
+    "status"
+  ],
   "name": "10th & Irving (Joyce Motors site)",
   "caseNumbers": [
     "SP-465",

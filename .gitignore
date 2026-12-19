@@ -6,4 +6,4 @@ data/pdfs/
 .env.*
 !.env.google
 !.env.example
-public/buildings.json
+public/buildings*.json

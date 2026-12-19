@@ -1,5 +1,9 @@
 {
   "id": "alexan-courthouse",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25932"
+  ],
   "name": "Alexan Courthouse (2000 15th St N)",
   "caseNumbers": [
     "SPLA25-00025",

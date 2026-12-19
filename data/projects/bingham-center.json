@@ -1,5 +1,9 @@
 {
   "id": "bingham-center",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19684"
+  ],
   "name": "Bingham Center (Silver Diner site)",
   "caseNumbers": [
     "SP-467",

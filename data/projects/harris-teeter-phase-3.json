@@ -12,6 +12,10 @@
     ]
   },
   "id": "harris-teeter-phase-3",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19675"
+  ],
   "name": "Harris Teeter site, Phase 3 (600 N Glebe Rd)",
   "caseNumbers": [
     "SP-72",

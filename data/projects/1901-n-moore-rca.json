@@ -1,5 +1,9 @@
 {
   "id": "1901-n-moore-rca",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "9868"
+  ],
   "name": "Rosslyn RCA Site (1901 N. Moore St)",
   "caseNumbers": [
     "SP-66",

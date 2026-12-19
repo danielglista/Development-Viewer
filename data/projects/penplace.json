@@ -1,5 +1,13 @@
 {
   "id": "penplace",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19198",
+    "19199",
+    "19200",
+    "19201",
+    "19202"
+  ],
   "name": "PenPlace (Helix and Towers 1–3)",
   "caseNumbers": [
     "SP #105"

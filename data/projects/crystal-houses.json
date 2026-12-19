@@ -1,5 +1,14 @@
 {
   "id": "crystal-houses",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "9411",
+    "23857",
+    "23858",
+    "23859",
+    "25939",
+    "25940"
+  ],
   "name": "Crystal Houses infill (1900 S Eads St)",
   "caseNumbers": [
     "SP #451",

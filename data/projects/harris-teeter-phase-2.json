@@ -12,6 +12,10 @@
     ]
   },
   "id": "harris-teeter-phase-2",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19968"
+  ],
   "name": "Harris Teeter site, Phase 2 (520 N Tazewell St)",
   "caseNumbers": [
     "SP-72",

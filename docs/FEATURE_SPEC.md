@@ -88,7 +88,7 @@ A full-screen 3D map of Arlington built on photorealistic imagery. You switch be
 **Acceptance:** each mass's top, measured in the viewer, is within ±1 m of `groundElevationM + topM`, and the footprint is within about 2 m of the parcel it belongs to.
 
 ### 5.4 Filters and project list
-- Status checkboxes (all on by default except Complete).
+- Status checkboxes (all on by default except Complete and Expired).
 - Neighborhood dropdown (All, or a neighborhood from the data).
 - The list shows the projects that match the filters, sorted by expected completion: name, stories, status chip.
 - Clicking a list item flies to the project and selects it. The list can be used with the keyboard (arrow keys + Enter).

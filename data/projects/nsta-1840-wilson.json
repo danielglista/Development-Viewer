@@ -1,5 +1,9 @@
 {
   "id": "nsta-1840-wilson",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "954"
+  ],
   "name": "NSTA Site (1840 Wilson Blvd)",
   "caseNumbers": [
     "SP-382",

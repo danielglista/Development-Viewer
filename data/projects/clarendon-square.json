@@ -1,5 +1,9 @@
 {
   "id": "clarendon-square",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25205"
+  ],
   "name": "Clarendon Square (3033 Wilson Blvd)",
   "caseNumbers": [
     "SP-479",

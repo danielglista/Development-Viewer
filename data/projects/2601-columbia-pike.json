@@ -1,5 +1,9 @@
 {
   "id": "2601-columbia-pike",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25380"
+  ],
   "name": "Fillmore Gardens / Penrose Square Phase 2 (2601 Columbia Pike)",
   "caseNumbers": [
     "FBCN25-00004"

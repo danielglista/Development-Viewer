@@ -10,6 +10,10 @@
     ]
   },
   "id": "one-virginia-square",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25273"
+  ],
   "name": "One Virginia Square (3601 Wilson Blvd)",
   "caseNumbers": [
     "SPLA25-00006",

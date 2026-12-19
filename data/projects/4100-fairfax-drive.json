@@ -11,6 +11,10 @@
     ]
   },
   "id": "4100-fairfax-drive",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25378"
+  ],
   "name": "4100 Fairfax Drive",
   "caseNumbers": [
     "SP-269",

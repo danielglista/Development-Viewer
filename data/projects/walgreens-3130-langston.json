@@ -1,5 +1,9 @@
 {
   "id": "walgreens-3130-langston",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25931"
+  ],
   "name": "Walgreens Site (3130 Langston Blvd)",
   "caseNumbers": [
     "GLPA24-00004",

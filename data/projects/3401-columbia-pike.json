@@ -1,5 +1,9 @@
 {
   "id": "3401-columbia-pike",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19478"
+  ],
   "name": "3401 Columbia Pike (Bank of America Site)",
   "caseNumbers": [],
   "address": "3401 Columbia Pike",

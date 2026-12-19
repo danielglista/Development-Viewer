@@ -1,5 +1,9 @@
 {
   "id": "ballston-macys",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19385"
+  ],
   "name": "Ballston Macy's redevelopment",
   "caseNumbers": [
     "SP-193"

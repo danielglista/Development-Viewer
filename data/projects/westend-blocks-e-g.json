@@ -1,0 +1,767 @@
+{
+  "id": "westend-blocks-e-g",
+  "jurisdiction": "alexandria",
+  "sourceIds": [
+    "15157",
+    "15454",
+    "16158",
+    "16277"
+  ],
+  "draft": true,
+  "name": "WestEnd Blocks E and G (Aspect)",
+  "caseNumbers": [
+    "DSUP2022-10017",
+    "DSUP2023-10008"
+  ],
+  "address": "5801 Duke St",
+  "neighborhood": "Landmark/Van Dorn",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-17",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 5-1 on 2022-12-06)"
+    },
+    {
+      "status": "approved",
+      "date": "2023-09-23",
+      "note": "Major amendment DSUP2023-10008 (optional infill of the Block E courtyard) approved by City Council"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-03-17",
+      "note": "Developer announcement of construction start reported in news search results; groundbreaking ceremony reported 2026-06-08"
+    }
+  ],
+  "dates": {
+    "approved": "2022-12-17",
+    "constructionStart": "2026-03-17",
+    "expectedCompletion": "2028-03"
+  },
+  "program": {
+    "residentialUnits": 390,
+    "retailSqFt": 80434
+  },
+  "heightFt": 92,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "Block E west (medical office)",
+      "heightFt": 92,
+      "stories": 6
+    },
+    {
+      "name": "Block E east (residential)",
+      "heightFt": 80,
+      "stories": 7
+    },
+    {
+      "name": "Block G (residential)",
+      "heightFt": 84.5,
+      "stories": 7
+    }
+  ],
+  "masses": [
+    {
+      "name": "Block E west: medical office",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.132517,
+              38.814534
+            ],
+            [
+              -77.132343,
+              38.814539
+            ],
+            [
+              -77.131949,
+              38.814556
+            ],
+            [
+              -77.131949,
+              38.815089
+            ],
+            [
+              -77.132194,
+              38.815079
+            ],
+            [
+              -77.132366,
+              38.815073
+            ],
+            [
+              -77.132368,
+              38.815072
+            ],
+            [
+              -77.132424,
+              38.815072
+            ],
+            [
+              -77.132517,
+              38.814534
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 28,
+      "use": "office"
+    },
+    {
+      "name": "Block E east: residential and retail",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.131949,
+              38.814556
+            ],
+            [
+              -77.131443,
+              38.814579
+            ],
+            [
+              -77.131432,
+              38.814705
+            ],
+            [
+              -77.131431,
+              38.814709
+            ],
+            [
+              -77.131403,
+              38.81487
+            ],
+            [
+              -77.131381,
+              38.815116
+            ],
+            [
+              -77.131765,
+              38.815096
+            ],
+            [
+              -77.131766,
+              38.815096
+            ],
+            [
+              -77.131949,
+              38.815089
+            ],
+            [
+              -77.131949,
+              38.814556
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.4,
+      "use": "mixed"
+    },
+    {
+      "name": "Block G: residential and retail",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.130203,
+              38.814638
+            ],
+            [
+              -77.130197,
+              38.81465
+            ],
+            [
+              -77.130191,
+              38.814669
+            ],
+            [
+              -77.130192,
+              38.814685
+            ],
+            [
+              -77.130195,
+              38.814702
+            ],
+            [
+              -77.130203,
+              38.814713
+            ],
+            [
+              -77.130214,
+              38.814725
+            ],
+            [
+              -77.130222,
+              38.814735
+            ],
+            [
+              -77.130226,
+              38.814745
+            ],
+            [
+              -77.130228,
+              38.814756
+            ],
+            [
+              -77.13025,
+              38.815157
+            ],
+            [
+              -77.130312,
+              38.815138
+            ],
+            [
+              -77.130314,
+              38.815138
+            ],
+            [
+              -77.130378,
+              38.81512
+            ],
+            [
+              -77.130389,
+              38.815118
+            ],
+            [
+              -77.130469,
+              38.815106
+            ],
+            [
+              -77.130473,
+              38.815105
+            ],
+            [
+              -77.130537,
+              38.815099
+            ],
+            [
+              -77.130544,
+              38.815098
+            ],
+            [
+              -77.130646,
+              38.815095
+            ],
+            [
+              -77.130646,
+              38.815095
+            ],
+            [
+              -77.131025,
+              38.815085
+            ],
+            [
+              -77.131039,
+              38.81495
+            ],
+            [
+              -77.131039,
+              38.814949
+            ],
+            [
+              -77.131064,
+              38.814744
+            ],
+            [
+              -77.131069,
+              38.814605
+            ],
+            [
+              -77.13065,
+              38.814621
+            ],
+            [
+              -77.130203,
+              38.814638
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.8,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.131377,
+            38.814519
+          ],
+          [
+            -77.131375,
+            38.814519
+          ],
+          [
+            -77.131373,
+            38.81452
+          ],
+          [
+            -77.131371,
+            38.814521
+          ],
+          [
+            -77.131369,
+            38.814522
+          ],
+          [
+            -77.131368,
+            38.814524
+          ],
+          [
+            -77.131367,
+            38.814525
+          ],
+          [
+            -77.131366,
+            38.814527
+          ],
+          [
+            -77.131351,
+            38.8147
+          ],
+          [
+            -77.131323,
+            38.814863
+          ],
+          [
+            -77.131323,
+            38.814863
+          ],
+          [
+            -77.131295,
+            38.815173
+          ],
+          [
+            -77.131295,
+            38.815175
+          ],
+          [
+            -77.131295,
+            38.815177
+          ],
+          [
+            -77.131296,
+            38.815178
+          ],
+          [
+            -77.131297,
+            38.81518
+          ],
+          [
+            -77.131299,
+            38.815181
+          ],
+          [
+            -77.131301,
+            38.815182
+          ],
+          [
+            -77.131303,
+            38.815183
+          ],
+          [
+            -77.131305,
+            38.815183
+          ],
+          [
+            -77.131307,
+            38.815183
+          ],
+          [
+            -77.13177,
+            38.815158
+          ],
+          [
+            -77.132198,
+            38.815142
+          ],
+          [
+            -77.13237,
+            38.815135
+          ],
+          [
+            -77.132485,
+            38.815134
+          ],
+          [
+            -77.132487,
+            38.815134
+          ],
+          [
+            -77.132489,
+            38.815133
+          ],
+          [
+            -77.132491,
+            38.815132
+          ],
+          [
+            -77.132493,
+            38.815131
+          ],
+          [
+            -77.132494,
+            38.81513
+          ],
+          [
+            -77.132495,
+            38.815128
+          ],
+          [
+            -77.132496,
+            38.815126
+          ],
+          [
+            -77.132609,
+            38.81448
+          ],
+          [
+            -77.132609,
+            38.814478
+          ],
+          [
+            -77.132608,
+            38.814476
+          ],
+          [
+            -77.132607,
+            38.814474
+          ],
+          [
+            -77.132606,
+            38.814473
+          ],
+          [
+            -77.132605,
+            38.814472
+          ],
+          [
+            -77.132603,
+            38.814471
+          ],
+          [
+            -77.132601,
+            38.81447
+          ],
+          [
+            -77.132599,
+            38.814469
+          ],
+          [
+            -77.132597,
+            38.814469
+          ],
+          [
+            -77.132339,
+            38.814476
+          ],
+          [
+            -77.132339,
+            38.814476
+          ],
+          [
+            -77.131377,
+            38.814519
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.130164,
+            38.814577
+          ],
+          [
+            -77.130162,
+            38.814577
+          ],
+          [
+            -77.13016,
+            38.814577
+          ],
+          [
+            -77.130158,
+            38.814578
+          ],
+          [
+            -77.130157,
+            38.814579
+          ],
+          [
+            -77.130155,
+            38.814581
+          ],
+          [
+            -77.130132,
+            38.814606
+          ],
+          [
+            -77.130131,
+            38.814608
+          ],
+          [
+            -77.13012,
+            38.81463
+          ],
+          [
+            -77.130119,
+            38.814631
+          ],
+          [
+            -77.13011,
+            38.814661
+          ],
+          [
+            -77.13011,
+            38.814663
+          ],
+          [
+            -77.130111,
+            38.814691
+          ],
+          [
+            -77.130111,
+            38.814693
+          ],
+          [
+            -77.130118,
+            38.81472
+          ],
+          [
+            -77.130119,
+            38.814723
+          ],
+          [
+            -77.130133,
+            38.814746
+          ],
+          [
+            -77.130134,
+            38.814747
+          ],
+          [
+            -77.130148,
+            38.814761
+          ],
+          [
+            -77.130173,
+            38.815236
+          ],
+          [
+            -77.130173,
+            38.815237
+          ],
+          [
+            -77.130174,
+            38.815239
+          ],
+          [
+            -77.130175,
+            38.815241
+          ],
+          [
+            -77.130176,
+            38.815242
+          ],
+          [
+            -77.130178,
+            38.815243
+          ],
+          [
+            -77.13018,
+            38.815244
+          ],
+          [
+            -77.130182,
+            38.815244
+          ],
+          [
+            -77.130184,
+            38.815244
+          ],
+          [
+            -77.130187,
+            38.815244
+          ],
+          [
+            -77.130189,
+            38.815244
+          ],
+          [
+            -77.130341,
+            38.815197
+          ],
+          [
+            -77.130404,
+            38.815179
+          ],
+          [
+            -77.130484,
+            38.815168
+          ],
+          [
+            -77.130547,
+            38.815161
+          ],
+          [
+            -77.130649,
+            38.815158
+          ],
+          [
+            -77.13109,
+            38.815146
+          ],
+          [
+            -77.131092,
+            38.815146
+          ],
+          [
+            -77.131094,
+            38.815145
+          ],
+          [
+            -77.131097,
+            38.815144
+          ],
+          [
+            -77.131098,
+            38.815143
+          ],
+          [
+            -77.1311,
+            38.815141
+          ],
+          [
+            -77.131101,
+            38.81514
+          ],
+          [
+            -77.131101,
+            38.815138
+          ],
+          [
+            -77.131119,
+            38.814955
+          ],
+          [
+            -77.131145,
+            38.814748
+          ],
+          [
+            -77.131145,
+            38.814748
+          ],
+          [
+            -77.131152,
+            38.814549
+          ],
+          [
+            -77.131152,
+            38.814547
+          ],
+          [
+            -77.131152,
+            38.814545
+          ],
+          [
+            -77.13115,
+            38.814544
+          ],
+          [
+            -77.131149,
+            38.814542
+          ],
+          [
+            -77.131147,
+            38.814541
+          ],
+          [
+            -77.131145,
+            38.81454
+          ],
+          [
+            -77.131143,
+            38.81454
+          ],
+          [
+            -77.13114,
+            38.81454
+          ],
+          [
+            -77.130646,
+            38.814558
+          ],
+          [
+            -77.130646,
+            38.814558
+          ],
+          [
+            -77.130164,
+            38.814577
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 29.4,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10017 WestEnd Blocks E and G, City Council staff report",
+      "url": "https://legistar.granicus.com/alexandria/attachments/b7998ad7-eccf-44f9-bf53-5292076987bb.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10017 City Council presentation",
+      "url": "https://legistar.granicus.com/alexandria/attachments/c8bd6b4e-64f6-41a1-b6f7-f67ee36426f2.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2023-10008 Blocks E and G amendment, City Council staff report",
+      "url": "https://legistar.granicus.com/alexandria/attachments/e180695e-bfd4-41a3-b641-5c095ca244c6.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: leaders break ground on WestEnd first residential building (2026-06-08)",
+      "url": "https://www.alxnow.com/2026/06/08/alexandria-leaders-break-ground-on-westend-developments-first-residential-building/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "credits": {
+    "developer": "Landmark Land Holdings LLC (Foulger-Pratt)"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "dates.constructionStart",
+      "dates.expectedCompletion",
+      "masses.footprint",
+      "masses.topM",
+      "stories",
+      "program.retailSqFt",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Three buildings: two on Block E (residential, and a medical office building) and one on Block G, 390 apartments in all, about 80,400 sf retail and 119,500 sf medical office. Heights are from the site plan (E west 91.9 ft, E east 80 ft, G 84.5 ft, rooftop penthouse on G 18 ft not modeled): about 7 stories, with the medical office building at 6. News reports the project is named Aspect and expects delivery in the first quarter of 2028; the start date of 2026-03-17 was seen only in a search-result summary of the developer's announcement, and the ALXnow article was not opened, so confirm both. The lots are the city layer's 5801 and 5825 Duke St parcels, matched to the site plan by area and position (Block G 61,205 sf against 62,083 in the plan; Block E layer parcel is 79,901 sf against 108,575 in the plan), so Block E in particular may be the wrong size. Masses are the lots inset by setbacks."
+}

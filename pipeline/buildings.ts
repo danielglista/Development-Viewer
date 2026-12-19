@@ -1,17 +1,48 @@
-// Downloads every building footprint in Arlington County (with estimated height) from the county GIS
-// and writes a compact file, public/buildings.json, for the fallback base map.
-// Run once with `npm run data:buildings`; `npm run data` fetches it only if the file is missing.
+// Downloads every building footprint (with estimated height) for each area from its GIS and writes one compact
+// file per area, public/buildings-<area>.json, for the fallback base map.
+// `npm run data:buildings` fetches all areas (or name some: `node pipeline/buildings.ts alexandria`);
+// `npm run data` fetches only the files that are missing (pipeline/ensure-buildings.ts).
 import { mkdirSync, writeFileSync } from 'node:fs';
+import { basename } from 'node:path';
+import type { Jurisdiction } from '../src/shared/schema.ts';
 
-const URL =
-  'https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Building_Height_Polygons/MapServer/0/query';
-const PAGE = 2000;
 const SCALE = 1e6; // coordinates are stored as integer micro-degrees, delta-encoded
+const FT_PER_STORY = 3.2 / 0.3048; // Alexandria: 3.2 m per story
 
-async function get(params: Record<string, string>) {
+interface Source {
+  url: string;
+  page: number;
+  /** Fields to request. */
+  fields: string;
+  /** Height in feet, or 0 to skip the building. */
+  feet(attributes: Record<string, number | string | null>): number;
+}
+
+export const SOURCES: Record<Jurisdiction, Source> = {
+  arlington: {
+    url: 'https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Building_Height_Polygons/MapServer/0/query',
+    page: 2000,
+    fields: 'Est_Building_Height_ft',
+    feet: (a) => Number(a.Est_Building_Height_ft ?? 0),
+  },
+  alexandria: {
+    url: 'https://maps.alexandriava.gov/arcgis/rest/services/alxBuildingsWm/MapServer/0/query',
+    page: 1000,
+    fields: 'STORIES,BTYPE',
+    // The city layer has stories but no height, and stories are blank or zero for 12-20% of buildings: use one story.
+    // Sheds and garages are dropped; they only add clutter.
+    feet(a) {
+      if (a.BTYPE === 'Garage or shed' || a.BTYPE === 'Bus shelter') return 0;
+      const stories = Number(a.STORIES);
+      return (stories > 0 ? stories : 1) * FT_PER_STORY;
+    },
+  },
+};
+
+async function get(source: Source, params: Record<string, string>) {
   for (let attempt = 1; ; attempt++) {
     try {
-      const response = await fetch(`${URL}?${new URLSearchParams({ f: 'json', ...params })}`);
+      const response = await fetch(`${source.url}?${new URLSearchParams({ f: 'json', ...params })}`);
       if (!response.ok) throw new Error(`HTTP ${response.status}`);
       const body = await response.json();
       if (body.error) throw new Error(JSON.stringify(body.error));
@@ -23,59 +54,75 @@ async function get(params: Record<string, string>) {
   }
 }
 
-const { count } = await get({ where: '1=1', returnCountOnly: 'true' });
-const pages = Math.ceil(count / PAGE);
-console.log(`${count} footprints, ${pages} pages`);
+type Feature = { attributes: Record<string, number | string | null>; geometry?: { rings: number[][][] } };
 
-const results: unknown[][] = new Array(pages);
-let next = 0;
-async function worker() {
-  while (next < pages) {
-    const page = next++;
-    const body = await get({
-      where: '1=1',
-      outFields: 'Est_Building_Height_ft',
-      orderByFields: 'OBJECTID',
-      resultOffset: String(page * PAGE),
-      resultRecordCount: String(PAGE),
-      outSR: '4326',
-      geometryPrecision: '6',
-      maxAllowableOffset: '0.000003',
-      returnGeometry: 'true',
-    });
-    results[page] = body.features;
-    process.stdout.write(`\r${page + 1}/${pages}`);
-  }
-}
-await Promise.all(Array.from({ length: 4 }, worker));
-console.log();
+async function download(area: Jurisdiction) {
+  const source = SOURCES[area];
+  const { count } = await get(source, { where: '1=1', returnCountOnly: 'true' });
+  const pages = Math.ceil(count / source.page);
+  console.log(`${area}: ${count} footprints, ${pages} pages`);
 
-// heights[i] is the height in feet of rings[i]; rings[i] = [x0, y0, dx1, dy1, ...] in micro-degrees.
-const heights: number[] = [];
-const rings: number[][] = [];
-for (const feature of results.flat() as { attributes: Record<string, number | null>; geometry?: { rings: number[][][] } }[]) {
-  const feet = feature.attributes.Est_Building_Height_ft ?? 0;
-  if (feet * 0.3048 < 2 || !feature.geometry) continue;
-  // Each ring in the ArcGIS output is either an outer ring (clockwise) or a hole; keep only outer rings.
-  for (const ring of feature.geometry.rings) {
-    let area = 0;
-    for (let i = 0; i < ring.length - 1; i++) area += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
-    if (area > 0) continue; // counter-clockwise: a hole
-    const out: number[] = [];
-    let px = 0;
-    let py = 0;
-    for (const [lon, lat] of ring.slice(0, -1)) {
-      const x = Math.round(lon * SCALE);
-      const y = Math.round(lat * SCALE);
-      out.push(x - px, y - py);
-      px = x;
-      py = y;
+  const results: Feature[][] = new Array(pages);
+  let next = 0;
+  async function worker() {
+    while (next < pages) {
+      const page = next++;
+      const body = await get(source, {
+        where: '1=1',
+        outFields: source.fields,
+        orderByFields: 'OBJECTID',
+        resultOffset: String(page * source.page),
+        resultRecordCount: String(source.page),
+        outSR: '4326',
+        geometryPrecision: '6',
+        maxAllowableOffset: '0.000003',
+        returnGeometry: 'true',
+      });
+      results[page] = body.features;
+      process.stdout.write(`\r${page + 1}/${pages}`);
     }
-    if (out.length < 6) continue;
-    heights.push(Math.round(feet * 10) / 10);
-    rings.push(out);
   }
+  await Promise.all(Array.from({ length: 4 }, worker));
+  console.log();
+
+  // heights[i] is the height in feet of rings[i]; rings[i] = [x0, y0, dx1, dy1, ...] in micro-degrees.
+  const heights: number[] = [];
+  const rings: number[][] = [];
+  for (const feature of results.flat()) {
+    const feet = source.feet(feature.attributes);
+    if (feet * 0.3048 < 2 || !feature.geometry) continue;
+    // Each ring in the ArcGIS output is either an outer ring (clockwise) or a hole; keep only outer rings.
+    for (const ring of feature.geometry.rings) {
+      let ringArea = 0;
+      for (let i = 0; i < ring.length - 1; i++) ringArea += ring[i][0] * ring[i + 1][1] - ring[i + 1][0] * ring[i][1];
+      if (ringArea > 0) continue; // counter-clockwise: a hole
+      const out: number[] = [];
+      let px = 0;
+      let py = 0;
+      for (const [lon, lat] of ring.slice(0, -1)) {
+        const x = Math.round(lon * SCALE);
+        const y = Math.round(lat * SCALE);
+        out.push(x - px, y - py);
+        px = x;
+        py = y;
+      }
+      if (out.length < 6) continue;
+      heights.push(Math.round(feet * 10) / 10);
+      rings.push(out);
+    }
+  }
+  mkdirSync('public', { recursive: true });
+  writeFileSync(`public/buildings-${area}.json`, JSON.stringify({ scale: SCALE, heights, rings }));
+  console.log(`Wrote public/buildings-${area}.json (${heights.length} buildings)`);
 }
-mkdirSync('public', { recursive: true });
-writeFileSync('public/buildings.json', JSON.stringify({ scale: SCALE, heights, rings }));
-console.log(`Wrote public/buildings.json (${heights.length} buildings)`);
+
+export async function downloadBuildings(areas: Jurisdiction[]) {
+  for (const area of areas) await download(area);
+}
+
+// Run directly (not imported).
+if (basename(process.argv[1] ?? '') === 'buildings.ts') {
+  const requested = process.argv.slice(2);
+  for (const id of requested) if (!(id in SOURCES)) throw new Error(`Unknown area "${id}"`);
+  await downloadBuildings((requested.length ? requested : Object.keys(SOURCES)) as Jurisdiction[]);
+}

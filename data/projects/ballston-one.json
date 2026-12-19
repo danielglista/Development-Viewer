@@ -1,5 +1,9 @@
 {
   "id": "ballston-one",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "25270"
+  ],
   "name": "Ballston One",
   "caseNumbers": [
     "SP-187"

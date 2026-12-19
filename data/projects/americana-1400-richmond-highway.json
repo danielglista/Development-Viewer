@@ -1,5 +1,9 @@
 {
   "id": "americana-1400-richmond-highway",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "19606"
+  ],
   "name": "Americana Hotel redevelopment (1400 Richmond Hwy)",
   "caseNumbers": [
     "SP-466",

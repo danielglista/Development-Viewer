@@ -1,5 +1,9 @@
 {
   "id": "1401-wilson",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "26007"
+  ],
   "name": "1401 Wilson Blvd and 1400 Key Blvd",
   "caseNumbers": [
     "SP-429",

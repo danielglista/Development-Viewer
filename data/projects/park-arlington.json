@@ -1,5 +1,9 @@
 {
   "id": "park-arlington",
+  "jurisdiction": "arlington",
+  "sourceIds": [
+    "9794"
+  ],
   "name": "Park Arlington at Courthouse (1200 N Courthouse Rd)",
   "caseNumbers": [
     "SP-76",
