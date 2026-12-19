@@ -1,6 +1,6 @@
 # Alexandria expansion spec
 
-**Status:** Draft v0.3; steps 1 to 4 of section 8 are built, the pilot awaits owner review · **Last updated:** 2026-12-19
+**Status:** Draft v0.4; steps 1 to 4 of section 8 are built, batches 2 and 3 await owner review · **Last updated:** 2026-12-19
 **Related:** [ARCHITECTURE.md](ARCHITECTURE.md), [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md)
 
 Alexandria is the first area outside Arlington and the test of a more automatic process: scripts find the cases and
@@ -182,6 +182,19 @@ back-to-back units, so it was left out as townhouse-type. The Ladrey (DSUP2023-1
 reports say ARHA gave up the new building for a renovation, so it needs an owner decision (no status fits). Samuel Madden is
 `under_construction` from news of the 2025-11-12 phase-one groundbreaking; its permit would have lapsed 2026-02-25 for the
 south building if work had not begun.
+
+**Batch 3 (2026-12-19, ten drafts).** Potomac Yard Landbay G (two buildings, 520 units), Landmark Overlook, Elbert Avenue
+Residences, Rushmark South Tower, 1201 E. Abingdon Dr (a conversion), Newport Village II, Witter Place, ParcView II, The Heritage
+at Old Town and 912-920 King St. All are `draft: true` with placeholder footprints, and all were approved by Council. Most are
+extensions of older approvals, so some cases are one project (Newport Village 2020 and 2023, 912-920 King 2019 and 2025, Elbert
+Avenue 2022 and 2026) and approvals reach back to 2015 (Rushmark). Three are `under_construction` from news (Witter Place,
+Heritage Block 4, and 1201 E. Abingdon, the last from one trade-press report); the rest have no start found. For later batches:
+the Council action docket was needed for every item without minutes text, and it loads through `fetch` but not `curl` (Access
+Denied); an extension passed on the consent calendar counts as an approval; triage numbers were zoning or district figures again
+(Elbert Avenue 2,000 units, Heritage); and the Potomac Yard townhouses (DSUP2025-10025) and Landmark Overlook stacked
+townhouses were left out. `draft.ts` now takes `{"bldg": id}` in `groundFrom`. About 40 triaged cases are not drafted yet, many
+old or finished: Landmark Blocks I and K, AHDC Glebe and Mount Vernon, Park Center, Tidelock, Whitley Phase 2, 301 N Fairfax,
+1604 King and the 2019-2021 cases.
 
 **Continue to the whole city if:**
 
