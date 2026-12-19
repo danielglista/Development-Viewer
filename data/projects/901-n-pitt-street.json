@@ -1,0 +1,167 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Carr Properties"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "heightFt",
+      "program.residentialUnits"
+    ]
+  },
+  "id": "901-n-pitt-street",
+  "sourceIds": [
+    "14454",
+    "14718"
+  ],
+  "name": "901 N Pitt St apartments",
+  "caseNumbers": [
+    "DSUP2021-10030"
+  ],
+  "address": "901 N Pitt St",
+  "neighborhood": "Old Town North",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-04-23",
+      "note": "City Council approved the Planning Commission recommendation with a typographical amendment (PC voted 7-0 on 2022-04-07)"
+    }
+  ],
+  "dates": {
+    "approved": "2022-04-23",
+    "expectedCompletion": "2026"
+  },
+  "program": {
+    "residentialUnits": 250,
+    "retailSqFt": 6445
+  },
+  "heightFt": 100,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Eight-story apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.04255,
+              38.814021
+            ],
+            [
+              -77.041864,
+              38.813933
+            ],
+            [
+              -77.04176,
+              38.814414
+            ],
+            [
+              -77.041785,
+              38.814414
+            ],
+            [
+              -77.042172,
+              38.814464
+            ],
+            [
+              -77.042201,
+              38.814454
+            ],
+            [
+              -77.042241,
+              38.814453
+            ],
+            [
+              -77.042451,
+              38.81448
+            ],
+            [
+              -77.04255,
+              38.814021
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.5,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.041639,
+            38.814503
+          ],
+          [
+            -77.041762,
+            38.814519
+          ],
+          [
+            -77.041769,
+            38.814492
+          ],
+          [
+            -77.042221,
+            38.81455
+          ],
+          [
+            -77.042224,
+            38.814531
+          ],
+          [
+            -77.042534,
+            38.81457
+          ],
+          [
+            -77.042667,
+            38.813956
+          ],
+          [
+            -77.041782,
+            38.813843
+          ],
+          [
+            -77.041639,
+            38.814503
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2021-10030 22-1120_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/49408f0e-7ea1-46a6-8ee9-7546e514a4e5.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Northern Virginia Magazine: Carr Properties to tear down Pitt Street property, build 8-story apartment complex (2024-04-17)",
+      "url": "https://northernvirginiamag.com/news/2024/04/17/carr-properties-to-tear-pitt-street-property-down-build-8-story-apartment-complex/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Eight stories and 250 units were approved in 2022 with an arts anchor (about 6,445 sq ft for CityDance, which is performance space and not retail). In 2024 the owner (Carr Properties) described a redesign with 234 units and a fall 2024 start; no groundbreaking report was found, so it stays approved and the 234-unit version is not recorded. Height is not in the presentation; 100 ft is a guess for eight stories with a 13 ft bonus. The footprint is the parcel shrunk to about 3,200 sq m. The approval also covered a rezoning from OCM(50) to CRMU-X; its case number was not read.",
+  "groundElevationM": -22
+}

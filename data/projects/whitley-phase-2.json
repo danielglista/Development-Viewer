@@ -1,0 +1,149 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "PT Blooms"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "stories",
+      "masses.footprint"
+    ]
+  },
+  "id": "whitley-phase-2",
+  "sourceIds": [
+    "17711",
+    "17921"
+  ],
+  "name": "The Whitley Phase 2 (802-808 N Washington St)",
+  "caseNumbers": [
+    "DSUP2024-10017",
+    "REZ2024-00004",
+    "ENC2024-00008"
+  ],
+  "address": "802-808 N Washington St",
+  "neighborhood": "Old Town North",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-04-26",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2025-04-01)"
+    }
+  ],
+  "dates": {
+    "approved": "2025-04-26"
+  },
+  "program": {
+    "residentialUnits": 49
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story condominium building (former hotel shell)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.045419,
+              38.813339
+            ],
+            [
+              -77.045379,
+              38.813529
+            ],
+            [
+              -77.045713,
+              38.813573
+            ],
+            [
+              -77.045791,
+              38.813211
+            ],
+            [
+              -77.045455,
+              38.813168
+            ],
+            [
+              -77.045419,
+              38.813339
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.045373,
+            38.813334
+          ],
+          [
+            -77.045326,
+            38.813559
+          ],
+          [
+            -77.045751,
+            38.813614
+          ],
+          [
+            -77.045845,
+            38.813181
+          ],
+          [
+            -77.045417,
+            38.813126
+          ],
+          [
+            -77.045373,
+            38.813334
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10017 DSUP2024-10017 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/5a1bea36-8e7c-469c-bd55-4561a98813e1.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10017 DSUP#2024-10017 Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/7f48e112-a4d2-4d09-bb21-ee88846b2f79.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: plan to convert Old Town motel property into luxury condos (2025-03-12)",
+      "url": "https://www.alxnow.com/2025/03/12/plan-to-convert-old-town-motel-property-into-luxury-condos-heading-to-planning-commission/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. A partly built hotel (started 2020, stalled) is redesigned as 49 condominium units (48 in the new building plus one in the preserved historic townhouse; news reports say 48 and a six-story count that likely includes below-grade levels). Height is 50 ft per the staff report; four stories is read from the balcony encroachments on floors two to four and is a guess. The footprint is the parcel at 808 N Washington (the 802 parcel was not found), shrunk to about 1,200 sq m. The case is not a conversion in the schema's sense because the hotel was never finished. No construction start was found.",
+  "groundElevationM": -18.2
+}

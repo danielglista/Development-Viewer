@@ -1,6 +1,6 @@
 # Alexandria expansion spec
 
-**Status:** Draft v0.4; steps 1 to 4 of section 8 are built, batches 2 and 3 await owner review · **Last updated:** 2026-12-19
+**Status:** Draft v0.4; steps 1 to 4 of section 8 are built, batches 2 to 4 await owner review · **Last updated:** 2026-12-19
 **Related:** [ARCHITECTURE.md](ARCHITECTURE.md), [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md)
 
 Alexandria is the first area outside Arlington and the test of a more automatic process: scripts find the cases and
@@ -195,6 +195,20 @@ Denied); an extension passed on the consent calendar counts as an approval; tria
 townhouses were left out. `draft.ts` now takes `{"bldg": id}` in `groundFrom`. About 40 triaged cases are not drafted yet, many
 old or finished: Landmark Blocks I and K, AHDC Glebe and Mount Vernon, Park Center, Tidelock, Whitley Phase 2, 301 N Fairfax,
 1604 King and the 2019-2021 cases.
+
+**Batch 4 (2026-12-19, ten drafts).** TideLock, Sansé and Naja (AHDC Glebe/Mount Vernon; the 2021 and 2022 cases are one project, 474 units),
+Landmark Blocks I (The Brightly) and K (Thrive), The Whitley Phase 2, 301 N Fairfax, Braddock West, The Blake (2000 N Beauregard),
+901 N Pitt and Alate Old Town (Aspire, 1112 First St). All are `draft: true` with placeholder footprints. Status: under construction
+for TideLock (2024), Sansé and Naja (2023) and Braddock West (2022 utility start); complete for The Blake and Alate Old Town; approved
+for the rest. What to check: heights were missing from most of these documents, so `heightFt` is a guess (listed in
+`lowConfidenceFields`) for TideLock, Landmark I and K (7 stories assumed, and their position south of Block G is a guess), Braddock
+West, The Blake and 901 N Pitt; Braddock West's address parcels (1352 Madison, 711-727 N West) were not in the parcel layer, so its
+footprint sits on the Metro-owned lots at 720-740 N West and may be wrong; TideLock's parcels are condominium units with no area, so
+it uses three rectangles; 901 N Pitt was approved at 250 units but the owner described 234 in 2024; The Blake's completion date was
+not found. Park Center (DSUP2021-10018) was dropped: it is an amenity-space amendment, not a building. Triage again read zoning or
+district totals (Landmark 1,117 units) and the 2022 extension reduced AHDC from 475 to 474 units. Left for later: North Potomac Yard
+Blocks 4 and 7, Madison Street area cases, Inova West End, 4600 Eisenhower, 2200 and 2250 Dock Lane, 220 and 224 S Peyton, 1000 Saint
+Stephens, and the 2017-2019 cases.
 
 **Continue to the whole city if:**
 

@@ -1,0 +1,203 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "heightFt",
+      "masses.footprint position"
+    ]
+  },
+  "id": "braddock-west",
+  "sourceIds": [
+    "11681",
+    "11944",
+    "12070",
+    "12155",
+    "12252",
+    "12485"
+  ],
+  "name": "Braddock West (N West St at Madison St)",
+  "caseNumbers": [
+    "DSUP2020-10027"
+  ],
+  "address": "720 N West St",
+  "neighborhood": "Braddock",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-05-15",
+      "note": "City Council approved the Planning Commission recommendation with amendments to conditions after deferrals in Dec 2020 to Mar 2021 and a denial vote on 2021-03-13 (PC had voted 6-1 for approval on 2020-12-01)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2022-11-15",
+      "note": "Developer's construction start notice (off-site utility work); piles were scheduled from 2023-04-05"
+    }
+  ],
+  "dates": {
+    "approved": "2021-05-15",
+    "constructionStart": "2022-11-15"
+  },
+  "program": {
+    "residentialUnits": 180
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.053816,
+              38.813627
+            ],
+            [
+              -77.053226,
+              38.81355
+            ],
+            [
+              -77.053042,
+              38.814401
+            ],
+            [
+              -77.053192,
+              38.814421
+            ],
+            [
+              -77.053286,
+              38.814301
+            ],
+            [
+              -77.053311,
+              38.814159
+            ],
+            [
+              -77.053323,
+              38.814131
+            ],
+            [
+              -77.053349,
+              38.814109
+            ],
+            [
+              -77.053383,
+              38.814096
+            ],
+            [
+              -77.053402,
+              38.814094
+            ],
+            [
+              -77.053445,
+              38.814099
+            ],
+            [
+              -77.053816,
+              38.813627
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.053816,
+            38.813627
+          ],
+          [
+            -77.053226,
+            38.81355
+          ],
+          [
+            -77.053042,
+            38.814401
+          ],
+          [
+            -77.053192,
+            38.814421
+          ],
+          [
+            -77.053286,
+            38.814301
+          ],
+          [
+            -77.053311,
+            38.814159
+          ],
+          [
+            -77.053323,
+            38.814131
+          ],
+          [
+            -77.053349,
+            38.814109
+          ],
+          [
+            -77.053383,
+            38.814096
+          ],
+          [
+            -77.053402,
+            38.814094
+          ],
+          [
+            -77.053445,
+            38.814099
+          ],
+          [
+            -77.053816,
+            38.813627
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-10027 21-1064 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/c8f5c907-fe7d-4960-b25e-341d9a1f1e46.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-10027 21-0831 Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/f34ce3e3-35c4-4056-b8f9-d82874a9b865.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Braddock West construction start notice (2022-11-15)",
+      "url": "https://www.crccommunityengagement.com/braddock-west/project-news/construction-start-notice-11152022",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 180 units in a seven-story building with ground-floor retail and 14 committed affordable units, next to the Braddock Road Metro. Height is not in the presentations; 85 ft is a guess for seven stories with the affordable-housing height bonus. The Council item was deferred three times and denied once on 2021-03-13 before approval on 2021-05-15. The title lists 1352-1362 Madison St and 711-727 N West St, but none of those parcels were found, so the footprint is the four Metro-owned lots around 720-740 N West St, shrunk to about 3,000 sq m, and may be on the wrong ground. Check the address before review.",
+  "groundElevationM": -22.3
+}

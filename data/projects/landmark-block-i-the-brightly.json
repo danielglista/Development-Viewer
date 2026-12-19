@@ -1,0 +1,141 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Foulger-Pratt"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "heightFt",
+      "stories",
+      "masses.footprint position"
+    ]
+  },
+  "id": "landmark-block-i-the-brightly",
+  "sourceIds": [
+    "15155",
+    "15452"
+  ],
+  "name": "The Brightly (WestEnd Block I)",
+  "caseNumbers": [
+    "DSUP2022-10015"
+  ],
+  "address": "5801 Duke St",
+  "neighborhood": "West End",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-17",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 5-1 on 2022-12-06)"
+    }
+  ],
+  "dates": {
+    "approved": "2022-12-17"
+  },
+  "program": {
+    "residentialUnits": 390,
+    "retailSqFt": 105000
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Block I (7 stories assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.130548,
+              38.813263
+            ],
+            [
+              -77.129452,
+              38.813263
+            ],
+            [
+              -77.129452,
+              38.813937
+            ],
+            [
+              -77.130548,
+              38.813937
+            ],
+            [
+              -77.130548,
+              38.813263
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.130548,
+            38.813263
+          ],
+          [
+            -77.129452,
+            38.813263
+          ],
+          [
+            -77.129452,
+            38.813937
+          ],
+          [
+            -77.130548,
+            38.813937
+          ],
+          [
+            -77.130548,
+            38.813263
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10015 23-0584_- West End (Landmark) Blocks I, K, E&G_CC Presentation for Hearing_221212 (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/510ac2eb-8097-4773-bc5c-a69e334588e0.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10015 23-0584_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/5cb098db-7f30-453e-9b12-f8d240b5ca44.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Foulger-Pratt: The Brightly, Block I",
+      "url": "https://www.foulgerpratt.com/property/the-brightly-westend-block-i/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Landmark (WestEnd) Block I: 390 apartments and about 105,000 sq ft of retail in a mixed-use building. The council presentation (shared with Blocks E and G) gives no story count or height, so 7 stories and 85 ft are assumed from the neighbouring WestEnd Block D (7 stories, 82 ft) and Potomac Yard buildings. The footprint is a rectangle of the floor area over 7 floors, placed by eye south of Block G, so its position is a rough guess; the mall it replaces is already demolished, so the demolition outline repeats the footprint. Foulger-Pratt's page listed a Q1 2024 start that has passed; no groundbreaking was found, so it stays approved. WestEnd Blocks E and G, not this block, broke ground in 2026.",
+  "groundElevationM": 30.1
+}

@@ -1,0 +1,141 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Foulger-Pratt"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "heightFt",
+      "stories",
+      "masses.footprint position"
+    ]
+  },
+  "id": "landmark-block-k-thrive",
+  "sourceIds": [
+    "15156",
+    "15453"
+  ],
+  "name": "Thrive (WestEnd Block K)",
+  "caseNumbers": [
+    "DSUP2022-10016"
+  ],
+  "address": "5801 Duke St",
+  "neighborhood": "West End",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-17",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 5-1 on 2022-12-06)"
+    }
+  ],
+  "dates": {
+    "approved": "2022-12-17"
+  },
+  "program": {
+    "residentialUnits": 337,
+    "retailSqFt": 32000
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Block K (7 stories assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.13249,
+              38.813286
+            ],
+            [
+              -77.13151,
+              38.813286
+            ],
+            [
+              -77.13151,
+              38.813914
+            ],
+            [
+              -77.13249,
+              38.813914
+            ],
+            [
+              -77.13249,
+              38.813286
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.13249,
+            38.813286
+          ],
+          [
+            -77.13151,
+            38.813286
+          ],
+          [
+            -77.13151,
+            38.813914
+          ],
+          [
+            -77.13249,
+            38.813914
+          ],
+          [
+            -77.13249,
+            38.813286
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10016 DSUP2022-10016 Presentation (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/9789a41c-34e5-4a89-9855-e479f5b2729e.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10016 23-0585_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/2874aef4-f51f-4b38-9c35-2b2c8e9a375a.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Foulger-Pratt: Thrive, Block K",
+      "url": "https://www.foulgerpratt.com/property/thrive-westend-block-k/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Landmark (WestEnd) Block K: 337 apartments and about 32,000 sq ft of retail in a mixed-use building. The council presentation (shared with Blocks E and G) gives no story count or height, so 7 stories and 85 ft are assumed from the neighbouring WestEnd Block D (7 stories, 82 ft) and Potomac Yard buildings. The footprint is a rectangle of the floor area over 7 floors, placed by eye south of Block G, so its position is a rough guess; the mall it replaces is already demolished, so the demolition outline repeats the footprint. Foulger-Pratt's page listed a Q1 2024 start that has passed; no groundbreaking was found, so it stays approved. WestEnd Blocks E and G, not this block, broke ground in 2026.",
+  "groundElevationM": 30.1
+}

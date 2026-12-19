@@ -1,0 +1,287 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Community Three and Whitaker Investment"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "heightFt",
+      "structures"
+    ]
+  },
+  "id": "tidelock",
+  "sourceIds": [
+    "14056",
+    "14314"
+  ],
+  "name": "TideLock (1033-1111 N Fairfax St)",
+  "caseNumbers": [
+    "DSUP2021-10017"
+  ],
+  "address": "1033 N Fairfax St",
+  "neighborhood": "Old Town North",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-01-22",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 6-0 on 2022-01-04)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-03-13",
+      "note": "ALXnow reported construction was to start the following week (loan closed; two-year build)"
+    }
+  ],
+  "dates": {
+    "approved": "2022-01-22",
+    "constructionStart": "2024-03",
+    "expectedCompletion": "2026"
+  },
+  "program": {
+    "residentialUnits": 234,
+    "retailSqFt": 6600
+  },
+  "heightFt": 100,
+  "stories": 9,
+  "structures": [
+    {
+      "name": "Buildings A and B",
+      "heightFt": 100,
+      "stories": 9
+    },
+    {
+      "name": "Building C",
+      "heightFt": 40,
+      "stories": 3
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building A (condominiums), 9 stories",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039796,
+              38.816117
+            ],
+            [
+              -77.039404,
+              38.816117
+            ],
+            [
+              -77.039404,
+              38.816566
+            ],
+            [
+              -77.039796,
+              38.816566
+            ],
+            [
+              -77.039796,
+              38.816117
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.5,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building B (rental and arts anchor), 9 stories",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039796,
+              38.815775
+            ],
+            [
+              -77.039404,
+              38.815775
+            ],
+            [
+              -77.039404,
+              38.816225
+            ],
+            [
+              -77.039796,
+              38.816225
+            ],
+            [
+              -77.039796,
+              38.815775
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.5,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building C (commercial and arts anchor), 3 stories",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.039773,
+              38.815596
+            ],
+            [
+              -77.039427,
+              38.815596
+            ],
+            [
+              -77.039427,
+              38.815757
+            ],
+            [
+              -77.039773,
+              38.815757
+            ],
+            [
+              -77.039773,
+              38.815596
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.2,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.039796,
+            38.816117
+          ],
+          [
+            -77.039404,
+            38.816117
+          ],
+          [
+            -77.039404,
+            38.816566
+          ],
+          [
+            -77.039796,
+            38.816566
+          ],
+          [
+            -77.039796,
+            38.816117
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.039796,
+            38.815775
+          ],
+          [
+            -77.039404,
+            38.815775
+          ],
+          [
+            -77.039404,
+            38.816225
+          ],
+          [
+            -77.039796,
+            38.816225
+          ],
+          [
+            -77.039796,
+            38.815775
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.039773,
+            38.815596
+          ],
+          [
+            -77.039427,
+            38.815596
+          ],
+          [
+            -77.039427,
+            38.815757
+          ],
+          [
+            -77.039773,
+            38.815757
+          ],
+          [
+            -77.039773,
+            38.815596
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2021-10017 22-0715_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/41552da1-575b-4c33-9213-275ef9034a6f.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2021-10017 DSUP2021-10017 Presentation (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/41518132-bb82-4795-9323-b8ba376ab554.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: major Old Town North office-to-residential project moves forward (2024-03-13)",
+      "url": "https://www.alxnow.com/2024/03/13/major-old-town-north-office-to-residential-project-moves-forward/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Patch: TideLock office-to-residential conversion to begin construction",
+      "url": "https://patch.com/virginia/oldtownalexandria/tidelock-office-residential-conversion-begin-construction",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 234 units in three buildings: A (condominiums) and B (rental, with a 5,000 sq ft arts anchor) are 9 stories, C is 3 stories with about 6,600 sq ft of commercial space. Heights are not stated in the presentation; 100 ft (9 stories under the 25 ft arts and affordable-housing height bonus) and 40 ft are guesses. The building footprints are three rectangles placed by eye next to N Fairfax St, not read from the site plan, and the demolition outlines are the same rectangles (three office buildings). The city parcels here are condominium units with no area, so no parcel shape was used. News in 2024 gave an opening of 2026; no completion report was found, so it stays under construction until one is.",
+  "groundElevationM": -24
+}

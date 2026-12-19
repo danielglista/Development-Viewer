@@ -1,0 +1,294 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Housing Alexandria (AHDC)"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "sanse-and-naja-glebe-mount-vernon",
+  "sourceIds": [
+    "14214",
+    "14312",
+    "14859",
+    "14953"
+  ],
+  "name": "Sansé and Naja (AHDC Glebe/Mount Vernon)",
+  "caseNumbers": [
+    "DSUP2021-10024",
+    "DSUP2022-10012",
+    "ZTA2021-00009"
+  ],
+  "address": "3606 Mount Vernon Ave",
+  "neighborhood": "Arlandria",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-01-22",
+      "note": "City Council approved the Planning Commission recommendation for DSUP2021-10024 (475 units); an amendment (DSUP2022-10012, 474 units) was approved 2022-07-05"
+    },
+    {
+      "status": "under_construction",
+      "date": "2023-10-19",
+      "note": "ALXnow reported the groundbreaking ceremony"
+    }
+  ],
+  "dates": {
+    "approved": "2022-01-22",
+    "constructionStart": "2023-10-19",
+    "expectedCompletion": "2026"
+  },
+  "program": {
+    "residentialUnits": 474,
+    "retailSqFt": 38000
+  },
+  "heightFt": 113,
+  "stories": 10,
+  "structures": [
+    {
+      "name": "Building 1",
+      "heightFt": 113,
+      "stories": 10
+    },
+    {
+      "name": "Building 2",
+      "heightFt": 85,
+      "stories": 7
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building 1 (416 units, 5 to 10 floors)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.06234,
+              38.838235
+            ],
+            [
+              -77.062702,
+              38.83815
+            ],
+            [
+              -77.062729,
+              38.838146
+            ],
+            [
+              -77.062757,
+              38.838146
+            ],
+            [
+              -77.062784,
+              38.838151
+            ],
+            [
+              -77.06281,
+              38.83816
+            ],
+            [
+              -77.063051,
+              38.838272
+            ],
+            [
+              -77.063343,
+              38.837997
+            ],
+            [
+              -77.063236,
+              38.837927
+            ],
+            [
+              -77.063191,
+              38.837907
+            ],
+            [
+              -77.062977,
+              38.837758
+            ],
+            [
+              -77.062705,
+              38.83756
+            ],
+            [
+              -77.06244,
+              38.837357
+            ],
+            [
+              -77.062173,
+              38.837823
+            ],
+            [
+              -77.06234,
+              38.838235
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 34.6,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2 (58 units and commercial, 2 to 7 floors)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.062317,
+              38.838429
+            ],
+            [
+              -77.062512,
+              38.838919
+            ],
+            [
+              -77.062899,
+              38.838821
+            ],
+            [
+              -77.062712,
+              38.838351
+            ],
+            [
+              -77.062688,
+              38.838339
+            ],
+            [
+              -77.062317,
+              38.838429
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 26.1,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.062251,
+            38.838366
+          ],
+          [
+            -77.062741,
+            38.838251
+          ],
+          [
+            -77.063081,
+            38.838409
+          ],
+          [
+            -77.063536,
+            38.837981
+          ],
+          [
+            -77.063307,
+            38.837836
+          ],
+          [
+            -77.06328,
+            38.837827
+          ],
+          [
+            -77.063069,
+            38.837681
+          ],
+          [
+            -77.062798,
+            38.837484
+          ],
+          [
+            -77.062395,
+            38.837177
+          ],
+          [
+            -77.062028,
+            38.837816
+          ],
+          [
+            -77.062251,
+            38.838366
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.062266,
+            38.838408
+          ],
+          [
+            -77.062486,
+            38.838959
+          ],
+          [
+            -77.062949,
+            38.838841
+          ],
+          [
+            -77.062746,
+            38.83833
+          ],
+          [
+            -77.062693,
+            38.838305
+          ],
+          [
+            -77.062266,
+            38.838408
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2021-10024 22-0713_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/b7cce859-5cd2-4ef8-b8ce-6198f863bcf4.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10012 22-1355_Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/5f785156-0c3c-4d70-a86e-b5bed0ae63a5.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: city leaders break ground on Arlandria affordable apartment complex (2023-10-19)",
+      "url": "https://www.alxnow.com/2023/10/19/city-leaders-break-ground-on-arlandria-massive-affordable-apartment-complex/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Housing Alexandria's 474 deeply affordable units on two buildings: Building 1 (416 units, 5 to 10 floors, 113.5 ft) and Building 2 (58 units, 2 to 7 floors, 85.5 ft, about 34,000 sq ft of commercial space). The 2022 amendment (DSUP2022-10012) cut the count from 475 to 474 and Building 2 from 88.5 to 85.5 ft, so the later figures are used. The two cases are one project. Footprints are placeholders (Building 1 on the large lot at 3606 Mount Vernon, shrunk; Building 2 on the city-owned lot at 3700 Mount Vernon, shrunk), not read from the site plan. Move-in was expected in 2026 but no completion report was found, so it stays under construction.",
+  "groundElevationM": -23.1
+}

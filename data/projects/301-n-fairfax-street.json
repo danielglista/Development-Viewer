@@ -1,0 +1,170 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM"
+    ]
+  },
+  "id": "301-n-fairfax-street",
+  "sourceIds": [
+    "16550",
+    "16630"
+  ],
+  "name": "301 N Fairfax St condominiums",
+  "caseNumbers": [
+    "DSUP2023-10009",
+    "MPA2023-00002",
+    "REZ2023-00003"
+  ],
+  "address": "301 N Fairfax St",
+  "neighborhood": "Old Town",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-01-20",
+      "note": "City Council approved the Planning Commission recommendation including architectural changes (PC voted 4-3 on 2023-12-05; Council deferred it on 2023-12-16)"
+    }
+  ],
+  "dates": {
+    "approved": "2024-01-20"
+  },
+  "program": {
+    "residentialUnits": 48,
+    "parkingSpaces": 67
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story condominium building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041528,
+              38.806855
+            ],
+            [
+              -77.041444,
+              38.807251
+            ],
+            [
+              -77.041494,
+              38.807259
+            ],
+            [
+              -77.041512,
+              38.807268
+            ],
+            [
+              -77.041524,
+              38.807281
+            ],
+            [
+              -77.041528,
+              38.807297
+            ],
+            [
+              -77.041518,
+              38.807353
+            ],
+            [
+              -77.041751,
+              38.807382
+            ],
+            [
+              -77.04186,
+              38.806901
+            ],
+            [
+              -77.041528,
+              38.806855
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.2,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.041482,
+            38.806812
+          ],
+          [
+            -77.041382,
+            38.807285
+          ],
+          [
+            -77.041474,
+            38.807298
+          ],
+          [
+            -77.041455,
+            38.807388
+          ],
+          [
+            -77.041795,
+            38.807431
+          ],
+          [
+            -77.041923,
+            38.806866
+          ],
+          [
+            -77.041483,
+            38.806807
+          ],
+          [
+            -77.041482,
+            38.806812
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2023-10009 24-1762_Updated CC Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/d2a66a24-ea46-419d-a0d5-9f7fe5eceed3.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2023-10009 24-1682_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/3729f855-b57b-42a0-aeeb-5a9f6c71a63a.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: new residential development near Founders Park headed to Planning Commission (2023-11-27)",
+      "url": "https://www.alxnow.com/2023/11/27/new-residential-development-near-founders-park-headed-to-planning-commission-review-next-week/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 48 for-sale units (two affordable) over one level of underground parking (67 spaces), replacing a three-story 1977 office building. Four stories and 50 ft (the Old Town North plan limit) are from the staff report. The footprint is the parcel shrunk to about 1,500 sq m, a placeholder; the staff report's revised building footprint exhibit was not traced. No construction start was found.",
+  "groundElevationM": -25.4
+}
