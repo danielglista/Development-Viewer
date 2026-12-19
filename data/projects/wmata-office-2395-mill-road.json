@@ -1,0 +1,401 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "WMATA"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.baseM",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "id": "wmata-office-2395-mill-road",
+  "sourceIds": [
+    "10112",
+    "10345"
+  ],
+  "name": "WMATA office building (2395 Mill Rd, Block 15A)",
+  "caseNumbers": [
+    "DSUP2018-0028"
+  ],
+  "address": "2393-2421 Mill Rd",
+  "neighborhood": "Eisenhower East",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2019-07-09",
+      "note": "City Council approved the Planning Commission recommendation with amendments to conditions (local news reported a 4-3 vote)"
+    }
+  ],
+  "dates": {
+    "approved": "2019-07-09"
+  },
+  "program": {
+    "officeSqFt": 408767,
+    "parkingSpaces": 218
+  },
+  "heightFt": 200,
+  "stories": 14,
+  "masses": [
+    {
+      "name": "14-story office building with garage podium",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.068687,
+              38.803941
+            ],
+            [
+              -77.068667,
+              38.803927
+            ],
+            [
+              -77.068647,
+              38.803907
+            ],
+            [
+              -77.068571,
+              38.803809
+            ],
+            [
+              -77.06844,
+              38.803712
+            ],
+            [
+              -77.068416,
+              38.80369
+            ],
+            [
+              -77.068353,
+              38.803611
+            ],
+            [
+              -77.068296,
+              38.803516
+            ],
+            [
+              -77.068272,
+              38.803462
+            ],
+            [
+              -77.068254,
+              38.803409
+            ],
+            [
+              -77.06824,
+              38.803351
+            ],
+            [
+              -77.068232,
+              38.803302
+            ],
+            [
+              -77.068224,
+              38.803198
+            ],
+            [
+              -77.068228,
+              38.80313
+            ],
+            [
+              -77.068238,
+              38.803078
+            ],
+            [
+              -77.068003,
+              38.802991
+            ],
+            [
+              -77.067626,
+              38.803304
+            ],
+            [
+              -77.067391,
+              38.803493
+            ],
+            [
+              -77.067519,
+              38.803474
+            ],
+            [
+              -77.067552,
+              38.803472
+            ],
+            [
+              -77.067586,
+              38.803475
+            ],
+            [
+              -77.067617,
+              38.803482
+            ],
+            [
+              -77.068415,
+              38.803753
+            ],
+            [
+              -77.068443,
+              38.803765
+            ],
+            [
+              -77.068467,
+              38.80378
+            ],
+            [
+              -77.068486,
+              38.803799
+            ],
+            [
+              -77.068501,
+              38.80382
+            ],
+            [
+              -77.068511,
+              38.803843
+            ],
+            [
+              -77.068515,
+              38.803867
+            ],
+            [
+              -77.068513,
+              38.803892
+            ],
+            [
+              -77.068506,
+              38.803914
+            ],
+            [
+              -77.068536,
+              38.803922
+            ],
+            [
+              -77.068688,
+              38.803945
+            ],
+            [
+              -77.068687,
+              38.803941
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 61,
+      "use": "office",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.069755,
+            38.804217
+          ],
+          [
+            -77.069764,
+            38.804223
+          ],
+          [
+            -77.069895,
+            38.804232
+          ],
+          [
+            -77.072167,
+            38.804381
+          ],
+          [
+            -77.072173,
+            38.804379
+          ],
+          [
+            -77.072177,
+            38.804373
+          ],
+          [
+            -77.072196,
+            38.80416
+          ],
+          [
+            -77.072193,
+            38.804153
+          ],
+          [
+            -77.072186,
+            38.80415
+          ],
+          [
+            -77.07072,
+            38.804052
+          ],
+          [
+            -77.069985,
+            38.804006
+          ],
+          [
+            -77.069117,
+            38.80398
+          ],
+          [
+            -77.068858,
+            38.803893
+          ],
+          [
+            -77.068872,
+            38.803867
+          ],
+          [
+            -77.068869,
+            38.803859
+          ],
+          [
+            -77.068797,
+            38.803832
+          ],
+          [
+            -77.068711,
+            38.803723
+          ],
+          [
+            -77.068563,
+            38.803613
+          ],
+          [
+            -77.068513,
+            38.80355
+          ],
+          [
+            -77.068463,
+            38.803468
+          ],
+          [
+            -77.068443,
+            38.803426
+          ],
+          [
+            -77.068426,
+            38.803374
+          ],
+          [
+            -77.068408,
+            38.803286
+          ],
+          [
+            -77.068401,
+            38.803203
+          ],
+          [
+            -77.068404,
+            38.803149
+          ],
+          [
+            -77.068422,
+            38.803068
+          ],
+          [
+            -77.068431,
+            38.803039
+          ],
+          [
+            -77.068445,
+            38.803008
+          ],
+          [
+            -77.068444,
+            38.803001
+          ],
+          [
+            -77.067955,
+            38.802821
+          ],
+          [
+            -77.067943,
+            38.802824
+          ],
+          [
+            -77.067926,
+            38.802853
+          ],
+          [
+            -77.067496,
+            38.80321
+          ],
+          [
+            -77.067096,
+            38.803534
+          ],
+          [
+            -77.067099,
+            38.803543
+          ],
+          [
+            -77.06726,
+            38.803653
+          ],
+          [
+            -77.06755,
+            38.80361
+          ],
+          [
+            -77.068332,
+            38.803876
+          ],
+          [
+            -77.068252,
+            38.803982
+          ],
+          [
+            -77.068253,
+            38.803992
+          ],
+          [
+            -77.06849,
+            38.804056
+          ],
+          [
+            -77.069172,
+            38.804157
+          ],
+          [
+            -77.069755,
+            38.804217
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2018-0028 19-2273 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/578a19be-6203-4667-ac6d-76ae5539b59a.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2018-0028 DSUP2018-0028 Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/31fffd0f-a58c-4cb1-95cc-9007c3d7f0f5.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. A 14-story, 408,767 sq ft (net) office building for WMATA's Virginia headquarters, with the Eisenhower East plan amended to allow 200 ft (from 150 ft). The 218 parking spaces come from local news; the case is filed as an Eisenhower East small area plan amendment plus the site plan. The approval is from 2019 and the site was not found to be built; whether the approval lapsed or WMATA dropped the plan was not checked, so status needs an owner decision. The footprint is the 2395 Mill Rd parcel shrunk to about 3,500 sq m. The case text calls for a podium garage under the office floors; it is not modeled separately.",
+  "groundElevationM": -21.9
+}

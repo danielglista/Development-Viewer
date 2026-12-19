@@ -1,6 +1,6 @@
 # Alexandria expansion spec
 
-**Status:** Draft v0.4; steps 1 to 4 of section 8 are built, batches 2 to 4 await owner review · **Last updated:** 2026-12-19
+**Status:** Draft v0.4; steps 1 to 4 of section 8 are built, batches 2 to 5 await owner review · **Last updated:** 2026-12-19
 **Related:** [ARCHITECTURE.md](ARCHITECTURE.md), [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md)
 
 Alexandria is the first area outside Arlington and the test of a more automatic process: scripts find the cases and
@@ -196,19 +196,40 @@ townhouses were left out. `draft.ts` now takes `{"bldg": id}` in `groundFrom`. A
 old or finished: Landmark Blocks I and K, AHDC Glebe and Mount Vernon, Park Center, Tidelock, Whitley Phase 2, 301 N Fairfax,
 1604 King and the 2019-2021 cases.
 
-**Batch 4 (2026-12-19, ten drafts).** TideLock, Sansé and Naja (AHDC Glebe/Mount Vernon; the 2021 and 2022 cases are one project, 474 units),
-Landmark Blocks I (The Brightly) and K (Thrive), The Whitley Phase 2, 301 N Fairfax, Braddock West, The Blake (2000 N Beauregard),
-901 N Pitt and Alate Old Town (Aspire, 1112 First St). All are `draft: true` with placeholder footprints. Status: under construction
-for TideLock (2024), Sansé and Naja (2023) and Braddock West (2022 utility start); complete for The Blake and Alate Old Town; approved
-for the rest. What to check: heights were missing from most of these documents, so `heightFt` is a guess (listed in
+**Batch 4 (2026-12-19, eight drafts).** TideLock, Sansé and Naja (AHDC Glebe/Mount Vernon; the 2021 and 2022 cases are one project, 474 units),
+Landmark Blocks I (The Brightly) and K (Thrive), The Whitley Phase 2, 301 N Fairfax, Braddock West and 901 N Pitt. All are `draft: true`
+with placeholder footprints. Under construction: TideLock (2024), Sansé and Naja (2023) and Braddock West (2022 utility start); the
+rest are approved. The Blake (2000 N Beauregard) and Alate Old Town (Aspire, 1112 First St) were drafted and then removed by the owner
+because they are complete. What to check: heights were missing from most of these documents, so `heightFt` is a guess (listed in
 `lowConfidenceFields`) for TideLock, Landmark I and K (7 stories assumed, and their position south of Block G is a guess), Braddock
-West, The Blake and 901 N Pitt; Braddock West's address parcels (1352 Madison, 711-727 N West) were not in the parcel layer, so its
-footprint sits on the Metro-owned lots at 720-740 N West and may be wrong; TideLock's parcels are condominium units with no area, so
-it uses three rectangles; 901 N Pitt was approved at 250 units but the owner described 234 in 2024; The Blake's completion date was
-not found. Park Center (DSUP2021-10018) was dropped: it is an amenity-space amendment, not a building. Triage again read zoning or
-district totals (Landmark 1,117 units) and the 2022 extension reduced AHDC from 475 to 474 units. Left for later: North Potomac Yard
-Blocks 4 and 7, Madison Street area cases, Inova West End, 4600 Eisenhower, 2200 and 2250 Dock Lane, 220 and 224 S Peyton, 1000 Saint
-Stephens, and the 2017-2019 cases.
+West and 901 N Pitt; Braddock West's address parcels (1352 Madison, 711-727 N West) were not in the parcel layer, so its footprint
+sits on the Metro-owned lots at 720-740 N West and may be wrong; TideLock's parcels are condominium units with no area, so it uses
+three rectangles; 901 N Pitt was approved at 250 units but the owner described 234 in 2024. Park Center (DSUP2021-10018) was dropped:
+it is an amenity-space amendment, not a building. Triage again read zoning or district totals (Landmark 1,117 units), and the 2022
+extension reduced AHDC from 475 to 474 units. Left for later: North Potomac Yard Blocks 4 and 7, Inova West End, 4600 Eisenhower,
+2200 and 2250 Dock Lane, 220 and 224 S Peyton, 1000 Saint Stephens, and the 2017-2019 cases. Skip finished projects.
+
+**Batch 5 (2026-12-19, six drafts).** Victory Center conversion (5001 Eisenhower, 377 units), Inova Alexandria Hospital campus, Block 20 East
+condominiums (2200 Dock Lane), 1604-1614 King St, North Potomac Yard Buildings 15 and 19 (474 units) and the WMATA office building
+(2395 Mill Rd). All are `draft: true` with placeholder footprints. Under construction: Victory Center (groundbreaking 2026-02-25, from news)
+and Inova (2024-09-30, topped out April 2026); the rest are approved. This batch is six, not ten, because the rest of the left-over list was
+mostly not worth a model (see the count below). What to check: the Inova buildings are slices of the whole 6001 Duke parcel, so their
+positions are guesses; Victory Center's and Block 20 East's case files are image-only presentations, so their size comes from news and a
+Design Review Board report (Victory Center's story count of 11 conflicts with 13 in the building layer, and its height in feet is an
+estimate; Block 20 East's 159 ft is the July 2024 design, not confirmed as approved); 1604 King's height in feet is a guess (eight stories
+is from the report) and its Council approval is read from a consent-calendar listing; the North Potomac Yard approval's five-year term
+ended 2025-10-17 and a 2022 report said construction was on hold, so its status may be wrong; and the WMATA building was approved in 2019
+with no construction found, so it may have lapsed. Found while screening: Virginia Tech Block 7W (opened 2025-01), 701 N Henry (2025) and
+1300 King (the Braystone) are finished; Columbus Flats condos are on the market; 4600 Eisenhower is a one-story addition; 220 and 224 S
+Peyton is three stories and eight units; 1000 Saint Stephens is athletic fields; 3830 Seminary is a fence. `draft.ts` stopped silently
+partway through a six-project spec (after Inova, then after 1604 King), so run it with a few projects at a time.
+
+**Left after batch 5.** 85 cases are kept. 45 now belong to a drafted project. Of the other 40, 28 are judged not to need one: finished or
+removed by the owner (Blake, Alate, the four above, probably 615 King), one-story or non-building cases, under the cutoff, townhouse-type,
+or extensions of a project already drafted (Braddock West). **12 are unchecked**, mostly 2017-2020 cases that are probably finished:
+Avanti 550 (two cases), 4 E Oak, Clarens Estates, Craddock (1201 N Royal), 880 S Pickett, the Bus Barn (600 N Royal), Le Glebe, Towne
+Motel Extension, 1500 Eisenhower, 1200 & 1230 N Henry and 2500 Oakville. The four North Potomac Yard office buildings (10, 14, 18, 20) in
+the batch-5 case are also not modeled.
 
 **Continue to the whole city if:**
 

@@ -1,0 +1,359 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "JBG SMITH"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "heightFt",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "id": "north-potomac-yard-buildings-15-19",
+  "sourceIds": [
+    "11510",
+    "11741"
+  ],
+  "name": "North Potomac Yard residential Buildings 15 and 19",
+  "caseNumbers": [
+    "DSUP2020-00013",
+    "DSUP2020-00015",
+    "DSUP2020-00017"
+  ],
+  "address": "3331 and 3330 Exchange Ave",
+  "neighborhood": "Potomac Yard",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2020-10-17",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 5-0 on 2020-10-06)"
+    }
+  ],
+  "dates": {
+    "approved": "2020-10-17"
+  },
+  "program": {
+    "residentialUnits": 474
+  },
+  "heightFt": 95,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Building 15 (212 units)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.047942,
+              38.836164
+            ],
+            [
+              -77.047947,
+              38.836147
+            ],
+            [
+              -77.047934,
+              38.836045
+            ],
+            [
+              -77.047908,
+              38.836019
+            ],
+            [
+              -77.047902,
+              38.836003
+            ],
+            [
+              -77.047825,
+              38.835325
+            ],
+            [
+              -77.04783,
+              38.835303
+            ],
+            [
+              -77.047843,
+              38.83529
+            ],
+            [
+              -77.047832,
+              38.835168
+            ],
+            [
+              -77.047825,
+              38.835163
+            ],
+            [
+              -77.04779,
+              38.835164
+            ],
+            [
+              -77.047539,
+              38.83519
+            ],
+            [
+              -77.047508,
+              38.835198
+            ],
+            [
+              -77.047495,
+              38.835209
+            ],
+            [
+              -77.04749,
+              38.835228
+            ],
+            [
+              -77.047487,
+              38.835252
+            ],
+            [
+              -77.047488,
+              38.835271
+            ],
+            [
+              -77.047512,
+              38.835287
+            ],
+            [
+              -77.047522,
+              38.835302
+            ],
+            [
+              -77.047545,
+              38.835507
+            ],
+            [
+              -77.047557,
+              38.835548
+            ],
+            [
+              -77.047551,
+              38.83557
+            ],
+            [
+              -77.047532,
+              38.835598
+            ],
+            [
+              -77.04752,
+              38.835611
+            ],
+            [
+              -77.047524,
+              38.835765
+            ],
+            [
+              -77.047547,
+              38.835781
+            ],
+            [
+              -77.047555,
+              38.835803
+            ],
+            [
+              -77.04755,
+              38.836058
+            ],
+            [
+              -77.047546,
+              38.836073
+            ],
+            [
+              -77.047518,
+              38.836108
+            ],
+            [
+              -77.04752,
+              38.836208
+            ],
+            [
+              -77.047942,
+              38.836164
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 29,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 19 (262 units)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.048527,
+              38.836111
+            ],
+            [
+              -77.04843,
+              38.835189
+            ],
+            [
+              -77.048038,
+              38.835222
+            ],
+            [
+              -77.048043,
+              38.835258
+            ],
+            [
+              -77.048071,
+              38.835288
+            ],
+            [
+              -77.048077,
+              38.835306
+            ],
+            [
+              -77.048148,
+              38.835995
+            ],
+            [
+              -77.048145,
+              38.836013
+            ],
+            [
+              -77.048129,
+              38.836035
+            ],
+            [
+              -77.048144,
+              38.836139
+            ],
+            [
+              -77.048158,
+              38.836145
+            ],
+            [
+              -77.048527,
+              38.836111
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 29,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.048595,
+            38.836162
+          ],
+          [
+            -77.048603,
+            38.836158
+          ],
+          [
+            -77.048605,
+            38.836152
+          ],
+          [
+            -77.048497,
+            38.835131
+          ],
+          [
+            -77.048485,
+            38.835127
+          ],
+          [
+            -77.047964,
+            38.835172
+          ],
+          [
+            -77.047959,
+            38.83518
+          ],
+          [
+            -77.047973,
+            38.835278
+          ],
+          [
+            -77.048004,
+            38.835313
+          ],
+          [
+            -77.048075,
+            38.835996
+          ],
+          [
+            -77.048065,
+            38.836006
+          ],
+          [
+            -77.048055,
+            38.836028
+          ],
+          [
+            -77.048069,
+            38.836142
+          ],
+          [
+            -77.04808,
+            38.83617
+          ],
+          [
+            -77.048117,
+            38.836196
+          ],
+          [
+            -77.048154,
+            38.836203
+          ],
+          [
+            -77.048595,
+            38.836162
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-00013 21-0320 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/a9c1d3d3-5ac1-4ab5-a77f-ba51e11a1682.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2020-00013 NPY Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/976f0351-c08c-495b-a10d-f07035bd7d0f.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: construction of two apartment buildings in Potomac Yard put on hold (2022-11-03)",
+      "url": "https://www.alxnow.com/2022/11/03/construction-of-two-apartment-buildings-in-potomac-yard-put-on-hold/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. The two multi-family buildings of the North Potomac Yard Phase 1 approval (Council 2020-10-17), seven stories with ground-floor retail: Building 15 (212 units, 95 ft, lot 3331 Exchange Ave) and Building 19 (262 units; its height is assumed to equal Building 15's 95 ft, which the report gives as the new limit for Blocks 15 and 19). Lots were matched to the city parcel layer by area (51,431 and 52,657 sq ft). The same approval covers four office buildings (Buildings 10, 14, 18 and 20) that are not modeled. The staff report's permit table gave a five-year term ending 2025-10-17 for these buildings; a 2022 news report said construction was on hold. Confirm whether the approval lapsed or was extended and whether construction has begun: status is a guess.",
+  "groundElevationM": -22.7
+}

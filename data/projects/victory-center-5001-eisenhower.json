@@ -1,0 +1,273 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "conversion",
+  "credits": {
+    "developer": "Stonebridge"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "dates.constructionStart"
+    ]
+  },
+  "id": "victory-center-5001-eisenhower",
+  "sourceIds": [
+    "16689",
+    "17413",
+    "17561"
+  ],
+  "name": "Victory Center conversion (5001 Eisenhower Ave)",
+  "caseNumbers": [
+    "DSUP2023-10019"
+  ],
+  "address": "5001 Eisenhower Ave",
+  "neighborhood": "Eisenhower West",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-12-14",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 7-0 on 2024-12-03)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-02-25",
+      "note": "ALXnow reported a groundbreaking (symbolic wall demolition) on 2026-02-25"
+    }
+  ],
+  "dates": {
+    "approved": "2024-12-14",
+    "constructionStart": "2026-02-25",
+    "expectedCompletion": "2027-09"
+  },
+  "program": {
+    "residentialUnits": 377
+  },
+  "heightFt": 150,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Converted office building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.121723,
+              38.803551
+            ],
+            [
+              -77.122402,
+              38.803375
+            ],
+            [
+              -77.122401,
+              38.803373
+            ],
+            [
+              -77.122411,
+              38.80337
+            ],
+            [
+              -77.122869,
+              38.803246
+            ],
+            [
+              -77.122756,
+              38.802979
+            ],
+            [
+              -77.12275,
+              38.80298
+            ],
+            [
+              -77.122707,
+              38.802878
+            ],
+            [
+              -77.12225,
+              38.802997
+            ],
+            [
+              -77.122242,
+              38.802976
+            ],
+            [
+              -77.122009,
+              38.803036
+            ],
+            [
+              -77.12202,
+              38.803062
+            ],
+            [
+              -77.121566,
+              38.80318
+            ],
+            [
+              -77.12161,
+              38.803285
+            ],
+            [
+              -77.121606,
+              38.803286
+            ],
+            [
+              -77.121723,
+              38.803551
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.122758,
+            38.80297
+          ],
+          [
+            -77.122718,
+            38.802875
+          ],
+          [
+            -77.122714,
+            38.802871
+          ],
+          [
+            -77.122706,
+            38.802869
+          ],
+          [
+            -77.122258,
+            38.802985
+          ],
+          [
+            -77.12225,
+            38.80297
+          ],
+          [
+            -77.12224,
+            38.802967
+          ],
+          [
+            -77.122006,
+            38.803028
+          ],
+          [
+            -77.121998,
+            38.803035
+          ],
+          [
+            -77.122006,
+            38.803057
+          ],
+          [
+            -77.121562,
+            38.803172
+          ],
+          [
+            -77.121555,
+            38.803176
+          ],
+          [
+            -77.121554,
+            38.803181
+          ],
+          [
+            -77.121597,
+            38.803281
+          ],
+          [
+            -77.121596,
+            38.803289
+          ],
+          [
+            -77.121712,
+            38.803554
+          ],
+          [
+            -77.121718,
+            38.803559
+          ],
+          [
+            -77.121724,
+            38.80356
+          ],
+          [
+            -77.122406,
+            38.803384
+          ],
+          [
+            -77.122415,
+            38.803379
+          ],
+          [
+            -77.122877,
+            38.803253
+          ],
+          [
+            -77.12288,
+            38.803244
+          ],
+          [
+            -77.122767,
+            38.802976
+          ],
+          [
+            -77.122758,
+            38.80297
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2023-10019 DSUP2023-10019 Victory Center Presentation (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/0e0aa302-c2fe-48a8-9177-7396999e16e0.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2023-10019 Victory Center Presentation (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/b80f32cd-8743-4301-92ec-0f035c4e035a.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: officials break ground on 377-unit affordable apartment complex at Victory Center (2026-02-26)",
+      "url": "https://www.alxnow.com/2026/02/26/officials-break-ground-on-377-unit-affordable-apartment-complex-at-victory-center/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: Victory Center conversion plans to deliver 377-unit affordable housing building by 2027 (2026-01-22)",
+      "url": "https://www.alxnow.com/2026/01/22/victory-center-conversion-plans-to-delivery-377-unit-all-affordable-housing-building-by-2027/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria building layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxBuildingsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Office-to-residential conversion of the vacant Victory Center into 377 affordable and rent-controlled units (50-100% AMI per the city; Stonebridge says workforce and affordable). Documents for this case were image-only presentations, so the details come from news and the city project page. Eleven stories is from a commercial listing (the building layer says 13); height in feet is an estimate and the building keeps its existing height. The footprint is the city building outline (the staff comment gave the office floor plate as about 350 by 142 ft). Groundbreaking is dated 2026-02-25 by ALXnow (the headline is dated the 26th).",
+  "groundElevationM": -6.9
+}

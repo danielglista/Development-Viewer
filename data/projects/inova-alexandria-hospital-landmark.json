@@ -1,0 +1,492 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Inova Health Care Services"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "id": "inova-alexandria-hospital-landmark",
+  "sourceIds": [
+    "15487",
+    "15793"
+  ],
+  "name": "Inova Alexandria Hospital campus (West End)",
+  "caseNumbers": [
+    "DSUP2022-10023"
+  ],
+  "address": "6001 Duke St (Block A, West End)",
+  "neighborhood": "West End",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-03-18",
+      "note": "City Council approved the Planning Commission recommendation (PC voted 6-0 on 2023-03-07)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-09-30",
+      "note": "Groundbreaking held 2024-09-30; topped out April 2026; Inova targets 2028"
+    }
+  ],
+  "dates": {
+    "approved": "2023-03-18",
+    "constructionStart": "2024-09-30",
+    "expectedCompletion": "2028"
+  },
+  "program": {},
+  "heightFt": 148,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Hospital tower (roof; penthouse adds 24 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.135097,
+              38.815281
+            ],
+            [
+              -77.135012,
+              38.815184
+            ],
+            [
+              -77.134297,
+              38.815184
+            ],
+            [
+              -77.134261,
+              38.815377
+            ],
+            [
+              -77.134243,
+              38.81543
+            ],
+            [
+              -77.134211,
+              38.81548
+            ],
+            [
+              -77.134168,
+              38.815523
+            ],
+            [
+              -77.134111,
+              38.81556
+            ],
+            [
+              -77.134111,
+              38.816354
+            ],
+            [
+              -77.134363,
+              38.816354
+            ],
+            [
+              -77.134802,
+              38.816103
+            ],
+            [
+              -77.134915,
+              38.81602
+            ],
+            [
+              -77.135005,
+              38.815937
+            ],
+            [
+              -77.135097,
+              38.815815
+            ],
+            [
+              -77.135097,
+              38.815281
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 45.1,
+      "use": "civic",
+      "roof": "flat"
+    },
+    {
+      "name": "Cancer Center (4 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.133658,
+              38.816179
+            ],
+            [
+              -77.13279,
+              38.816179
+            ],
+            [
+              -77.133,
+              38.816602
+            ],
+            [
+              -77.133546,
+              38.816438
+            ],
+            [
+              -77.133567,
+              38.816433
+            ],
+            [
+              -77.13361,
+              38.816434
+            ],
+            [
+              -77.133631,
+              38.81644
+            ],
+            [
+              -77.133658,
+              38.816453
+            ],
+            [
+              -77.133658,
+              38.816179
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22,
+      "use": "civic",
+      "roof": "flat"
+    },
+    {
+      "name": "Specialty Care Center (4 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.133532,
+              38.815574
+            ],
+            [
+              -77.132876,
+              38.815499
+            ],
+            [
+              -77.132799,
+              38.815908
+            ],
+            [
+              -77.133532,
+              38.815908
+            ],
+            [
+              -77.133532,
+              38.815574
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22,
+      "use": "civic",
+      "roof": "flat"
+    },
+    {
+      "name": "Parking garage (5 to 6 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.135315,
+              38.815098
+            ],
+            [
+              -77.135177,
+              38.814942
+            ],
+            [
+              -77.135104,
+              38.814884
+            ],
+            [
+              -77.135016,
+              38.814823
+            ],
+            [
+              -77.134885,
+              38.81475
+            ],
+            [
+              -77.134772,
+              38.814706
+            ],
+            [
+              -77.134663,
+              38.814671
+            ],
+            [
+              -77.134534,
+              38.81464
+            ],
+            [
+              -77.134254,
+              38.814601
+            ],
+            [
+              -77.134254,
+              38.815098
+            ],
+            [
+              -77.135315,
+              38.815098
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 20,
+      "use": "parking",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.135473,
+            38.815393
+          ],
+          [
+            -77.135111,
+            38.814984
+          ],
+          [
+            -77.135045,
+            38.814932
+          ],
+          [
+            -77.134962,
+            38.814875
+          ],
+          [
+            -77.134841,
+            38.814807
+          ],
+          [
+            -77.134736,
+            38.814766
+          ],
+          [
+            -77.134635,
+            38.814734
+          ],
+          [
+            -77.134514,
+            38.814705
+          ],
+          [
+            -77.134168,
+            38.814657
+          ],
+          [
+            -77.134036,
+            38.815351
+          ],
+          [
+            -77.13403,
+            38.815369
+          ],
+          [
+            -77.134019,
+            38.815385
+          ],
+          [
+            -77.134005,
+            38.8154
+          ],
+          [
+            -77.133986,
+            38.815412
+          ],
+          [
+            -77.133965,
+            38.815421
+          ],
+          [
+            -77.133942,
+            38.815426
+          ],
+          [
+            -77.133873,
+            38.815426
+          ],
+          [
+            -77.133869,
+            38.815441
+          ],
+          [
+            -77.13386,
+            38.815458
+          ],
+          [
+            -77.133846,
+            38.815473
+          ],
+          [
+            -77.133829,
+            38.815485
+          ],
+          [
+            -77.133788,
+            38.815501
+          ],
+          [
+            -77.133765,
+            38.815504
+          ],
+          [
+            -77.132774,
+            38.815392
+          ],
+          [
+            -77.132672,
+            38.815933
+          ],
+          [
+            -77.133003,
+            38.816597
+          ],
+          [
+            -77.133544,
+            38.816435
+          ],
+          [
+            -77.133589,
+            38.816429
+          ],
+          [
+            -77.133633,
+            38.816437
+          ],
+          [
+            -77.13367,
+            38.816457
+          ],
+          [
+            -77.133684,
+            38.816471
+          ],
+          [
+            -77.133694,
+            38.816487
+          ],
+          [
+            -77.133869,
+            38.816847
+          ],
+          [
+            -77.134176,
+            38.81668
+          ],
+          [
+            -77.134948,
+            38.816239
+          ],
+          [
+            -77.135079,
+            38.816144
+          ],
+          [
+            -77.135136,
+            38.816093
+          ],
+          [
+            -77.13519,
+            38.81604
+          ],
+          [
+            -77.135233,
+            38.815987
+          ],
+          [
+            -77.135331,
+            38.81585
+          ],
+          [
+            -77.135368,
+            38.815788
+          ],
+          [
+            -77.135402,
+            38.815711
+          ],
+          [
+            -77.135426,
+            38.815641
+          ],
+          [
+            -77.135456,
+            38.815534
+          ],
+          [
+            -77.135473,
+            38.815393
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10023 DSUP2022-10023 Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/34158a2b-93e3-4db5-997a-a2f8e833e0b7.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2022-10023 23-0925_Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/f61c61dc-f402-4166-8776-6c93c4b93901.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "ALXnow: Inova Alexandria Hospital at Landmark marks topping out milestone (2026-04-14)",
+      "url": "https://www.alxnow.com/2026/04/14/inova-alexandria-hospital-at-landmark-marks-topping-out-milestone/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Clark Construction: Inova and Clark break ground on Inova Alexandria campus",
+      "url": "https://clarkconstruction.com/news/inova-and-clark-break-ground-inova-alexandria-campus",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. New hospital campus on Block A: main hospital, four-story Cancer Center, four-story Specialty Care Center and an above-ground garage (about 1.07 million sq ft total in the staff report; 928,000 sq ft hospital and medical use). The staff report puts the hospital roof about 148 ft above ground with a 24-ft mechanical penthouse above it for the helipad elevator; that gives 148 ft here, and the story count (9) is inferred at about 15 ft a floor. Cancer Center and Specialty Care heights are inferred from the four-story count. Footprints are placeholders: all four buildings are placed by slicing the 6001 Duke St parcel (the whole West End block, larger than Block A), so positions are guesses. Construction dates are from news (groundbreaking 2024-09-30, topped out April 2026, target 2028).",
+  "groundElevationM": 32.8
+}

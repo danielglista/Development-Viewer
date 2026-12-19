@@ -1,0 +1,152 @@
+{
+  "jurisdiction": "alexandria",
+  "draft": true,
+  "kind": "new",
+  "credits": {
+    "developer": "Dechantal Associates"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from Legistar documents",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "groundElevationM",
+      "dates.approved"
+    ]
+  },
+  "id": "1604-1614-king-street",
+  "sourceIds": [
+    "16951",
+    "17177"
+  ],
+  "name": "1604-1614 King St multi-unit building",
+  "caseNumbers": [
+    "DSUP2024-10003"
+  ],
+  "address": "1604-1614 King St and 1604 Dechantal St",
+  "neighborhood": "Old Town",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-07-02",
+      "note": "On the City Council consent calendar of the 2024-07-02 docket after a 5-0 Planning Commission recommendation (hearing date as listed on the action docket)"
+    }
+  ],
+  "dates": {
+    "approved": "2024-07-02"
+  },
+  "program": {
+    "residentialUnits": 54
+  },
+  "heightFt": 85,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Eight-story midrise behind the King Street townhouses",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.057483,
+              38.805853
+            ],
+            [
+              -77.057161,
+              38.805812
+            ],
+            [
+              -77.057108,
+              38.806077
+            ],
+            [
+              -77.057437,
+              38.806077
+            ],
+            [
+              -77.057483,
+              38.805853
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.057134,
+            38.805832
+          ],
+          [
+            -77.0571,
+            38.806003
+          ],
+          [
+            -77.05711,
+            38.80601
+          ],
+          [
+            -77.057171,
+            38.806015
+          ],
+          [
+            -77.057179,
+            38.806008
+          ],
+          [
+            -77.057218,
+            38.805806
+          ],
+          [
+            -77.057209,
+            38.8058
+          ],
+          [
+            -77.057147,
+            38.805793
+          ],
+          [
+            -77.057141,
+            38.805798
+          ],
+          [
+            -77.057134,
+            38.805832
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10003 DSUP2024-10003 Staff Report (City Council Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/7afc1b9a-a53f-4079-9085-b5974ad50860.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DSUP2024-10003 DSUP2024-10003 Staff Report (Planning Commission Public Hearing)",
+      "url": "https://legistar.granicus.com/alexandria/attachments/e660877b-d51e-4513-a1cf-6c1aaf64adbf.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria parcel layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. A 44-unit, eight-story building on the southern half of the site (the old surface lot at 1604 Dechantal St), plus conversion of five King Street townhouses into 10 multi-unit dwellings (54 units total; the applicant says counts may shift). The staff report gives eight stories but no height in feet in the text read; 85 ft is an estimate. The townhouses stay and are not drawn. The footprint is the southern part of the assembled parcels, not a traced plan. Approval is taken from the Council action docket listing the item on the consent calendar; the minutes carry no decision text, so confirm. No construction start was found.",
+  "groundElevationM": -27.5
+}
