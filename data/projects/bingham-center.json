@@ -30,6 +30,16 @@
   },
   "heightFt": 124,
   "stories": 11,
+  "structures": [
+    {
+      "name": "Hotel",
+      "heightFt": 124
+    },
+    {
+      "name": "Residential",
+      "heightFt": 110
+    }
+  ],
   "masses": [
     {
       "name": "Hotel building",

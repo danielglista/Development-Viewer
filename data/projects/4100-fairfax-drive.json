@@ -37,6 +37,20 @@
   },
   "heightFt": 170.6,
   "stories": 13,
+  "structures": [
+    {
+      "name": "Building 1",
+      "heightFt": 158
+    },
+    {
+      "name": "Building 2",
+      "heightFt": 171
+    },
+    {
+      "name": "Building 3",
+      "heightFt": 159
+    }
+  ],
   "masses": [
     {
       "name": "Existing building 1",
@@ -101,7 +115,7 @@
         ]
       },
       "baseM": 0,
-      "topM": 52.0,
+      "topM": 52,
       "use": "residential"
     },
     {

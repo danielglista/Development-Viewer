@@ -34,6 +34,18 @@
   },
   "heightFt": 89.7,
   "stories": 7,
+  "structures": [
+    {
+      "name": "5-story wing",
+      "heightFt": 59,
+      "stories": 5
+    },
+    {
+      "name": "7-story wing",
+      "heightFt": 90,
+      "stories": 7
+    }
+  ],
   "masses": [
     {
       "name": "5-story wing",

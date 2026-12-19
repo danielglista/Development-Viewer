@@ -35,6 +35,18 @@
   },
   "heightFt": 132.7,
   "stories": 12,
+  "structures": [
+    {
+      "name": "10-story section",
+      "heightFt": 106,
+      "stories": 10
+    },
+    {
+      "name": "12-story section",
+      "heightFt": 133,
+      "stories": 12
+    }
+  ],
   "masses": [
     {
       "name": "10-story section",

@@ -23,6 +23,13 @@ export const Mass = z.object({
   outline: z.boolean().optional(),
 });
 
+/** A separate building or wing in a multi-structure project. Heights come from its masses; stories are optional. */
+export const Structure = z.object({
+  name: z.string(),
+  heightFt: z.number().positive(),
+  stories: z.number().int().positive().optional(),
+});
+
 export const Project = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/),
   name: z.string(),
@@ -47,6 +54,8 @@ export const Project = z.object({
   }),
   heightFt: z.number().positive(),
   stories: z.number().int().positive(),
+  /** Set when the project has buildings of different heights; the card then shows a range and a per-building list. */
+  structures: z.array(Structure).optional(),
   masses: z.array(Mass).min(1),
   demolition: z.array(Polygon).min(1),
   /** WGS84 ellipsoidal height of grade; only used on the Google tiles. */

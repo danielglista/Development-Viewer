@@ -34,6 +34,43 @@
   },
   "heightFt": 90,
   "stories": 8,
+  "structures": [
+    {
+      "name": "Building N1",
+      "heightFt": 80,
+      "stories": 7
+    },
+    {
+      "name": "Building N2",
+      "heightFt": 80,
+      "stories": 7
+    },
+    {
+      "name": "Building C1",
+      "heightFt": 80,
+      "stories": 7
+    },
+    {
+      "name": "Building C2",
+      "heightFt": 90,
+      "stories": 8
+    },
+    {
+      "name": "Building C3",
+      "heightFt": 80,
+      "stories": 7
+    },
+    {
+      "name": "Building O",
+      "heightFt": 57,
+      "stories": 5
+    },
+    {
+      "name": "Townhouses",
+      "heightFt": 45,
+      "stories": 4
+    }
+  ],
   "masses": [
     {
       "name": "Building N1 (7 stories, retail at ground)",

@@ -7,11 +7,6 @@ h1 span { font-size: 13px; font-weight: 400; color: #5a6673; margin-left: 8px; }
 h2 { font-size: 14px; margin: 12px 0 4px; }
 button { font: inherit; cursor: pointer; border: 1px solid #8795a3; background: #fff; border-radius: 6px; padding: 5px 12px; color: inherit; }
 button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #1a63c4; outline-offset: 2px; }
-.toggle { display: flex; }
-.toggle button { border-radius: 0; }
-.toggle button:first-child { border-radius: 6px 0 0 6px; }
-.toggle button:last-child { border-radius: 0 6px 6px 0; }
-.toggle button[aria-pressed="true"] { background: #16202a; border-color: #16202a; color: #fff; }
 #panel { top: 68px; left: 10px; width: 250px; max-height: calc(100% - 120px); overflow: auto; padding: 12px; }
 fieldset { border: 0; margin: 0; padding: 0; }
 legend { font-weight: 600; margin-bottom: 4px; }
@@ -23,6 +18,7 @@ fieldset label { display: flex; align-items: center; gap: 6px; }
 #list small { display: block; color: #5a6673; }
 .note { font-size: 12px; color: #5a6673; margin: 10px 0 0; }
 #card { top: 68px; right: 10px; width: 300px; max-height: calc(100% - 120px); overflow: auto; padding: 14px; }
+#card .goto { margin-bottom: 8px; }
 #card h2 { margin: 0 0 2px; font-size: 16px; padding-right: 30px; }
 #card .close { position: absolute; top: 8px; right: 8px; padding: 0 8px; }
 #card dl { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; margin: 10px 0; }
@@ -30,8 +26,13 @@ fieldset label { display: flex; align-items: center; gap: 6px; }
 #card dd { margin: 0; }
 #card ul { padding-left: 18px; margin: 6px 0; }
 #banner { left: 50%; transform: translateX(-50%); bottom: 40px; padding: 8px 14px; background: #fff4ce; max-width: 70%; }
+#panel-toggle { display: none; }
+#panel-toggle[aria-expanded="true"] { background: #16202a; border-color: #16202a; color: #fff; }
 @media (max-width: 768px) {
-  h1 span { display: none; }
-  #panel { top: auto; bottom: 30px; right: 10px; width: auto; max-height: 30%; }
-  #card { top: auto; bottom: 30px; left: 10px; width: auto; max-height: 55%; }
+  h1 { font-size: 15px; }
+  header { gap: 8px; padding: 6px 8px; }
+  #panel-toggle { display: block; margin-left: auto; }
+  #panel:not(.open) { display: none; }
+  #panel { top: 64px; bottom: 10px; left: 10px; right: 10px; width: auto; max-height: none; }
+  #card { top: 64px; bottom: 10px; left: 10px; right: 10px; width: auto; max-height: none; }
 }

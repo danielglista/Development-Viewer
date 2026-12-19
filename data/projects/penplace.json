@@ -21,6 +21,28 @@
   "program": {},
   "heightFt": 354.75,
   "stories": 22,
+  "structures": [
+    {
+      "name": "Tower 1",
+      "heightFt": 306
+    },
+    {
+      "name": "Tower 2",
+      "heightFt": 306
+    },
+    {
+      "name": "Tower 3",
+      "heightFt": 308
+    },
+    {
+      "name": "Pavilions",
+      "heightFt": 41
+    },
+    {
+      "name": "Helix",
+      "heightFt": 355
+    }
+  ],
   "masses": [
     {
       "name": "Tower 1 base",

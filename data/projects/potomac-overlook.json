@@ -21,6 +21,38 @@
   },
   "heightFt": 350,
   "stories": 29,
+  "structures": [
+    {
+      "name": "Tower A",
+      "heightFt": 314,
+      "stories": 26
+    },
+    {
+      "name": "Tower B",
+      "heightFt": 338,
+      "stories": 28
+    },
+    {
+      "name": "Tower C",
+      "heightFt": 350,
+      "stories": 29
+    },
+    {
+      "name": "Tower D",
+      "heightFt": 326,
+      "stories": 27
+    },
+    {
+      "name": "Tower E",
+      "heightFt": 338,
+      "stories": 28
+    },
+    {
+      "name": "Low building",
+      "heightFt": 122,
+      "stories": 10
+    }
+  ],
   "masses": [
     {
       "name": "Tower A, wide slab (26 stories, to 314 ft)",

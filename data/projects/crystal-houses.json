@@ -37,6 +37,38 @@
   },
   "heightFt": 110,
   "stories": 11,
+  "structures": [
+    {
+      "name": "Crystal House 3",
+      "heightFt": 110,
+      "stories": 11
+    },
+    {
+      "name": "Crystal House 4",
+      "heightFt": 110,
+      "stories": 11
+    },
+    {
+      "name": "Crystal House 5",
+      "heightFt": 75,
+      "stories": 7
+    },
+    {
+      "name": "Crystal House 6",
+      "heightFt": 60,
+      "stories": 5
+    },
+    {
+      "name": "Crystal House 8",
+      "heightFt": 38,
+      "stories": 3
+    },
+    {
+      "name": "Crystal House 7",
+      "heightFt": 38,
+      "stories": 3
+    }
+  ],
   "masses": [
     {
       "name": "Crystal House 3 (11 stories)",

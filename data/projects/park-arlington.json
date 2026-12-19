@@ -24,6 +24,16 @@
   },
   "heightFt": 95,
   "stories": 9,
+  "structures": [
+    {
+      "name": "Main wing",
+      "heightFt": 85
+    },
+    {
+      "name": "Taller section",
+      "heightFt": 95
+    }
+  ],
   "masses": [
     {
       "name": "Existing building, main wing (to ~85 ft)",

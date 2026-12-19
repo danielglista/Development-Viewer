@@ -41,6 +41,28 @@
   },
   "heightFt": 88.6,
   "stories": 6,
+  "structures": [
+    {
+      "name": "Building 1",
+      "heightFt": 59
+    },
+    {
+      "name": "Building 2",
+      "heightFt": 87
+    },
+    {
+      "name": "Building 3",
+      "heightFt": 62
+    },
+    {
+      "name": "Building 4",
+      "heightFt": 89
+    },
+    {
+      "name": "Building 5",
+      "heightFt": 73
+    }
+  ],
   "masses": [
     {
       "name": "Existing building 1",
@@ -146,7 +168,7 @@
         ]
       },
       "baseM": 0,
-      "topM": 19.0,
+      "topM": 19,
       "use": "retail"
     },
     {
@@ -179,7 +201,7 @@
         ]
       },
       "baseM": 0,
-      "topM": 27.0,
+      "topM": 27,
       "use": "residential"
     },
     {

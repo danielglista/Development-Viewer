@@ -64,6 +64,18 @@
     ]
   },
   "notes": "EXPIRED: county tracking lists this site plan amendment as expired on 30 Jun 2026, so nothing is expected to be built as shown. The schema has no expired status, so it is recorded as approved. Proposal: a 10-story, about 132 ft residential building (209 units, 8,586 sf ground-floor retail) plus a one-story retail building 16-22 ft high (19,315 sf), added to the existing Crystal Towers complex, which stays. Tracking gives 205,101 sf of residential and about 28,076 sf of retail in total, which is used for retail. The slides do not say where on the block the new buildings go; the masses are placed on open ground (courtyard or parking) inside the two parcels and are a guess. Demolition is limited to those two footprints because the existing towers remain.",
+  "structures": [
+    {
+      "name": "Residential building",
+      "heightFt": 132,
+      "stories": 10
+    },
+    {
+      "name": "Retail building",
+      "heightFt": 22,
+      "stories": 1
+    }
+  ],
   "masses": [
     {
       "name": "Residential building (10 stories, to 132 ft)",
@@ -540,6 +552,6 @@
       ]
     }
   ],
-  "groundElevationM": -18.0,
+  "groundElevationM": -18,
   "kind": "new"
 }

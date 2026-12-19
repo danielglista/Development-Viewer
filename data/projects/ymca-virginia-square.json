@@ -23,6 +23,17 @@
   },
   "heightFt": 85,
   "stories": 7,
+  "structures": [
+    {
+      "name": "Residential building",
+      "heightFt": 85,
+      "stories": 7
+    },
+    {
+      "name": "YMCA facility",
+      "heightFt": 45
+    }
+  ],
   "masses": [
     {
       "name": "Residential building (7 stories, height estimated)",

@@ -56,6 +56,16 @@
     ]
   },
   "notes": "Two vacant office buildings in the Crystal Mall development (SP #56) become apartments with ground-floor retail. 1800 S Bell: existing 226,496 sf office becomes 129 units and about 5,000 sf of retail (tracking: 5,251 sf). 1901 S Bell: existing 317,009 sf office becomes 186 units and 4,692 sf of retail. Totals: 315 units; retail is 5,251 + 4,692 = 9,943 sf using the tracking figure for 1800. Changes are limited to windows, rooftop equipment and amenity areas, so the masses are the existing buildings; heights are the county footprint layer estimates (stories not given in the sources, about 12 assumed). Status taken from the county tracking layer, which dates the approval 16 May 2026; the community meeting slides themselves are undated.",
+  "structures": [
+    {
+      "name": "1800 S Bell",
+      "heightFt": 151
+    },
+    {
+      "name": "1901 S Bell",
+      "heightFt": 126
+    }
+  ],
   "masses": [
     {
       "name": "1800 S Bell (existing)",
@@ -103,7 +113,7 @@
         ]
       },
       "baseM": 0,
-      "topM": 46.0,
+      "topM": 46,
       "use": "residential"
     },
     {

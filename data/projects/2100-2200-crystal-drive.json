@@ -62,6 +62,16 @@
     ]
   },
   "notes": "Two vacant 11-story office towers in Crystal Plaza are converted: 2100 Crystal Dr to a 344-room hotel and 2200 Crystal Dr to 195 apartments, with facade changes and a parking ratio of 0.3 spaces per unit. The county says height and massing do not change, so the masses are the existing buildings; the 136 ft height is the county footprint-layer estimate (tracking lists 137 ft). Status is under construction because the tracking layer shows a permit for the 2100 tower on 22 Jul 2026; the 2200 tower is listed as approved, not yet under construction. The county page lists the application as accepted December 2024.",
+  "structures": [
+    {
+      "name": "2100 Crystal Dr (hotel)",
+      "heightFt": 134
+    },
+    {
+      "name": "2200 Crystal Dr (residential)",
+      "heightFt": 136
+    }
+  ],
   "masses": [
     {
       "name": "2100 Crystal Dr (hotel, existing)",

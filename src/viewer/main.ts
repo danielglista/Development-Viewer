@@ -90,7 +90,6 @@ async function start() {
   flyTo(HOME.lon, HOME.lat, 0, HOME.range, 0);
   const basemap = await loadBasemap(projects);
 
-  let future = true;
   let selected: Project | null = null;
   const enabled = new Set<Status>(Object.keys(STATUS) as Status[]);
   const enabledKinds = new Set<Kind>(Object.keys(KIND) as Kind[]);
@@ -128,8 +127,27 @@ async function start() {
     return [mean(0), mean(1)] as const;
   }
 
+  const isMobile = () => window.matchMedia('(max-width: 768px)').matches;
+  // On mobile the card stays hidden after flying to a project until the structure is tapped.
+  let cardVisible = true;
+
+  const span = (nums: number[], unit: string) => {
+    const lo = Math.min(...nums);
+    const hi = Math.max(...nums);
+    return lo === hi ? `${lo} ${unit}` : `${lo}–${hi} ${unit}`;
+  };
+
+  /** Height and stories for the whole project; a range when its buildings differ. */
+  function heightSummary(p: Project) {
+    const parts = p.structures;
+    if (!parts || parts.length < 2) return { ft: `${Math.round(p.heightFt)} ft`, stories: `${p.stories} stories` };
+    const stories = parts.every((s) => s.stories) ? span(parts.map((s) => s.stories!), 'stories') : undefined;
+    return { ft: span(parts.map((s) => Math.round(s.heightFt)), 'ft'), stories };
+  }
+
   function select(p: Project | null, fly = false) {
     selected = p;
+    if (fly) cardVisible = !isMobile();
     for (const [id, list] of entities) {
       for (const entity of list) {
         const on = id === p?.id;
@@ -149,7 +167,7 @@ async function start() {
   function renderCard() {
     const card = $('card');
     const p = selected;
-    card.hidden = !p;
+    card.hidden = !p || !cardVisible;
     if (!p || p.status === 'complete') return;
 
     const close = el('button', '×', { type: 'button', className: 'close', ariaLabel: 'Close' });
@@ -162,8 +180,10 @@ async function start() {
     const number = (n?: number) => n?.toLocaleString('en-US');
     fact('Status', STATUS[p.status].label);
     fact('Type', KIND[p.kind]);
-    fact('Height', `${Math.round(p.heightFt)} ft, ${p.stories} stories`);
-    fact('Homes', number(p.program.residentialUnits));
+    const height = heightSummary(p);
+    fact('Height', [height.ft, height.stories].filter(Boolean).join(', '));
+    const parts = p.structures && p.structures.length > 1 ? p.structures : undefined;
+    fact('Units', number(p.program.residentialUnits));
     fact('Retail', p.program.retailSqFt && `${number(p.program.retailSqFt)} sq ft`);
     fact('Approved', p.dates.approved);
     fact('Expected', p.dates.expectedCompletion);
@@ -178,18 +198,24 @@ async function start() {
       sources.append(item);
     }
 
-    const fly = el('button', 'Fly to', { type: 'button' });
+    const structures = el('ul', '', { className: 'structures' });
+    for (const s of parts ?? []) {
+      const detail = [s.stories && `${s.stories} ${s.stories === 1 ? 'story' : 'stories'}`, `${Math.round(s.heightFt)} ft`];
+      structures.append(el('li', `${s.name}: ${detail.filter(Boolean).join(', ')}`));
+    }
+
+    const fly = el('button', 'Go To', { type: 'button', className: 'goto' });
     fly.onclick = () => select(p, true);
 
     card.replaceChildren(
       close,
+      fly,
       el('h2', p.name),
       el('div', `${p.address} · ${p.caseNumbers.join(', ')}`),
       facts,
-      ...(p.notes ? [el('p', p.notes, { className: 'note' })] : []),
+      ...(parts ? [el('strong', 'Buildings'), structures] : []),
       el('strong', 'Sources'),
       sources,
-      fly,
     );
   }
 
@@ -203,9 +229,13 @@ async function start() {
         const status = STATUS[p.status as keyof typeof STATUS];
         swatch.style.background = status.color;
         const text = el('span', p.name);
-        text.append(el('small', `${p.kind === 'conversion' ? 'Conversion' : `${p.stories} stories`} · ${status.label}`));
+        text.append(el('small', `${p.kind === 'conversion' ? 'Conversion' : `${heightSummary(p).stories ?? heightSummary(p).ft}`} · ${status.label}`));
         button.append(swatch, text);
-        button.onclick = () => select(p, true);
+        button.onclick = () => {
+          cardVisible = true;
+          select(p);
+          if (isMobile()) setPanel(false);
+        };
         const item = el('li');
         item.append(button);
         return item;
@@ -215,10 +245,8 @@ async function start() {
 
   function apply() {
     const shown = new Set(visible().map((p) => p.id));
-    for (const [id, list] of entities) for (const entity of list) entity.show = future && shown.has(id);
-    basemap.clear(future ? visible() : []);
-    $('today').ariaPressed = String(!future);
-    $('future').ariaPressed = String(future);
+    for (const [id, list] of entities) for (const entity of list) entity.show = shown.has(id);
+    basemap.clear(visible());
     if (selected && !shown.has(selected.id)) select(null);
     else renderList();
   }
@@ -249,19 +277,16 @@ async function start() {
     $('kinds').append(row);
   }
 
-  const setFuture = (value: boolean) => {
-    future = value;
-    apply();
+  const setPanel = (open: boolean) => {
+    $('panel').classList.toggle('open', open);
+    $('panel-toggle').setAttribute('aria-expanded', String(open));
   };
-  $('today').onclick = () => setFuture(false);
-  $('future').onclick = () => setFuture(true);
+  $('panel-toggle').onclick = () => setPanel(!$('panel').classList.contains('open'));
   $('reset').onclick = () => flyTo(HOME.lon, HOME.lat, 0, HOME.range);
-  window.addEventListener('keydown', (event) => {
-    if (event.key.toLowerCase() === 't' && !event.ctrlKey && !event.metaKey && !event.altKey) setFuture(!future);
-  });
   new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas).setInputAction(
     (click: Cesium.ScreenSpaceEventHandler.PositionedEvent) => {
       const picked = viewer.scene.pick(click.position);
+      cardVisible = true;
       select((picked && owner.get(picked.id)) ?? null);
     },
     Cesium.ScreenSpaceEventType.LEFT_CLICK,

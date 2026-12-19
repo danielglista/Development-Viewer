@@ -23,6 +23,20 @@
   },
   "heightFt": 83,
   "stories": 7,
+  "structures": [
+    {
+      "name": "Building 1",
+      "heightFt": 83
+    },
+    {
+      "name": "Building 2 (triplex)",
+      "heightFt": 50
+    },
+    {
+      "name": "Building 3 (triplex)",
+      "heightFt": 50
+    }
+  ],
   "masses": [
     {
       "name": "Building 1",

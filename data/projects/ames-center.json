@@ -25,6 +25,18 @@
   },
   "heightFt": 310,
   "stories": 31,
+  "structures": [
+    {
+      "name": "North Tower",
+      "heightFt": 300,
+      "stories": 30
+    },
+    {
+      "name": "South Tower",
+      "heightFt": 310,
+      "stories": 31
+    }
+  ],
   "masses": [
     {
       "name": "Podium (assumed ~7 floors)",

@@ -26,6 +26,20 @@
   },
   "heightFt": 300,
   "stories": 29,
+  "structures": [
+    {
+      "name": "Northeast Tower",
+      "heightFt": 261
+    },
+    {
+      "name": "Northwest Tower",
+      "heightFt": 285
+    },
+    {
+      "name": "South Tower",
+      "heightFt": 300
+    }
+  ],
   "masses": [
     {
       "name": "Podium (to 54 ft)",
