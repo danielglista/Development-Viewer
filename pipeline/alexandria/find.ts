@@ -1,12 +1,14 @@
 // Step 1 of docs/ALEXANDRIA.md section 5: list the dockets since 2019, group matters by case number, drop anything
 // outside the rules in section 1, and write data/watch/alexandria.json with a reason for every case kept or dropped.
-// Usage: node pipeline/alexandria/find.ts [--since 2019-01-01]
+// Usage: node pipeline/alexandria/find.ts [--since 2019-01-01] [--refresh]
+// Matters and attachment lists are cached in data/cache/ (not committed); --refresh downloads everything again.
 // It decides from the docket titles only. A kept case still needs its documents read before it becomes a project.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { allMatters, attachmentsOf, casesIn, docKind, type CaseRef, type DocKind, type Matter } from './legistar.ts';
 
 const sinceArg = process.argv.indexOf('--since');
 const SINCE = sinceArg > 0 ? process.argv[sinceArg + 1] : '2019-01-01';
+const REFRESH = process.argv.includes('--refresh');
 
 type Decision = 'keep' | 'watch' | 'related' | 'drop';
 
@@ -77,8 +79,7 @@ function classify(group: CaseRef[], titles: string[]): Pick<Candidate, 'decision
   return { decision: 'keep', reason: 'Building project; size is not in the title, so check the documents against the cutoff', ...size };
 }
 
-const matters = await allMatters(SINCE);
-console.log(`${matters.length} matters since ${SINCE}`);
+const matters = await allMatters(SINCE, REFRESH);
 
 // Case -> matters, and matter -> its building cases (open-space cases on the same docket item do not join a group).
 const byCase = new Map<string, { ref: CaseRef; matters: Matter[] }>();

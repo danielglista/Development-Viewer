@@ -45,7 +45,7 @@ for (const caseNumber of wanted) {
   const manifest: Record<string, unknown>[] = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : [];
 
   for (const matter of candidate.matters) {
-    for (const attachment of await attachmentsOf(matter.id)) {
+    for (const attachment of await attachmentsOf(matter.id, { fresh: true })) {
       const kind = docKind(attachment.MatterAttachmentName);
       if (!kind) continue;
       // A docket item can cover several cases; skip files that name only cases outside this project (e.g. open space).

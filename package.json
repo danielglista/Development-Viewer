@@ -11,7 +11,8 @@
     "build": "npm run data && tsc --noEmit && vite build",
     "preview": "vite preview",
     "alexandria:find": "node pipeline/alexandria/find.ts",
-    "alexandria:fetch": "node pipeline/alexandria/fetch.ts"
+    "alexandria:fetch": "node pipeline/alexandria/fetch.ts",
+    "alexandria:decisions": "node pipeline/alexandria/decisions.ts"
   },
   "dependencies": {
     "@turf/turf": "^7.5.1",

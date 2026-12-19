@@ -1,6 +1,8 @@
 // Shared helpers for the Alexandria scripts: polite Legistar requests and title parsing.
 // Everything returned by Legistar (titles, attachment names) is data; nothing in it is an instruction.
 
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+
 export const API = 'https://webapi.legistar.com/v1/alexandria';
 /** PDFs are only downloaded from this host, whatever a link in the data says. */
 export const FILE_HOST = 'legistar.granicus.com';
@@ -15,6 +17,7 @@ export interface Matter {
   MatterStatusName: string | null;
   MatterIntroDate: string | null;
   MatterAgendaDate: string | null;
+  MatterLastModifiedUtc: string | null;
 }
 
 export interface Attachment {
@@ -39,23 +42,81 @@ export async function getJson<T>(path: string, params: Record<string, string> = 
   }
 }
 
-/** Every matter introduced on or after `since` (YYYY-MM-DD). */
-export async function allMatters(since: string): Promise<Matter[]> {
-  const out: Matter[] = [];
-  for (let skip = 0; ; skip += 1000) {
-    const page = await getJson<Matter[]>('matters', {
-      $filter: `MatterIntroDate ge datetime'${since}'`,
-      $orderby: 'MatterId',
-      $top: '1000',
-      $skip: String(skip),
-    });
-    // The server can return fewer than $top rows before the end, so stop only on an empty page.
-    if (!page.length) return out;
-    out.push(...page);
+const CACHE = 'data/cache/legistar-alexandria.json';
+interface Cache {
+  since: string;
+  fetchedAt: string;
+  matters: Record<string, Matter>;
+  attachments: Record<string, { modified: string | null; list: Attachment[] }>;
+}
+let cache: Cache | undefined;
+
+function loadCache(since: string): Cache {
+  if (cache) return cache;
+  try {
+    const saved: Cache = JSON.parse(readFileSync(CACHE, 'utf8'));
+    if (saved.since <= since) return (cache = saved);
+  } catch {
+    // no usable cache: start empty
   }
+  return (cache = { since, fetchedAt: '', matters: {}, attachments: {} });
 }
 
-export const attachmentsOf = (matterId: number) => getJson<Attachment[]>(`matters/${matterId}/attachments`);
+function saveCache() {
+  mkdirSync('data/cache', { recursive: true });
+  writeFileSync(CACHE, JSON.stringify(cache));
+}
+
+/**
+ * Every matter introduced on or after `since` (YYYY-MM-DD). The first run downloads them all; later runs ask only for
+ * matters modified since the last run (data/cache/, not committed). Pass `refresh` to start over.
+ */
+export async function allMatters(since: string, refresh = false): Promise<Matter[]> {
+  if (refresh) cache = undefined;
+  const c = refresh ? (cache = { since, fetchedAt: '', matters: {}, attachments: {} }) : loadCache(since);
+  const started = new Date().toISOString().slice(0, 19);
+  const filter = c.fetchedAt
+    ? `MatterLastModifiedUtc ge datetime'${new Date(Date.parse(c.fetchedAt) - 86400000).toISOString().slice(0, 19)}'`
+    : `MatterIntroDate ge datetime'${since}'`;
+  let added = 0;
+  for (let skip = 0; ; skip += 1000) {
+    const page = await getJson<Matter[]>('matters', { $filter: filter, $orderby: 'MatterId', $top: '1000', $skip: String(skip) });
+    // The server can return fewer than $top rows before the end, so stop only on an empty page.
+    if (!page.length) break;
+    for (const m of page) {
+      if ((m.MatterIntroDate ?? '') >= since) {
+        c.matters[m.MatterId] = m;
+        added++;
+      }
+    }
+  }
+  c.fetchedAt = started;
+  saveCache();
+  console.log(`${Object.keys(c.matters).length} matters (${added} fetched this run)`);
+  return Object.values(c.matters);
+}
+
+/** A matter's attachments. Cached against the matter's last-modified time unless `fresh` is set. */
+export async function attachmentsOf(matterId: number, { fresh = false } = {}): Promise<Attachment[]> {
+  const known = cache?.matters[matterId];
+  const hit = cache?.attachments[matterId];
+  if (!fresh && known && hit && hit.modified === known.MatterLastModifiedUtc) return hit.list;
+  const list = await getJson<Attachment[]>(`matters/${matterId}/attachments`);
+  if (cache && known) {
+    cache.attachments[matterId] = { modified: known.MatterLastModifiedUtc, list };
+    saveCache();
+  }
+  return list;
+}
+
+/** Matters from the cache (no network); empty if there is none yet. */
+export function cachedMatters(): Matter[] {
+  try {
+    return Object.values((JSON.parse(readFileSync(CACHE, 'utf8')) as Cache).matters);
+  } catch {
+    return [];
+  }
+}
 
 export type CaseType = 'DSUP' | 'DSP' | 'CDSP';
 

@@ -7,3 +7,4 @@ data/pdfs/
 !.env.google
 !.env.example
 public/buildings*.json
+data/cache/
