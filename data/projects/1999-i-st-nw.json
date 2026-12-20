@@ -1,0 +1,199 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "1999-i-st-nw",
+  "sourceIds": [
+    "B2602074"
+  ],
+  "name": "1999 I Street NW (also listed as 1999 Eye Street / 1990 K St NW)",
+  "caseNumbers": [
+    "B2602074"
+  ],
+  "address": "1999 I St NW",
+  "neighborhood": "West End / Foggy Bottom",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-19",
+      "note": "Building permit B2602074 issued 2026; shoring and crane permits exist, but construction start is not confirmed"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 434
+  },
+  "heightFt": 130,
+  "stories": 14,
+  "masses": [
+    {
+      "name": "Apartment building (14 stories plus habitable roof level; outline and height are guesses)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.04448,
+              38.901655
+            ],
+            [
+              -77.044481,
+              38.90171
+            ],
+            [
+              -77.044476,
+              38.90172
+            ],
+            [
+              -77.044461,
+              38.901728
+            ],
+            [
+              -77.044418,
+              38.901728
+            ],
+            [
+              -77.044333,
+              38.901802
+            ],
+            [
+              -77.044333,
+              38.901837
+            ],
+            [
+              -77.044326,
+              38.901847
+            ],
+            [
+              -77.044314,
+              38.901852
+            ],
+            [
+              -77.04428,
+              38.901852
+            ],
+            [
+              -77.044281,
+              38.902309
+            ],
+            [
+              -77.044728,
+              38.902309
+            ],
+            [
+              -77.044728,
+              38.901481
+            ],
+            [
+              -77.04448,
+              38.901481
+            ],
+            [
+              -77.04448,
+              38.901655
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.044445,
+            38.901655
+          ],
+          [
+            -77.044445,
+            38.901701
+          ],
+          [
+            -77.044401,
+            38.901703
+          ],
+          [
+            -77.044299,
+            38.90179
+          ],
+          [
+            -77.044298,
+            38.901824
+          ],
+          [
+            -77.044258,
+            38.901825
+          ],
+          [
+            -77.044245,
+            38.901834
+          ],
+          [
+            -77.044246,
+            38.902331
+          ],
+          [
+            -77.044257,
+            38.902337
+          ],
+          [
+            -77.044759,
+            38.902335
+          ],
+          [
+            -77.044764,
+            38.902328
+          ],
+          [
+            -77.044762,
+            38.901459
+          ],
+          [
+            -77.044752,
+            38.901454
+          ],
+          [
+            -77.04445,
+            38.901455
+          ],
+          [
+            -77.044445,
+            38.901463
+          ],
+          [
+            -77.044445,
+            38.901655
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2602074 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft, no public plans found (by right). The permit describes 14 stories above grade, a habitable roof level, 2 levels of below-grade parking, 434 units (44 affordable), 517,106 sf. Height (130 ft) is an estimate from the story count, not a source figure. The footprint is the lot (38,176 sf) shrunk to about 3,000 m2. The same project appears in the city lists as 1999 Eye Street at 1990 K St NW; it is recorded once.",
+  "groundElevationM": -9.9
+}

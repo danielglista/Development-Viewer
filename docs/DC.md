@@ -1,6 +1,6 @@
 # Washington, DC expansion spec
 
-**Status:** Draft v0.1; the find script (section 5, step 1) is built, nothing is modeled yet · **Last updated:** 2026-12-19
+**Status:** Draft v0.1; the find script is built, the pilot and batch 1 are drafted (13 projects) · **Last updated:** 2026-12-19
 **Related:** [ALEXANDRIA.md](ALEXANDRIA.md), [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md), [ARCHITECTURE.md](ARCHITECTURE.md)
 
 DC publishes far better data than Alexandria, so finding projects is easier. Modeling them is harder: a project that
@@ -140,12 +140,29 @@ Five projects before any batch. Suggested, not yet confirmed by the owner:
 **Continue to the whole city if** height, stories and units match the cited pages for all five; the owner accepts how the
 by-right project looks; and review time per project is acceptable.
 
-## 8. Order of work
+## 8. Batch 1 (2026-12-19)
+
+Eight drafts from the under-construction and permitted `keep` list, from `data/dc-batch1-spec.json` (run with `node pipeline/dc/draft.ts data/dc-batch1-spec.json`). All are unreviewed drafts and all pass `pipeline/build.ts`.
+
+| Project | Source of height | Status | Weakest part |
+|---|---|---|---|
+| 4620 Wisconsin Ave NW | ZC 16-26 order: 88 ft 4 in, 8 stories | under construction | Footprint is the lot shrunk to the floor area. |
+| Tenleytown Apartments, 4611 41st St NW | ZC 18-03 order: 79 ft 4 in, 8 stories | under construction | Footprint is the lot shrunk. |
+| Benning Road Metro | ZC 22-08 order: 93 ft 6 in, 9 stories, 109 units | approved | Affordable list says pipeline; only a crane permit shows work. |
+| One K Street SW | ZC 23-03: 130 ft, 13 floors, 352 units | approved | The upper setbacks are not shown. |
+| 740 Howard Rd SE (Parcel 5) | ZC 25-07: 130 ft maximum, 13 floors, 272 units | approved | The record lot was renumbered; the outline is a guess inside the current lot. |
+| The Geneva, 1825 Connecticut Ave NW | BZA 20879 plans: 100 ft, 530 units | approved | Stories (14) come from the permit and do not fit 100 ft. The podium is not separated. |
+| 1999 I St NW | Permit only, 14 stories | approved | Height (130 ft) and footprint are guesses. Also listed as 1999 Eye Street. |
+| 2121 Virginia Ave NW | Permit only, 9 stories | approved | Height (100 ft) and footprint are guesses. Drawings may be at the Commission of Fine Arts. |
+
+Left for later: **The Yards DC Urby** (the inventory says 466 residential units, but its zoning case 20-28 is a 130 ft office building on Parcel F, so the two do not clearly match), **Howard/Quadrangle at 2200 Georgia Ave NW** (the permitted lot was renumbered and the nearby outlines were not clearly the site) and **Reservoir District** (730 units, many buildings).
+
+## 9. Order of work
 
 1. **Done 2026-12-19.** Source check and find script.
 2. **Done 2026-12-19.** Code changes in section 6.
 3. **Done 2026-12-19, awaiting owner review.** Pilot: fetch script and five drafts (section 7).
-4. Batches of about ten: under construction, then permitted, then approved.
+4. **Batch 1 done 2026-12-19, awaiting owner review** (section 8). Next batches of about ten: the rest of the under-construction `keep` sites, then permitted, then approved.
 
 [permits]: https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer
 [zoning]: https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/46

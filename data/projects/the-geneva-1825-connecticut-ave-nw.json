@@ -1,0 +1,557 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "stories",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "credits": {
+    "developer": "Post Brothers (PB Universal North and South LLC)"
+  },
+  "id": "the-geneva-1825-connecticut-ave-nw",
+  "sourceIds": [
+    "20879",
+    "B2309061"
+  ],
+  "name": "The Geneva (1825-1875 Connecticut Ave NW, office-to-residential conversion)",
+  "caseNumbers": [
+    "BZA 20879",
+    "BZA 20879A",
+    "B2309061"
+  ],
+  "address": "1825 Connecticut Ave NW",
+  "neighborhood": "Dupont Circle / Adams Morgan",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-03-15",
+      "note": "BZA 20879 decided (special exceptions for court, side yard and penthouse setbacks); extended by BZA 20879A; conversion permit B2309061 issued, with a tower crane permit. The city inventory still lists it as pipeline, delivery 2028; construction start is not confirmed"
+    }
+  ],
+  "dates": {
+    "approved": "2023-03-15",
+    "expectedCompletion": "2028"
+  },
+  "program": {
+    "residentialUnits": 530
+  },
+  "heightFt": 100,
+  "stories": 14,
+  "masses": [
+    {
+      "name": "South building (Universal South), raised to 100 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.04607,
+              38.915511
+            ],
+            [
+              -77.046063,
+              38.915425
+            ],
+            [
+              -77.046057,
+              38.915425
+            ],
+            [
+              -77.046038,
+              38.915203
+            ],
+            [
+              -77.046083,
+              38.9152
+            ],
+            [
+              -77.046077,
+              38.915134
+            ],
+            [
+              -77.046032,
+              38.915136
+            ],
+            [
+              -77.046011,
+              38.914914
+            ],
+            [
+              -77.046006,
+              38.914895
+            ],
+            [
+              -77.045997,
+              38.914892
+            ],
+            [
+              -77.045999,
+              38.914887
+            ],
+            [
+              -77.045991,
+              38.914884
+            ],
+            [
+              -77.046005,
+              38.914858
+            ],
+            [
+              -77.045998,
+              38.914856
+            ],
+            [
+              -77.045999,
+              38.914814
+            ],
+            [
+              -77.045979,
+              38.914807
+            ],
+            [
+              -77.045982,
+              38.914801
+            ],
+            [
+              -77.045836,
+              38.914748
+            ],
+            [
+              -77.045832,
+              38.914754
+            ],
+            [
+              -77.045812,
+              38.914747
+            ],
+            [
+              -77.045325,
+              38.91503
+            ],
+            [
+              -77.045369,
+              38.915548
+            ],
+            [
+              -77.04607,
+              38.915511
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.48,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "North building (Universal North), raised to 100 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.045369,
+              38.915548
+            ],
+            [
+              -77.045308,
+              38.915491
+            ],
+            [
+              -77.045208,
+              38.915448
+            ],
+            [
+              -77.045191,
+              38.915472
+            ],
+            [
+              -77.045087,
+              38.915427
+            ],
+            [
+              -77.045191,
+              38.915317
+            ],
+            [
+              -77.045212,
+              38.915279
+            ],
+            [
+              -77.045221,
+              38.915245
+            ],
+            [
+              -77.045225,
+              38.915214
+            ],
+            [
+              -77.045225,
+              38.915157
+            ],
+            [
+              -77.045147,
+              38.915123
+            ],
+            [
+              -77.045072,
+              38.915169
+            ],
+            [
+              -77.045028,
+              38.915204
+            ],
+            [
+              -77.044997,
+              38.91524
+            ],
+            [
+              -77.044978,
+              38.915273
+            ],
+            [
+              -77.044971,
+              38.915292
+            ],
+            [
+              -77.044906,
+              38.915289
+            ],
+            [
+              -77.044882,
+              38.915338
+            ],
+            [
+              -77.044818,
+              38.915311
+            ],
+            [
+              -77.044679,
+              38.915507
+            ],
+            [
+              -77.045475,
+              38.915849
+            ],
+            [
+              -77.046101,
+              38.915816
+            ],
+            [
+              -77.046081,
+              38.915572
+            ],
+            [
+              -77.046076,
+              38.915573
+            ],
+            [
+              -77.04607,
+              38.915511
+            ],
+            [
+              -77.045369,
+              38.915548
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.48,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.046071,
+            38.91552
+          ],
+          [
+            -77.046079,
+            38.915517
+          ],
+          [
+            -77.046082,
+            38.915511
+          ],
+          [
+            -77.046074,
+            38.915424
+          ],
+          [
+            -77.046068,
+            38.915417
+          ],
+          [
+            -77.04605,
+            38.915211
+          ],
+          [
+            -77.046086,
+            38.915209
+          ],
+          [
+            -77.046093,
+            38.915203
+          ],
+          [
+            -77.046088,
+            38.915133
+          ],
+          [
+            -77.046086,
+            38.915128
+          ],
+          [
+            -77.046078,
+            38.915125
+          ],
+          [
+            -77.046043,
+            38.915127
+          ],
+          [
+            -77.046022,
+            38.914913
+          ],
+          [
+            -77.046017,
+            38.914892
+          ],
+          [
+            -77.046006,
+            38.91488
+          ],
+          [
+            -77.046017,
+            38.914859
+          ],
+          [
+            -77.04601,
+            38.91485
+          ],
+          [
+            -77.04601,
+            38.914813
+          ],
+          [
+            -77.046006,
+            38.914807
+          ],
+          [
+            -77.045994,
+            38.914803
+          ],
+          [
+            -77.045989,
+            38.914794
+          ],
+          [
+            -77.045841,
+            38.91474
+          ],
+          [
+            -77.045827,
+            38.914743
+          ],
+          [
+            -77.045808,
+            38.914739
+          ],
+          [
+            -77.045315,
+            38.915025
+          ],
+          [
+            -77.045358,
+            38.915549
+          ],
+          [
+            -77.045361,
+            38.915555
+          ],
+          [
+            -77.04537,
+            38.915557
+          ],
+          [
+            -77.046071,
+            38.91552
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.046087,
+            38.915564
+          ],
+          [
+            -77.046082,
+            38.915509
+          ],
+          [
+            -77.046072,
+            38.915502
+          ],
+          [
+            -77.045372,
+            38.915539
+          ],
+          [
+            -77.045313,
+            38.915484
+          ],
+          [
+            -77.045211,
+            38.91544
+          ],
+          [
+            -77.045199,
+            38.915442
+          ],
+          [
+            -77.045187,
+            38.915459
+          ],
+          [
+            -77.045104,
+            38.915424
+          ],
+          [
+            -77.045202,
+            38.915321
+          ],
+          [
+            -77.045223,
+            38.915282
+          ],
+          [
+            -77.045233,
+            38.915246
+          ],
+          [
+            -77.045236,
+            38.915215
+          ],
+          [
+            -77.045235,
+            38.915153
+          ],
+          [
+            -77.045227,
+            38.915147
+          ],
+          [
+            -77.045149,
+            38.915114
+          ],
+          [
+            -77.04514,
+            38.915116
+          ],
+          [
+            -77.045065,
+            38.915162
+          ],
+          [
+            -77.045019,
+            38.915198
+          ],
+          [
+            -77.044986,
+            38.915236
+          ],
+          [
+            -77.044962,
+            38.915282
+          ],
+          [
+            -77.044899,
+            38.915282
+          ],
+          [
+            -77.044876,
+            38.915325
+          ],
+          [
+            -77.044821,
+            38.915302
+          ],
+          [
+            -77.044809,
+            38.915305
+          ],
+          [
+            -77.044667,
+            38.915506
+          ],
+          [
+            -77.044673,
+            38.915515
+          ],
+          [
+            -77.045474,
+            38.915858
+          ],
+          [
+            -77.046106,
+            38.915824
+          ],
+          [
+            -77.046112,
+            38.915816
+          ],
+          [
+            -77.046093,
+            38.915572
+          ],
+          [
+            -77.046087,
+            38.915564
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20879: OP report (Ex. 28), summary order (Ex. 36), architectural plans (Ex. 27D1-27D11)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20879",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2309061 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC development inventory: The Geneva (525 units, Post Brothers, delivery 2028)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/74",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Two connected 90 ft office buildings (Universal North and South) become an apartment house with additions. The plans show 100 ft overall (zoning with IZ bonus) with penthouses to about 120 ft (El. 256.9 against a 136.9 ft measuring point); only the 100 ft roof is modeled. Units are the permit figure (530); the city inventory says 525. Stories are the permit's 14; the BZA order calls the existing building nine stories and the plans number levels up to 13, so the count mixes a sloping through-lot with additions. Footprints are the city outlines of the two buildings, so the podium and courts are not separated.",
+  "groundElevationM": 4.9
+}

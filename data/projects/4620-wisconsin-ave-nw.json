@@ -1,0 +1,172 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "units",
+      "dates"
+    ]
+  },
+  "credits": {},
+  "id": "4620-wisconsin-ave-nw",
+  "sourceIds": [
+    "16-26",
+    "B2006457"
+  ],
+  "name": "4620 Wisconsin Ave NW (Tenleytown PUD)",
+  "caseNumbers": [
+    "ZC 16-26",
+    "B2006457"
+  ],
+  "address": "4620 Wisconsin Ave NW",
+  "neighborhood": "Tenleytown",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2018-01-29",
+      "note": "Zoning Commission voted on the consolidated PUD and MU-4 to MU-7 rezoning (ZC 16-26)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-19",
+      "note": "The affordable housing layer lists it as under construction; permit B2006457 is issued"
+    }
+  ],
+  "dates": {
+    "approved": "2018-01-29"
+  },
+  "program": {
+    "residentialUnits": 144,
+    "retailSqFt": 10984
+  },
+  "heightFt": 88.33,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Eight-story mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081133,
+              38.950185
+            ],
+            [
+              -77.080743,
+              38.950185
+            ],
+            [
+              -77.080834,
+              38.950606
+            ],
+            [
+              -77.080854,
+              38.950647
+            ],
+            [
+              -77.081203,
+              38.950544
+            ],
+            [
+              -77.081203,
+              38.950185
+            ],
+            [
+              -77.081133,
+              38.950185
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 26.92,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.081133,
+            38.950148
+          ],
+          [
+            -77.0807,
+            38.950148
+          ],
+          [
+            -77.08069,
+            38.950153
+          ],
+          [
+            -77.080788,
+            38.950614
+          ],
+          [
+            -77.080826,
+            38.950691
+          ],
+          [
+            -77.080837,
+            38.950692
+          ],
+          [
+            -77.081243,
+            38.950572
+          ],
+          [
+            -77.08125,
+            38.950567
+          ],
+          [
+            -77.08125,
+            38.950155
+          ],
+          [
+            -77.081247,
+            38.95015
+          ],
+          [
+            -77.081239,
+            38.950148
+          ],
+          [
+            -77.081133,
+            38.950148
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 16-26: Z.C. Order 16-26 (height 88 ft 4 in, 8 stories, 146 units) and architectural plans",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-26",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2006457 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 4620 Wisconsin Avenue NW (144 units, under construction)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Height is the approved 88 ft 4 in (order finding 25), 8 stories. The order says 146 units and the permit and affordable housing layer say 144; 144 is recorded. The lot (23,743 sf) matches the 23,741 sf in the order; the footprint is the lot shrunk to about 1,650 m2 (135,942 sf GFA over 8 floors, less retail), so the setbacks and courts are not shown.",
+  "groundElevationM": 83.2
+}

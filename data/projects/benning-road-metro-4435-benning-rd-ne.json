@@ -1,0 +1,179 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "dates"
+    ]
+  },
+  "credits": {},
+  "id": "benning-road-metro-4435-benning-rd-ne",
+  "sourceIds": [
+    "22-08",
+    "B2401777"
+  ],
+  "name": "Benning Road Metro (4401-4435 Benning Rd NE, all-affordable)",
+  "caseNumbers": [
+    "ZC 22-08",
+    "ZC 22-08A",
+    "ZC 22-08B",
+    "B2401777"
+  ],
+  "address": "4435 Benning Rd NE",
+  "neighborhood": "Benning Ridge / Deanwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-08-26",
+      "note": "ZC 22-08 voluntary design review effective; permit B2401777 issued (raze permit R2400029); a tower crane permit exists, but construction start is not confirmed. The affordable housing layer lists it as pipeline"
+    }
+  ],
+  "dates": {
+    "approved": "2022-08-26"
+  },
+  "program": {
+    "residentialUnits": 109
+  },
+  "heightFt": 93.5,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Nine-story apartment building (penthouse 18 ft 4 in not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.939372,
+              38.891393
+            ],
+            [
+              -76.939424,
+              38.89109
+            ],
+            [
+              -76.93928,
+              38.89101
+            ],
+            [
+              -76.939116,
+              38.890908
+            ],
+            [
+              -76.938853,
+              38.891103
+            ],
+            [
+              -76.938928,
+              38.891156
+            ],
+            [
+              -76.939055,
+              38.89124
+            ],
+            [
+              -76.939372,
+              38.891393
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 28.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.938785,
+            38.891068
+          ],
+          [
+            -76.938745,
+            38.891098
+          ],
+          [
+            -76.938743,
+            38.891103
+          ],
+          [
+            -76.938745,
+            38.891108
+          ],
+          [
+            -76.938876,
+            38.891202
+          ],
+          [
+            -76.939008,
+            38.891289
+          ],
+          [
+            -76.939418,
+            38.891488
+          ],
+          [
+            -76.939427,
+            38.891489
+          ],
+          [
+            -76.939434,
+            38.891485
+          ],
+          [
+            -76.939507,
+            38.891066
+          ],
+          [
+            -76.939504,
+            38.891058
+          ],
+          [
+            -76.939328,
+            38.890962
+          ],
+          [
+            -76.939114,
+            38.89083
+          ],
+          [
+            -76.939105,
+            38.890832
+          ],
+          [
+            -76.938785,
+            38.891068
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-08: Z.C. Order 22-08 (93 ft 6 in, 109 units, 118,537 sf), architectural plans Ex. 23A1-23A4",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-08",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2401777 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Height 93 ft 6 in plus an 18 ft 4 in penthouse, 109 units all affordable at 30, 50 and 80% MFI, from the order; 9 stories from the permit. The site lot (25,925 sf) was renumbered and matches current lot 5085 0074 (25,922 sf). The footprint is the lot shrunk to about 1,400 m2 (118,537 sf over 9 floors), not the plan outline.",
+  "groundElevationM": -9.7
+}

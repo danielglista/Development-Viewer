@@ -1,0 +1,165 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "dates"
+    ]
+  },
+  "credits": {
+    "architect": "Bonstra Haresign Architects"
+  },
+  "id": "tenleytown-apartments-4611-41st-st-nw",
+  "sourceIds": [
+    "18-03",
+    "B2203165"
+  ],
+  "name": "Tenleytown Apartments (4611-4615 41st St NW, former Dancing Crab)",
+  "caseNumbers": [
+    "ZC 18-03",
+    "ZC 18-03A",
+    "ZC 18-03B",
+    "ZC 18-03C",
+    "B2203165"
+  ],
+  "address": "4611 41st St NW",
+  "neighborhood": "Tenleytown",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2018-10-29",
+      "note": "Zoning Commission approved the consolidated PUD (ZC 18-03); time extensions followed"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-19",
+      "note": "The affordable housing layer lists it as under construction; permit B2203165 is issued. A third extension (18-03C) is shown as pending"
+    }
+  ],
+  "dates": {
+    "approved": "2018-10-29"
+  },
+  "program": {
+    "residentialUnits": 41
+  },
+  "heightFt": 79.33,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Eight-story building with ground-floor and rooftop restaurant",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.079759,
+              38.950124
+            ],
+            [
+              -77.079759,
+              38.950167
+            ],
+            [
+              -77.080145,
+              38.950167
+            ],
+            [
+              -77.080145,
+              38.95006
+            ],
+            [
+              -77.079759,
+              38.950005
+            ],
+            [
+              -77.079759,
+              38.950124
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.18,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.079732,
+            38.950124
+          ],
+          [
+            -77.079732,
+            38.950181
+          ],
+          [
+            -77.079742,
+            38.950188
+          ],
+          [
+            -77.080163,
+            38.950188
+          ],
+          [
+            -77.080169,
+            38.950185
+          ],
+          [
+            -77.080172,
+            38.950179
+          ],
+          [
+            -77.080172,
+            38.950048
+          ],
+          [
+            -77.080162,
+            38.950041
+          ],
+          [
+            -77.079741,
+            38.949982
+          ],
+          [
+            -77.079734,
+            38.949986
+          ],
+          [
+            -77.079732,
+            38.949991
+          ],
+          [
+            -77.079732,
+            38.950124
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 18-03: Z.C. Order 18-03 (79 ft 4 in, about 41 units), plans by Bonstra Haresign Architects",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=18-03",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2203165 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Height is 79 ft 4 in not including the penthouse (restaurant/bar use on the roof), 8 stories above a cellar, about 41 units (the permit also says 41), 34,535 sf GFA on a 6,855 sf lot (matches lot 1769 0032). The footprint is the lot shrunk to about 500 m2; the building is probably a little smaller or larger.",
+  "groundElevationM": 90
+}

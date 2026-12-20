@@ -1,0 +1,223 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "2121-virginia-ave-nw",
+  "sourceIds": [
+    "B2605912"
+  ],
+  "name": "2121 Virginia Ave NW (Old West End)",
+  "caseNumbers": [
+    "B2605912"
+  ],
+  "address": "2121 Virginia Ave NW",
+  "neighborhood": "Foggy Bottom / West End",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-19",
+      "note": "Building permit B2605912 issued 2026, with foundation, shoring and crane permits; construction start is not confirmed. Reviewed by the Commission of Fine Arts and the Old West End historic district board"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 299
+  },
+  "heightFt": 100,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Apartment building (9 stories plus habitable penthouse; outline and height are guesses)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.048211,
+              38.896666
+            ],
+            [
+              -77.048231,
+              38.896647
+            ],
+            [
+              -77.048253,
+              38.896642
+            ],
+            [
+              -77.048268,
+              38.896644
+            ],
+            [
+              -77.048305,
+              38.896664
+            ],
+            [
+              -77.048392,
+              38.896664
+            ],
+            [
+              -77.048445,
+              38.896604
+            ],
+            [
+              -77.048462,
+              38.896593
+            ],
+            [
+              -77.048639,
+              38.89659
+            ],
+            [
+              -77.047883,
+              38.896179
+            ],
+            [
+              -77.04785,
+              38.896179
+            ],
+            [
+              -77.04785,
+              38.896657
+            ],
+            [
+              -77.048183,
+              38.896657
+            ],
+            [
+              -77.048198,
+              38.896659
+            ],
+            [
+              -77.048211,
+              38.896666
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.48,
+      "use": "residential"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.0478,
+            38.896688
+          ],
+          [
+            -77.047803,
+            38.896694
+          ],
+          [
+            -77.047811,
+            38.896697
+          ],
+          [
+            -77.048172,
+            38.896696
+          ],
+          [
+            -77.048172,
+            38.896724
+          ],
+          [
+            -77.048177,
+            38.89673
+          ],
+          [
+            -77.048235,
+            38.896731
+          ],
+          [
+            -77.048243,
+            38.896726
+          ],
+          [
+            -77.048244,
+            38.896697
+          ],
+          [
+            -77.048255,
+            38.896685
+          ],
+          [
+            -77.048291,
+            38.896703
+          ],
+          [
+            -77.048418,
+            38.896702
+          ],
+          [
+            -77.048483,
+            38.89663
+          ],
+          [
+            -77.048682,
+            38.896629
+          ],
+          [
+            -77.04869,
+            38.896621
+          ],
+          [
+            -77.048689,
+            38.896572
+          ],
+          [
+            -77.048685,
+            38.896567
+          ],
+          [
+            -77.047902,
+            38.896142
+          ],
+          [
+            -77.047809,
+            38.89614
+          ],
+          [
+            -77.047801,
+            38.896144
+          ],
+          [
+            -77.047799,
+            38.896149
+          ],
+          [
+            -77.0478,
+            38.896688
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2605912 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The permit describes 9 stories plus a habitable penthouse over an existing 2-story underground garage, 299 units (30 affordable), 209,735 sf. Height (100 ft) is an estimate from the story count. The footprint is the lot (29,792 sf) shrunk to about 2,000 m2. Drawings may be in the Commission of Fine Arts and HPRB records, which have not been searched.",
+  "groundElevationM": -13
+}

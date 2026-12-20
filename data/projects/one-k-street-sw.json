@@ -1,0 +1,211 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "credits": {
+    "developer": "William C. Smith & Company"
+  },
+  "id": "one-k-street-sw",
+  "sourceIds": [
+    "23-03",
+    "B2404599"
+  ],
+  "name": "One K Street SW (352 apartments)",
+  "caseNumbers": [
+    "ZC 23-03",
+    "ZC 23-03A",
+    "B2404599"
+  ],
+  "address": "1 K St SW",
+  "neighborhood": "Capitol Riverfront / Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-12-22",
+      "note": "ZC 23-03 design review effective; a one-year extension to begin construction (23-03A) is shown as pending; permit B2404599 is issued and a shoring permit exists, but construction start is not confirmed"
+    }
+  ],
+  "dates": {
+    "approved": "2023-12-22"
+  },
+  "program": {
+    "residentialUnits": 352
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Residential building, 13 floors (setbacks above 110 ft on South Capitol St not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010047,
+              38.878795
+            ],
+            [
+              -77.010434,
+              38.878795
+            ],
+            [
+              -77.010476,
+              38.8787
+            ],
+            [
+              -77.010476,
+              38.878545
+            ],
+            [
+              -77.009309,
+              38.878545
+            ],
+            [
+              -77.009309,
+              38.878768
+            ],
+            [
+              -77.009415,
+              38.878768
+            ],
+            [
+              -77.009428,
+              38.878774
+            ],
+            [
+              -77.009434,
+              38.878782
+            ],
+            [
+              -77.009599,
+              38.878782
+            ],
+            [
+              -77.009616,
+              38.878787
+            ],
+            [
+              -77.010026,
+              38.878786
+            ],
+            [
+              -77.010036,
+              38.878788
+            ],
+            [
+              -77.010047,
+              38.878795
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.010014,
+            38.878816
+          ],
+          [
+            -77.010018,
+            38.878822
+          ],
+          [
+            -77.010026,
+            38.878824
+          ],
+          [
+            -77.01046,
+            38.878823
+          ],
+          [
+            -77.010514,
+            38.878705
+          ],
+          [
+            -77.010513,
+            38.878521
+          ],
+          [
+            -77.010502,
+            38.878515
+          ],
+          [
+            -77.009283,
+            38.878515
+          ],
+          [
+            -77.009272,
+            38.878521
+          ],
+          [
+            -77.009271,
+            38.878788
+          ],
+          [
+            -77.009279,
+            38.878797
+          ],
+          [
+            -77.009398,
+            38.878797
+          ],
+          [
+            -77.0094,
+            38.878808
+          ],
+          [
+            -77.009409,
+            38.878812
+          ],
+          [
+            -77.009589,
+            38.878812
+          ],
+          [
+            -77.009599,
+            38.878816
+          ],
+          [
+            -77.010014,
+            38.878816
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 23-03: Z.C. Order 23-03, OP report (Ex. 18), plans Ex. 15A1-15A4",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-03",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2404599 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 130 ft and 13 floors from the order and OP report; the permit says 11-13 stories. 352 units plus or minus 10%, 372,076 sf GFA on a 35,546 sf lot (matches current lot 0646 0012). The footprint is the lot shrunk to about 2,700 m2 (GFA over 13 floors). The approved plans have a 15 ft setback along South Capitol St and a 1:1 setback above 110 ft, which are not shown, so the top is probably narrower than drawn.",
+  "groundElevationM": -26.8
+}

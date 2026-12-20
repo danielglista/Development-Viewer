@@ -1,0 +1,163 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "stories",
+      "groundElevationM",
+      "demolition"
+    ]
+  },
+  "credits": {
+    "developer": "BD Parcel 5, LLC"
+  },
+  "id": "740-howard-rd-se",
+  "sourceIds": [
+    "25-07",
+    "B2603273"
+  ],
+  "name": "Howard Road Parcel 5 (633/740 Howard Rd SE, mass timber apartments)",
+  "caseNumbers": [
+    "ZC 25-07",
+    "B2603273"
+  ],
+  "address": "740 Howard Rd SE",
+  "neighborhood": "Bridge District / Congress Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-09-08",
+      "note": "ZC 25-07 design review heard 2025-09-08; building permit B2603273 issued 2026, structural permit B2600999 and shoring, foundation and crane permits also exist. A modification (25-07A) is pending. Construction start is not confirmed"
+    }
+  ],
+  "dates": {
+    "approved": "2025-09-08"
+  },
+  "program": {
+    "residentialUnits": 272
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Mass timber apartment building (13 floors; outline is a guess within the lot)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.999137,
+              38.864733
+            ],
+            [
+              -76.998261,
+              38.86451
+            ],
+            [
+              -76.998261,
+              38.864693
+            ],
+            [
+              -76.998336,
+              38.864708
+            ],
+            [
+              -76.999032,
+              38.864983
+            ],
+            [
+              -76.999137,
+              38.864733
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.999148,
+            38.864735
+          ],
+          [
+            -76.999147,
+            38.864729
+          ],
+          [
+            -76.99914,
+            38.864724
+          ],
+          [
+            -76.998265,
+            38.864501
+          ],
+          [
+            -76.998254,
+            38.864503
+          ],
+          [
+            -76.99825,
+            38.864508
+          ],
+          [
+            -76.99825,
+            38.864693
+          ],
+          [
+            -76.998254,
+            38.8647
+          ],
+          [
+            -76.998331,
+            38.864716
+          ],
+          [
+            -76.999029,
+            38.864992
+          ],
+          [
+            -76.999038,
+            38.864991
+          ],
+          [
+            -76.999043,
+            38.864986
+          ],
+          [
+            -76.999148,
+            38.864735
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 25-07: design review for Parcel 5, NHR zone (order, OP report, plans Ex. 11A1-11A5)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=25-07",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2603273 (DC permit feed)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. ZC 25-07 allows up to 130 ft (the NHR zone maximum); the plans show a 133'-11\" measurement for the rear yard, which includes the roof, so confirm. 13 floors above grade and 272 units are from the permit. 239,328 sf GFA on a 33,326 sf lot. The record lot for the site was renumbered, so the outline is the west part of the current lot 5860 0099, shrunk to about 1,800 m2 (GFA divided by 13 floors); position and shape are approximate.",
+  "groundElevationM": -28
+}

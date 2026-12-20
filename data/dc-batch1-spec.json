@@ -1,0 +1,837 @@
+[
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "stories",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM"
+   ]
+  },
+  "credits": {
+   "developer": "Post Brothers (PB Universal North and South LLC)"
+  },
+  "id": "the-geneva-1825-connecticut-ave-nw",
+  "sourceIds": [
+   "20879",
+   "B2309061"
+  ],
+  "name": "The Geneva (1825-1875 Connecticut Ave NW, office-to-residential conversion)",
+  "caseNumbers": [
+   "BZA 20879",
+   "BZA 20879A",
+   "B2309061"
+  ],
+  "address": "1825 Connecticut Ave NW",
+  "neighborhood": "Dupont Circle / Adams Morgan",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-03-15",
+    "note": "BZA 20879 decided (special exceptions for court, side yard and penthouse setbacks); extended by BZA 20879A; conversion permit B2309061 issued, with a tower crane permit. The city inventory still lists it as pipeline, delivery 2028; construction start is not confirmed"
+   }
+  ],
+  "dates": {
+   "approved": "2023-03-15",
+   "expectedCompletion": "2028"
+  },
+  "program": {
+   "residentialUnits": 530
+  },
+  "heightFt": 100,
+  "stories": 14,
+  "masses": [
+   {
+    "name": "South building (Universal South), raised to 100 ft",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       80339
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 30.48,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "North building (Universal North), raised to 100 ft",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       59410
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 30.48,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      80339
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "bldg": [
+      59410
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 80339
+   },
+   {
+    "bldg": 59410
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "BZA 20879: OP report (Ex. 28), summary order (Ex. 36), architectural plans (Ex. 27D1-27D11)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20879",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2309061 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC development inventory: The Geneva (525 units, Post Brothers, delivery 2028)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/74",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Two connected 90 ft office buildings (Universal North and South) become an apartment house with additions. The plans show 100 ft overall (zoning with IZ bonus) with penthouses to about 120 ft (El. 256.9 against a 136.9 ft measuring point); only the 100 ft roof is modeled. Units are the permit figure (530); the city inventory says 525. Stories are the permit's 14; the BZA order calls the existing building nine stories and the plans number levels up to 13, so the count mixes a sloping through-lot with additions. Footprints are the city outlines of the two buildings, so the podium and courts are not separated."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "stories",
+    "groundElevationM",
+    "demolition"
+   ]
+  },
+  "credits": {
+   "developer": "BD Parcel 5, LLC"
+  },
+  "id": "740-howard-rd-se",
+  "sourceIds": [
+   "25-07",
+   "B2603273"
+  ],
+  "name": "Howard Road Parcel 5 (633/740 Howard Rd SE, mass timber apartments)",
+  "caseNumbers": [
+   "ZC 25-07",
+   "B2603273"
+  ],
+  "address": "740 Howard Rd SE",
+  "neighborhood": "Bridge District / Congress Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-09-08",
+    "note": "ZC 25-07 design review heard 2025-09-08; building permit B2603273 issued 2026, structural permit B2600999 and shoring, foundation and crane permits also exist. A modification (25-07A) is pending. Construction start is not confirmed"
+   }
+  ],
+  "dates": {
+   "approved": "2025-09-08"
+  },
+  "program": {
+   "residentialUnits": 272
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "Mass timber apartment building (13 floors; outline is a guess within the lot)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5126249
+      ],
+      "steps": [
+       {
+        "band": {
+         "axis": "lon",
+         "from": 0,
+         "to": 0.55
+        }
+       },
+       {
+        "insetToArea": 1800
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "mixed"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5126249
+     ],
+     "steps": [
+      {
+       "band": {
+        "axis": "lon",
+        "from": 0,
+        "to": 0.55
+       }
+      },
+      {
+       "insetToArea": 1800
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5126249
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 25-07: design review for Parcel 5, NHR zone (order, OP report, plans Ex. 11A1-11A5)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=25-07",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2603273 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. ZC 25-07 allows up to 130 ft (the NHR zone maximum); the plans show a 133'-11\" measurement for the rear yard, which includes the roof, so confirm. 13 floors above grade and 272 units are from the permit. 239,328 sf GFA on a 33,326 sf lot. The record lot for the site was renumbered, so the outline is the west part of the current lot 5860 0099, shrunk to about 1,800 m2 (GFA divided by 13 floors); position and shape are approximate."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "groundElevationM",
+    "units",
+    "dates"
+   ]
+  },
+  "credits": {},
+  "id": "4620-wisconsin-ave-nw",
+  "sourceIds": [
+   "16-26",
+   "B2006457"
+  ],
+  "name": "4620 Wisconsin Ave NW (Tenleytown PUD)",
+  "caseNumbers": [
+   "ZC 16-26",
+   "B2006457"
+  ],
+  "address": "4620 Wisconsin Ave NW",
+  "neighborhood": "Tenleytown",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2018-01-29",
+    "note": "Zoning Commission voted on the consolidated PUD and MU-4 to MU-7 rezoning (ZC 16-26)"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-12-19",
+    "note": "The affordable housing layer lists it as under construction; permit B2006457 is issued"
+   }
+  ],
+  "dates": {
+   "approved": "2018-01-29"
+  },
+  "program": {
+   "residentialUnits": 144,
+   "retailSqFt": 10984
+  },
+  "heightFt": 88.33,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Eight-story mixed-use building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5153571
+      ],
+      "steps": [
+       {
+        "insetToArea": 1650
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 26.92,
+    "use": "mixed"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5153571
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5153571
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 16-26: Z.C. Order 16-26 (height 88 ft 4 in, 8 stories, 146 units) and architectural plans",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-26",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2006457 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC affordable housing layer: 4620 Wisconsin Avenue NW (144 units, under construction)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Height is the approved 88 ft 4 in (order finding 25), 8 stories. The order says 146 units and the permit and affordable housing layer say 144; 144 is recorded. The lot (23,743 sf) matches the 23,741 sf in the order; the footprint is the lot shrunk to about 1,650 m2 (135,942 sf GFA over 8 floors, less retail), so the setbacks and courts are not shown."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "groundElevationM",
+    "dates"
+   ]
+  },
+  "credits": {},
+  "id": "benning-road-metro-4435-benning-rd-ne",
+  "sourceIds": [
+   "22-08",
+   "B2401777"
+  ],
+  "name": "Benning Road Metro (4401-4435 Benning Rd NE, all-affordable)",
+  "caseNumbers": [
+   "ZC 22-08",
+   "ZC 22-08A",
+   "ZC 22-08B",
+   "B2401777"
+  ],
+  "address": "4435 Benning Rd NE",
+  "neighborhood": "Benning Ridge / Deanwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-08-26",
+    "note": "ZC 22-08 voluntary design review effective; permit B2401777 issued (raze permit R2400029); a tower crane permit exists, but construction start is not confirmed. The affordable housing layer lists it as pipeline"
+   }
+  ],
+  "dates": {
+   "approved": "2022-08-26"
+  },
+  "program": {
+   "residentialUnits": 109
+  },
+  "heightFt": 93.5,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Nine-story apartment building (penthouse 18 ft 4 in not modeled)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5180528
+      ],
+      "steps": [
+       {
+        "insetToArea": 1400
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 28.5,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5180528
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5180528
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 22-08: Z.C. Order 22-08 (93 ft 6 in, 109 units, 118,537 sf), architectural plans Ex. 23A1-23A4",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-08",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2401777 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Height 93 ft 6 in plus an 18 ft 4 in penthouse, 109 units all affordable at 30, 50 and 80% MFI, from the order; 9 stories from the permit. The site lot (25,925 sf) was renumbered and matches current lot 5085 0074 (25,922 sf). The footprint is the lot shrunk to about 1,400 m2 (118,537 sf over 9 floors), not the plan outline."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "groundElevationM",
+    "dates"
+   ]
+  },
+  "credits": {
+   "architect": "Bonstra Haresign Architects"
+  },
+  "id": "tenleytown-apartments-4611-41st-st-nw",
+  "sourceIds": [
+   "18-03",
+   "B2203165"
+  ],
+  "name": "Tenleytown Apartments (4611-4615 41st St NW, former Dancing Crab)",
+  "caseNumbers": [
+   "ZC 18-03",
+   "ZC 18-03A",
+   "ZC 18-03B",
+   "ZC 18-03C",
+   "B2203165"
+  ],
+  "address": "4611 41st St NW",
+  "neighborhood": "Tenleytown",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2018-10-29",
+    "note": "Zoning Commission approved the consolidated PUD (ZC 18-03); time extensions followed"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-12-19",
+    "note": "The affordable housing layer lists it as under construction; permit B2203165 is issued. A third extension (18-03C) is shown as pending"
+   }
+  ],
+  "dates": {
+   "approved": "2018-10-29"
+  },
+  "program": {
+   "residentialUnits": 41
+  },
+  "heightFt": 79.33,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Eight-story building with ground-floor and rooftop restaurant",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5194050
+      ],
+      "steps": [
+       {
+        "insetToArea": 500
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 24.18,
+    "use": "mixed"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5194050
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5194050
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 18-03: Z.C. Order 18-03 (79 ft 4 in, about 41 units), plans by Bonstra Haresign Architects",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=18-03",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2203165 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Height is 79 ft 4 in not including the penthouse (restaurant/bar use on the roof), 8 stories above a cellar, about 41 units (the permit also says 41), 34,535 sf GFA on a 6,855 sf lot (matches lot 1769 0032). The footprint is the lot shrunk to about 500 m2; the building is probably a little smaller or larger."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "groundElevationM",
+    "stories"
+   ]
+  },
+  "credits": {
+   "developer": "William C. Smith & Company"
+  },
+  "id": "one-k-street-sw",
+  "sourceIds": [
+   "23-03",
+   "B2404599"
+  ],
+  "name": "One K Street SW (352 apartments)",
+  "caseNumbers": [
+   "ZC 23-03",
+   "ZC 23-03A",
+   "B2404599"
+  ],
+  "address": "1 K St SW",
+  "neighborhood": "Capitol Riverfront / Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-12-22",
+    "note": "ZC 23-03 design review effective; a one-year extension to begin construction (23-03A) is shown as pending; permit B2404599 is issued and a shoring permit exists, but construction start is not confirmed"
+   }
+  ],
+  "dates": {
+   "approved": "2023-12-22"
+  },
+  "program": {
+   "residentialUnits": 352
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "Residential building, 13 floors (setbacks above 110 ft on South Capitol St not modeled)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5126278
+      ],
+      "steps": [
+       {
+        "insetToArea": 2700
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "mixed"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5126278
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5126278
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 23-03: Z.C. Order 23-03, OP report (Ex. 18), plans Ex. 15A1-15A4",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-03",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2404599 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. 130 ft and 13 floors from the order and OP report; the permit says 11-13 stories. 352 units plus or minus 10%, 372,076 sf GFA on a 35,546 sf lot (matches current lot 0646 0012). The footprint is the lot shrunk to about 2,700 m2 (GFA over 13 floors). The approved plans have a 15 ft setback along South Capitol St and a 1:1 setback above 110 ft, which are not shown, so the top is probably narrower than drawn."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM"
+   ]
+  },
+  "credits": {},
+  "id": "1999-i-st-nw",
+  "sourceIds": [
+   "B2602074"
+  ],
+  "name": "1999 I Street NW (also listed as 1999 Eye Street / 1990 K St NW)",
+  "caseNumbers": [
+   "B2602074"
+  ],
+  "address": "1999 I St NW",
+  "neighborhood": "West End / Foggy Bottom",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-12-19",
+    "note": "Building permit B2602074 issued 2026; shoring and crane permits exist, but construction start is not confirmed"
+   }
+  ],
+  "program": {
+   "residentialUnits": 434
+  },
+  "heightFt": 130,
+  "stories": 14,
+  "masses": [
+   {
+    "name": "Apartment building (14 stories plus habitable roof level; outline and height are guesses)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5130281
+      ],
+      "steps": [
+       {
+        "insetToArea": 3000
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5130281
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5130281
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2602074 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft, no public plans found (by right). The permit describes 14 stories above grade, a habitable roof level, 2 levels of below-grade parking, 434 units (44 affordable), 517,106 sf. Height (130 ft) is an estimate from the story count, not a source figure. The footprint is the lot (38,176 sf) shrunk to about 3,000 m2. The same project appears in the city lists as 1999 Eye Street at 1990 K St NW; it is recorded once.",
+  "dates": {}
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM"
+   ]
+  },
+  "credits": {},
+  "id": "2121-virginia-ave-nw",
+  "sourceIds": [
+   "B2605912"
+  ],
+  "name": "2121 Virginia Ave NW (Old West End)",
+  "caseNumbers": [
+   "B2605912"
+  ],
+  "address": "2121 Virginia Ave NW",
+  "neighborhood": "Foggy Bottom / West End",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-12-19",
+    "note": "Building permit B2605912 issued 2026, with foundation, shoring and crane permits; construction start is not confirmed. Reviewed by the Commission of Fine Arts and the Old West End historic district board"
+   }
+  ],
+  "program": {
+   "residentialUnits": 299
+  },
+  "heightFt": 100,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Apartment building (9 stories plus habitable penthouse; outline and height are guesses)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5144385
+      ],
+      "steps": [
+       {
+        "insetToArea": 2000
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 30.48,
+    "use": "residential"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5144385
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5144385
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2605912 (DC permit feed)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The permit describes 9 stories plus a habitable penthouse over an existing 2-story underground garage, 299 units (30 affordable), 209,735 sf. Height (100 ft) is an estimate from the story count. The footprint is the lot (29,792 sf) shrunk to about 2,000 m2. Drawings may be in the Commission of Fine Arts and HPRB records, which have not been searched.",
+  "dates": {}
+ }
+]
