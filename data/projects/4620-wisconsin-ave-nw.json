@@ -1,46 +1,50 @@
 {
   "jurisdiction": "dc",
   "draft": true,
+  "dates": {
+    "approved": "2018-01-29"
+  },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
+      "masses.baseM",
+      "masses.topM",
       "groundElevationM",
-      "units",
       "dates"
     ]
   },
-  "credits": {},
+  "credits": {
+    "developer": "Urban Investment Partners",
+    "architect": "Hickok Cole Architects"
+  },
   "id": "4620-wisconsin-ave-nw",
   "sourceIds": [
     "16-26",
     "B2006457"
   ],
-  "name": "4620 Wisconsin Ave NW (Tenleytown PUD)",
+  "name": "Broadcast (4620 Wisconsin Ave NW, office-to-residential conversion and expansion)",
   "caseNumbers": [
     "ZC 16-26",
     "B2006457"
   ],
   "address": "4620 Wisconsin Ave NW",
   "neighborhood": "Tenleytown",
-  "kind": "new",
+  "kind": "conversion",
   "status": "under_construction",
   "statusHistory": [
     {
       "status": "approved",
       "date": "2018-01-29",
-      "note": "Zoning Commission voted on the consolidated PUD and MU-4 to MU-7 rezoning (ZC 16-26)"
+      "note": "Zoning Commission voted on the consolidated PUD and MU-4 to MU-7 rezoning (ZC 16-26); building permit B2006457 issued 2021-06-17"
     },
     {
       "status": "under_construction",
       "date": "2026-12-19",
-      "note": "The affordable housing layer lists it as under construction; permit B2006457 is issued"
+      "note": "The affordable housing layer lists it as under construction; UrbanTurf reports construction in its final stretch"
     }
   ],
-  "dates": {
-    "approved": "2018-01-29"
-  },
   "program": {
     "residentialUnits": 144,
     "retailSqFt": 10984
@@ -49,45 +53,168 @@
   "stories": 8,
   "masses": [
     {
-      "name": "Eight-story mixed-use building",
+      "name": "Ground floor (90% lot occupancy, retail and residential)",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
               -77.081133,
-              38.950185
+              38.950167
             ],
             [
-              -77.080743,
-              38.950185
+              -77.080716,
+              38.950167
             ],
             [
-              -77.080834,
-              38.950606
+              -77.080812,
+              38.95061
             ],
             [
-              -77.080854,
-              38.950647
+              -77.08084,
+              38.95067
             ],
             [
-              -77.081203,
-              38.950544
+              -77.081226,
+              38.950556
             ],
             [
-              -77.081203,
-              38.950185
+              -77.081225,
+              38.950167
             ],
             [
               -77.081133,
-              38.950185
+              38.950167
             ]
           ]
         ]
       },
       "baseM": 0,
-      "topM": 26.92,
+      "topM": 4.9,
       "use": "mixed"
+    },
+    {
+      "name": "Floors 2 to 4 (66% of the lot)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081133,
+              38.950196
+            ],
+            [
+              -77.080759,
+              38.950196
+            ],
+            [
+              -77.080847,
+              38.950603
+            ],
+            [
+              -77.080862,
+              38.950633
+            ],
+            [
+              -77.081189,
+              38.950537
+            ],
+            [
+              -77.081189,
+              38.950196
+            ],
+            [
+              -77.081133,
+              38.950196
+            ]
+          ]
+        ]
+      },
+      "baseM": 4.9,
+      "topM": 14.3,
+      "use": "residential"
+    },
+    {
+      "name": "Floors 5 to 7 (62% of the lot)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081133,
+              38.950201
+            ],
+            [
+              -77.080767,
+              38.950201
+            ],
+            [
+              -77.080854,
+              38.950601
+            ],
+            [
+              -77.080866,
+              38.950626
+            ],
+            [
+              -77.081183,
+              38.950533
+            ],
+            [
+              -77.081182,
+              38.950201
+            ],
+            [
+              -77.081133,
+              38.950201
+            ]
+          ]
+        ]
+      },
+      "baseM": 14.3,
+      "topM": 23.7,
+      "use": "residential"
+    },
+    {
+      "name": "Floor 8 (57% of the lot)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081133,
+              38.950208
+            ],
+            [
+              -77.080778,
+              38.950208
+            ],
+            [
+              -77.080862,
+              38.9506
+            ],
+            [
+              -77.080871,
+              38.950618
+            ],
+            [
+              -77.081174,
+              38.950529
+            ],
+            [
+              -77.081174,
+              38.950208
+            ],
+            [
+              -77.081133,
+              38.950208
+            ]
+          ]
+        ]
+      },
+      "baseM": 23.7,
+      "topM": 26.92,
+      "use": "residential"
     }
   ],
   "demolition": [
@@ -150,14 +277,20 @@
   "sources": [
     {
       "kind": "staff_report",
-      "title": "ZC 16-26: Z.C. Order 16-26 (height 88 ft 4 in, 8 stories, 146 units) and architectural plans",
+      "title": "ZC 16-26: Z.C. Order 16-26 (adaptive reuse and expansion; 88 ft 4 in, 8 stories, 146 units; lot occupancy 90/66/62/57%) and architectural plans",
       "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-26",
       "retrieved": "2026-12-19"
     },
     {
       "kind": "gis",
-      "title": "DC building permit B2006457 (DC permit feed)",
-      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "title": "DC building permit B2006457, issued 2021-06-17 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/3/query?where=PERMIT_ID%3D%27B2006457%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: Broadcast, 4620-4624 Wisconsin Avenue NW (office conversion, 144 units)",
+      "url": "https://dc.urbanturf.com/pipeline/646/Broadcast",
       "retrieved": "2026-12-19"
     },
     {
@@ -167,6 +300,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. Height is the approved 88 ft 4 in (order finding 25), 8 stories. The order says 146 units and the permit and affordable housing layer say 144; 144 is recorded. The lot (23,743 sf) matches the 23,741 sf in the order; the footprint is the lot shrunk to about 1,650 m2 (135,942 sf GFA over 8 floors, less retail), so the setbacks and courts are not shown.",
+  "notes": "Unreviewed draft. The Commission approved the adaptive reuse and expansion of an existing office building (order finding 20); the permit calls it a new building, but the order and UrbanTurf both describe a conversion. Height is the approved 88 ft 4 in, 8 stories. The order says 146 units and the permit, UrbanTurf and affordable housing layer say 144; 144 is recorded. The steps follow the lot occupancy in the order (90% ground, 66% second floor, 62% fifth, 57% eighth) as shrunken copies of the lot (23,743 sf, matching the order), so the real setbacks, which are mostly at the rear, are not shown. The floor heights are even splits of the 88 ft 4 in. The lidar height of the existing building (about 98 ft with rooftop equipment) is taller than the finished building. The Chesapeake House on the lot is to be renovated and is not modeled.",
   "groundElevationM": 83.2
 }

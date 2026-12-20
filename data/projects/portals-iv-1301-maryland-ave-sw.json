@@ -220,8 +220,8 @@
     },
     {
       "kind": "gis",
-      "title": "DC building permit B2206617 (DC permit feed)",
-      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "title": "DC building permit B2206617, issued 2022-09-26 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B2206617%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
       "retrieved": "2026-12-19"
     }
   ],

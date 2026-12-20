@@ -1,18 +1,21 @@
 {
   "jurisdiction": "dc",
   "draft": true,
+  "dates": {
+    "approved": "2023-12-22"
+  },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
-      "status",
       "masses.footprint",
       "groundElevationM",
       "stories"
     ]
   },
   "credits": {
-    "developer": "William C. Smith & Company"
+    "developer": "William C. Smith & Company",
+    "architect": "WDG Architecture"
   },
   "id": "one-k-street-sw",
   "sourceIds": [
@@ -28,17 +31,19 @@
   "address": "1 K St SW",
   "neighborhood": "Capitol Riverfront / Navy Yard",
   "kind": "new",
-  "status": "approved",
+  "status": "under_construction",
   "statusHistory": [
     {
       "status": "approved",
       "date": "2023-12-22",
-      "note": "ZC 23-03 design review effective; a one-year extension to begin construction (23-03A) is shown as pending; permit B2404599 is issued and a shoring permit exists, but construction start is not confirmed"
+      "note": "ZC 23-03 design review effective; a one-year extension to begin construction (23-03A) is shown as pending; permit B2404599 issued 2024-10-02"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-12-05",
+      "note": "UrbanTurf's pipeline listing (updated 2025-12-05) shows it as under construction; a shoring permit exists"
     }
   ],
-  "dates": {
-    "approved": "2023-12-22"
-  },
   "program": {
     "residentialUnits": 352
   },
@@ -201,11 +206,23 @@
     },
     {
       "kind": "gis",
-      "title": "DC building permit B2404599 (DC permit feed)",
-      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "title": "DC building permit B2404599, issued 2024-10-02 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2404599%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 1 K Street SW (under construction)",
+      "url": "https://dc.urbanturf.com/pipeline/1185/1_K_Street_SW",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "WDG Architecture: One K Street SW",
+      "url": "https://www.wdgarch.com/projects/one-k-street-sw",
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. 130 ft and 13 floors from the order and OP report; the permit says 11-13 stories. 352 units plus or minus 10%, 372,076 sf GFA on a 35,546 sf lot (matches current lot 0646 0012). The footprint is the lot shrunk to about 2,700 m2 (GFA over 13 floors). The approved plans have a 15 ft setback along South Capitol St and a 1:1 setback above 110 ft, which are not shown, so the top is probably narrower than drawn.",
+  "notes": "Unreviewed draft. New building on a former surface lot. 130 ft and 13 floors from the order and OP report and a WDG news item; the permit says 11-13 stories and WDG's project page says 15, so the story count is soft. 352 units plus or minus 10%, 372,076 sf GFA on a 35,546 sf lot (matches current lot 0646 0012). The footprint is the lot shrunk to about 2,700 m2 (GFA over 13 floors). The approved plans have a 15 ft setback along South Capitol St and a 1:1 setback above 110 ft, which are not shown, so the top is probably narrower than drawn.",
   "groundElevationM": -26.8
 }

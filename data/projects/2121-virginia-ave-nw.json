@@ -1,116 +1,125 @@
 {
   "jurisdiction": "dc",
   "draft": true,
+  "dates": {
+    "expectedCompletion": "2028"
+  },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
-      "status",
-      "heightFt",
       "masses.footprint",
-      "masses.topM",
-      "groundElevationM"
+      "groundElevationM",
+      "dates"
     ]
   },
-  "credits": {},
+  "credits": {
+    "developer": "Carr Properties",
+    "architect": "Michael Graves Architecture"
+  },
   "id": "2121-virginia-ave-nw",
   "sourceIds": [
     "B2605912"
   ],
-  "name": "2121 Virginia Ave NW (Old West End)",
+  "name": "2121 Virginia Ave NW (former Pan American Health Organization office, Foggy Bottom)",
   "caseNumbers": [
-    "B2605912"
+    "B2605912",
+    "D2600067"
   ],
   "address": "2121 Virginia Ave NW",
   "neighborhood": "Foggy Bottom / West End",
   "kind": "new",
-  "status": "approved",
+  "status": "under_construction",
   "statusHistory": [
     {
-      "status": "approved",
-      "date": "2026-12-19",
-      "note": "Building permit B2605912 issued 2026, with foundation, shoring and crane permits; construction start is not confirmed. Reviewed by the Commission of Fine Arts and the Old West End historic district board"
+      "status": "under_construction",
+      "date": "2026-03-01",
+      "note": "Demolition of the above-ground office building began in March 2026 under demolition permit D2600067 (CFA submission; Multihousing News); new-building permit B2605912 issued 2026-09-28 with foundation, shoring and crane permits"
     }
   ],
-  "dates": {},
   "program": {
     "residentialUnits": 299
   },
-  "heightFt": 100,
+  "heightFt": 90,
   "stories": 9,
   "masses": [
     {
-      "name": "Apartment building (9 stories plus habitable penthouse; outline and height are guesses)",
+      "name": "Apartment building on the kept underground garage (9 floors; penthouse to 108.5 ft not modeled; outline is a guess)",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
               -77.048211,
-              38.896666
+              38.896677
             ],
             [
               -77.048231,
-              38.896647
+              38.896655
             ],
             [
               -77.048253,
-              38.896642
+              38.896648
             ],
             [
-              -77.048268,
-              38.896644
+              -77.04827,
+              38.896653
             ],
             [
-              -77.048305,
+              -77.048303,
+              38.89667
+            ],
+            [
+              -77.048396,
+              38.89667
+            ],
+            [
+              -77.048452,
+              38.896607
+            ],
+            [
+              -77.048465,
+              38.896599
+            ],
+            [
+              -77.048647,
+              38.896597
+            ],
+            [
+              -77.048647,
+              38.896587
+            ],
+            [
+              -77.047886,
+              38.896173
+            ],
+            [
+              -77.047842,
+              38.896173
+            ],
+            [
+              -77.047842,
               38.896664
-            ],
-            [
-              -77.048392,
-              38.896664
-            ],
-            [
-              -77.048445,
-              38.896604
-            ],
-            [
-              -77.048462,
-              38.896593
-            ],
-            [
-              -77.048639,
-              38.89659
-            ],
-            [
-              -77.047883,
-              38.896179
-            ],
-            [
-              -77.04785,
-              38.896179
-            ],
-            [
-              -77.04785,
-              38.896657
             ],
             [
               -77.048183,
-              38.896657
+              38.896663
             ],
             [
-              -77.048198,
-              38.896659
+              -77.048201,
+              38.896667
             ],
             [
               -77.048211,
-              38.896666
+              38.896677
             ]
           ]
         ]
       },
       "baseM": 0,
-      "topM": 30.48,
-      "use": "residential"
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
     }
   ],
   "demolition": [
@@ -212,12 +221,36 @@
   ],
   "sources": [
     {
+      "kind": "news",
+      "title": "Commission of Fine Arts: 2121 Virginia Ave NW concept submission (Michael Graves Architecture; 90 ft plus 18 ft 6 in penthouse, 299 units, 210,239 gsf)",
+      "url": "https://www.cfa.gov/system/files/meeting-materials/SL%2026-044-2121%20VA%20Ave_pres-sm.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
       "kind": "gis",
-      "title": "DC building permit B2605912 (DC permit feed)",
-      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "title": "DC building permit B2605912, issued 2026-09-28 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2605912%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "CoStar: Carr razes Foggy Bottom office building to make way for multifamily project",
+      "url": "https://www.costar.com/article/2080212669/carr-razes-foggy-bottom-office-building-to-make-way-for-multifamily-project",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Multihousing News: Carr Properties lands $92M for DC redevelopment",
+      "url": "https://www.multihousingnews.com/carr-properties-lands-92m-for-dc-redevelopment/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 2121 Virginia Avenue NW (describes a conversion, 314 units)",
+      "url": "https://dc.urbanturf.com/pipeline/1330/2121_Virginia_Avenue_NW",
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft, no drawings read. The permit describes 9 stories plus a habitable penthouse over an existing 2-story underground garage, 299 units (30 affordable), 209,735 sf. Height (100 ft) is an estimate from the story count. The footprint is the lot (29,792 sf) shrunk to about 2,000 m2. Drawings may be in the Commission of Fine Arts and HPRB records, which have not been searched.",
+  "notes": "Unreviewed draft. Early press (Multihousing News 2025, UrbanTurf, still showing a conversion and 314 units) called this a conversion of the former 8-story Pan American Health Organization office building. The CFA submission and later reporting say the above-ground structure is being demolished (permit D2600067) and a new nine-floor residential building is built on the kept 2-level underground garage, so it is recorded as a new building. Height 90 ft plus an 18 ft 6 in penthouse, up to 299 units and 210,239 gsf are from the CFA submission; the permit says 209,735 sf. The footprint is the lot (29,792 sf) shrunk to about 2,150 m2 (GFA over 9 floors), not the plan outline. Reviewer: decide whether the viewer should call this a conversion.",
   "groundElevationM": -13
 }

@@ -5,24 +5,29 @@
     "B2401838"
   ],
   "draft": true,
-  "name": "Howard East Towers (2250 8th St NW)",
+  "name": "The Hazel (Howard East Towers, 2250 8th St NW)",
   "caseNumbers": [
     "B2401838"
   ],
   "address": "2250 8th St NW",
   "neighborhood": "Howard University / Pleasant Plains",
   "kind": "new",
-  "status": "approved",
+  "status": "under_construction",
   "statusHistory": [
     {
       "status": "approved",
       "date": "2026-12-19",
       "note": "Building permit B2401838 issued 2026-06-11; permits for foundation, shoring and a tower crane also exist, but construction start is not confirmed"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-19",
+      "note": "Howard University's project page says site work and foundation activity are underway"
     }
   ],
   "dates": {
     "approved": "2026-06-11",
-    "expectedCompletion": "2027-05"
+    "expectedCompletion": "2028-12"
   },
   "program": {
     "residentialUnits": 504
@@ -136,8 +141,8 @@
   "sources": [
     {
       "kind": "gis",
-      "title": "DC building permit B2401838 (DC permit feed)",
-      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "title": "DC building permit B2401838, issued 2026-06-11 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2401838%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
       "retrieved": "2026-12-19"
     },
     {
@@ -145,14 +150,28 @@
       "title": "DC affordable housing layer: Howard East Towers (504 units, pipeline, 2027-05)",
       "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
       "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Howard University: East Towers Redevelopment (The Hazel)",
+      "url": "https://realestate.howard.edu/east-towers-redevelopment",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: Howard East Development",
+      "url": "https://dc.urbanturf.com/pipeline/1105/Howard_East_Development",
+      "retrieved": "2026-12-19"
     }
   ],
-  "credits": {},
+  "credits": {
+    "developer": "Howard University and Lowe (with Affinius Capital)",
+    "architect": "HKS"
+  },
   "extraction": {
     "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
-      "status",
       "dates",
       "heightFt",
       "masses.footprint",
@@ -161,6 +180,6 @@
       "groundElevationM"
     ]
   },
-  "notes": "Unreviewed draft, no public plans found (a by-right project). The permit describes a 10-story plus penthouse mixed-use building, 504 units (42 affordable), two levels of below-grade garage, courtyard roofs and a rooftop pool, 502,065 gross sf. Height is estimated at 112 ft (10 stories with a tall ground floor), and the footprint is the lot shrunk to about 4,000 m2, which only matches the floor area roughly. The lot may hold more than the building.",
+  "notes": "Unreviewed draft, no public plans found (a by-right project). The permit describes a 10-story plus penthouse mixed-use building, 504 units (42 affordable), two levels of below-grade garage, courtyard roofs and a rooftop pool, 502,065 gross sf. Height is estimated at 112 ft (10 stories with a tall ground floor), and the footprint is the lot shrunk to about 4,000 m2, which only matches the floor area roughly. The lot may hold more than the building. The developer calls it an 11-story building (525,000 sf, 504 homes, 40 affordable, 246 below-grade parking spaces) and expects completion in Q4 2028; the permit says 10 stories plus penthouse, which is what is modeled. Status moved to under construction on the developer's statement of site work and foundations.",
   "groundElevationM": -1
 }

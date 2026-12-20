@@ -1,8 +1,11 @@
 {
   "jurisdiction": "dc",
   "draft": true,
+  "dates": {
+    "approved": "2025-09-08"
+  },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "status",
@@ -13,14 +16,14 @@
     ]
   },
   "credits": {
-    "developer": "BD Parcel 5, LLC"
+    "developer": "RedBrick LMD (BD Parcel 5, LLC)"
   },
   "id": "740-howard-rd-se",
   "sourceIds": [
     "25-07",
     "B2603273"
   ],
-  "name": "Howard Road Parcel 5 (633/740 Howard Rd SE, mass timber apartments)",
+  "name": "Bridge District Parcel 5 (633/740 Howard Rd SE, mass timber apartments)",
   "caseNumbers": [
     "ZC 25-07",
     "B2603273"
@@ -33,12 +36,9 @@
     {
       "status": "approved",
       "date": "2025-09-08",
-      "note": "ZC 25-07 design review heard 2025-09-08; building permit B2603273 issued 2026, structural permit B2600999 and shoring, foundation and crane permits also exist. A modification (25-07A) is pending. Construction start is not confirmed"
+      "note": "ZC 25-07 design review heard 2025-09-08; building permit B2603273 issued 2026-10-22, structural permit B2600999 and shoring, foundation and crane permits also exist. A modification (25-07A) is pending. Construction start is not confirmed"
     }
   ],
-  "dates": {
-    "approved": "2025-09-08"
-  },
   "program": {
     "residentialUnits": 272
   },
@@ -153,11 +153,23 @@
     },
     {
       "kind": "gis",
-      "title": "DC building permit B2603273 (DC permit feed)",
-      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer",
+      "title": "DC building permit B2603273, issued 2026-10-22 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2603273%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 272 apartments, timber construction: the new plans for the third phase of the Bridge District",
+      "url": "https://dc.urbanturf.com/articles/blog/272_apartments_timber_construction_the_new_plans_for_third_phase_of_bridge_/23811",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "WoodWorks Innovation Network: Bridge District, Parcel 5",
+      "url": "https://www.woodworksinnovationnetwork.org/projects/bridge-district-parcel-5",
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. ZC 25-07 allows up to 130 ft (the NHR zone maximum); the plans show a 133'-11\" measurement for the rear yard, which includes the roof, so confirm. 13 floors above grade and 272 units are from the permit. 239,328 sf GFA on a 33,326 sf lot. The record lot for the site was renumbered, so the outline is the west part of the current lot 5860 0099, shrunk to about 1,800 m2 (GFA divided by 13 floors); position and shape are approximate.",
+  "notes": "Unreviewed draft. New construction on a vacant parcel; press describes it as the first full-height mass timber building in DC. ZC 25-07 allows up to 130 ft (the NHR zone maximum); the plans show a 133'-11\" measurement for the rear yard, which includes the roof, so confirm. 13 floors above grade and 272 units are from the permit and UrbanTurf. 239,328 sf GFA on a 33,326 sf lot. The record lot for the site was renumbered, so the outline is the west part of the current lot 5860 0099, shrunk to about 1,800 m2 (GFA divided by 13 floors); position and shape are approximate.",
   "groundElevationM": -28
 }

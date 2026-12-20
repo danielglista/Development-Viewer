@@ -142,18 +142,24 @@ by-right project looks; and review time per project is acceptable.
 
 ## 8. Batch 1 (2026-12-19)
 
-Eight drafts from the under-construction and permitted `keep` list, from `data/dc-batch1-spec.json` (run with `node pipeline/dc/draft.ts data/dc-batch1-spec.json`). All are unreviewed drafts and all pass `pipeline/build.ts`.
+Eight drafts from the under-construction and permitted `keep` list, from `data/dc-batch1-spec.json` (run with `node pipeline/dc/draft.ts data/dc-batch1-spec.json`, about 10 minutes). All are unreviewed drafts and all pass `pipeline/build.ts`.
 
-| Project | Source of height | Status | Weakest part |
-|---|---|---|---|
-| 4620 Wisconsin Ave NW | ZC 16-26 order: 88 ft 4 in, 8 stories | under construction | Footprint is the lot shrunk to the floor area. |
-| Tenleytown Apartments, 4611 41st St NW | ZC 18-03 order: 79 ft 4 in, 8 stories | under construction | Footprint is the lot shrunk. |
-| Benning Road Metro | ZC 22-08 order: 93 ft 6 in, 9 stories, 109 units | approved | Affordable list says pipeline; only a crane permit shows work. |
-| One K Street SW | ZC 23-03: 130 ft, 13 floors, 352 units | approved | The upper setbacks are not shown. |
-| 740 Howard Rd SE (Parcel 5) | ZC 25-07: 130 ft maximum, 13 floors, 272 units | approved | The record lot was renumbered; the outline is a guess inside the current lot. |
-| The Geneva, 1825 Connecticut Ave NW | BZA 20879 plans: 100 ft, 530 units | approved | Stories (14) come from the permit and do not fit 100 ft. The podium is not separated. |
-| 1999 I St NW | Permit only, 14 stories | approved | Height (130 ft) and footprint are guesses. Also listed as 1999 Eye Street. |
-| 2121 Virginia Ave NW | Permit only, 9 stories | approved | Height (100 ft) and footprint are guesses. Drawings may be at the Commission of Fine Arts. |
+**Two rules learned in review.** (1) A permit alone is not a source. Cite the permit's own record (the permit feed layer for its issue year, queried by `PERMIT_ID`, format `html`), and add at least one second source: a zoning order, a Commission of Fine Arts or HPRB submission, or press. (2) Settle the type (`new` or `conversion`) and the status from that second source. The permit subtype and the story count both misled in this batch.
+
+| Project | Type | Status | Source of height | Weakest part |
+|---|---|---|---|---|
+| The Geneva, 1825 Connecticut Ave NW | conversion | under construction (groundbreaking 2026-01) | BZA 20879 plans: 100 ft | Stories: 15 per the city, 14 per the permit. Podium not separated. |
+| Broadcast, 4620 Wisconsin Ave NW | conversion (adaptive reuse and expansion) | under construction | ZC 16-26 order: 88 ft 4 in, 8 stories | Steps follow the order's lot occupancy (90, 66, 62, 57%) but are shrunken lot copies. |
+| The Waymark, Benning Road Metro | new | under construction (groundbreaking) | ZC 22-08 order: 93 ft 6 in, 9 stories | Footprint is the lot shrunk. |
+| One K Street SW | new | under construction (UrbanTurf) | ZC 23-03: 130 ft, 13 floors | Story count differs between sources; upper setbacks not shown. |
+| 1999 I St NW | new (full demolition) | under construction (razing reported) | Estimate: 130 ft, 14 stories | No drawings. Height and footprint are guesses. |
+| 2121 Virginia Ave NW | new | under construction (demolition began 2026-03) | CFA submission: 90 ft plus penthouse | Footprint is the lot shrunk. Some press still calls it a conversion; see below. |
+| Tenleytown Apartments, 4611 41st St NW | new | under construction | ZC 18-03 order: 79 ft 4 in, 8 stories | Footprint is the lot shrunk. |
+| Bridge District Parcel 5, 740 Howard Rd SE | new | approved | ZC 25-07: 130 ft maximum | Outline is a guess inside a renumbered lot. |
+
+**2121 Virginia.** UrbanTurf (pipeline page updated August 2026) and early Multihousing News coverage say conversion. The CFA concept submission says the above-ground office building is demolished (permit D2600067) and a new 9-floor building goes on the kept underground garage, and CoStar reports it razed, so it is recorded as new. The owner should decide how the viewer labels a demolish-and-reuse-the-garage project.
+
+**Pilot fixes from the same review.** The three permit-only citations now point to the permit's own record. Howard East Towers is The Hazel (Howard University and Lowe, HKS, Q4 2028, site work and foundations underway), so it moved to under construction; its story count stays at the permit's 10 although the developer says 11. 1250 Maryland is The Portals I (Henderson Park and Lowe, Beyer Blinder Belle, under construction since mid-2025).
 
 Left for later: **The Yards DC Urby** (the inventory says 466 residential units, but its zoning case 20-28 is a 130 ft office building on Parcel F, so the two do not clearly match), **Howard/Quadrangle at 2200 Georgia Ave NW** (the permitted lot was renumbered and the nearby outlines were not clearly the site) and **Reservoir District** (730 units, many buildings).
 
