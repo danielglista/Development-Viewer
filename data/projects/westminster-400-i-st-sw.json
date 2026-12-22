@@ -5,7 +5,7 @@
     "approved": "2021-12-16"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -43,38 +43,316 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Nine-story apartment building (the order's two towers are shown as one mass)",
+      "name": "Church and lobby base",
+      "baseM": 0,
+      "topM": 5.6,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.018028,
-              38.878841
+              -77.018787,
+              38.879193
             ],
             [
-              -77.018028,
-              38.879158
+              -77.01798,
+              38.879184
             ],
             [
-              -77.018749,
-              38.879158
+              -77.017987,
+              38.878807
             ],
             [
-              -77.018749,
-              38.878841
+              -77.018793,
+              38.878816
             ],
             [
-              -77.018028,
-              38.878841
+              -77.018787,
+              38.879193
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "West Tower, apartments, 90 ft",
+      "baseM": 5.6,
       "topM": 27.43,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018787,
+              38.8792
+            ],
+            [
+              -77.018749,
+              38.8792
+            ],
+            [
+              -77.018749,
+              38.879191
+            ],
+            [
+              -77.018558,
+              38.879189
+            ],
+            [
+              -77.018558,
+              38.879198
+            ],
+            [
+              -77.018521,
+              38.879197
+            ],
+            [
+              -77.018527,
+              38.878813
+            ],
+            [
+              -77.018793,
+              38.878816
+            ],
+            [
+              -77.018787,
+              38.8792
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East Tower, senior apartments, 90 ft",
+      "baseM": 5.6,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018391,
+              38.879188
+            ],
+            [
+              -77.017991,
+              38.879184
+            ],
+            [
+              -77.017993,
+              38.879106
+            ],
+            [
+              -77.017982,
+              38.879106
+            ],
+            [
+              -77.017988,
+              38.878807
+            ],
+            [
+              -77.018238,
+              38.87881
+            ],
+            [
+              -77.018234,
+              38.879028
+            ],
+            [
+              -77.01845,
+              38.87903
+            ],
+            [
+              -77.018448,
+              38.879115
+            ],
+            [
+              -77.018392,
+              38.879114
+            ],
+            [
+              -77.018391,
+              38.879188
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West Tower penthouse",
+      "baseM": 27.43,
+      "topM": 30.9,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.01874,
+              38.879153
+            ],
+            [
+              -77.018561,
+              38.879151
+            ],
+            [
+              -77.018566,
+              38.878848
+            ],
+            [
+              -77.018745,
+              38.87885
+            ],
+            [
+              -77.01874,
+              38.879153
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West Tower stair and elevator",
+      "baseM": 30.9,
+      "topM": 33.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018671,
+              38.879127
+            ],
+            [
+              -77.018596,
+              38.879126
+            ],
+            [
+              -77.018596,
+              38.879102
+            ],
+            [
+              -77.018672,
+              38.879102
+            ],
+            [
+              -77.018671,
+              38.879127
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East Tower penthouse",
+      "baseM": 27.43,
+      "topM": 30.9,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018158,
+              38.879078
+            ],
+            [
+              -77.018054,
+              38.879077
+            ],
+            [
+              -77.018057,
+              38.878911
+            ],
+            [
+              -77.018161,
+              38.878912
+            ],
+            [
+              -77.018158,
+              38.879078
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East Tower equipment screen",
+      "baseM": 30.9,
+      "topM": 33.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018158,
+              38.879078
+            ],
+            [
+              -77.018054,
+              38.879077
+            ],
+            [
+              -77.018057,
+              38.878911
+            ],
+            [
+              -77.018161,
+              38.878912
+            ],
+            [
+              -77.018158,
+              38.879078
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Glass corner element",
+      "baseM": 27.43,
+      "topM": 34.1,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018025,
+              38.879186
+            ],
+            [
+              -77.017986,
+              38.879185
+            ],
+            [
+              -77.017987,
+              38.879151
+            ],
+            [
+              -77.018025,
+              38.879152
+            ],
+            [
+              -77.018025,
+              38.879186
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -140,7 +418,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft. The order approves two towers, 123 senior affordable units in the East Tower and 99 units in the West Tower, with a new church space; they are shown as one 90 ft, nine-story mass because the plans were not read. The lot is current lot 0499 0052 (2,820 m2) and the footprint is that lot shrunk to about 2,200 m2. The demolition area is the whole lot, an assumption. No permit or construction news found.",
+  "notes": "Unreviewed draft. Massing is traced from the zoning drawings (Ex. 3F, ZC 20-12, dated 2020-05-22): two 90 ft towers, senior apartments on the east and market-rate apartments on the west, above a church and lobby base, with a court between them. The order approves 123 senior units and 99 others. Penthouse outlines are approximate.",
   "batch": 2,
   "groundElevationM": -26.3
 }

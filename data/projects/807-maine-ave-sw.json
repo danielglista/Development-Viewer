@@ -5,7 +5,7 @@
     "approved": "2023-01-26"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "stories",
@@ -43,38 +43,268 @@
   "stories": 10,
   "masses": [
     {
-      "name": "10-story apartment building (110 ft plus a 20 ft penthouse; the stories are an estimate)",
+      "name": "Two-story base, set back from 7th Street",
+      "baseM": 0,
+      "topM": 7,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.022177,
-              38.879252
-            ],
-            [
-              -77.022145,
+              -77.023124,
               38.879279
             ],
             [
-              -77.023134,
+              -77.022977,
+              38.879286
+            ],
+            [
+              -77.022531,
+              38.879286
+            ],
+            [
+              -77.022532,
+              38.87919
+            ],
+            [
+              -77.022436,
+              38.879181
+            ],
+            [
+              -77.022453,
+              38.879078
+            ],
+            [
+              -77.022495,
+              38.879064
+            ],
+            [
+              -77.022667,
+              38.878914
+            ],
+            [
+              -77.022813,
+              38.87903
+            ],
+            [
+              -77.022914,
+              38.879109
+            ],
+            [
+              -77.022994,
+              38.879175
+            ],
+            [
+              -77.023124,
               38.879279
-            ],
-            [
-              -77.022657,
-              38.878903
-            ],
-            [
-              -77.022177,
-              38.879252
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Apartment floors, levels 3 to 11, 110 ft",
+      "baseM": 7,
       "topM": 33.53,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.023175,
+              38.879288
+            ],
+            [
+              -77.022459,
+              38.879283
+            ],
+            [
+              -77.022373,
+              38.879276
+            ],
+            [
+              -77.022344,
+              38.879201
+            ],
+            [
+              -77.022358,
+              38.879124
+            ],
+            [
+              -77.022423,
+              38.87905
+            ],
+            [
+              -77.022528,
+              38.878988
+            ],
+            [
+              -77.022569,
+              38.878932
+            ],
+            [
+              -77.022645,
+              38.878879
+            ],
+            [
+              -77.02271,
+              38.878945
+            ],
+            [
+              -77.022787,
+              38.878976
+            ],
+            [
+              -77.022825,
+              38.879032
+            ],
+            [
+              -77.022994,
+              38.879175
+            ],
+            [
+              -77.023175,
+              38.879288
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse apartments and amenity",
+      "baseM": 33.53,
+      "topM": 36.8,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022797,
+              38.879249
+            ],
+            [
+              -77.022496,
+              38.879247
+            ],
+            [
+              -77.022409,
+              38.879242
+            ],
+            [
+              -77.022392,
+              38.879196
+            ],
+            [
+              -77.022402,
+              38.879138
+            ],
+            [
+              -77.022448,
+              38.879087
+            ],
+            [
+              -77.022512,
+              38.879045
+            ],
+            [
+              -77.022574,
+              38.879
+            ],
+            [
+              -77.022638,
+              38.878933
+            ],
+            [
+              -77.02268,
+              38.878974
+            ],
+            [
+              -77.022753,
+              38.879003
+            ],
+            [
+              -77.022788,
+              38.879054
+            ],
+            [
+              -77.022829,
+              38.879084
+            ],
+            [
+              -77.022799,
+              38.879107
+            ],
+            [
+              -77.022797,
+              38.879249
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Mechanical penthouse",
+      "baseM": 36.8,
+      "topM": 39.2,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022772,
+              38.879211
+            ],
+            [
+              -77.022424,
+              38.879208
+            ],
+            [
+              -77.022418,
+              38.879197
+            ],
+            [
+              -77.022459,
+              38.879113
+            ],
+            [
+              -77.022582,
+              38.879028
+            ],
+            [
+              -77.022634,
+              38.878962
+            ],
+            [
+              -77.022735,
+              38.879017
+            ],
+            [
+              -77.022742,
+              38.879041
+            ],
+            [
+              -77.022792,
+              38.879083
+            ],
+            [
+              -77.022774,
+              38.879099
+            ],
+            [
+              -77.022772,
+              38.879211
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -156,7 +386,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. The order gives 110 ft plus a 20 ft penthouse; 10 stories is an estimate. The lot is current lot 0439S 0015 (2,197 m2) and the footprint is that lot shrunk to about 1,800 m2 (about 194,839 sf over 10 floors). No permit or construction news found.",
+  "notes": "Unreviewed draft. Massing is traced from the supplemental plans (Ex. 69A, dated 2022-10-25): a faceted, roughly triangular building over a two-story base set back on the 7th Street side, 110 ft to the roof, with two penthouse levels. The small shifts in floors 6 to 8 and the balconies are not modeled.",
   "batch": 2,
   "groundElevationM": -26.8
 }

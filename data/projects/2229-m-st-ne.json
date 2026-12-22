@@ -5,7 +5,7 @@
     "approved": "2023-03-13"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "status",
@@ -45,38 +45,112 @@
   "stories": 7,
   "masses": [
     {
-      "name": "Seven-story senior apartment building (penthouse not modeled)",
+      "name": "Seven-story building",
+      "baseM": 0,
+      "topM": 21.79,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.972229,
-              38.90548
+              -76.97226,
+              38.905503
             ],
             [
-              -76.972229,
-              38.905262
+              -76.971931,
+              38.905503
             ],
             [
-              -76.971822,
-              38.905188
+              -76.971931,
+              38.905516
             ],
             [
-              -76.971822,
-              38.90548
+              -76.971827,
+              38.905516
             ],
             [
-              -76.972229,
-              38.90548
+              -76.971827,
+              38.905471
+            ],
+            [
+              -76.971808,
+              38.905471
+            ],
+            [
+              -76.971808,
+              38.905292
+            ],
+            [
+              -76.971815,
+              38.905292
+            ],
+            [
+              -76.971815,
+              38.905258
+            ],
+            [
+              -76.972019,
+              38.905258
+            ],
+            [
+              -76.972019,
+              38.905341
+            ],
+            [
+              -76.97226,
+              38.905341
+            ],
+            [
+              -76.97226,
+              38.905503
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 21.79,
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 21.79,
+      "topM": 25.4,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.972224,
+              38.905476
+            ],
+            [
+              -76.971854,
+              38.905475
+            ],
+            [
+              -76.971854,
+              38.905296
+            ],
+            [
+              -76.971981,
+              38.905296
+            ],
+            [
+              -76.971981,
+              38.905371
+            ],
+            [
+              -76.972224,
+              38.905371
+            ],
+            [
+              -76.972224,
+              38.905476
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -146,6 +220,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. All-affordable senior (55+) building replacing a former child-development centre and a two-story building. Height 71.5 ft and 7 stories from the order (reduced from 8 stories and 87.5 ft during review); 92 units from the order and permit. The lot (15,068 sf) matches current lot 4465 0040 exactly; the footprint is that lot shrunk to about 1,000 m2 (66,687 sf over 7 floors), not the plan outline. The press search found no article for this project, so the second source is the order itself and the status stays approved.",
+  "notes": "Unreviewed draft. All-affordable senior (55+) building replacing a former child-development centre and a two-story building. Height 71.5 ft and 7 stories from the order (reduced from 8 stories and 87.5 ft during review); 92 units from the order and permit. The lot (15,068 sf) matches current lot 4465 0040. Massing is traced from the roof plan in the post-hearing set (Ex. 47B, dated 2023-03-10); the penthouse height is assumed. The press search found no article for this project, so the second source is the order itself and the status stays approved.",
   "groundElevationM": -14.7
 }

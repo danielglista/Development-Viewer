@@ -5,7 +5,7 @@
     "approved": "2023-01-12"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "stories",
@@ -43,58 +43,224 @@
   "stories": 5,
   "masses": [
     {
-      "name": "Hotel with ground-floor retail (stories estimated)",
+      "name": "Ground floor",
+      "baseM": 0,
+      "topM": 4.24,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.059733,
-              38.90484
+              -77.059753,
+              38.905103
             ],
             [
-              -77.059733,
-              38.90474
+              -77.059268,
+              38.905105
             ],
             [
-              -77.059706,
-              38.90474
+              -77.059265,
+              38.904764
             ],
             [
-              -77.05969,
-              38.904744
+              -77.05976,
+              38.904762
             ],
             [
-              -77.059296,
-              38.904744
+              -77.059761,
+              38.904838
             ],
             [
-              -77.059296,
-              38.905084
+              -77.059751,
+              38.904838
             ],
             [
-              -77.05972,
-              38.905083
-            ],
-            [
-              -77.05972,
-              38.904859
-            ],
-            [
-              -77.059724,
-              38.904846
-            ],
-            [
-              -77.059733,
-              38.90484
+              -77.059753,
+              38.905103
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 19.51,
+      }
+    },
+    {
+      "name": "Northwest wing, floors 2 and 3",
+      "baseM": 4.24,
+      "topM": 10.13,
       "use": "hotel",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.059753,
+              38.905103
+            ],
+            [
+              -77.059634,
+              38.905103
+            ],
+            [
+              -77.059633,
+              38.904933
+            ],
+            [
+              -77.059752,
+              38.904932
+            ],
+            [
+              -77.059753,
+              38.905103
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northeast wing, floors 2 and 3",
+      "baseM": 4.24,
+      "topM": 10.13,
+      "use": "hotel",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.059391,
+              38.905105
+            ],
+            [
+              -77.059268,
+              38.905105
+            ],
+            [
+              -77.059266,
+              38.904935
+            ],
+            [
+              -77.05939,
+              38.904934
+            ],
+            [
+              -77.059391,
+              38.905105
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "North middle wing, floors 2 to 4",
+      "baseM": 4.24,
+      "topM": 13.08,
+      "use": "hotel",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.059475,
+              38.905104
+            ],
+            [
+              -77.059391,
+              38.905105
+            ],
+            [
+              -77.05939,
+              38.904934
+            ],
+            [
+              -77.059474,
+              38.904934
+            ],
+            [
+              -77.059475,
+              38.905104
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South bar, floors 2 to 6",
+      "baseM": 4.24,
+      "topM": 19.6,
+      "use": "hotel",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.059752,
+              38.904932
+            ],
+            [
+              -77.059288,
+              38.904934
+            ],
+            [
+              -77.059286,
+              38.904767
+            ],
+            [
+              -77.05976,
+              38.904765
+            ],
+            [
+              -77.059761,
+              38.90484
+            ],
+            [
+              -77.059751,
+              38.90484
+            ],
+            [
+              -77.059752,
+              38.904932
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 19.6,
+      "topM": 23.3,
+      "use": "hotel",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.059617,
+              38.90491
+            ],
+            [
+              -77.059309,
+              38.904911
+            ],
+            [
+              -77.059309,
+              38.904834
+            ],
+            [
+              -77.059616,
+              38.904833
+            ],
+            [
+              -77.059617,
+              38.90491
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -190,7 +356,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Replaces the Latham Hotel, demolished under permit D2300137; the 2025 photo shows a cleared site. No building permit for the new hotel was found. Story count is an estimate.",
+  "notes": "Unreviewed draft. Replaces the Latham Hotel, demolished under permit D2300137; the 2025 photo shows a cleared site. No building permit for the new hotel was found. Massing is traced from the floor plans and elevations dated 2022-03-23 (Ex. 3G3): a one-story base, three north wings of different heights around a court, a six-story bar along the south side and a penthouse, with level heights from the elevations.",
   "batch": 4,
   "groundElevationM": -19.1
 }

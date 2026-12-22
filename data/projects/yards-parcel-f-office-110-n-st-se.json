@@ -37,38 +37,240 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Office building",
+      "name": "Office floors 1 to 3",
+      "baseM": 0,
+      "topM": 14,
+      "use": "office",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.005681,
-              38.874798
+              -77.00572,
+              38.875309
             ],
             [
-              -77.004954,
-              38.874798
+              -77.004922,
+              38.875309
             ],
             [
-              -77.004954,
-              38.875283
+              -77.004922,
+              38.874782
             ],
             [
-              -77.005681,
-              38.875283
+              -77.00572,
+              38.874782
             ],
             [
-              -77.005681,
-              38.874798
+              -77.00572,
+              38.875309
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Southwest wing, floor 4",
+      "baseM": 14,
+      "topM": 18.3,
+      "use": "office",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00572,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.874977
+            ],
+            [
+              -77.005412,
+              38.874977
+            ],
+            [
+              -77.005412,
+              38.874782
+            ],
+            [
+              -77.00572,
+              38.874782
+            ],
+            [
+              -77.00572,
+              38.875309
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Southwest wing, floor 5",
+      "baseM": 18.3,
+      "topM": 22.6,
+      "use": "office",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00572,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.874977
+            ],
+            [
+              -77.005412,
+              38.874977
+            ],
+            [
+              -77.005412,
+              38.874877
+            ],
+            [
+              -77.00572,
+              38.874877
+            ],
+            [
+              -77.00572,
+              38.875309
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Floor 6",
+      "baseM": 22.6,
+      "topM": 26.8,
+      "use": "office",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00572,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.874997
+            ],
+            [
+              -77.005515,
+              38.874997
+            ],
+            [
+              -77.005515,
+              38.874877
+            ],
+            [
+              -77.00572,
+              38.874877
+            ],
+            [
+              -77.00572,
+              38.875309
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "North bar, floors 7 to 9",
+      "baseM": 26.8,
       "topM": 39.62,
       "use": "office",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00572,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.875309
+            ],
+            [
+              -77.004922,
+              38.874997
+            ],
+            [
+              -77.005515,
+              38.874997
+            ],
+            [
+              -77.005515,
+              38.875022
+            ],
+            [
+              -77.00572,
+              38.875022
+            ],
+            [
+              -77.00572,
+              38.875309
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 39.62,
+      "topM": 45.6,
+      "use": "office",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.005611,
+              38.875256
+            ],
+            [
+              -77.005027,
+              38.875256
+            ],
+            [
+              -77.005027,
+              38.875052
+            ],
+            [
+              -77.005611,
+              38.875052
+            ],
+            [
+              -77.005611,
+              38.875256
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -146,7 +348,7 @@
     "developer": "Brookfield"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "groundElevationM",
@@ -154,7 +356,7 @@
       "masses.topM"
     ]
   },
-  "notes": "Unreviewed draft. The site is still a parking lot on the 2025 aerial although a city list calls it under construction. Footprint is placed over the lot by eye.",
+  "notes": "Unreviewed draft. The site is still a parking lot on the 2025 aerial although a city list calls it under construction. Massing is traced from the design review floor plans dated 2021-01-18 (Ex. 15G): a nine-story office building that steps down to the south in terraces, with a penthouse. Level heights are divided evenly within 130 ft, and the building is placed at the corner of N and 1st Streets from the plan, not surveyed.",
   "batch": 6,
   "groundElevationM": -26.5
 }

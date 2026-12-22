@@ -6,7 +6,7 @@
     "expectedCompletion": "2027-12"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -52,50 +52,188 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Nine-story apartment building (penthouse 18 ft 4 in not modeled)",
+      "name": "Ground floor: lobby, offices and parking",
+      "baseM": 0,
+      "topM": 4.6,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.939372,
-              38.891393
+              -76.93944,
+              38.891339
             ],
             [
-              -76.939424,
-              38.89109
+              -76.938899,
+              38.89102
             ],
             [
-              -76.93928,
-              38.89101
+              -76.939104,
+              38.890836
             ],
             [
-              -76.939116,
-              38.890908
+              -76.939497,
+              38.89108
             ],
             [
-              -76.938853,
-              38.891103
-            ],
-            [
-              -76.938928,
-              38.891156
-            ],
-            [
-              -76.939055,
-              38.89124
-            ],
-            [
-              -76.939372,
-              38.891393
+              -76.93944,
+              38.891339
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Apartment floors 2 to 9, court facing Benning Road",
+      "baseM": 4.6,
       "topM": 28.5,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.939436,
+              38.891343
+            ],
+            [
+              -76.939227,
+              38.891223
+            ],
+            [
+              -76.939238,
+              38.891156
+            ],
+            [
+              -76.939106,
+              38.891075
+            ],
+            [
+              -76.939054,
+              38.891122
+            ],
+            [
+              -76.938889,
+              38.891029
+            ],
+            [
+              -76.939104,
+              38.890836
+            ],
+            [
+              -76.939497,
+              38.891081
+            ],
+            [
+              -76.939436,
+              38.891343
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse floor",
+      "baseM": 28.5,
+      "topM": 31.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.939402,
+              38.89128
+            ],
+            [
+              -76.939273,
+              38.891208
+            ],
+            [
+              -76.939284,
+              38.891148
+            ],
+            [
+              -76.93913,
+              38.891053
+            ],
+            [
+              -76.939082,
+              38.891099
+            ],
+            [
+              -76.938951,
+              38.891026
+            ],
+            [
+              -76.939122,
+              38.890894
+            ],
+            [
+              -76.939433,
+              38.891086
+            ],
+            [
+              -76.939418,
+              38.891168
+            ],
+            [
+              -76.939404,
+              38.891166
+            ],
+            [
+              -76.939417,
+              38.891223
+            ],
+            [
+              -76.939407,
+              38.891222
+            ],
+            [
+              -76.939402,
+              38.89128
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Elevator and mechanical enclosure",
+      "baseM": 31.5,
+      "topM": 34.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.939302,
+              38.891133
+            ],
+            [
+              -76.939166,
+              38.89105
+            ],
+            [
+              -76.939218,
+              38.890999
+            ],
+            [
+              -76.939353,
+              38.891083
+            ],
+            [
+              -76.939302,
+              38.891133
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -193,6 +331,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. New building replacing the existing buildings on the site. Height 93 ft 6 in plus an 18 ft 4 in penthouse, 109 units all affordable at 30, 50 and 80% MFI, from the order; 9 stories from the permit and the press. The site lot (25,925 sf) was renumbered and matches current lot 5085 0074 (25,922 sf). The footprint is the lot shrunk to about 1,400 m2 (118,537 sf over 9 floors), not the plan outline.",
+  "notes": "Unreviewed draft. Massing is traced from the revised plans (ZC 22-08, Ex. 23A1, 2022): a ground floor, eight floors above it around a court facing Benning Road, and a set-back penthouse. Height 93 ft 6 in plus an 18 ft 4 in penthouse, 109 units all affordable at 30, 50 and 80% MFI, from the order; 9 stories from the permit and the press. The plan is placed by fitting its property lines to the current lot 5085 0074.",
   "groundElevationM": -9.7
 }

@@ -5,7 +5,7 @@
     "approved": "2024-12-18"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -42,38 +42,168 @@
   "stories": 7,
   "masses": [
     {
-      "name": "Seven-story building, 70 ft",
+      "name": "Seven-story building",
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.0265,
-              38.917875
+              -77.026843,
+              38.918
             ],
             [
-              -77.0265,
+              -77.02682,
               38.917999
             ],
             [
-              -77.026835,
-              38.917999
+              -77.02682,
+              38.918005
             ],
             [
-              -77.026834,
-              38.917875
+              -77.02669,
+              38.918005
             ],
             [
-              -77.0265,
-              38.917875
+              -77.026653,
+              38.918013
+            ],
+            [
+              -77.026615,
+              38.918015
+            ],
+            [
+              -77.026615,
+              38.918
+            ],
+            [
+              -77.02658,
+              38.918
+            ],
+            [
+              -77.02658,
+              38.918015
+            ],
+            [
+              -77.026492,
+              38.918015
+            ],
+            [
+              -77.026492,
+              38.917749
+            ],
+            [
+              -77.026696,
+              38.917749
+            ],
+            [
+              -77.026696,
+              38.917815
+            ],
+            [
+              -77.026665,
+              38.917815
+            ],
+            [
+              -77.026665,
+              38.917842
+            ],
+            [
+              -77.026739,
+              38.917842
+            ],
+            [
+              -77.026739,
+              38.917826
+            ],
+            [
+              -77.026803,
+              38.917826
+            ],
+            [
+              -77.026803,
+              38.917843
+            ],
+            [
+              -77.026843,
+              38.917843
+            ],
+            [
+              -77.026843,
+              38.918
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 21.34,
-      "use": "mixed",
-      "roof": "mechanical_penthouse"
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 21.34,
+      "topM": 25,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.026784,
+              38.917977
+            ],
+            [
+              -77.02653,
+              38.917977
+            ],
+            [
+              -77.02653,
+              38.917749
+            ],
+            [
+              -77.026696,
+              38.917749
+            ],
+            [
+              -77.026696,
+              38.917815
+            ],
+            [
+              -77.026665,
+              38.917815
+            ],
+            [
+              -77.026665,
+              38.917842
+            ],
+            [
+              -77.026739,
+              38.917842
+            ],
+            [
+              -77.026739,
+              38.917826
+            ],
+            [
+              -77.026803,
+              38.917826
+            ],
+            [
+              -77.026803,
+              38.917866
+            ],
+            [
+              -77.026784,
+              38.917866
+            ],
+            [
+              -77.026784,
+              38.917977
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -82,44 +212,24 @@
       "coordinates": [
         [
           [
-            -77.026492,
-            38.917859
-          ],
-          [
-            -77.026484,
-            38.917862
-          ],
-          [
-            -77.02648,
-            38.917868
-          ],
-          [
-            -77.02648,
+            -77.026843,
             38.918006
           ],
           [
-            -77.026487,
-            38.918014
-          ],
-          [
-            -77.026843,
-            38.918015
-          ],
-          [
-            -77.026854,
-            38.918009
-          ],
-          [
-            -77.026854,
-            38.917868
-          ],
-          [
-            -77.026847,
-            38.91786
+            -77.026492,
+            38.918006
           ],
           [
             -77.026492,
-            38.917859
+            38.917749
+          ],
+          [
+            -77.026843,
+            38.917749
+          ],
+          [
+            -77.026843,
+            38.918006
           ]
         ]
       ]
@@ -139,7 +249,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. The footprint is one record lot (0087) shrunk, matched by position: the order names assessment lot 807. Check it first.",
+  "notes": "Unreviewed draft. Check it first. Massing is traced from the zoning plans for the Board of Zoning Adjustment (Ex. 25A): seven stories around a south court, with a set-back penthouse. The penthouse height is assumed.",
   "batch": 3,
   "groundElevationM": -2.8
 }

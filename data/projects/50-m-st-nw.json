@@ -5,7 +5,7 @@
     "approved": "2022-10-17"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -48,72 +48,722 @@
   "stories": 11,
   "masses": [
     {
-      "name": "Northwest building (90 M St NW, 7 to 11 stories)",
+      "name": "Northwest building, ground floor",
+      "baseM": 0,
+      "topM": 4.5,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.011982,
-              38.904768
+              -77.012001,
+              38.905492
             ],
             [
-              -77.011348,
-              38.904768
+              -77.011879,
+              38.905492
             ],
             [
-              -77.011348,
-              38.905486
+              -77.011879,
+              38.905519
             ],
             [
-              -77.011982,
-              38.905486
+              -77.011284,
+              38.905519
             ],
             [
-              -77.011982,
-              38.904768
+              -77.011284,
+              38.905345
+            ],
+            [
+              -77.011317,
+              38.905345
+            ],
+            [
+              -77.011317,
+              38.904826
+            ],
+            [
+              -77.011446,
+              38.904826
+            ],
+            [
+              -77.011446,
+              38.904798
+            ],
+            [
+              -77.011961,
+              38.904798
+            ],
+            [
+              -77.011961,
+              38.904874
+            ],
+            [
+              -77.012,
+              38.904874
+            ],
+            [
+              -77.012001,
+              38.905492
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 33.53,
-      "use": "residential",
-      "roof": "mechanical_penthouse"
+      }
     },
     {
-      "name": "Northeast building (50 M St NW, 7 to 10 stories)",
+      "name": "Northwest building, floors to the 7th around the courtyard",
+      "baseM": 4.5,
+      "topM": 23.5,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.012001,
+              38.905492
+            ],
+            [
+              -77.011879,
+              38.905492
+            ],
+            [
+              -77.011879,
+              38.905519
+            ],
+            [
+              -77.011284,
+              38.905519
+            ],
+            [
+              -77.011284,
+              38.905345
+            ],
+            [
+              -77.011317,
+              38.905345
+            ],
+            [
+              -77.011317,
+              38.904826
+            ],
+            [
+              -77.011446,
+              38.904826
+            ],
+            [
+              -77.011446,
+              38.904798
+            ],
+            [
+              -77.011961,
+              38.904798
+            ],
+            [
+              -77.011961,
+              38.904874
+            ],
+            [
+              -77.012,
+              38.904874
+            ],
+            [
+              -77.012001,
+              38.905492
+            ]
+          ],
+          [
+            [
+              -77.011775,
+              38.905345
+            ],
+            [
+              -77.011557,
+              38.905345
+            ],
+            [
+              -77.011556,
+              38.904971
+            ],
+            [
+              -77.011774,
+              38.904971
+            ],
+            [
+              -77.011775,
+              38.905345
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northwest building, north and east bars, 110 ft",
+      "baseM": 23.5,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011879,
+              38.905519
+            ],
+            [
+              -77.011284,
+              38.905519
+            ],
+            [
+              -77.011284,
+              38.905345
+            ],
+            [
+              -77.011382,
+              38.905345
+            ],
+            [
+              -77.011381,
+              38.904845
+            ],
+            [
+              -77.011556,
+              38.904845
+            ],
+            [
+              -77.011557,
+              38.905345
+            ],
+            [
+              -77.011879,
+              38.905345
+            ],
+            [
+              -77.011879,
+              38.905519
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northwest building, east setback, 99 ft",
+      "baseM": 23.5,
+      "topM": 30.2,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011382,
+              38.905345
+            ],
+            [
+              -77.011317,
+              38.905345
+            ],
+            [
+              -77.011317,
+              38.904846
+            ],
+            [
+              -77.011381,
+              38.904845
+            ],
+            [
+              -77.011382,
+              38.905345
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northwest building, northwest end, 99 ft",
+      "baseM": 23.5,
+      "topM": 30.2,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011997,
+              38.905492
+            ],
+            [
+              -77.011879,
+              38.905492
+            ],
+            [
+              -77.011879,
+              38.905345
+            ],
+            [
+              -77.011996,
+              38.905345
+            ],
+            [
+              -77.011997,
+              38.905492
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northwest building, south bar, 99 ft",
+      "baseM": 23.5,
+      "topM": 30.2,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011886,
+              38.904968
+            ],
+            [
+              -77.011556,
+              38.904968
+            ],
+            [
+              -77.011556,
+              38.904841
+            ],
+            [
+              -77.011886,
+              38.904841
+            ],
+            [
+              -77.011886,
+              38.904968
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northwest building, south setback",
+      "baseM": 23.5,
+      "topM": 26.8,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011886,
+              38.904841
+            ],
+            [
+              -77.011556,
+              38.904841
+            ],
+            [
+              -77.011556,
+              38.904804
+            ],
+            [
+              -77.011886,
+              38.904804
+            ],
+            [
+              -77.011886,
+              38.904841
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northwest building penthouse",
+      "baseM": 33.53,
+      "topM": 39,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011824,
+              38.905476
+            ],
+            [
+              -77.011421,
+              38.905477
+            ],
+            [
+              -77.011421,
+              38.905376
+            ],
+            [
+              -77.011824,
+              38.905376
+            ],
+            [
+              -77.011824,
+              38.905476
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northeast building, ground floor",
+      "baseM": 0,
+      "topM": 4.5,
+      "use": "mixed",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011107,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.905491
+            ],
+            [
+              -77.010394,
+              38.905491
+            ],
+            [
+              -77.010394,
+              38.904799
+            ],
+            [
+              -77.010943,
+              38.904798
+            ],
+            [
+              -77.010943,
+              38.904826
+            ],
+            [
+              -77.011071,
+              38.904826
+            ],
+            [
+              -77.011072,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.90552
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northeast building, floors to the 6th around the courtyard",
+      "baseM": 4.5,
+      "topM": 19.9,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011107,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.905491
+            ],
+            [
+              -77.010394,
+              38.905491
+            ],
+            [
+              -77.010394,
+              38.904799
+            ],
+            [
+              -77.010943,
+              38.904798
+            ],
+            [
+              -77.010943,
+              38.904826
+            ],
+            [
+              -77.011071,
+              38.904826
+            ],
+            [
+              -77.011072,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.90552
+            ]
+          ],
+          [
+            [
+              -77.01083,
+              38.90533
+            ],
+            [
+              -77.010616,
+              38.90533
+            ],
+            [
+              -77.010616,
+              38.904983
+            ],
+            [
+              -77.01083,
+              38.904983
+            ],
+            [
+              -77.01083,
+              38.90533
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northeast building, 7th floor behind the terraces",
+      "baseM": 19.9,
+      "topM": 23.5,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011107,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.905434
+            ],
+            [
+              -77.010492,
+              38.905434
+            ],
+            [
+              -77.010492,
+              38.905315
+            ],
+            [
+              -77.010433,
+              38.905315
+            ],
+            [
+              -77.010433,
+              38.904927
+            ],
+            [
+              -77.010474,
+              38.904899
+            ],
+            [
+              -77.010474,
+              38.904832
+            ],
+            [
+              -77.011048,
+              38.904838
+            ],
+            [
+              -77.011048,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.90552
+            ]
+          ],
+          [
+            [
+              -77.01083,
+              38.90533
+            ],
+            [
+              -77.010616,
+              38.90533
+            ],
+            [
+              -77.010616,
+              38.904983
+            ],
+            [
+              -77.01083,
+              38.904983
+            ],
+            [
+              -77.01083,
+              38.90533
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northeast building, west bar, 99 ft",
+      "baseM": 23.5,
+      "topM": 30.2,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
               -77.011048,
-              38.904768
+              38.905333
             ],
             [
-              -77.010402,
-              38.904768
+              -77.010832,
+              38.905333
             ],
             [
-              -77.010402,
-              38.905486
-            ],
-            [
-              -77.011048,
-              38.905486
+              -77.010832,
+              38.904841
             ],
             [
               -77.011048,
-              38.904768
+              38.904841
+            ],
+            [
+              -77.011048,
+              38.905333
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Northeast building, north bar, 110 ft",
+      "baseM": 23.5,
       "topM": 33.53,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011107,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.90552
+            ],
+            [
+              -77.010514,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.905333
+            ],
+            [
+              -77.011107,
+              38.90552
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Northeast building penthouse",
+      "baseM": 33.53,
+      "topM": 39,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011062,
+              38.905483
+            ],
+            [
+              -77.010563,
+              38.905483
+            ],
+            [
+              -77.010563,
+              38.905419
+            ],
+            [
+              -77.010596,
+              38.905419
+            ],
+            [
+              -77.010596,
+              38.905343
+            ],
+            [
+              -77.010969,
+              38.905342
+            ],
+            [
+              -77.010969,
+              38.905385
+            ],
+            [
+              -77.011062,
+              38.905385
+            ],
+            [
+              -77.011062,
+              38.905483
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -163,7 +813,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Each building is one block at the 110 ft maximum; the courtyards and step-downs are not shown. The south parcel is built. No building permit for the north parcel was checked.",
+  "notes": "Unreviewed draft. Northern parcel of the Sursum Corda redevelopment (square 620 lot 250): a Northwest building at 90 M St (7 to 11 stories) and a Northeast building at 50 M St (7 to 10 stories), 110 ft maximum. Massing is traced from the floor plans in the applicant's 2022 presentation for the modification (Ex. 28, dated 2022-09-27), with step-back heights from the aerial view in the same set. Floor-to-floor heights between the labeled roofs, the ground floor, courtyard floor and penthouse heights are estimates.",
   "batch": 4,
   "groundElevationM": -12.2
 }

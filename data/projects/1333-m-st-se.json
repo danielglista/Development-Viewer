@@ -5,7 +5,7 @@
     "approved": "2020-11-19"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "stories",
@@ -65,145 +65,129 @@
   "masses": [
     {
       "name": "East Tower, 130 ft",
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.986438,
-              38.875701
+              -76.986939,
+              38.876403
             ],
             [
-              -76.986431,
-              38.875705
+              -76.985712,
+              38.876401
             ],
             [
-              -76.98643,
-              38.875726
+              -76.985713,
+              38.876063
             ],
             [
-              -76.986414,
-              38.875755
+              -76.986451,
+              38.876064
             ],
             [
-              -76.986386,
-              38.875777
+              -76.986536,
+              38.875882
             ],
             [
-              -76.985866,
-              38.876042
+              -76.986795,
+              38.875971
             ],
             [
-              -76.985866,
-              38.876331
+              -76.986782,
+              38.87602
             ],
             [
-              -76.986438,
-              38.876331
+              -76.98704,
+              38.876028
             ],
             [
-              -76.986438,
-              38.875701
+              -76.986945,
+              38.876317
+            ],
+            [
+              -76.986939,
+              38.876403
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 39.62,
-      "use": "residential",
-      "roof": "mechanical_penthouse"
+      }
     },
     {
       "name": "West Tower, 130 ft",
-      "footprint": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -76.987262,
-              38.876051
-            ],
-            [
-              -76.987201,
-              38.876034
-            ],
-            [
-              -76.987191,
-              38.876055
-            ],
-            [
-              -76.987181,
-              38.876069
-            ],
-            [
-              -76.987156,
-              38.87608
-            ],
-            [
-              -76.987136,
-              38.876081
-            ],
-            [
-              -76.986686,
-              38.875955
-            ],
-            [
-              -76.986686,
-              38.87637
-            ],
-            [
-              -76.987262,
-              38.87637
-            ],
-            [
-              -76.987262,
-              38.876051
-            ]
-          ]
-        ]
-      },
       "baseM": 0,
       "topM": 39.62,
       "use": "residential",
-      "roof": "mechanical_penthouse"
-    },
-    {
-      "name": "Building 2, 87.5 ft",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.987849,
-              38.876362
+              -76.98791,
+              38.876412
             ],
             [
-              -76.987853,
-              38.876343
+              -76.987182,
+              38.876411
             ],
             [
-              -76.9879,
-              38.876239
+              -76.987194,
+              38.87631
             ],
             [
-              -76.987438,
-              38.87611
+              -76.987264,
+              38.876065
             ],
             [
-              -76.987438,
-              38.876362
+              -76.987913,
+              38.876233
             ],
             [
-              -76.987849,
-              38.876362
+              -76.98791,
+              38.876412
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Building 2, 87.5 ft",
       "baseM": 0,
       "topM": 26.67,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.985435,
+              38.876406
+            ],
+            [
+              -76.984921,
+              38.876405
+            ],
+            [
+              -76.985271,
+              38.876195
+            ],
+            [
+              -76.985451,
+              38.876185
+            ],
+            [
+              -76.985435,
+              38.876406
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -289,7 +273,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. No plans read. Story counts are estimates and the order of the buildings from west to east is assumed. The city inventory's River's Edge may be the same project.",
+  "notes": "Unreviewed draft. Footprints are traced from the site plan in the Office of Planning's final report (ZC 20-06, Exhibit 31, Figure 1): the West Tower at the west end, the East Tower in the middle and Building 2 at the east tip. The figure is a small conceptual drawing, so edges are approximate, and setbacks and penthouses are not modeled. Heights are the report's.",
   "batch": 3,
   "groundElevationM": -26.4
 }

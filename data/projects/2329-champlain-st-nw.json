@@ -5,7 +5,7 @@
     "approved": "2022-03-23"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "status",
@@ -43,58 +43,198 @@
   "stories": 4,
   "masses": [
     {
-      "name": "Four-story apartment building",
+      "name": "Four-story building",
+      "baseM": 0,
+      "topM": 15.34,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.04072,
-              38.921372
+              -77.040781,
+              38.921143
             ],
             [
-              -77.040899,
-              38.921339
+              -77.041006,
+              38.9211
             ],
             [
-              -77.040908,
-              38.921341
+              -77.041025,
+              38.921108
             ],
             [
-              -77.040915,
+              -77.041025,
+              38.921168
+            ],
+            [
+              -77.041013,
+              38.921173
+            ],
+            [
+              -77.041034,
+              38.921238
+            ],
+            [
+              -77.041061,
+              38.921236
+            ],
+            [
+              -77.041081,
+              38.921287
+            ],
+            [
+              -77.041102,
+              38.921286
+            ],
+            [
+              -77.04113,
+              38.921334
+            ],
+            [
+              -77.041121,
               38.921346
             ],
             [
-              -77.040922,
-              38.921371
+              -77.041021,
+              38.921365
             ],
             [
-              -77.041144,
-              38.921329
+              -77.04101,
+              38.921322
             ],
             [
-              -77.041068,
-              38.921103
+              -77.040794,
+              38.921358
             ],
             [
-              -77.040735,
-              38.921167
-            ],
-            [
-              -77.040739,
-              38.921239
-            ],
-            [
-              -77.04072,
-              38.921372
+              -77.040781,
+              38.921143
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Two-story front along Champlain Street",
       "baseM": 0,
-      "topM": 15.34,
+      "topM": 7.5,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041006,
+              38.9211
+            ],
+            [
+              -77.041077,
+              38.921086
+            ],
+            [
+              -77.041146,
+              38.921303
+            ],
+            [
+              -77.041114,
+              38.921309
+            ],
+            [
+              -77.041102,
+              38.921286
+            ],
+            [
+              -77.041081,
+              38.921287
+            ],
+            [
+              -77.041061,
+              38.921236
+            ],
+            [
+              -77.041034,
+              38.921238
+            ],
+            [
+              -77.041013,
+              38.921173
+            ],
+            [
+              -77.041025,
+              38.921168
+            ],
+            [
+              -77.041025,
+              38.921108
+            ],
+            [
+              -77.041006,
+              38.9211
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 15.34,
+      "topM": 18.6,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.040858,
+              38.92115
+            ],
+            [
+              -77.040932,
+              38.921136
+            ],
+            [
+              -77.04098,
+              38.921286
+            ],
+            [
+              -77.04101,
+              38.92128
+            ],
+            [
+              -77.041019,
+              38.921309
+            ],
+            [
+              -77.040967,
+              38.921319
+            ],
+            [
+              -77.040958,
+              38.92129
+            ],
+            [
+              -77.040931,
+              38.921295
+            ],
+            [
+              -77.040915,
+              38.921244
+            ],
+            [
+              -77.040864,
+              38.921252
+            ],
+            [
+              -77.040858,
+              38.92115
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -184,7 +324,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. The order describes an expansion of the two-story building, but a raze permit followed; recorded as an expansion. No confirmed sign of new work. Height about 50 ft 4 in from the plans.",
+  "notes": "Unreviewed draft. The order describes an expansion of the two-story building, but a raze permit followed; recorded as an expansion. No confirmed sign of new work. Height about 50 ft 4 in from the plans. Massing is traced from the revised plans dated 2022-03-15 (Ex. 52A): four stories set back from Champlain Street behind a two-story front, with a penthouse. The front and penthouse heights are read from the elevations.",
   "batch": 4,
   "groundElevationM": 14.9
 }

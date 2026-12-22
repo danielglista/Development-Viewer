@@ -5,7 +5,7 @@
     "approved": "2022-02-24"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "stories",
@@ -47,58 +47,370 @@
   "stories": 12,
   "masses": [
     {
-      "name": "12-story apartment building (130 ft plus habitable penthouse)",
+      "name": "Ground floor (retail, lobby and parking)",
+      "baseM": 0,
+      "topM": 5.5,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.010142,
-              38.869152
+              -77.010411,
+              38.86881
             ],
             [
-              -77.010141,
-              38.868602
+              -77.010187,
+              38.868809
             ],
             [
-              -77.009497,
-              38.868602
+              -77.010187,
+              38.868727
             ],
             [
-              -77.009497,
-              38.868818
+              -77.009262,
+              38.868723
             ],
             [
-              -77.009505,
-              38.868835
+              -77.009265,
+              38.868384
             ],
             [
-              -77.009513,
-              38.868878
+              -77.010438,
+              38.868389
             ],
             [
-              -77.009511,
-              38.868922
+              -77.010436,
+              38.868728
             ],
             [
-              -77.009497,
-              38.868965
+              -77.010412,
+              38.868728
             ],
             [
-              -77.009497,
-              38.869152
-            ],
-            [
-              -77.010142,
-              38.869152
+              -77.010411,
+              38.86881
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Northeast wing, six stories (terrace at the 7th floor)",
       "baseM": 0,
+      "topM": 20,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009526,
+              38.868806
+            ],
+            [
+              -77.009317,
+              38.868805
+            ],
+            [
+              -77.009318,
+              38.868723
+            ],
+            [
+              -77.009527,
+              38.868724
+            ],
+            [
+              -77.009526,
+              38.868806
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "U-shaped apartment floors to the 11th, around two courtyards",
+      "baseM": 5.5,
+      "topM": 32.8,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010411,
+              38.86881
+            ],
+            [
+              -77.010187,
+              38.868809
+            ],
+            [
+              -77.010188,
+              38.868581
+            ],
+            [
+              -77.010014,
+              38.86858
+            ],
+            [
+              -77.010013,
+              38.868677
+            ],
+            [
+              -77.009854,
+              38.868677
+            ],
+            [
+              -77.009854,
+              38.868577
+            ],
+            [
+              -77.009528,
+              38.868576
+            ],
+            [
+              -77.009527,
+              38.868724
+            ],
+            [
+              -77.009262,
+              38.868723
+            ],
+            [
+              -77.009265,
+              38.868384
+            ],
+            [
+              -77.010438,
+              38.868389
+            ],
+            [
+              -77.010436,
+              38.868728
+            ],
+            [
+              -77.010412,
+              38.868728
+            ],
+            [
+              -77.010411,
+              38.86881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Top two floors, set back at the east and west ends, 130 ft",
+      "baseM": 32.8,
       "topM": 39.62,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010411,
+              38.86881
+            ],
+            [
+              -77.010187,
+              38.868809
+            ],
+            [
+              -77.010188,
+              38.868581
+            ],
+            [
+              -77.010014,
+              38.86858
+            ],
+            [
+              -77.010013,
+              38.868677
+            ],
+            [
+              -77.009854,
+              38.868677
+            ],
+            [
+              -77.009854,
+              38.868577
+            ],
+            [
+              -77.009528,
+              38.868576
+            ],
+            [
+              -77.009527,
+              38.868724
+            ],
+            [
+              -77.009338,
+              38.868723
+            ],
+            [
+              -77.00934,
+              38.868398
+            ],
+            [
+              -77.009453,
+              38.868399
+            ],
+            [
+              -77.009453,
+              38.868385
+            ],
+            [
+              -77.010174,
+              38.868388
+            ],
+            [
+              -77.010174,
+              38.868402
+            ],
+            [
+              -77.010414,
+              38.868403
+            ],
+            [
+              -77.010411,
+              38.86881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Amenity and mechanical penthouse",
+      "baseM": 39.62,
+      "topM": 43.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010342,
+              38.868729
+            ],
+            [
+              -77.010218,
+              38.868729
+            ],
+            [
+              -77.01022,
+              38.868581
+            ],
+            [
+              -77.010013,
+              38.86858
+            ],
+            [
+              -77.010012,
+              38.868677
+            ],
+            [
+              -77.009854,
+              38.868677
+            ],
+            [
+              -77.009854,
+              38.868577
+            ],
+            [
+              -77.009656,
+              38.868577
+            ],
+            [
+              -77.009657,
+              38.868454
+            ],
+            [
+              -77.010344,
+              38.868457
+            ],
+            [
+              -77.010342,
+              38.868729
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West mechanical screen",
+      "baseM": 39.62,
+      "topM": 43.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010342,
+              38.86881
+            ],
+            [
+              -77.010218,
+              38.868809
+            ],
+            [
+              -77.010218,
+              38.868729
+            ],
+            [
+              -77.010342,
+              38.868729
+            ],
+            [
+              -77.010342,
+              38.86881
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East stair and mechanical screen",
+      "baseM": 39.62,
+      "topM": 43.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009526,
+              38.868696
+            ],
+            [
+              -77.009422,
+              38.868695
+            ],
+            [
+              -77.009423,
+              38.868621
+            ],
+            [
+              -77.009526,
+              38.868622
+            ],
+            [
+              -77.009526,
+              38.868696
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -184,7 +496,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. The order allows 130 ft plus a habitable penthouse; 12 stories is an estimate from the height. The lot is current lot 0662 0016 (11,714 m2, the whole Phase 1 site), so the footprint is that lot shrunk to about 3,400 m2 (about 437,938 sf over 12 floors), not the plan outline. The zoning case has been extended four times (21-20A to D); the city list calls it a pipeline project and no permit or construction news was found.",
+  "notes": "Unreviewed draft. Massing is traced from the prehearing plans (Ex. 11A, dated 2022-01-04): a U-shaped building on the south part of the lot with two courtyards over a one-story base, a six-story northeast wing, setbacks on the top two floors and rooftop penthouses. The rest of the lot is a later phase and is not modeled. Heights are read from the sections (130 ft to the roof). Balconies and facade bays are not modeled.",
   "batch": 2,
   "groundElevationM": -26.6
 }

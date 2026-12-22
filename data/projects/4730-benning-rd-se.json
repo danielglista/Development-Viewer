@@ -5,7 +5,7 @@
     "approved": "2026-02-25"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -44,38 +44,72 @@
   "stories": 3,
   "masses": [
     {
-      "name": "Three-story apartment building",
+      "name": "Three-story building",
+      "baseM": 0,
+      "topM": 11.58,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.933268,
-              38.883161
+              -76.933281,
+              38.88328
             ],
             [
-              -76.932755,
-              38.883392
+              -76.932766,
+              38.883507
             ],
             [
-              -76.932852,
-              38.883523
+              -76.93267,
+              38.883376
             ],
             [
-              -76.933365,
-              38.883292
+              -76.933186,
+              38.883149
             ],
             [
-              -76.933268,
-              38.883161
+              -76.933281,
+              38.88328
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 11.58,
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 11.58,
+      "topM": 14.8,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.933265,
+              38.883277
+            ],
+            [
+              -76.93277,
+              38.883495
+            ],
+            [
+              -76.932687,
+              38.88338
+            ],
+            [
+              -76.933181,
+              38.883162
+            ],
+            [
+              -76.933265,
+              38.883277
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -121,7 +155,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Size (168 by 55 ft) is from the site plan; the position and bearing were judged by eye from it, so check them. Height is an estimate for three floors and a penthouse.",
+  "notes": "Unreviewed draft. Height is an estimate for three floors and a penthouse. Massing is traced from the schematic site plan dated 2026-01-23 (Ex. 36A): one bar of three stories and a penthouse with parking to the south. The penthouse outline and height are assumed.",
   "batch": 4,
   "groundElevationM": 12.2
 }

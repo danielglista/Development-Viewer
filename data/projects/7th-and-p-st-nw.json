@@ -6,7 +6,7 @@
     "approved": "2021-06-24"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -47,54 +47,304 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Nine-story apartment building over retail",
+      "name": "Retail and apartments, floors 1 to 5",
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.021397,
-              38.910067
+              -77.021764,
+              38.910077
             ],
             [
-              -77.021751,
-              38.910067
+              -77.021558,
+              38.910076
             ],
             [
-              -77.021751,
-              38.909787
+              -77.021559,
+              38.909968
             ],
             [
-              -77.021028,
-              38.909787
+              -77.021472,
+              38.909968
             ],
             [
-              -77.021028,
-              38.910039
+              -77.021472,
+              38.909994
             ],
             [
-              -77.02138,
-              38.910039
+              -77.021199,
+              38.909993
             ],
             [
-              -77.021389,
-              38.910042
+              -77.021199,
+              38.910022
             ],
             [
-              -77.021395,
-              38.910047
+              -77.021008,
+              38.910021
             ],
             [
-              -77.021397,
-              38.910067
+              -77.021008,
+              38.90977
+            ],
+            [
+              -77.021244,
+              38.90977
+            ],
+            [
+              -77.021244,
+              38.909761
+            ],
+            [
+              -77.021765,
+              38.909762
+            ],
+            [
+              -77.021764,
+              38.910077
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Floors 6 and 7, set back 15 ft on Marion Street",
+      "baseM": 13.7,
+      "topM": 21.9,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021764,
+              38.910077
+            ],
+            [
+              -77.021558,
+              38.910076
+            ],
+            [
+              -77.021559,
+              38.909968
+            ],
+            [
+              -77.021472,
+              38.909968
+            ],
+            [
+              -77.021472,
+              38.909994
+            ],
+            [
+              -77.021199,
+              38.909993
+            ],
+            [
+              -77.021199,
+              38.910022
+            ],
+            [
+              -77.021066,
+              38.910021
+            ],
+            [
+              -77.021066,
+              38.90977
+            ],
+            [
+              -77.021244,
+              38.90977
+            ],
+            [
+              -77.021244,
+              38.909761
+            ],
+            [
+              -77.021765,
+              38.909762
+            ],
+            [
+              -77.021764,
+              38.910077
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Floors 8 and 9, set back 30 ft on Marion Street, 90 ft",
+      "baseM": 21.9,
       "topM": 27.43,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021764,
+              38.910077
+            ],
+            [
+              -77.021558,
+              38.910076
+            ],
+            [
+              -77.021559,
+              38.909968
+            ],
+            [
+              -77.021472,
+              38.909968
+            ],
+            [
+              -77.021472,
+              38.909994
+            ],
+            [
+              -77.021123,
+              38.909993
+            ],
+            [
+              -77.021124,
+              38.90977
+            ],
+            [
+              -77.021765,
+              38.909771
+            ],
+            [
+              -77.021764,
+              38.910077
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West stair and amenity penthouse",
+      "baseM": 27.43,
+      "topM": 32,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021709,
+              38.910033
+            ],
+            [
+              -77.021634,
+              38.910032
+            ],
+            [
+              -77.021634,
+              38.909969
+            ],
+            [
+              -77.021709,
+              38.909969
+            ],
+            [
+              -77.021709,
+              38.910033
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse apartments and amenity",
+      "baseM": 27.43,
+      "topM": 31.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021601,
+              38.909913
+            ],
+            [
+              -77.021403,
+              38.909913
+            ],
+            [
+              -77.021403,
+              38.909959
+            ],
+            [
+              -77.021157,
+              38.909959
+            ],
+            [
+              -77.021157,
+              38.909821
+            ],
+            [
+              -77.021601,
+              38.909822
+            ],
+            [
+              -77.021601,
+              38.909913
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Mechanical penthouse",
+      "baseM": 31.1,
+      "topM": 33.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021338,
+              38.909938
+            ],
+            [
+              -77.021183,
+              38.909938
+            ],
+            [
+              -77.021183,
+              38.909824
+            ],
+            [
+              -77.021401,
+              38.909825
+            ],
+            [
+              -77.021401,
+              38.909879
+            ],
+            [
+              -77.021338,
+              38.909879
+            ],
+            [
+              -77.021338,
+              38.909938
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -186,6 +436,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. Approved nine-story building on the surface lot and one-story shops at 7th and P Streets. The order says about 223 units and 90 ft; the first filing and the press say 230 units and the city list 230. The order's lot (22,824 sf) is now the single lot 0445 0222; the footprint is that lot shrunk to about 1,850 m2 (lot occupancy 89% on the first floor, 86% above), not the plan outline. No permit or construction news found; press lists it as planned.",
+  "notes": "Unreviewed draft. Massing is traced from the plans filed in 2021 (Ex. 28A, dated 2021-04-29): a nine-story, 90 ft building that steps down to seven and five stories toward Marion Street, with a penthouse to 110 ft in the drawings' datum (20 ft above the roof). Bay windows are not modeled.",
   "groundElevationM": -5.6
 }

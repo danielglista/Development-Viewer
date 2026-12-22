@@ -5,13 +5,12 @@
     "filed": "2026-11-30"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
       "groundElevationM",
-      "masses.topM",
-      "heightFt"
+      "masses.topM"
     ]
   },
   "credits": {},
@@ -37,86 +36,358 @@
   "program": {
     "residentialUnits": 245
   },
-  "heightFt": 110,
+  "heightFt": 100,
   "stories": 10,
   "masses": [
     {
-      "name": "Ten-story apartment building (height estimated)",
+      "name": "Ground level and courtyard deck",
+      "baseM": 0,
+      "topM": 1.8,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.994713,
-              38.921936
+              -76.994648,
+              38.922379
             ],
             [
-              -76.994005,
-              38.922154
+              -76.994346,
+              38.922282
             ],
             [
-              -76.993977,
-              38.922295
+              -76.994226,
+              38.922263
             ],
             [
-              -76.994093,
-              38.922309
-            ],
-            [
-              -76.994106,
-              38.922318
-            ],
-            [
-              -76.994107,
-              38.922331
-            ],
-            [
-              -76.994111,
-              38.922332
-            ],
-            [
-              -76.99412,
-              38.92232
-            ],
-            [
-              -76.994133,
-              38.922317
-            ],
-            [
-              -76.99419,
-              38.922323
-            ],
-            [
-              -76.994203,
-              38.922261
-            ],
-            [
-              -76.994211,
-              38.922252
-            ],
-            [
-              -76.994229,
+              -76.994176,
               38.922249
             ],
             [
-              -76.994356,
-              38.922265
+              -76.994069,
+              38.92226
             ],
             [
-              -76.994631,
-              38.922346
+              -76.993954,
+              38.922211
             ],
             [
-              -76.994713,
-              38.921936
+              -76.993977,
+              38.922132
+            ],
+            [
+              -76.994751,
+              38.921915
+            ],
+            [
+              -76.994648,
+              38.922379
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 33.53,
+      }
+    },
+    {
+      "name": "L-shaped apartment floors to level 10, 100 ft",
+      "baseM": 1.8,
+      "topM": 30.48,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994648,
+              38.922362
+            ],
+            [
+              -76.994543,
+              38.922355
+            ],
+            [
+              -76.994539,
+              38.922326
+            ],
+            [
+              -76.99445,
+              38.922315
+            ],
+            [
+              -76.994478,
+              38.922178
+            ],
+            [
+              -76.994427,
+              38.922179
+            ],
+            [
+              -76.994173,
+              38.922252
+            ],
+            [
+              -76.994068,
+              38.92226
+            ],
+            [
+              -76.994076,
+              38.922226
+            ],
+            [
+              -76.993954,
+              38.922211
+            ],
+            [
+              -76.993974,
+              38.922134
+            ],
+            [
+              -76.994721,
+              38.921924
+            ],
+            [
+              -76.994748,
+              38.921933
+            ],
+            [
+              -76.994648,
+              38.922362
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "North corner, five stories",
+      "baseM": 0,
+      "topM": 14.2,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994203,
+              38.922343
+            ],
+            [
+              -76.994119,
+              38.922335
+            ],
+            [
+              -76.99412,
+              38.922348
+            ],
+            [
+              -76.994072,
+              38.922342
+            ],
+            [
+              -76.994069,
+              38.92226
+            ],
+            [
+              -76.994176,
+              38.922249
+            ],
+            [
+              -76.994222,
+              38.922264
+            ],
+            [
+              -76.994203,
+              38.922343
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Reed Street end, six stories",
+      "baseM": 0,
+      "topM": 17.3,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994078,
+              38.922322
+            ],
+            [
+              -76.99394,
+              38.922303
+            ],
+            [
+              -76.993954,
+              38.922211
+            ],
+            [
+              -76.994076,
+              38.922226
+            ],
+            [
+              -76.994068,
+              38.92226
+            ],
+            [
+              -76.994078,
+              38.922322
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "North wing penthouse apartments",
+      "baseM": 30.48,
+      "topM": 33.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994635,
+              38.922354
+            ],
+            [
+              -76.994546,
+              38.922344
+            ],
+            [
+              -76.994548,
+              38.922329
+            ],
+            [
+              -76.994458,
+              38.922314
+            ],
+            [
+              -76.994469,
+              38.922186
+            ],
+            [
+              -76.99458,
+              38.922197
+            ],
+            [
+              -76.994573,
+              38.922231
+            ],
+            [
+              -76.994644,
+              38.922235
+            ],
+            [
+              -76.994635,
+              38.922354
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Rhode Island Avenue penthouse apartments",
+      "baseM": 30.48,
+      "topM": 33.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.99447,
+              38.922169
+            ],
+            [
+              -76.994185,
+              38.922249
+            ],
+            [
+              -76.994111,
+              38.922227
+            ],
+            [
+              -76.994062,
+              38.922218
+            ],
+            [
+              -76.994001,
+              38.922182
+            ],
+            [
+              -76.994022,
+              38.922159
+            ],
+            [
+              -76.994445,
+              38.922041
+            ],
+            [
+              -76.994474,
+              38.922103
+            ],
+            [
+              -76.994451,
+              38.922127
+            ],
+            [
+              -76.99447,
+              38.922169
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Amenity and mechanical penthouse",
+      "baseM": 30.48,
+      "topM": 35.3,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994595,
+              38.922192
+            ],
+            [
+              -76.994477,
+              38.922184
+            ],
+            [
+              -76.994451,
+              38.922127
+            ],
+            [
+              -76.994474,
+              38.922103
+            ],
+            [
+              -76.994448,
+              38.922047
+            ],
+            [
+              -76.994666,
+              38.921985
+            ],
+            [
+              -76.994595,
+              38.922192
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -230,7 +501,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Plans are filed but only their text was searched, so the height is an estimate and the courtyard and setbacks are not shown. Footprint is the lot shrunk.",
+  "notes": "Unreviewed draft. Massing is traced from the corrected plans (Ex. 16A, dated 2026-11-30): an L-shaped building around a courtyard open to the north, with lower five and six story ends toward Reed Street and two penthouse types. The plans give 100 ft to the main roof, with penthouses to about 111 and 116 ft; balconies are not modeled. The case was pending when drafted.",
   "batch": 3,
   "groundElevationM": 2.5
 }

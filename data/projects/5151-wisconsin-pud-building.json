@@ -5,7 +5,7 @@
     "approved": "2025-09-11"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -40,38 +40,170 @@
   "stories": 4,
   "masses": [
     {
-      "name": "East building (four stories assumed)",
+      "name": "Apartments, four floors with three courtyards",
+      "baseM": 0,
+      "topM": 15.3,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.082799,
-              38.956307
+              -77.082543,
+              38.956892
             ],
             [
-              -77.08236,
-              38.956307
+              -77.082159,
+              38.956891
             ],
             [
-              -77.08236,
-              38.956936
+              -77.082159,
+              38.956749
             ],
             [
-              -77.082799,
-              38.956936
+              -77.082304,
+              38.956749
             ],
             [
-              -77.082799,
-              38.956307
+              -77.082305,
+              38.956666
+            ],
+            [
+              -77.08216,
+              38.956666
+            ],
+            [
+              -77.08216,
+              38.956525
+            ],
+            [
+              -77.082305,
+              38.956525
+            ],
+            [
+              -77.082305,
+              38.956441
+            ],
+            [
+              -77.082161,
+              38.956441
+            ],
+            [
+              -77.082161,
+              38.956297
+            ],
+            [
+              -77.082306,
+              38.956297
+            ],
+            [
+              -77.082306,
+              38.956213
+            ],
+            [
+              -77.082162,
+              38.956213
+            ],
+            [
+              -77.082162,
+              38.956081
+            ],
+            [
+              -77.082546,
+              38.956082
+            ],
+            [
+              -77.082546,
+              38.956187
+            ],
+            [
+              -77.082563,
+              38.956187
+            ],
+            [
+              -77.082561,
+              38.956712
+            ],
+            [
+              -77.082544,
+              38.956712
+            ],
+            [
+              -77.082543,
+              38.956892
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 15.24,
+      }
+    },
+    {
+      "name": "Roof screen",
+      "baseM": 15.3,
+      "topM": 17.7,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.082486,
+              38.95677
+            ],
+            [
+              -77.082405,
+              38.95677
+            ],
+            [
+              -77.082407,
+              38.956186
+            ],
+            [
+              -77.082488,
+              38.956187
+            ],
+            [
+              -77.082486,
+              38.95677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Amenity room, elevator and stair",
+      "baseM": 15.3,
+      "topM": 18.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.08248,
+              38.956179
+            ],
+            [
+              -77.082241,
+              38.956179
+            ],
+            [
+              -77.082241,
+              38.956129
+            ],
+            [
+              -77.08248,
+              38.95613
+            ],
+            [
+              -77.08248,
+              38.956179
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -80,24 +212,24 @@
       "coordinates": [
         [
           [
-            -77.08281,
-            38.956298
+            -77.082607,
+            38.956895
           ],
           [
-            -77.082348,
-            38.956298
+            -77.08212,
+            38.956894
           ],
           [
-            -77.082348,
-            38.956945
+            -77.082124,
+            38.956081
           ],
           [
-            -77.08281,
-            38.956945
+            -77.08261,
+            38.956082
           ],
           [
-            -77.08281,
-            38.956298
+            -77.082607,
+            38.956895
           ]
         ]
       ]
@@ -112,6 +244,6 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. The second building on the Fox 5 lot. Placed by eye on the parking lot east of the old office building.",
+  "notes": "Unreviewed draft. Massing is traced from the second-stage plans (ZC 24-12, Ex. 23A2, 2025): four floors to 50 ft with three courtyards opening to 42nd Street, a roof screen and a small penthouse at the south end. Pitched roof details are not modeled. The second building on the Fox 5 lot; placed by matching the existing buildings that stay.",
   "batch": 5
 }

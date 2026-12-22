@@ -5,10 +5,9 @@
     "approved": "2023-09-27"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
-      "heightFt",
       "masses.footprint",
       "groundElevationM",
       "masses.topM"
@@ -43,38 +42,140 @@
   "stories": 6,
   "masses": [
     {
-      "name": "Six-story apartment building (height is an estimate)",
+      "name": "Retail, lobby and ground floor units",
+      "baseM": 0,
+      "topM": 4.9,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.988779,
-              38.899857
+              -76.990056,
+              38.900082
             ],
             [
-              -76.988779,
-              38.90005
+              -76.988732,
+              38.900075
             ],
             [
-              -76.990016,
-              38.90005
+              -76.988734,
+              38.89986
             ],
             [
-              -76.990016,
-              38.899857
+              -76.990058,
+              38.899867
             ],
             [
-              -76.988779,
-              38.899857
+              -76.990056,
+              38.900082
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Apartment floors 2 to 6, 70 ft",
+      "baseM": 4.9,
       "topM": 21.34,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.990056,
+              38.900082
+            ],
+            [
+              -76.988732,
+              38.900075
+            ],
+            [
+              -76.988734,
+              38.899875
+            ],
+            [
+              -76.990057,
+              38.899882
+            ],
+            [
+              -76.990056,
+              38.900082
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse apartments and amenity",
+      "baseM": 21.34,
+      "topM": 25,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.989846,
+              38.900048
+            ],
+            [
+              -76.988776,
+              38.900042
+            ],
+            [
+              -76.988777,
+              38.899913
+            ],
+            [
+              -76.989847,
+              38.899919
+            ],
+            [
+              -76.989846,
+              38.900048
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Mechanical screen",
+      "baseM": 25,
+      "topM": 27,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.989706,
+              38.900019
+            ],
+            [
+              -76.988942,
+              38.900015
+            ],
+            [
+              -76.988943,
+              38.899942
+            ],
+            [
+              -76.989706,
+              38.899946
+            ],
+            [
+              -76.989706,
+              38.900019
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -152,7 +253,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. Six-story building replacing the AutoZone and its lot. The height (70 ft) is an estimate for six floors plus a penthouse; the summary order states no height. Units: 210 per the board, 200 per the city list. The lot is current lot 1004 0342 (3,104 m2) and the footprint is that lot shrunk to about 2,300 m2. No permit or construction news found.",
+  "notes": "Unreviewed draft. Massing is traced from the updated plans (Ex. 34A, BZA 20943, dated 2023-09-08): a six-story, 70 ft building filling the H Street frontage east of 12th Street, set 12 ft off the rear property line, with a set-back penthouse. Bay windows are not modeled. Units: 210 per the board, 200 per the city list.",
   "batch": 2,
   "groundElevationM": -18.6
 }

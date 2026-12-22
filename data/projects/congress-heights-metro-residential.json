@@ -5,7 +5,7 @@
     "approved": "2015-05-11"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -47,38 +47,246 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Nine-story residential building",
+      "name": "Apartments over ground floor shops, courtyard facing south",
+      "baseM": 0,
+      "topM": 27.4,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.988336,
-              38.844282
+              -76.988364,
+              38.844545
             ],
             [
-              -76.987719,
-              38.844282
+              -76.987925,
+              38.844664
             ],
             [
-              -76.987719,
-              38.844702
+              -76.987913,
+              38.844658
             ],
             [
-              -76.988336,
-              38.844535
+              -76.987898,
+              38.844666
             ],
             [
-              -76.988336,
-              38.844282
+              -76.987873,
+              38.844668
+            ],
+            [
+              -76.987851,
+              38.844662
+            ],
+            [
+              -76.987835,
+              38.844648
+            ],
+            [
+              -76.98783,
+              38.84463
+            ],
+            [
+              -76.987832,
+              38.844619
+            ],
+            [
+              -76.987754,
+              38.844444
+            ],
+            [
+              -76.987679,
+              38.844464
+            ],
+            [
+              -76.987566,
+              38.844322
+            ],
+            [
+              -76.987894,
+              38.844234
+            ],
+            [
+              -76.987989,
+              38.844448
+            ],
+            [
+              -76.98808,
+              38.84442
+            ],
+            [
+              -76.98817,
+              38.844419
+            ],
+            [
+              -76.988134,
+              38.844169
+            ],
+            [
+              -76.988363,
+              38.844169
+            ],
+            [
+              -76.988365,
+              38.84454
+            ],
+            [
+              -76.988364,
+              38.844545
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Ground floor under the courtyard",
       "baseM": 0,
-      "topM": 27.43,
+      "topM": 4.2,
       "use": "mixed",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.98817,
+              38.844419
+            ],
+            [
+              -76.98808,
+              38.84442
+            ],
+            [
+              -76.987989,
+              38.844448
+            ],
+            [
+              -76.987894,
+              38.844234
+            ],
+            [
+              -76.988134,
+              38.844169
+            ],
+            [
+              -76.98817,
+              38.844419
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 27.4,
+      "topM": 32.3,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.988269,
+              38.844455
+            ],
+            [
+              -76.987912,
+              38.844551
+            ],
+            [
+              -76.987884,
+              38.844488
+            ],
+            [
+              -76.987935,
+              38.844474
+            ],
+            [
+              -76.98794,
+              38.844485
+            ],
+            [
+              -76.988245,
+              38.844403
+            ],
+            [
+              -76.988269,
+              38.844455
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West stair and mechanical room",
+      "baseM": 27.4,
+      "topM": 30.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.988299,
+              38.844306
+            ],
+            [
+              -76.988243,
+              38.844304
+            ],
+            [
+              -76.988247,
+              38.844252
+            ],
+            [
+              -76.988302,
+              38.844256
+            ],
+            [
+              -76.988299,
+              38.844306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South-east stair and mechanical room",
+      "baseM": 27.4,
+      "topM": 30.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.987812,
+              38.844388
+            ],
+            [
+              -76.987737,
+              38.844408
+            ],
+            [
+              -76.987725,
+              38.844381
+            ],
+            [
+              -76.9878,
+              38.84436
+            ],
+            [
+              -76.987812,
+              38.844388
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -87,24 +295,36 @@
       "coordinates": [
         [
           [
-            -76.988343,
-            38.844278
+            -76.988374,
+            38.844556
           ],
           [
-            -76.987713,
-            38.844278
+            -76.987768,
+            38.844719
           ],
           [
-            -76.987713,
-            38.844709
+            -76.987663,
+            38.844584
           ],
           [
-            -76.988343,
-            38.844538
+            -76.987706,
+            38.84451
           ],
           [
-            -76.988343,
-            38.844278
+            -76.987558,
+            38.844325
+          ],
+          [
+            -76.987611,
+            38.844249
+          ],
+          [
+            -76.988375,
+            38.844043
+          ],
+          [
+            -76.988374,
+            38.844556
           ]
         ]
       ]
@@ -124,7 +344,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Only the residential building; the approved eight-story office building is not modeled. The outline is a guess for the corner of Alabama Avenue and 13th Street.",
+  "notes": "Unreviewed draft. Massing is traced from the modified plans (ZC 13-08D, Ex. 2C, dated 2023-12-01): nine floors to 90 ft around a courtyard facing south, a rounded corner beside the Metro entrance and a small penthouse. Placed by fitting the plan's property line to Alabama Avenue and 13th Street on the current lot. Only the residential building; the approved eight-story office building next to it is not modeled.",
   "batch": 4,
   "groundElevationM": 23.7
 }

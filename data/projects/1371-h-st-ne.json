@@ -5,7 +5,7 @@
     "approved": "2023-11-09"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -44,62 +44,72 @@
   "stories": 6,
   "masses": [
     {
-      "name": "Six-story mixed-use building (height estimated)",
+      "name": "Six-story building",
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.985917,
-              38.900073
+              -76.986092,
+              38.899863
             ],
             [
-              -76.986087,
-              38.900073
+              -76.986092,
+              38.900077
             ],
             [
-              -76.986087,
-              38.899806
+              -76.985913,
+              38.900077
             ],
             [
-              -76.986002,
-              38.899806
+              -76.985913,
+              38.899863
             ],
             [
-              -76.986002,
-              38.899817
-            ],
-            [
-              -76.985997,
-              38.89982
-            ],
-            [
-              -76.985954,
-              38.89982
-            ],
-            [
-              -76.98595,
-              38.899817
-            ],
-            [
-              -76.98595,
-              38.899806
-            ],
-            [
-              -76.985917,
-              38.899806
-            ],
-            [
-              -76.985917,
-              38.900073
+              -76.986092,
+              38.899863
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 21.34,
-      "use": "mixed",
-      "roof": "mechanical_penthouse"
+      }
+    },
+    {
+      "name": "Stair penthouse",
+      "baseM": 21.34,
+      "topM": 24.4,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.985946,
+              38.89999
+            ],
+            [
+              -76.985946,
+              38.900038
+            ],
+            [
+              -76.985913,
+              38.900038
+            ],
+            [
+              -76.985913,
+              38.89999
+            ],
+            [
+              -76.985946,
+              38.89999
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -187,7 +197,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. An existing building on the lot had a certificate of occupancy in 2026, so no work has begun on the approval.",
+  "notes": "Unreviewed draft. An existing building on the lot had a certificate of occupancy in 2026, so no work has begun on the approval. Massing is traced from the schematic roof plan dated 2023-09-13 (Ex. 23A): one block on the H Street frontage with a rear yard and a stair penthouse. The penthouse height is assumed.",
   "batch": 5,
   "groundElevationM": -18.4
 }

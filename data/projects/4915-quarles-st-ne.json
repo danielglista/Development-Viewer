@@ -5,7 +5,7 @@
     "approved": "2023-09-27"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -41,42 +41,38 @@
   "stories": 3,
   "masses": [
     {
-      "name": "Three-story apartment building",
+      "name": "Three-story building",
+      "baseM": 0,
+      "topM": 9.75,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.92982,
-              38.907892
+              -76.929795,
+              38.908397
             ],
             [
-              -76.92982,
-              38.908379
+              -76.929795,
+              38.908062
             ],
             [
-              -76.929946,
-              38.908379
+              -76.929972,
+              38.908062
             ],
             [
-              -76.929946,
-              38.907878
+              -76.929972,
+              38.908397
             ],
             [
-              -76.92982,
-              38.907859
-            ],
-            [
-              -76.92982,
-              38.907892
+              -76.929795,
+              38.908397
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 9.75,
-      "use": "residential",
-      "roof": "mechanical_penthouse"
+      }
     }
   ],
   "demolition": [
@@ -146,7 +142,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. The order describes a new building after a raze; the permit calls it an addition to the house. Height (32 ft) is from the zoning case. The footprint is the lot shrunk to its 40% lot occupancy.",
+  "notes": "Unreviewed draft. The order describes a new building after a raze; the permit calls it an addition to the house. Height (32 ft) is from the zoning case. Massing is traced from the updated roof plan in the zoning case (Ex. 22A). The roof deck and equipment are not modeled.",
   "batch": 4,
   "groundElevationM": -20.9
 }

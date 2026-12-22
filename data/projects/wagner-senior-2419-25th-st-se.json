@@ -5,7 +5,7 @@
     "approved": "2020-10-29"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "status",
@@ -45,42 +45,140 @@
   "stories": 5,
   "masses": [
     {
-      "name": "Five-story senior apartment building",
+      "name": "East block, five stories",
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.970211,
-              38.85912
+              -76.970361,
+              38.859159
             ],
             [
-              -76.970209,
-              38.859143
+              -76.97015,
+              38.859146
             ],
             [
-              -76.970768,
-              38.859178
+              -76.970171,
+              38.858944
             ],
             [
-              -76.970781,
-              38.859001
+              -76.970382,
+              38.858957
             ],
             [
-              -76.970211,
-              38.858965
-            ],
-            [
-              -76.970211,
-              38.85912
+              -76.970361,
+              38.859159
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Middle block",
       "baseM": 0,
-      "topM": 16.76,
+      "topM": 13.5,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.970597,
+              38.859148
+            ],
+            [
+              -76.970364,
+              38.859134
+            ],
+            [
+              -76.970382,
+              38.858957
+            ],
+            [
+              -76.970615,
+              38.858971
+            ],
+            [
+              -76.970597,
+              38.859148
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West block",
+      "baseM": 0,
+      "topM": 11.2,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.970674,
+              38.859141
+            ],
+            [
+              -76.970598,
+              38.859136
+            ],
+            [
+              -76.970615,
+              38.858977
+            ],
+            [
+              -76.970691,
+              38.858982
+            ],
+            [
+              -76.970674,
+              38.859141
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Elevator overrun",
+      "baseM": 16.76,
+      "topM": 18.6,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.970317,
+              38.859086
+            ],
+            [
+              -76.970273,
+              38.859084
+            ],
+            [
+              -76.970277,
+              38.859045
+            ],
+            [
+              -76.970321,
+              38.859047
+            ],
+            [
+              -76.970317,
+              38.859086
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -166,6 +264,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. Five-story building of 67 senior affordable units (order: 55 ft; the permit calls it 6 stories counting the basement). DCHFA closed construction financing in August 2025, so work has probably started, but no report of a groundbreaking was found, so the status stays approved. The lot (19,601 sf) is current lot 5740 0337, which matches the order; the footprint is the lot shrunk to the order's 53% lot occupancy (about 965 m2), not the plan outline.",
+  "notes": "Unreviewed draft. Five-story building of 67 senior affordable units (order: 55 ft; the permit calls it 6 stories counting the basement). DCHFA closed construction financing in August 2025, so work has probably started, but no report of a groundbreaking was found, so the status stays approved. The lot (19,601 sf) is current lot 5740 0337, which matches the order. Massing is traced from the post-hearing roof plan (Ex. 30A, 2020-10-15): three blocks stepping down to the west, with surface parking at the west end. The lower block heights come from the roof elevations on the plan.",
   "groundElevationM": 51.4
 }

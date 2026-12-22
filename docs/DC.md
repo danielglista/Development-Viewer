@@ -331,3 +331,17 @@ The five "model now" sites of [DC-candidates.md](DC-candidates.md), from `data/d
 [hprb]: https://planning.dc.gov/page/historic-preservation-review-board
 [cfa]: https://www.cfa.gov/records-research/project-search
 [urbanturf]: https://dc.urbanturf.com/pipeline
+
+## Retraced massing (2026-12-22)
+
+Forty-seven drafts now have shapes traced from their zoning drawings instead of lot outlines. The outlines are in
+`data/dc-massing-spec.json`; `node pipeline/dc/retrace.ts [id]` applies them to the project files. Rerunning
+`pipeline/dc/draft.ts` on a batch spec puts the old shapes back, so run `retrace.ts` afterwards.
+
+Rooftop penthouses are separate masses that start at the roof, so they do not count toward a project's height.
+
+A second pass traced 22 more of the drafts that still had a single shape and had drawings on disk. Weakest of these:
+McMillan Parcel 1 follows one of three illustrative massing options in a pending modification; Yards Parcel F is placed
+at its street corner without a surveyed tie; and many penthouse and lower-part heights are assumed (each project's
+notes say which). Left as they were: Deanwood Station (the case has presentations only), Shalom House and the
+Watergate office conversion (existing buildings whose outlines already match).

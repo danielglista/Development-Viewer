@@ -5,7 +5,7 @@
     "approved": "2022-09-08"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -43,126 +43,180 @@
   "stories": 5,
   "masses": [
     {
-      "name": "Five-story apartment building over grocery (66 ft 8 in)",
+      "name": "Ground floor: grocery, lobby, theater and parking",
+      "baseM": 0,
+      "topM": 6.1,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.033901,
-              38.946686
+              -77.033931,
+              38.946755
             ],
             [
-              -77.033928,
-              38.946686
+              -77.033181,
+              38.946755
             ],
             [
-              -77.033927,
-              38.946659
-            ],
-            [
-              -77.033904,
-              38.946656
-            ],
-            [
-              -77.033893,
-              38.946643
-            ],
-            [
-              -77.033892,
-              38.946511
-            ],
-            [
-              -77.033099,
-              38.946511
-            ],
-            [
-              -77.033097,
-              38.946706
-            ],
-            [
-              -77.033088,
-              38.946715
-            ],
-            [
-              -77.033079,
-              38.946718
-            ],
-            [
-              -77.032941,
-              38.946719
-            ],
-            [
-              -77.032941,
-              38.946761
-            ],
-            [
-              -77.033096,
-              38.946762
-            ],
-            [
-              -77.03311,
-              38.946767
-            ],
-            [
-              -77.033115,
+              -77.033181,
               38.946774
             ],
             [
-              -77.033117,
-              38.946803
+              -77.032905,
+              38.946774
             ],
             [
-              -77.033172,
-              38.946803
+              -77.032905,
+              38.946488
             ],
             [
-              -77.033172,
-              38.946757
+              -77.033931,
+              38.946488
             ],
             [
-              -77.033179,
-              38.946747
-            ],
-            [
-              -77.033192,
-              38.946741
-            ],
-            [
-              -77.033785,
-              38.946741
-            ],
-            [
-              -77.033786,
-              38.946693
-            ],
-            [
-              -77.033796,
-              38.946681
-            ],
-            [
-              -77.033811,
-              38.946677
-            ],
-            [
-              -77.033881,
-              38.946677
-            ],
-            [
-              -77.033891,
-              38.946679
-            ],
-            [
-              -77.033901,
-              38.946686
+              -77.033931,
+              38.946755
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 20.32,
+      }
+    },
+    {
+      "name": "Apartment floors 2 to 5",
+      "baseM": 6.1,
+      "topM": 20.3,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.03388,
+              38.946707
+            ],
+            [
+              -77.03313,
+              38.946707
+            ],
+            [
+              -77.03313,
+              38.946772
+            ],
+            [
+              -77.032905,
+              38.946772
+            ],
+            [
+              -77.032905,
+              38.946489
+            ],
+            [
+              -77.033139,
+              38.946489
+            ],
+            [
+              -77.033139,
+              38.946534
+            ],
+            [
+              -77.03388,
+              38.946534
+            ],
+            [
+              -77.03388,
+              38.946707
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse floor",
+      "baseM": 20.3,
+      "topM": 23.4,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.033838,
+              38.946677
+            ],
+            [
+              -77.033088,
+              38.946677
+            ],
+            [
+              -77.033088,
+              38.946741
+            ],
+            [
+              -77.032944,
+              38.946741
+            ],
+            [
+              -77.032944,
+              38.946523
+            ],
+            [
+              -77.033088,
+              38.946523
+            ],
+            [
+              -77.033088,
+              38.946568
+            ],
+            [
+              -77.033838,
+              38.946568
+            ],
+            [
+              -77.033838,
+              38.946677
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Elevator overrun",
+      "baseM": 23.4,
+      "topM": 24,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.03313,
+              38.946658
+            ],
+            [
+              -77.033032,
+              38.946658
+            ],
+            [
+              -77.033032,
+              38.946631
+            ],
+            [
+              -77.03313,
+              38.946631
+            ],
+            [
+              -77.03313,
+              38.946658
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -171,120 +225,32 @@
       "coordinates": [
         [
           [
-            -77.033869,
-            38.946706
+            -77.033931,
+            38.946755
           ],
           [
-            -77.033873,
-            38.946712
+            -77.033181,
+            38.946755
           ],
           [
-            -77.033881,
-            38.946714
+            -77.033181,
+            38.946774
           ],
           [
-            -77.033955,
-            38.946714
+            -77.032905,
+            38.946774
           ],
           [
-            -77.033964,
-            38.946707
+            -77.032905,
+            38.946488
           ],
           [
-            -77.033964,
-            38.946636
+            -77.033931,
+            38.946488
           ],
           [
-            -77.033955,
-            38.946631
-          ],
-          [
-            -77.033929,
-            38.94663
-          ],
-          [
-            -77.033929,
-            38.946491
-          ],
-          [
-            -77.033922,
-            38.946483
-          ],
-          [
-            -77.033072,
-            38.946483
-          ],
-          [
-            -77.033064,
-            38.946486
-          ],
-          [
-            -77.033062,
-            38.946491
-          ],
-          [
-            -77.033062,
-            38.94669
-          ],
-          [
-            -77.032909,
-            38.946691
-          ],
-          [
-            -77.032904,
-            38.946699
-          ],
-          [
-            -77.032904,
-            38.946781
-          ],
-          [
-            -77.032908,
-            38.946788
-          ],
-          [
-            -77.032916,
-            38.94679
-          ],
-          [
-            -77.03308,
-            38.94679
-          ],
-          [
-            -77.03308,
-            38.946824
-          ],
-          [
-            -77.033087,
-            38.946831
-          ],
-          [
-            -77.033199,
-            38.946831
-          ],
-          [
-            -77.033208,
-            38.946824
-          ],
-          [
-            -77.033209,
-            38.946769
-          ],
-          [
-            -77.033813,
-            38.946769
-          ],
-          [
-            -77.033822,
-            38.946762
-          ],
-          [
-            -77.033822,
-            38.946706
-          ],
-          [
-            -77.033869,
-            38.946706
+            -77.033931,
+            38.946755
           ]
         ]
       ]
@@ -304,7 +270,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. Five-story building with a grocery store at the front on 14th Street, replacing a one- to three-story dance studio and retail block. Height and stories are from the order. The lot is current lot 2704 0064 (2,335 m2); the footprint is that lot shrunk to about 1,800 m2, not the plan outline. No permit or construction news found.",
+  "notes": "Unreviewed draft. Massing is traced from the plans and sections filed after the hearing (ZC 21-18, Ex. 795A, 2022): a ground floor covering the site, four set-back floors above it and a penthouse, with 66 ft 8 in to the roof. Grade rises to the west and is not modeled. The plan is placed by fitting its property lines to the old block and its neighbors. A grocery store fronts 14th Street, replacing a one- to three-story dance studio and retail block. No permit or construction news found.",
   "batch": 2,
   "groundElevationM": 27.5
 }

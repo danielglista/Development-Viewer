@@ -5,7 +5,7 @@
     "approved": "2022-07-27"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "heightFt",
@@ -43,62 +43,152 @@
   "stories": 6,
   "masses": [
     {
-      "name": "Six-story mixed-use building with penthouse (height is an estimate)",
+      "name": "Six-story building",
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.985918,
-              38.900636
+              -76.985834,
+              38.900468
             ],
             [
-              -76.985877,
-              38.900636
-            ],
-            [
-              -76.985869,
+              -76.985833,
               38.900633
             ],
             [
-              -76.985865,
-              38.900627
+              -76.985908,
+              38.900668
             ],
             [
-              -76.985865,
-              38.900621
+              -76.985823,
+              38.900778
             ],
             [
-              -76.985879,
-              38.900601
+              -76.985779,
+              38.900758
             ],
             [
-              -76.985879,
-              38.900479
+              -76.985773,
+              38.90076
             ],
             [
-              -76.985698,
-              38.900479
+              -76.985744,
+              38.900746
             ],
             [
-              -76.985698,
-              38.900707
+              -76.98575,
+              38.900738
             ],
             [
-              -76.985829,
-              38.900763
+              -76.985683,
+              38.900709
             ],
             [
-              -76.985918,
-              38.900636
+              -76.985683,
+              38.900653
+            ],
+            [
+              -76.985669,
+              38.900653
+            ],
+            [
+              -76.985669,
+              38.900468
+            ],
+            [
+              -76.985834,
+              38.900468
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 21.34,
+      }
+    },
+    {
+      "name": "Penthouse apartments",
+      "baseM": 21.34,
+      "topM": 24.4,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.985783,
+              38.900468
+            ],
+            [
+              -76.985783,
+              38.900481
+            ],
+            [
+              -76.985804,
+              38.900481
+            ],
+            [
+              -76.985803,
+              38.900649
+            ],
+            [
+              -76.985888,
+              38.900688
+            ],
+            [
+              -76.985838,
+              38.900754
+            ],
+            [
+              -76.985781,
+              38.900728
+            ],
+            [
+              -76.985772,
+              38.900732
+            ],
+            [
+              -76.9857,
+              38.900711
+            ],
+            [
+              -76.985713,
+              38.900689
+            ],
+            [
+              -76.985733,
+              38.900662
+            ],
+            [
+              -76.985737,
+              38.900654
+            ],
+            [
+              -76.985706,
+              38.900654
+            ],
+            [
+              -76.985706,
+              38.900481
+            ],
+            [
+              -76.985753,
+              38.900481
+            ],
+            [
+              -76.985753,
+              38.900468
+            ],
+            [
+              -76.985783,
+              38.900468
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -194,7 +284,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no drawings read. The height (70 ft) is an estimate for six floors plus a penthouse. The assembled site is now current lot 1026 0183 (576 m2); the footprint is that lot shrunk to about 450 m2. The permit was issued in 2025, but no report of work was found, so the status stays approved.",
+  "notes": "Unreviewed draft. The height (70 ft) is an estimate for six floors plus a penthouse. The permit was issued in 2025, but no report of work was found, so the status stays approved. Massing is traced from the updated floor plans in the zoning case (Ex. 22): a wing along 14th Street, a wing angled along Florida Avenue, and a set-back penthouse level. The penthouse height is assumed.",
   "batch": 2,
   "groundElevationM": -17.6
 }

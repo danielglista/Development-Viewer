@@ -5,7 +5,7 @@
     "approved": "2025-07-16"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -43,38 +43,86 @@
   "stories": 3,
   "masses": [
     {
-      "name": "Four existing apartment houses joined by a three-story addition",
+      "name": "Two wings and link",
+      "baseM": 0,
+      "topM": 12.19,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.080108,
-              38.919311
+              -77.080155,
+              38.919312
             ],
             [
-              -77.079912,
-              38.919311
+              -77.080155,
+              38.919511
             ],
             [
-              -77.079912,
-              38.919769
+              -77.080082,
+              38.919511
             ],
             [
-              -77.080108,
-              38.919769
+              -77.080082,
+              38.919576
             ],
             [
-              -77.080108,
-              38.919311
+              -77.080155,
+              38.919576
+            ],
+            [
+              -77.080155,
+              38.919775
+            ],
+            [
+              -77.079942,
+              38.919775
+            ],
+            [
+              -77.079942,
+              38.919576
+            ],
+            [
+              -77.079989,
+              38.919576
+            ],
+            [
+              -77.079989,
+              38.919563
+            ],
+            [
+              -77.080022,
+              38.919563
+            ],
+            [
+              -77.080022,
+              38.919528
+            ],
+            [
+              -77.079987,
+              38.919528
+            ],
+            [
+              -77.079987,
+              38.919511
+            ],
+            [
+              -77.079937,
+              38.919511
+            ],
+            [
+              -77.079937,
+              38.919312
+            ],
+            [
+              -77.080155,
+              38.919312
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 12.19,
-      "use": "residential",
-      "roof": "mechanical_penthouse"
+      }
     }
   ],
   "demolition": [
@@ -120,7 +168,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Modeled as one block over the four houses. Height (40 ft) is from the plans' stated maximum.",
+  "notes": "Unreviewed draft. Modeled as one block over the four houses. Height (40 ft) is from the plans' stated maximum. Massing is traced from the revised roof plan filed for the Board of Zoning Adjustment (Ex. 16A): two wings joined by a link. Window wells and entry stairs are not modeled.",
   "batch": 4,
   "groundElevationM": 58.5
 }

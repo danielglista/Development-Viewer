@@ -7,7 +7,8 @@
   ],
   "name": "McMillan Parcel 4 apartments and grocery",
   "caseNumbers": [
-    "13-14"
+    "13-14",
+    "ZC 13-14E"
   ],
   "address": "North Capitol St NW at McMillan",
   "neighborhood": "McMillan",
@@ -24,44 +25,380 @@
     "approved": "2014-12-02"
   },
   "program": {
-    "residentialUnits": 281
+    "residentialUnits": 324
   },
-  "heightFt": 77,
+  "heightFt": 84,
   "stories": 7,
   "masses": [
     {
-      "name": "Apartments over grocery",
+      "name": "Grocery and retail base, north part",
+      "baseM": 0,
+      "topM": 8.7,
+      "use": "retail",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.009338,
-              38.924368
+              -77.010129,
+              38.925243
             ],
             [
-              -77.009339,
-              38.925221
+              -77.009366,
+              38.925243
             ],
             [
-              -77.010165,
-              38.92522
+              -77.009366,
+              38.924684
             ],
             [
-              -77.010165,
-              38.924366
+              -77.010129,
+              38.924684
             ],
             [
-              -77.009338,
-              38.924368
+              -77.010129,
+              38.925243
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Retail, lobby and loading base, south part",
       "baseM": 0,
-      "topM": 23.47,
+      "topM": 5.4,
       "use": "mixed",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010129,
+              38.924684
+            ],
+            [
+              -77.009366,
+              38.924684
+            ],
+            [
+              -77.009366,
+              38.924356
+            ],
+            [
+              -77.010129,
+              38.924356
+            ],
+            [
+              -77.010129,
+              38.924684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South wing, lower floors",
+      "baseM": 5.4,
+      "topM": 8.7,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010129,
+              38.924684
+            ],
+            [
+              -77.009879,
+              38.924684
+            ],
+            [
+              -77.009879,
+              38.924536
+            ],
+            [
+              -77.009366,
+              38.924536
+            ],
+            [
+              -77.009366,
+              38.924356
+            ],
+            [
+              -77.010129,
+              38.924356
+            ],
+            [
+              -77.010129,
+              38.924684
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Apartment wings around two courts, 84 ft",
+      "baseM": 8.7,
+      "topM": 25.6,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010129,
+              38.925188
+            ],
+            [
+              -77.009366,
+              38.925188
+            ],
+            [
+              -77.009366,
+              38.925016
+            ],
+            [
+              -77.009879,
+              38.925016
+            ],
+            [
+              -77.009879,
+              38.924862
+            ],
+            [
+              -77.009366,
+              38.924862
+            ],
+            [
+              -77.009366,
+              38.924684
+            ],
+            [
+              -77.009879,
+              38.924684
+            ],
+            [
+              -77.009879,
+              38.924536
+            ],
+            [
+              -77.009366,
+              38.924536
+            ],
+            [
+              -77.009366,
+              38.924356
+            ],
+            [
+              -77.010129,
+              38.924356
+            ],
+            [
+              -77.010129,
+              38.925188
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West penthouse",
+      "baseM": 25.6,
+      "topM": 29.9,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010061,
+              38.92515
+            ],
+            [
+              -77.00991,
+              38.92515
+            ],
+            [
+              -77.00991,
+              38.925057
+            ],
+            [
+              -77.009959,
+              38.925057
+            ],
+            [
+              -77.009959,
+              38.924535
+            ],
+            [
+              -77.009978,
+              38.924535
+            ],
+            [
+              -77.009978,
+              38.924486
+            ],
+            [
+              -77.009988,
+              38.924486
+            ],
+            [
+              -77.009988,
+              38.924452
+            ],
+            [
+              -77.010061,
+              38.924452
+            ],
+            [
+              -77.010061,
+              38.92515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "North wing penthouse",
+      "baseM": 25.6,
+      "topM": 29.9,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009718,
+              38.92515
+            ],
+            [
+              -77.009417,
+              38.92515
+            ],
+            [
+              -77.009417,
+              38.925052
+            ],
+            [
+              -77.009718,
+              38.925052
+            ],
+            [
+              -77.009718,
+              38.92515
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Middle wing penthouse",
+      "baseM": 25.6,
+      "topM": 29.9,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009718,
+              38.924822
+            ],
+            [
+              -77.009417,
+              38.924822
+            ],
+            [
+              -77.009417,
+              38.924725
+            ],
+            [
+              -77.009718,
+              38.924725
+            ],
+            [
+              -77.009718,
+              38.924822
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South wing penthouse",
+      "baseM": 25.6,
+      "topM": 29.9,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009522,
+              38.924497
+            ],
+            [
+              -77.009417,
+              38.924497
+            ],
+            [
+              -77.009416,
+              38.924398
+            ],
+            [
+              -77.009522,
+              38.924398
+            ],
+            [
+              -77.009522,
+              38.924497
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Elevator overrun",
+      "baseM": 25.6,
+      "topM": 31.2,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009978,
+              38.924535
+            ],
+            [
+              -77.009924,
+              38.924535
+            ],
+            [
+              -77.009924,
+              38.924486
+            ],
+            [
+              -77.009978,
+              38.924486
+            ],
+            [
+              -77.009978,
+              38.924535
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -70,44 +407,24 @@
       "coordinates": [
         [
           [
-            -77.009338,
-            38.924359
+            -77.010155,
+            38.925252
           ],
           [
-            -77.00933,
-            38.924362
+            -77.00927,
+            38.925252
           ],
           [
-            -77.009327,
-            38.924368
+            -77.00927,
+            38.924335
           ],
           [
-            -77.009329,
-            38.925226
+            -77.010154,
+            38.924335
           ],
           [
-            -77.009339,
-            38.92523
-          ],
-          [
-            -77.010165,
-            38.925229
-          ],
-          [
-            -77.010174,
-            38.925225
-          ],
-          [
-            -77.010175,
-            38.924361
-          ],
-          [
-            -77.010165,
-            38.924357
-          ],
-          [
-            -77.009338,
-            38.924359
+            -77.010155,
+            38.925252
           ]
         ]
       ]
@@ -125,21 +442,26 @@
       "title": "DC building permit SH2200044: support of excavation, Parcel 4 (permit feed record)",
       "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27SH2200044%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
       "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Zoning Commission Order 13-14E (final December 26, 2025): Parcel 4 modification, 84 ft and 324 units",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14E",
+      "retrieved": "2026-12-22"
     }
   ],
   "credits": {},
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "groundElevationM",
       "masses.footprint",
       "masses.topM",
-      "program.residentialUnits",
       "stories"
     ]
   },
-  "notes": "Unreviewed draft. Story count is an estimate. Unit count includes about 85 senior units; filings range from about 281 to 306.",
+  "notes": "Unreviewed draft. Massing is traced from the Parcel 4 modification plans approved in ZC 13-14E (Ex. 3F, dated 2024-11-27): an E-shaped building with three wings toward North Capitol Street on a grocery and retail base, 84 ft to the roof. The order allows 324 apartments plus or minus 10% and moves the senior units to Parcel 2; the earlier approval had about 281 units at 78 ft 8 in. Placed by fitting the zoning diagram's lot boundary to the current lot. Balconies are not modeled.",
   "batch": 6,
   "groundElevationM": 19.6
 }

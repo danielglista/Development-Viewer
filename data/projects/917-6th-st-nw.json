@@ -5,7 +5,7 @@
     "approved": "2023-12-06"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -39,38 +39,106 @@
   "stories": 13,
   "masses": [
     {
-      "name": "13-story hotel",
+      "name": "Hotel",
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "hotel",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
+              -77.019726,
+              38.90221
+            ],
+            [
+              -77.019508,
+              38.90221
+            ],
+            [
+              -77.019508,
+              38.902055
+            ],
+            [
               -77.019725,
+              38.902055
+            ],
+            [
+              -77.019726,
+              38.90221
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 36.58,
+      "topM": 39.9,
+      "use": "hotel",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019689,
               38.902209
             ],
             [
-              -77.019725,
-              38.902056
+              -77.019547,
+              38.90221
             ],
             [
-              -77.019517,
-              38.902056
+              -77.019546,
+              38.902055
             ],
             [
-              -77.019517,
-              38.902209
+              -77.019688,
+              38.902055
             ],
             [
-              -77.019725,
+              -77.019689,
               38.902209
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 36.58,
+      }
+    },
+    {
+      "name": "Mechanical roof screen",
+      "baseM": 39.9,
+      "topM": 42.7,
       "use": "hotel",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019658,
+              38.902209
+            ],
+            [
+              -77.019579,
+              38.902209
+            ],
+            [
+              -77.019579,
+              38.902056
+            ],
+            [
+              -77.019658,
+              38.902056
+            ],
+            [
+              -77.019658,
+              38.902209
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -160,7 +228,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Room count not found. The Office of Planning report gives 120 ft. The building covers nearly the whole narrow lot.",
+  "notes": "Unreviewed draft. Room count not found. The Office of Planning report gives 120 ft. The building covers nearly the whole narrow lot. Massing is traced from the revised roof plan dated 2023-11-15 (Ex. 29A): the 120 ft hotel on its whole lot and two penthouse steps to 131 and 140 ft.",
   "batch": 4,
   "groundElevationM": -16.5
 }

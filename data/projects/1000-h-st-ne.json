@@ -5,7 +5,7 @@
     "approved": "2023-05-03"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "heightFt",
@@ -41,74 +41,88 @@
   "stories": 5,
   "masses": [
     {
-      "name": "Five-story apartment building (height is an estimate)",
+      "name": "Five-story building",
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.992464,
-              38.900347
+              -76.992501,
+              38.900507
             ],
             [
-              -76.992082,
-              38.900347
+              -76.992205,
+              38.900507
             ],
             [
-              -76.992082,
-              38.900613
+              -76.992205,
+              38.900516
             ],
             [
-              -76.992181,
-              38.900613
+              -76.991919,
+              38.900516
             ],
             [
-              -76.992181,
-              38.900576
+              -76.991919,
+              38.90033
             ],
             [
-              -76.992185,
-              38.900566
+              -76.9925,
+              38.90033
             ],
             [
-              -76.992199,
-              38.900559
-            ],
-            [
-              -76.992233,
-              38.900558
-            ],
-            [
-              -76.992235,
-              38.900542
-            ],
-            [
-              -76.99224,
-              38.900536
-            ],
-            [
-              -76.992252,
-              38.900531
-            ],
-            [
-              -76.99248,
-              38.900531
-            ],
-            [
-              -76.99248,
-              38.900347
-            ],
-            [
-              -76.992464,
-              38.900347
+              -76.992501,
+              38.900507
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 18.29,
+      }
+    },
+    {
+      "name": "Penthouse apartments",
+      "baseM": 18.29,
+      "topM": 21.5,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.992451,
+              38.900476
+            ],
+            [
+              -76.992164,
+              38.900476
+            ],
+            [
+              -76.992164,
+              38.900486
+            ],
+            [
+              -76.991956,
+              38.900486
+            ],
+            [
+              -76.991956,
+              38.900363
+            ],
+            [
+              -76.992451,
+              38.900362
+            ],
+            [
+              -76.992451,
+              38.900476
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -206,7 +220,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. The order gives five stories with a cellar and penthouse and no height; 60 ft is an estimate. The permitted lots were renumbered; the footprint is the nearest lot (0958 0057, 1,065 m2) shrunk to about 800 m2. That lot match is a guess and should be checked first. No permit or construction news found.",
+  "notes": "Unreviewed draft. New mixed-use building with five stories, a cellar and a penthouse. The order gives no height; 60 ft is an estimate. No permit or construction news found. Massing is traced from the revised zoning plans dated 2023-04-25 (Ex. 43A); the drawn lot line matches the present lots 0958/0057 and 0958/0058 together. Bays and balconies are not modeled, and the penthouse height is assumed.",
   "batch": 2,
   "groundElevationM": -19.7
 }

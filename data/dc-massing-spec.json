@@ -1,0 +1,12629 @@
+[
+ {
+  "id": "1001-6th-st-nw",
+  "origin": [
+   -77.01938,
+   38.90317
+  ],
+  "views": {
+   "roof": {
+    "page": "20832/30A:10",
+    "crop": [
+     0.5,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       345,
+       1116
+      ],
+      [
+       -30,
+       -50
+      ]
+     ],
+     [
+      [
+       854,
+       1116
+      ],
+      [
+       28,
+       -50
+      ]
+     ],
+     [
+      [
+       854,
+       235
+      ],
+      [
+       29,
+       50
+      ]
+     ],
+     [
+      [
+       715,
+       235
+      ],
+      [
+       13,
+       51
+      ]
+     ],
+     [
+      [
+       345,
+       389
+      ],
+      [
+       -29,
+       32
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor (retail, entries and back of house)",
+    "baseM": 0,
+    "topM": 5,
+    "view": "roof",
+    "ring": [
+     [
+      345,
+      389
+     ],
+     [
+      383,
+      389
+     ],
+     [
+      409,
+      377
+     ],
+     [
+      715,
+      235
+     ],
+     [
+      853,
+      235
+     ],
+     [
+      853,
+      1116
+     ],
+     [
+      345,
+      1116
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "West wing (6th Street), 130 ft",
+    "baseM": 0,
+    "topM": 39.62,
+    "view": "roof",
+    "ring": [
+     [
+      345,
+      389
+     ],
+     [
+      383,
+      389
+     ],
+     [
+      383,
+      404
+     ],
+     [
+      409,
+      404
+     ],
+     [
+      409,
+      362
+     ],
+     [
+      525,
+      362
+     ],
+     [
+      525,
+      1114
+     ],
+     [
+      488,
+      1114
+     ],
+     [
+      488,
+      1100
+     ],
+     [
+      462,
+      1100
+     ],
+     [
+      462,
+      1114
+     ],
+     [
+      345,
+      1114
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "East wing (5th Street), 130 ft",
+    "baseM": 0,
+    "topM": 39.62,
+    "view": "roof",
+    "ring": [
+     [
+      672,
+      243
+     ],
+     [
+      709,
+      243
+     ],
+     [
+      709,
+      258
+     ],
+     [
+      737,
+      258
+     ],
+     [
+      737,
+      235
+     ],
+     [
+      853,
+      235
+     ],
+     [
+      853,
+      955
+     ],
+     [
+      815,
+      955
+     ],
+     [
+      815,
+      941
+     ],
+     [
+      789,
+      941
+     ],
+     [
+      789,
+      965
+     ],
+     [
+      672,
+      965
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Retail pavilion at K and 5th Streets",
+    "baseM": 0,
+    "topM": 7.9,
+    "view": "roof",
+    "ring": [
+     [
+      672,
+      965
+     ],
+     [
+      789,
+      965
+     ],
+     [
+      789,
+      955
+     ],
+     [
+      853,
+      955
+     ],
+     [
+      853,
+      1116
+     ],
+     [
+      672,
+      1116
+     ]
+    ],
+    "use": "retail",
+    "roof": "flat"
+   },
+   {
+    "name": "Rooftop bridge between the wings",
+    "baseM": 37.8,
+    "topM": 39.62,
+    "view": "roof",
+    "ring": [
+     [
+      525,
+      503
+     ],
+     [
+      672,
+      503
+     ],
+     [
+      672,
+      581
+     ],
+     [
+      525,
+      581
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "West wing penthouse",
+    "baseM": 39.62,
+    "topM": 45.7,
+    "view": "roof",
+    "ring": [
+     [
+      399,
+      456
+     ],
+     [
+      473,
+      456
+     ],
+     [
+      473,
+      503
+     ],
+     [
+      480,
+      503
+     ],
+     [
+      480,
+      581
+     ],
+     [
+      473,
+      581
+     ],
+     [
+      473,
+      1049
+     ],
+     [
+      399,
+      1049
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "East wing penthouse",
+    "baseM": 39.62,
+    "topM": 45.7,
+    "view": "roof",
+    "ring": [
+     [
+      726,
+      310
+     ],
+     [
+      799,
+      310
+     ],
+     [
+      799,
+      805
+     ],
+     [
+      726,
+      805
+     ],
+     [
+      726,
+      581
+     ],
+     [
+      719,
+      581
+     ],
+     [
+      719,
+      503
+     ],
+     [
+      726,
+      503
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. 550 apartments in one building on a surface parking lot (the former planned office site). The summary order says 14 stories, the Office of Planning report 13 stories plus penthouse up to 130 ft; 13 stories and 130 ft are modeled. Massing is traced from the post-hearing revised plans (Ex. 30A, dated 2022-12-21): two wings joined by a rooftop bridge over a ground floor that fills the lot, a low retail pavilion at K and 5th Streets, and penthouses about 20 ft above the roof. Facade bays are not modeled, and the ground floor and pavilion heights are read from the sections. The press says design was early in 2022 and no construction date has been announced."
+ },
+ {
+  "id": "1700-half-st-sw",
+  "origin": [
+   -77.00982,
+   38.86888
+  ],
+  "views": {
+   "plan": {
+    "page": "21-20/11A2:16",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ],
+    "control": [
+     [
+      [
+       242,
+       550
+      ],
+      [
+       -53.6,
+       -56.3
+      ]
+     ],
+     [
+      [
+       1265,
+       550
+      ],
+      [
+       52.9,
+       -56.9
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor (retail, lobby and parking)",
+    "baseM": 0,
+    "topM": 5.5,
+    "view": "plan",
+    "ring": [
+     [
+      262,
+      84
+     ],
+     [
+      449,
+      84
+     ],
+     [
+      449,
+      172
+     ],
+     [
+      1219,
+      172
+     ],
+     [
+      1219,
+      534
+     ],
+     [
+      242,
+      534
+     ],
+     [
+      242,
+      172
+     ],
+     [
+      262,
+      172
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Northeast wing, six stories (terrace at the 7th floor)",
+    "baseM": 0,
+    "topM": 20,
+    "view": "plan",
+    "ring": [
+     [
+      999,
+      84
+     ],
+     [
+      1173,
+      84
+     ],
+     [
+      1173,
+      172
+     ],
+     [
+      999,
+      172
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "U-shaped apartment floors to the 11th, around two courtyards",
+    "baseM": 5.5,
+    "topM": 32.8,
+    "view": "plan",
+    "ring": [
+     [
+      262,
+      84
+     ],
+     [
+      449,
+      84
+     ],
+     [
+      449,
+      328
+     ],
+     [
+      594,
+      328
+     ],
+     [
+      594,
+      224
+     ],
+     [
+      727,
+      224
+     ],
+     [
+      727,
+      330
+     ],
+     [
+      999,
+      330
+     ],
+     [
+      999,
+      172
+     ],
+     [
+      1219,
+      172
+     ],
+     [
+      1219,
+      534
+     ],
+     [
+      242,
+      534
+     ],
+     [
+      242,
+      172
+     ],
+     [
+      262,
+      172
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Top two floors, set back at the east and west ends, 130 ft",
+    "baseM": 32.8,
+    "topM": 39.62,
+    "view": "plan",
+    "ring": [
+     [
+      262,
+      84
+     ],
+     [
+      449,
+      84
+     ],
+     [
+      449,
+      328
+     ],
+     [
+      594,
+      328
+     ],
+     [
+      594,
+      224
+     ],
+     [
+      727,
+      224
+     ],
+     [
+      727,
+      330
+     ],
+     [
+      999,
+      330
+     ],
+     [
+      999,
+      172
+     ],
+     [
+      1156,
+      172
+     ],
+     [
+      1156,
+      519
+     ],
+     [
+      1062,
+      519
+     ],
+     [
+      1062,
+      534
+     ],
+     [
+      462,
+      534
+     ],
+     [
+      462,
+      519
+     ],
+     [
+      262,
+      519
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Amenity and mechanical penthouse",
+    "baseM": 39.62,
+    "topM": 43.1,
+    "view": "plan",
+    "ring": [
+     [
+      320,
+      170
+     ],
+     [
+      423,
+      170
+     ],
+     [
+      423,
+      328
+     ],
+     [
+      595,
+      328
+     ],
+     [
+      595,
+      224
+     ],
+     [
+      727,
+      224
+     ],
+     [
+      727,
+      330
+     ],
+     [
+      892,
+      330
+     ],
+     [
+      892,
+      461
+     ],
+     [
+      320,
+      461
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "West mechanical screen",
+    "baseM": 39.62,
+    "topM": 43.1,
+    "view": "plan",
+    "ring": [
+     [
+      320,
+      84
+     ],
+     [
+      423,
+      84
+     ],
+     [
+      423,
+      170
+     ],
+     [
+      320,
+      170
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "East stair and mechanical screen",
+    "baseM": 39.62,
+    "topM": 43.1,
+    "view": "plan",
+    "ring": [
+     [
+      1000,
+      202
+     ],
+     [
+      1086,
+      202
+     ],
+     [
+      1086,
+      281
+     ],
+     [
+      1000,
+      281
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the prehearing plans (Ex. 11A, dated 2022-01-04): a U-shaped building on the south part of the lot with two courtyards over a one-story base, a six-story northeast wing, setbacks on the top two floors and rooftop penthouses. The rest of the lot is a later phase and is not modeled. Heights are read from the sections (130 ft to the roof). Balconies and facade bays are not modeled."
+ },
+ {
+  "id": "899-maine-ave-sw",
+  "origin": [
+   -77.02415,
+   38.88047
+  ],
+  "views": {
+   "plan": {
+    "page": "22-06/119A2:15",
+    "crop": [
+     0,
+     0,
+     0.7,
+     0.9
+    ],
+    "control": [
+     [
+      [
+       1008,
+       1109
+      ],
+      [
+       28.5,
+       -76.5
+      ]
+     ],
+     [
+      [
+       1008,
+       674
+      ],
+      [
+       30.2,
+       -8.3
+      ]
+     ],
+     [
+      [
+       1002,
+       229
+      ],
+      [
+       29.3,
+       60.2
+      ]
+     ],
+     [
+      [
+       1067,
+       131
+      ],
+      [
+       39.1,
+       75
+      ]
+     ],
+     [
+      [
+       955,
+       131
+      ],
+      [
+       20.9,
+       76.6
+      ]
+     ],
+     [
+      [
+       573,
+       670
+      ],
+      [
+       -39.1,
+       -7.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Maine Ave ground floor (retail and lobby)",
+    "baseM": 0,
+    "topM": 5,
+    "view": "plan",
+    "ring": [
+     [
+      573,
+      668
+     ],
+     [
+      702,
+      503
+     ],
+     [
+      924,
+      508
+     ],
+     [
+      924,
+      652
+     ],
+     [
+      962,
+      652
+     ],
+     [
+      962,
+      1055
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "G Street wing, 90 ft",
+    "baseM": 0,
+    "topM": 27.43,
+    "view": "plan",
+    "ring": [
+     [
+      955,
+      131
+     ],
+     [
+      1043,
+      131
+     ],
+     [
+      968,
+      248
+     ],
+     [
+      968,
+      508
+     ],
+     [
+      830,
+      508
+     ],
+     [
+      830,
+      440
+     ],
+     [
+      812,
+      440
+     ],
+     [
+      772,
+      413
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Maine Ave building around the courtyard, 130 ft",
+    "baseM": 5,
+    "topM": 39.62,
+    "view": "plan",
+    "ring": [
+     [
+      573,
+      668
+     ],
+     [
+      702,
+      503
+     ],
+     [
+      728,
+      524
+     ],
+     [
+      743,
+      508
+     ],
+     [
+      924,
+      508
+     ],
+     [
+      924,
+      652
+     ],
+     [
+      962,
+      652
+     ],
+     [
+      962,
+      938
+     ],
+     [
+      884,
+      980
+     ],
+     [
+      757,
+      853
+     ],
+     [
+      830,
+      785
+     ],
+     [
+      828,
+      652
+     ],
+     [
+      757,
+      652
+     ],
+     [
+      752,
+      700
+     ],
+     [
+      677,
+      773
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "South tip, 120 ft",
+    "baseM": 5,
+    "topM": 36.58,
+    "view": "plan",
+    "ring": [
+     [
+      884,
+      980
+     ],
+     [
+      962,
+      938
+     ],
+     [
+      962,
+      1055
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Maine Ave penthouse, about 20 ft above the roof",
+    "baseM": 39.62,
+    "topM": 45.7,
+    "view": "plan",
+    "ring": [
+     [
+      690,
+      645
+     ],
+     [
+      720,
+      564
+     ],
+     [
+      750,
+      535
+     ],
+     [
+      897,
+      534
+     ],
+     [
+      897,
+      668
+     ],
+     [
+      935,
+      680
+     ],
+     [
+      935,
+      890
+     ],
+     [
+      882,
+      942
+     ],
+     [
+      800,
+      857
+     ],
+     [
+      848,
+      808
+     ],
+     [
+      856,
+      808
+     ],
+     [
+      856,
+      668
+     ],
+     [
+      770,
+      655
+     ],
+     [
+      725,
+      680
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "G Street penthouse, about 14 ft above the roof",
+    "baseM": 27.43,
+    "topM": 31.7,
+    "view": "plan",
+    "ring": [
+     [
+      779,
+      413
+     ],
+     [
+      945,
+      190
+     ],
+     [
+      945,
+      446
+     ],
+     [
+      853,
+      446
+     ],
+     [
+      853,
+      426
+     ],
+     [
+      815,
+      426
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the post-hearing plans (Ex. 119A, dated 2022-11-28): a 90 ft wing toward G Street and a 130 ft building around a courtyard that opens to Maine Avenue, dropping to 120 ft at the south tip, with penthouses 14 and 20 ft above the roofs as labeled in the massing diagram. The south tip boundary and the one-story base height are estimates. Balconies and facade bays are not modeled."
+ },
+ {
+  "id": "50-m-st-nw",
+  "origin": [
+   -77.0112,
+   38.90513
+  ],
+  "views": {
+   "plan": {
+    "page": "15-20D/028:43",
+    "control": [
+     [
+      [
+       330,
+       184
+      ],
+      [
+       -69.3,
+       43.4
+      ]
+     ],
+     [
+      [
+       1150,
+       184
+      ],
+      [
+       70.1,
+       43.4
+      ]
+     ],
+     [
+      [
+       330,
+       658
+      ],
+      [
+       -69.3,
+       -37.4
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Northwest building, ground floor",
+    "baseM": 0,
+    "topM": 4.5,
+    "view": "plan",
+    "ring": [
+     [
+      330,
+      202
+     ],
+     [
+      392,
+      202
+     ],
+     [
+      392,
+      184
+     ],
+     [
+      695,
+      184
+     ],
+     [
+      695,
+      298
+     ],
+     [
+      678,
+      298
+     ],
+     [
+      678,
+      638
+     ],
+     [
+      612,
+      638
+     ],
+     [
+      612,
+      656
+     ],
+     [
+      350,
+      656
+     ],
+     [
+      350,
+      606
+     ],
+     [
+      330,
+      606
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Northwest building, floors to the 7th around the courtyard",
+    "baseM": 4.5,
+    "topM": 23.5,
+    "view": "plan",
+    "ring": [
+     [
+      330,
+      202
+     ],
+     [
+      392,
+      202
+     ],
+     [
+      392,
+      184
+     ],
+     [
+      695,
+      184
+     ],
+     [
+      695,
+      298
+     ],
+     [
+      678,
+      298
+     ],
+     [
+      678,
+      638
+     ],
+     [
+      612,
+      638
+     ],
+     [
+      612,
+      656
+     ],
+     [
+      350,
+      656
+     ],
+     [
+      350,
+      606
+     ],
+     [
+      330,
+      606
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat",
+    "holes": [
+     [
+      [
+       445,
+       298
+      ],
+      [
+       556,
+       298
+      ],
+      [
+       556,
+       543
+      ],
+      [
+       445,
+       543
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Northwest building, north and east bars, 110 ft",
+    "baseM": 23.5,
+    "topM": 33.53,
+    "view": "plan",
+    "ring": [
+     [
+      392,
+      184
+     ],
+     [
+      695,
+      184
+     ],
+     [
+      695,
+      298
+     ],
+     [
+      645,
+      298
+     ],
+     [
+      645,
+      625
+     ],
+     [
+      556,
+      625
+     ],
+     [
+      556,
+      298
+     ],
+     [
+      392,
+      298
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Northwest building, east setback, 99 ft",
+    "baseM": 23.5,
+    "topM": 30.2,
+    "view": "plan",
+    "ring": [
+     [
+      645,
+      298
+     ],
+     [
+      678,
+      298
+     ],
+     [
+      678,
+      625
+     ],
+     [
+      645,
+      625
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Northwest building, northwest end, 99 ft",
+    "baseM": 23.5,
+    "topM": 30.2,
+    "view": "plan",
+    "ring": [
+     [
+      332,
+      202
+     ],
+     [
+      392,
+      202
+     ],
+     [
+      392,
+      298
+     ],
+     [
+      332,
+      298
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Northwest building, south bar, 99 ft",
+    "baseM": 23.5,
+    "topM": 30.2,
+    "view": "plan",
+    "ring": [
+     [
+      388,
+      545
+     ],
+     [
+      556,
+      545
+     ],
+     [
+      556,
+      628
+     ],
+     [
+      388,
+      628
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Northwest building, south setback",
+    "baseM": 23.5,
+    "topM": 26.8,
+    "view": "plan",
+    "ring": [
+     [
+      388,
+      628
+     ],
+     [
+      556,
+      628
+     ],
+     [
+      556,
+      652
+     ],
+     [
+      388,
+      652
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Northwest building penthouse",
+    "baseM": 33.53,
+    "topM": 39,
+    "view": "plan",
+    "ring": [
+     [
+      420,
+      212
+     ],
+     [
+      625,
+      212
+     ],
+     [
+      625,
+      278
+     ],
+     [
+      420,
+      278
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Northeast building, ground floor",
+    "baseM": 0,
+    "topM": 4.5,
+    "view": "plan",
+    "ring": [
+     [
+      785,
+      184
+     ],
+     [
+      1087,
+      184
+     ],
+     [
+      1087,
+      203
+     ],
+     [
+      1148,
+      203
+     ],
+     [
+      1148,
+      656
+     ],
+     [
+      868,
+      656
+     ],
+     [
+      868,
+      638
+     ],
+     [
+      803,
+      638
+     ],
+     [
+      803,
+      306
+     ],
+     [
+      785,
+      306
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Northeast building, floors to the 6th around the courtyard",
+    "baseM": 4.5,
+    "topM": 19.9,
+    "view": "plan",
+    "ring": [
+     [
+      785,
+      184
+     ],
+     [
+      1087,
+      184
+     ],
+     [
+      1087,
+      203
+     ],
+     [
+      1148,
+      203
+     ],
+     [
+      1148,
+      656
+     ],
+     [
+      868,
+      656
+     ],
+     [
+      868,
+      638
+     ],
+     [
+      803,
+      638
+     ],
+     [
+      803,
+      306
+     ],
+     [
+      785,
+      306
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat",
+    "holes": [
+     [
+      [
+       926,
+       308
+      ],
+      [
+       1035,
+       308
+      ],
+      [
+       1035,
+       535
+      ],
+      [
+       926,
+       535
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Northeast building, 7th floor behind the terraces",
+    "baseM": 19.9,
+    "topM": 23.5,
+    "view": "plan",
+    "ring": [
+     [
+      785,
+      184
+     ],
+     [
+      1087,
+      184
+     ],
+     [
+      1087,
+      240
+     ],
+     [
+      1098,
+      240
+     ],
+     [
+      1098,
+      318
+     ],
+     [
+      1128,
+      318
+     ],
+     [
+      1128,
+      572
+     ],
+     [
+      1107,
+      590
+     ],
+     [
+      1107,
+      634
+     ],
+     [
+      815,
+      630
+     ],
+     [
+      815,
+      306
+     ],
+     [
+      785,
+      306
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat",
+    "holes": [
+     [
+      [
+       926,
+       308
+      ],
+      [
+       1035,
+       308
+      ],
+      [
+       1035,
+       535
+      ],
+      [
+       926,
+       535
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Northeast building, west bar, 99 ft",
+    "baseM": 23.5,
+    "topM": 30.2,
+    "view": "plan",
+    "ring": [
+     [
+      815,
+      306
+     ],
+     [
+      925,
+      306
+     ],
+     [
+      925,
+      628
+     ],
+     [
+      815,
+      628
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Northeast building, north bar, 110 ft",
+    "baseM": 23.5,
+    "topM": 33.53,
+    "view": "plan",
+    "ring": [
+     [
+      785,
+      184
+     ],
+     [
+      1087,
+      184
+     ],
+     [
+      1087,
+      306
+     ],
+     [
+      785,
+      306
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Northeast building penthouse",
+    "baseM": 33.53,
+    "topM": 39,
+    "view": "plan",
+    "ring": [
+     [
+      808,
+      208
+     ],
+     [
+      1062,
+      208
+     ],
+     [
+      1062,
+      250
+     ],
+     [
+      1045,
+      250
+     ],
+     [
+      1045,
+      300
+     ],
+     [
+      855,
+      300
+     ],
+     [
+      855,
+      272
+     ],
+     [
+      808,
+      272
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Northern parcel of the Sursum Corda redevelopment (square 620 lot 250): a Northwest building at 90 M St (7 to 11 stories) and a Northeast building at 50 M St (7 to 10 stories), 110 ft maximum. Massing is traced from the floor plans in the applicant's 2022 presentation for the modification (Ex. 28, dated 2022-09-27), with step-back heights from the aerial view in the same set. Floor-to-floor heights between the labeled roofs, the ground floor, courtyard floor and penthouse heights are estimates."
+ },
+ {
+  "id": "1333-m-st-se",
+  "origin": [
+   -76.98647,
+   38.87597
+  ],
+  "views": {
+   "site": {
+    "page": "20-06/031:4",
+    "crop": [
+     0.08,
+     0.18,
+     0.92,
+     0.54
+    ],
+    "control": [
+     [
+      [
+       314,
+       176
+      ],
+      [
+       -140,
+       49
+      ]
+     ],
+     [
+      [
+       1335,
+       176
+      ],
+      [
+       139.3,
+       48.9
+      ]
+     ],
+     [
+      [
+       776,
+       523
+      ],
+      [
+       -14.5,
+       -45
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "East Tower, 130 ft",
+    "baseM": 0,
+    "topM": 39.62,
+    "view": "site",
+    "ring": [
+     [
+      678,
+      180
+     ],
+     [
+      1067,
+      180
+     ],
+     [
+      1067,
+      318
+     ],
+     [
+      833,
+      318
+     ],
+     [
+      806,
+      392
+     ],
+     [
+      724,
+      356
+     ],
+     [
+      728,
+      336
+     ],
+     [
+      646,
+      333
+     ],
+     [
+      676,
+      215
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "West Tower, 130 ft",
+    "baseM": 0,
+    "topM": 39.62,
+    "view": "site",
+    "ring": [
+     [
+      370,
+      177
+     ],
+     [
+      601,
+      177
+     ],
+     [
+      597,
+      218
+     ],
+     [
+      575,
+      318
+     ],
+     [
+      369,
+      250
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 2, 87.5 ft",
+    "baseM": 0,
+    "topM": 26.67,
+    "view": "site",
+    "ring": [
+     [
+      1155,
+      178
+     ],
+     [
+      1318,
+      178
+     ],
+     [
+      1207,
+      264
+     ],
+     [
+      1150,
+      268
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "notes": "Unreviewed draft. Footprints are traced from the site plan in the Office of Planning's final report (ZC 20-06, Exhibit 31, Figure 1): the West Tower at the west end, the East Tower in the middle and Building 2 at the east tip. The figure is a small conceptual drawing, so edges are approximate, and setbacks and penthouses are not modeled. Heights are the report's."
+ },
+ {
+  "id": "one-k-street-sw",
+  "origin": [
+   -77.00989,
+   38.87867
+  ],
+  "views": {
+   "plan": {
+    "page": "23-03/22A1:17",
+    "crop": [
+     0,
+     0,
+     1,
+     0.95
+    ],
+    "control": [
+     [
+      [
+       773,
+       233
+      ],
+      [
+       -54,
+       -17
+      ]
+     ],
+     [
+      [
+       1362,
+       233
+      ],
+      [
+       49,
+       -17
+      ]
+     ],
+     [
+      [
+       773,
+       40
+      ],
+      [
+       -54,
+       16.8
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor",
+    "baseM": 0,
+    "topM": 3.4,
+    "view": "plan",
+    "ring": [
+     [
+      805,
+      38
+     ],
+     [
+      1348,
+      47
+     ],
+     [
+      1348,
+      80
+     ],
+     [
+      1362,
+      83
+     ],
+     [
+      1362,
+      215
+     ],
+     [
+      1340,
+      229
+     ],
+     [
+      776,
+      233
+     ],
+     [
+      773,
+      172
+     ],
+     [
+      780,
+      92
+     ],
+     [
+      795,
+      90
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "E-shaped apartment floors, levels 2 to 11",
+    "baseM": 3.4,
+    "topM": 33.4,
+    "view": "plan",
+    "ring": [
+     [
+      805,
+      38
+     ],
+     [
+      912,
+      41
+     ],
+     [
+      912,
+      95
+     ],
+     [
+      904,
+      95
+     ],
+     [
+      904,
+      119
+     ],
+     [
+      925,
+      119
+     ],
+     [
+      925,
+      111
+     ],
+     [
+      1000,
+      111
+     ],
+     [
+      1000,
+      119
+     ],
+     [
+      1015,
+      119
+     ],
+     [
+      1015,
+      44
+     ],
+     [
+      1128,
+      44
+     ],
+     [
+      1128,
+      119
+     ],
+     [
+      1148,
+      119
+     ],
+     [
+      1148,
+      111
+     ],
+     [
+      1213,
+      111
+     ],
+     [
+      1213,
+      119
+     ],
+     [
+      1228,
+      119
+     ],
+     [
+      1228,
+      45
+     ],
+     [
+      1348,
+      47
+     ],
+     [
+      1348,
+      80
+     ],
+     [
+      1362,
+      83
+     ],
+     [
+      1362,
+      215
+     ],
+     [
+      1340,
+      229
+     ],
+     [
+      776,
+      233
+     ],
+     [
+      773,
+      172
+     ],
+     [
+      780,
+      92
+     ],
+     [
+      795,
+      90
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Levels 12 and 13, set back on South Capitol Street, 130 ft",
+    "baseM": 33.4,
+    "topM": 39.62,
+    "view": "plan",
+    "ring": [
+     [
+      805,
+      38
+     ],
+     [
+      912,
+      41
+     ],
+     [
+      912,
+      95
+     ],
+     [
+      904,
+      95
+     ],
+     [
+      904,
+      119
+     ],
+     [
+      925,
+      119
+     ],
+     [
+      925,
+      111
+     ],
+     [
+      1000,
+      111
+     ],
+     [
+      1000,
+      119
+     ],
+     [
+      1015,
+      119
+     ],
+     [
+      1015,
+      44
+     ],
+     [
+      1128,
+      44
+     ],
+     [
+      1128,
+      119
+     ],
+     [
+      1148,
+      119
+     ],
+     [
+      1148,
+      111
+     ],
+     [
+      1213,
+      111
+     ],
+     [
+      1213,
+      119
+     ],
+     [
+      1228,
+      119
+     ],
+     [
+      1228,
+      45
+     ],
+     [
+      1325,
+      47
+     ],
+     [
+      1325,
+      229
+     ],
+     [
+      776,
+      233
+     ],
+     [
+      773,
+      172
+     ],
+     [
+      780,
+      92
+     ],
+     [
+      795,
+      90
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "West amenity and mechanical penthouse",
+    "baseM": 39.62,
+    "topM": 45.7,
+    "view": "plan",
+    "ring": [
+     [
+      801,
+      84
+     ],
+     [
+      856,
+      84
+     ],
+     [
+      856,
+      135
+     ],
+     [
+      983,
+      140
+     ],
+     [
+      983,
+      174
+     ],
+     [
+      801,
+      198
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Center mechanical penthouse",
+    "baseM": 39.62,
+    "topM": 45.7,
+    "view": "plan",
+    "ring": [
+     [
+      1027,
+      59
+     ],
+     [
+      1086,
+      59
+     ],
+     [
+      1086,
+      62
+     ],
+     [
+      1123,
+      62
+     ],
+     [
+      1123,
+      143
+     ],
+     [
+      1027,
+      143
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "South mechanical penthouse",
+    "baseM": 39.62,
+    "topM": 43.1,
+    "view": "plan",
+    "ring": [
+     [
+      1083,
+      155
+     ],
+     [
+      1233,
+      155
+     ],
+     [
+      1233,
+      189
+     ],
+     [
+      1083,
+      189
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "East amenity penthouse",
+    "baseM": 39.62,
+    "topM": 45.7,
+    "view": "plan",
+    "ring": [
+     [
+      1234,
+      82
+     ],
+     [
+      1306,
+      82
+     ],
+     [
+      1306,
+      198
+     ],
+     [
+      1234,
+      198
+     ],
+     [
+      1234,
+      155
+     ],
+     [
+      1262,
+      155
+     ],
+     [
+      1262,
+      130
+     ],
+     [
+      1234,
+      130
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the applicant's 2023 hearing presentation (Ex. 22A, dated 2023-04-10): an E-shaped building with its two courts facing north toward the Capitol Skyline Hotel, the top two floors set back on South Capitol Street above 110 ft, and penthouses up to 20 ft above the 130 ft roof. Balconies and projecting bays are not modeled."
+ },
+ {
+  "id": "1707-8th-st-nw",
+  "origin": [
+   -77.02262,
+   38.91342
+  ],
+  "views": {
+   "plan": {
+    "page": "22-09/24A1:23",
+    "control": [
+     [
+      [
+       289,
+       724
+      ],
+      [
+       -14,
+       -63.2
+      ]
+     ],
+     [
+      [
+       426,
+       724
+      ],
+      [
+       14.5,
+       -63.9
+      ]
+     ],
+     [
+      [
+       289,
+       96
+      ],
+      [
+       -13.5,
+       62.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Floors 1 to 6",
+    "baseM": 0,
+    "topM": 18.8,
+    "view": "plan",
+    "ring": [
+     [
+      290,
+      96
+     ],
+     [
+      409,
+      96
+     ],
+     [
+      409,
+      555
+     ],
+     [
+      396,
+      555
+     ],
+     [
+      396,
+      587
+     ],
+     [
+      400,
+      587
+     ],
+     [
+      400,
+      724
+     ],
+     [
+      290,
+      724
+     ],
+     [
+      290,
+      520
+     ],
+     [
+      306,
+      520
+     ],
+     [
+      306,
+      470
+     ],
+     [
+      290,
+      470
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Floors 7 to 9, set back at the north end and west side, 90 ft",
+    "baseM": 18.8,
+    "topM": 27.43,
+    "view": "plan",
+    "ring": [
+     [
+      304,
+      143
+     ],
+     [
+      409,
+      143
+     ],
+     [
+      409,
+      555
+     ],
+     [
+      396,
+      555
+     ],
+     [
+      396,
+      587
+     ],
+     [
+      400,
+      587
+     ],
+     [
+      400,
+      724
+     ],
+     [
+      290,
+      724
+     ],
+     [
+      290,
+      520
+     ],
+     [
+      306,
+      520
+     ],
+     [
+      306,
+      470
+     ],
+     [
+      304,
+      470
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse floor",
+    "baseM": 27.43,
+    "topM": 31.1,
+    "view": "plan",
+    "ring": [
+     [
+      322,
+      161
+     ],
+     [
+      390,
+      161
+     ],
+     [
+      390,
+      453
+     ],
+     [
+      392,
+      453
+     ],
+     [
+      392,
+      513
+     ],
+     [
+      381,
+      513
+     ],
+     [
+      381,
+      603
+     ],
+     [
+      309,
+      603
+     ],
+     [
+      309,
+      453
+     ],
+     [
+      322,
+      453
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Rooftop mechanical level",
+    "baseM": 31.1,
+    "topM": 33.5,
+    "view": "plan",
+    "ring": [
+     [
+      333,
+      173
+     ],
+     [
+      377,
+      173
+     ],
+     [
+      377,
+      541
+     ],
+     [
+      333,
+      541
+     ]
+    ],
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the supplemental plans (Ex. 24A, dated 2022-09-28): a long narrow building, six stories at the north end and nine stories (90 ft) to the south, with a west-side setback above the sixth floor and a two-level penthouse. Balconies and bays are not modeled."
+ },
+ {
+  "id": "brookland-lanes-3726-10th-st-ne",
+  "origin": [
+   -76.99369,
+   38.93612
+  ],
+  "stories": 6,
+  "views": {
+   "roof": {
+    "page": "23-15/10A12:2",
+    "crop": [
+     0,
+     0,
+     1,
+     0.55
+    ],
+    "control": [
+     [
+      [
+       548,
+       165
+      ],
+      [
+       14.9,
+       22.5
+      ]
+     ],
+     [
+      [
+       722,
+       165
+      ],
+      [
+       22.3,
+       -1.8
+      ]
+     ],
+     [
+      [
+       548,
+       405
+      ],
+      [
+       -18.6,
+       12.3
+      ]
+     ]
+    ]
+   }
+  },
+  "demolition": [
+   {
+    "view": "roof",
+    "ring": [
+     [
+      95,
+      158
+     ],
+     [
+      525,
+      158
+     ],
+     [
+      525,
+      440
+     ],
+     [
+      95,
+      440
+     ]
+    ]
+   },
+   {
+    "view": "roof",
+    "ring": [
+     [
+      760,
+      155
+     ],
+     [
+      1262,
+      152
+     ],
+     [
+      1440,
+      466
+     ],
+     [
+      760,
+      475
+     ]
+    ]
+   }
+  ],
+  "masses": [
+   {
+    "name": "North building (Building A), 45 ft",
+    "baseM": 0,
+    "topM": 13.7,
+    "view": "roof",
+    "ring": [
+     [
+      108,
+      166
+     ],
+     [
+      495,
+      166
+     ],
+     [
+      495,
+      428
+     ],
+     [
+      108,
+      432
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat",
+    "holes": [
+     [
+      [
+       240,
+       292
+      ],
+      [
+       343,
+       292
+      ],
+      [
+       343,
+       418
+      ],
+      [
+       240,
+       418
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "North building penthouse",
+    "baseM": 13.7,
+    "topM": 17.4,
+    "view": "roof",
+    "ring": [
+     [
+      197,
+      190
+     ],
+     [
+      469,
+      190
+     ],
+     [
+      469,
+      400
+     ],
+     [
+      369,
+      400
+     ],
+     [
+      369,
+      266
+     ],
+     [
+      175,
+      266
+     ],
+     [
+      175,
+      318
+     ],
+     [
+      155,
+      318
+     ],
+     [
+      155,
+      281
+     ],
+     [
+      175,
+      281
+     ],
+     [
+      175,
+      232
+     ],
+     [
+      197,
+      232
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "South building (Building B), ground-floor retail",
+    "baseM": 0,
+    "topM": 4.7,
+    "view": "roof",
+    "ring": [
+     [
+      795,
+      165
+     ],
+     [
+      1262,
+      155
+     ],
+     [
+      1437,
+      462
+     ],
+     [
+      790,
+      470
+     ],
+     [
+      790,
+      265
+     ]
+    ],
+    "use": "retail",
+    "roof": "flat"
+   },
+   {
+    "name": "South building (Building B), apartments, 59 ft",
+    "baseM": 4.7,
+    "topM": 17.98,
+    "view": "roof",
+    "ring": [
+     [
+      795,
+      165
+     ],
+     [
+      1262,
+      155
+     ],
+     [
+      1437,
+      462
+     ],
+     [
+      790,
+      470
+     ],
+     [
+      790,
+      265
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat",
+    "holes": [
+     [
+      [
+       912,
+       285
+      ],
+      [
+       1180,
+       285
+      ],
+      [
+       1180,
+       300
+      ],
+      [
+       1210,
+       300
+      ],
+      [
+       1245,
+       412
+      ],
+      [
+       912,
+       412
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "South building penthouse",
+    "baseM": 17.98,
+    "topM": 21.6,
+    "view": "roof",
+    "ring": [
+     [
+      855,
+      190
+     ],
+     [
+      1200,
+      158
+     ],
+     [
+      1262,
+      158
+     ],
+     [
+      1370,
+      352
+     ],
+     [
+      1370,
+      447
+     ],
+     [
+      860,
+      447
+     ],
+     [
+      860,
+      400
+     ],
+     [
+      768,
+      400
+     ],
+     [
+      768,
+      310
+     ],
+     [
+      797,
+      310
+     ],
+     [
+      797,
+      268
+     ],
+     [
+      855,
+      268
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse",
+    "holes": [
+     [
+      [
+       912,
+       285
+      ],
+      [
+       1180,
+       285
+      ],
+      [
+       1180,
+       300
+      ],
+      [
+       1210,
+       300
+      ],
+      [
+       1245,
+       412
+      ],
+      [
+       912,
+       412
+      ]
+     ]
+    ]
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the revised plans (Ex. 10A, dated 2023-10-03): a north building and a taller south building, with ground-floor retail, on either side of the historic Brookland bowling alley, which stays and is left as an existing building. The order describes six stories counting the penthouse level. The plans have no surveyed tie to the city map, so the drawing is placed using the bowling alley's outline; expect errors of a few metres. The order covers lots 22-27, 31, 33, 35, 37, 802 and 809 in square 3822. No permit or construction news found."
+ },
+ {
+  "id": "807-maine-ave-sw",
+  "origin": [
+   -77.02265,
+   38.87909
+  ],
+  "views": {
+   "plan": {
+    "page": "22-11/69A2:13",
+    "control": [
+     [
+      [
+       315,
+       227
+      ],
+      [
+       -46.4,
+       23.8
+      ]
+     ],
+     [
+      [
+       1221,
+       227
+      ],
+      [
+       48,
+       22.4
+      ]
+     ],
+     [
+      [
+       745,
+       688
+      ],
+      [
+       -1.4,
+       -24.2
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Two-story base, set back from 7th Street",
+    "baseM": 0,
+    "topM": 7,
+    "view": "plan",
+    "ring": [
+     [
+      363,
+      253
+     ],
+     [
+      485,
+      244
+     ],
+     [
+      858,
+      240
+     ],
+     [
+      858,
+      343
+     ],
+     [
+      938,
+      352
+     ],
+     [
+      925,
+      462
+     ],
+     [
+      890,
+      478
+     ],
+     [
+      748,
+      640
+     ],
+     [
+      625,
+      517
+     ],
+     [
+      540,
+      433
+     ],
+     [
+      472,
+      363
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment floors, levels 3 to 11, 110 ft",
+    "baseM": 7,
+    "topM": 33.53,
+    "view": "plan",
+    "ring": [
+     [
+      320,
+      243
+     ],
+     [
+      918,
+      243
+     ],
+     [
+      990,
+      250
+     ],
+     [
+      1015,
+      330
+     ],
+     [
+      1004,
+      412
+     ],
+     [
+      950,
+      492
+     ],
+     [
+      863,
+      560
+     ],
+     [
+      830,
+      620
+     ],
+     [
+      767,
+      678
+     ],
+     [
+      712,
+      607
+     ],
+     [
+      647,
+      575
+     ],
+     [
+      615,
+      515
+     ],
+     [
+      472,
+      363
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse apartments and amenity",
+    "baseM": 33.53,
+    "topM": 36.8,
+    "view": "plan",
+    "ring": [
+     [
+      636,
+      282
+     ],
+     [
+      887,
+      282
+     ],
+     [
+      960,
+      286
+     ],
+     [
+      975,
+      335
+     ],
+     [
+      967,
+      398
+     ],
+     [
+      929,
+      453
+     ],
+     [
+      876,
+      498
+     ],
+     [
+      825,
+      547
+     ],
+     [
+      772,
+      620
+     ],
+     [
+      737,
+      576
+     ],
+     [
+      675,
+      546
+     ],
+     [
+      646,
+      491
+     ],
+     [
+      611,
+      459
+     ],
+     [
+      636,
+      434
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Mechanical penthouse",
+    "baseM": 36.8,
+    "topM": 39.2,
+    "view": "plan",
+    "ring": [
+     [
+      657,
+      323
+     ],
+     [
+      948,
+      323
+     ],
+     [
+      953,
+      335
+     ],
+     [
+      920,
+      425
+     ],
+     [
+      818,
+      517
+     ],
+     [
+      775,
+      589
+     ],
+     [
+      690,
+      530
+     ],
+     [
+      684,
+      505
+     ],
+     [
+      642,
+      460
+     ],
+     [
+      657,
+      443
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the supplemental plans (Ex. 69A, dated 2022-10-25): a faceted, roughly triangular building over a two-story base set back on the 7th Street side, 110 ft to the roof, with two penthouse levels. The small shifts in floors 6 to 8 and the balconies are not modeled."
+ },
+ {
+  "id": "802-rhode-island-ave-ne",
+  "origin": [
+   -76.99435,
+   38.92214
+  ],
+  "views": {
+   "plan": {
+    "page": "21568/16A:11",
+    "control": [
+     [
+      [
+       540,
+       247
+      ],
+      [
+       -25.6,
+       26.6
+      ]
+     ],
+     [
+      [
+       291,
+       685
+      ],
+      [
+       -34.9,
+       -25.2
+      ]
+     ],
+     [
+      [
+       975,
+       685
+      ],
+      [
+       32.2,
+       -0.7
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground level and courtyard deck",
+    "baseM": 0,
+    "topM": 1.8,
+    "view": "plan",
+    "ring": [
+     [
+      540,
+      247
+     ],
+     [
+      741,
+      430
+     ],
+     [
+      828,
+      483
+     ],
+     [
+      862,
+      512
+     ],
+     [
+      950,
+      531
+     ],
+     [
+      1022,
+      612
+     ],
+     [
+      975,
+      685
+     ],
+     [
+      291,
+      685
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "L-shaped apartment floors to level 10, 100 ft",
+    "baseM": 1.8,
+    "topM": 30.48,
+    "view": "plan",
+    "ring": [
+     [
+      534,
+      265
+     ],
+     [
+      614,
+      301
+     ],
+     [
+      606,
+      331
+     ],
+     [
+      672,
+      368
+     ],
+     [
+      600,
+      497
+     ],
+     [
+      640,
+      511
+     ],
+     [
+      866,
+      509
+     ],
+     [
+      951,
+      531
+     ],
+     [
+      932,
+      563
+     ],
+     [
+      1022,
+      612
+     ],
+     [
+      978,
+      684
+     ],
+     [
+      318,
+      684
+     ],
+     [
+      300,
+      668
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "North corner, five stories",
+    "baseM": 0,
+    "topM": 14.2,
+    "view": "plan",
+    "ring": [
+     [
+      875,
+      409
+     ],
+     [
+      938,
+      441
+     ],
+     [
+      942,
+      428
+     ],
+     [
+      977,
+      447
+     ],
+     [
+      950,
+      531
+     ],
+     [
+      862,
+      511
+     ],
+     [
+      832,
+      483
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Reed Street end, six stories",
+    "baseM": 0,
+    "topM": 17.3,
+    "view": "plan",
+    "ring": [
+     [
+      965,
+      466
+     ],
+     [
+      1066,
+      524
+     ],
+     [
+      1022,
+      612
+     ],
+     [
+      932,
+      563
+     ],
+     [
+      951,
+      531
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "North wing penthouse apartments",
+    "baseM": 30.48,
+    "topM": 33.7,
+    "view": "plan",
+    "ring": [
+     [
+      541,
+      276
+     ],
+     [
+      607,
+      311
+     ],
+     [
+      600,
+      326
+     ],
+     [
+      665,
+      366
+     ],
+     [
+      610,
+      492
+     ],
+     [
+      527,
+      450
+     ],
+     [
+      545,
+      417
+     ],
+     [
+      491,
+      393
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Rhode Island Avenue penthouse apartments",
+    "baseM": 30.48,
+    "topM": 33.7,
+    "view": "plan",
+    "ring": [
+     [
+      603,
+      509
+     ],
+     [
+      855,
+      509
+     ],
+     [
+      905,
+      552
+     ],
+     [
+      940,
+      575
+     ],
+     [
+      975,
+      628
+     ],
+     [
+      950,
+      645
+     ],
+     [
+      576,
+      645
+     ],
+     [
+      576,
+      574
+     ],
+     [
+      603,
+      556
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Amenity and mechanical penthouse",
+    "baseM": 30.48,
+    "topM": 35.3,
+    "view": "plan",
+    "ring": [
+     [
+      514,
+      450
+     ],
+     [
+      603,
+      492
+     ],
+     [
+      603,
+      556
+     ],
+     [
+      576,
+      574
+     ],
+     [
+      576,
+      638
+     ],
+     [
+      383,
+      638
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the corrected plans (Ex. 16A, dated 2026-11-30): an L-shaped building around a courtyard open to the north, with lower five and six story ends toward Reed Street and two penthouse types. The plans give 100 ft to the main roof, with penthouses to about 111 and 116 ft; balconies are not modeled. The case was pending when drafted.",
+  "heightFt": 100
+ },
+ {
+  "id": "7th-and-p-st-nw",
+  "origin": [
+   -77.02139,
+   38.90993
+  ],
+  "views": {
+   "plan": {
+    "page": "20-27/28A2:3",
+    "control": [
+     [
+      [
+       526,
+       490
+      ],
+      [
+       -33.5,
+       -17.9
+      ]
+     ],
+     [
+      [
+       1337,
+       490
+      ],
+      [
+       32.8,
+       -18.3
+      ]
+     ],
+     [
+      [
+       1337,
+       118
+      ],
+      [
+       33.8,
+       13.6
+      ]
+     ]
+    ],
+    "crop": [
+     0,
+     0,
+     0.8,
+     1
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Retail and apartments, floors 1 to 5",
+    "baseM": 0,
+    "topM": 13.7,
+    "view": "plan",
+    "ring": [
+     [
+      542,
+      79
+     ],
+     [
+      757,
+      79
+     ],
+     [
+      757,
+      225
+     ],
+     [
+      848,
+      225
+     ],
+     [
+      848,
+      190
+     ],
+     [
+      1133,
+      190
+     ],
+     [
+      1133,
+      152
+     ],
+     [
+      1333,
+      152
+     ],
+     [
+      1333,
+      490
+     ],
+     [
+      1086,
+      490
+     ],
+     [
+      1086,
+      502
+     ],
+     [
+      542,
+      502
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Floors 6 and 7, set back 15 ft on Marion Street",
+    "baseM": 13.7,
+    "topM": 21.9,
+    "view": "plan",
+    "ring": [
+     [
+      542,
+      79
+     ],
+     [
+      757,
+      79
+     ],
+     [
+      757,
+      225
+     ],
+     [
+      848,
+      225
+     ],
+     [
+      848,
+      190
+     ],
+     [
+      1133,
+      190
+     ],
+     [
+      1133,
+      152
+     ],
+     [
+      1272,
+      152
+     ],
+     [
+      1272,
+      490
+     ],
+     [
+      1086,
+      490
+     ],
+     [
+      1086,
+      502
+     ],
+     [
+      542,
+      502
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Floors 8 and 9, set back 30 ft on Marion Street, 90 ft",
+    "baseM": 21.9,
+    "topM": 27.43,
+    "view": "plan",
+    "ring": [
+     [
+      542,
+      79
+     ],
+     [
+      757,
+      79
+     ],
+     [
+      757,
+      225
+     ],
+     [
+      848,
+      225
+     ],
+     [
+      848,
+      190
+     ],
+     [
+      1212,
+      190
+     ],
+     [
+      1212,
+      490
+     ],
+     [
+      542,
+      490
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "West stair and amenity penthouse",
+    "baseM": 27.43,
+    "topM": 32,
+    "view": "plan",
+    "ring": [
+     [
+      600,
+      138
+     ],
+     [
+      678,
+      138
+     ],
+     [
+      678,
+      223
+     ],
+     [
+      600,
+      223
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Penthouse apartments and amenity",
+    "baseM": 27.43,
+    "topM": 31.1,
+    "view": "plan",
+    "ring": [
+     [
+      713,
+      298
+     ],
+     [
+      920,
+      298
+     ],
+     [
+      920,
+      236
+     ],
+     [
+      1177,
+      236
+     ],
+     [
+      1177,
+      421
+     ],
+     [
+      713,
+      421
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Mechanical penthouse",
+    "baseM": 31.1,
+    "topM": 33.5,
+    "view": "plan",
+    "ring": [
+     [
+      988,
+      264
+     ],
+     [
+      1150,
+      264
+     ],
+     [
+      1150,
+      417
+     ],
+     [
+      922,
+      417
+     ],
+     [
+      922,
+      344
+     ],
+     [
+      988,
+      344
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the plans filed in 2021 (Ex. 28A, dated 2021-04-29): a nine-story, 90 ft building that steps down to seven and five stories toward Marion Street, with a penthouse to 110 ft in the drawings' datum (20 ft above the roof). Bay windows are not modeled."
+ },
+ {
+  "id": "740-howard-rd-se",
+  "origin": [
+   -76.9987,
+   38.86475
+  ],
+  "views": {
+   "plan": {
+    "page": "25-07/11A3:3",
+    "control": [
+     [
+      [
+       308,
+       747
+      ],
+      [
+       -47.3,
+       -6.7
+      ]
+     ],
+     [
+      [
+       1330,
+       747
+      ],
+      [
+       27.3,
+       -31
+      ]
+     ],
+     [
+      [
+       1330,
+       312
+      ],
+      [
+       37.8,
+       1.4
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor",
+    "baseM": 0,
+    "topM": 4.4,
+    "view": "plan",
+    "ring": [
+     [
+      421,
+      244
+     ],
+     [
+      716,
+      290
+     ],
+     [
+      946,
+      323
+     ],
+     [
+      1241,
+      368
+     ],
+     [
+      1241,
+      736
+     ],
+     [
+      421,
+      736
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "U-shaped apartment floors 2 to 13 around a north courtyard, 130 ft",
+    "baseM": 4.4,
+    "topM": 39.62,
+    "view": "plan",
+    "ring": [
+     [
+      421,
+      244
+     ],
+     [
+      716,
+      290
+     ],
+     [
+      716,
+      482
+     ],
+     [
+      946,
+      482
+     ],
+     [
+      946,
+      323
+     ],
+     [
+      1241,
+      368
+     ],
+     [
+      1241,
+      736
+     ],
+     [
+      421,
+      736
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse and mechanical screen",
+    "baseM": 39.62,
+    "topM": 43.6,
+    "view": "plan",
+    "ring": [
+     [
+      495,
+      485
+     ],
+     [
+      720,
+      485
+     ],
+     [
+      720,
+      532
+     ],
+     [
+      991,
+      532
+     ],
+     [
+      991,
+      380
+     ],
+     [
+      1190,
+      408
+     ],
+     [
+      1190,
+      687
+     ],
+     [
+      582,
+      687
+     ],
+     [
+      582,
+      663
+     ],
+     [
+      495,
+      663
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Elevator overrun, 150 ft",
+    "baseM": 43.6,
+    "topM": 45.7,
+    "view": "plan",
+    "ring": [
+     [
+      586,
+      490
+     ],
+     [
+      716,
+      490
+     ],
+     [
+      716,
+      568
+     ],
+     [
+      586,
+      568
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the design review drawings (Ex. 11A, ZC 25-07, 2025): a U-shaped building around a courtyard open to the north, 130 ft to the roof with a penthouse to 150 ft. The site is the western 258 ft of record lot 5860 0099, matched by the property line lengths on the plans. Balconies are not modeled. Press describes it as the first full-height mass timber building in DC. 13 floors above grade and 272 units are from the permit and UrbanTurf; 239,328 sf GFA on a 33,326 sf lot."
+ },
+ {
+  "id": "901-monroe-st-ne",
+  "origin": [
+   -76.99313,
+   38.93194
+  ],
+  "views": {
+   "plan": {
+    "page": "24-15/106A1:6",
+    "control": [
+     [
+      [
+       199,
+       167
+      ],
+      [
+       -39.7,
+       44.8
+      ]
+     ],
+     [
+      [
+       641,
+       167
+      ],
+      [
+       37.2,
+       48.9
+      ]
+     ],
+     [
+      [
+       199,
+       700
+      ],
+      [
+       -35.2,
+       -48
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor and courtyard deck",
+    "baseM": 0,
+    "topM": 4.45,
+    "view": "plan",
+    "ring": [
+     [
+      218,
+      192
+     ],
+     [
+      640,
+      185
+     ],
+     [
+      640,
+      432
+     ],
+     [
+      520,
+      432
+     ],
+     [
+      520,
+      305
+     ],
+     [
+      437,
+      305
+     ],
+     [
+      437,
+      697
+     ],
+     [
+      213,
+      697
+     ],
+     [
+      207,
+      625
+     ],
+     [
+      207,
+      192
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment floors 2 to 5 around two west courtyards",
+    "baseM": 4.45,
+    "topM": 17.85,
+    "view": "plan",
+    "ring": [
+     [
+      218,
+      192
+     ],
+     [
+      271,
+      185
+     ],
+     [
+      640,
+      185
+     ],
+     [
+      640,
+      245
+     ],
+     [
+      637,
+      250
+     ],
+     [
+      637,
+      407
+     ],
+     [
+      518,
+      407
+     ],
+     [
+      518,
+      305
+     ],
+     [
+      437,
+      305
+     ],
+     [
+      437,
+      695
+     ],
+     [
+      213,
+      690
+     ],
+     [
+      213,
+      625
+     ],
+     [
+      207,
+      625
+     ],
+     [
+      207,
+      576
+     ],
+     [
+      325,
+      576
+     ],
+     [
+      325,
+      505
+     ],
+     [
+      283,
+      505
+     ],
+     [
+      283,
+      492
+     ],
+     [
+      207,
+      492
+     ],
+     [
+      207,
+      392
+     ],
+     [
+      372,
+      392
+     ],
+     [
+      372,
+      303
+     ],
+     [
+      275,
+      303
+     ],
+     [
+      275,
+      296
+     ],
+     [
+      218,
+      296
+     ],
+     [
+      218,
+      192
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Sixth floor, set back with terraces, 75 ft",
+    "baseM": 17.85,
+    "topM": 22.86,
+    "view": "plan",
+    "ring": [
+     [
+      218,
+      192
+     ],
+     [
+      271,
+      185
+     ],
+     [
+      640,
+      185
+     ],
+     [
+      640,
+      245
+     ],
+     [
+      627,
+      250
+     ],
+     [
+      627,
+      395
+     ],
+     [
+      518,
+      395
+     ],
+     [
+      518,
+      305
+     ],
+     [
+      427,
+      310
+     ],
+     [
+      427,
+      680
+     ],
+     [
+      213,
+      690
+     ],
+     [
+      213,
+      625
+     ],
+     [
+      207,
+      625
+     ],
+     [
+      207,
+      576
+     ],
+     [
+      325,
+      576
+     ],
+     [
+      325,
+      505
+     ],
+     [
+      283,
+      505
+     ],
+     [
+      283,
+      492
+     ],
+     [
+      207,
+      492
+     ],
+     [
+      207,
+      392
+     ],
+     [
+      372,
+      392
+     ],
+     [
+      372,
+      303
+     ],
+     [
+      275,
+      303
+     ],
+     [
+      275,
+      296
+     ],
+     [
+      218,
+      296
+     ],
+     [
+      218,
+      192
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Stair and elevator penthouse",
+    "baseM": 22.86,
+    "topM": 26,
+    "view": "plan",
+    "ring": [
+     [
+      252,
+      606
+     ],
+     [
+      295,
+      606
+     ],
+     [
+      295,
+      622
+     ],
+     [
+      386,
+      622
+     ],
+     [
+      386,
+      655
+     ],
+     [
+      252,
+      655
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the hearing presentation (Ex. 106A, dated 2025-06-23): a six-story building, 75 ft, with two courtyards facing 9th Street, a south-facing court off Monroe Street and a set-back top floor. The existing houses on 10th Street are outside the building. The order (ZC 24-15) is the controlling approval.",
+  "stories": 6
+ },
+ {
+  "id": "westminster-400-i-st-sw",
+  "origin": [
+   -77.01839,
+   38.879
+  ],
+  "views": {
+   "plan": {
+    "page": "20-12/3F1:19",
+    "control": [
+     [
+      [
+       238,
+       201
+      ],
+      [
+       -34.1,
+       21.6
+      ]
+     ],
+     [
+      [
+       1033,
+       201
+      ],
+      [
+       35.4,
+       20.6
+      ]
+     ],
+     [
+      [
+       238,
+       678
+      ],
+      [
+       -35.1,
+       -20.7
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Church and lobby base",
+    "baseM": 0,
+    "topM": 5.6,
+    "view": "plan",
+    "ring": [
+     [
+      238,
+      201
+     ],
+     [
+      1033,
+      201
+     ],
+     [
+      1033,
+      678
+     ],
+     [
+      238,
+      678
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "West Tower, apartments, 90 ft",
+    "baseM": 5.6,
+    "topM": 27.43,
+    "view": "plan",
+    "ring": [
+     [
+      238,
+      192
+     ],
+     [
+      275,
+      192
+     ],
+     [
+      275,
+      203
+     ],
+     [
+      463,
+      203
+     ],
+     [
+      463,
+      192
+     ],
+     [
+      500,
+      192
+     ],
+     [
+      500,
+      678
+     ],
+     [
+      238,
+      678
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "East Tower, senior apartments, 90 ft",
+    "baseM": 5.6,
+    "topM": 27.43,
+    "view": "plan",
+    "ring": [
+     [
+      628,
+      202
+     ],
+     [
+      1022,
+      202
+     ],
+     [
+      1022,
+      300
+     ],
+     [
+      1032,
+      300
+     ],
+     [
+      1032,
+      678
+     ],
+     [
+      785,
+      678
+     ],
+     [
+      785,
+      402
+     ],
+     [
+      573,
+      402
+     ],
+     [
+      573,
+      295
+     ],
+     [
+      628,
+      295
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "West Tower penthouse",
+    "baseM": 27.43,
+    "topM": 30.9,
+    "view": "plan",
+    "ring": [
+     [
+      285,
+      251
+     ],
+     [
+      461,
+      251
+     ],
+     [
+      461,
+      634
+     ],
+     [
+      285,
+      634
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "West Tower stair and elevator",
+    "baseM": 30.9,
+    "topM": 33.5,
+    "view": "plan",
+    "ring": [
+     [
+      353,
+      283
+     ],
+     [
+      427,
+      283
+     ],
+     [
+      427,
+      314
+     ],
+     [
+      353,
+      314
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "East Tower penthouse",
+    "baseM": 27.43,
+    "topM": 30.9,
+    "view": "plan",
+    "ring": [
+     [
+      859,
+      338
+     ],
+     [
+      962,
+      338
+     ],
+     [
+      962,
+      548
+     ],
+     [
+      859,
+      548
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "East Tower equipment screen",
+    "baseM": 30.9,
+    "topM": 33.5,
+    "view": "plan",
+    "ring": [
+     [
+      859,
+      338
+     ],
+     [
+      962,
+      338
+     ],
+     [
+      962,
+      548
+     ],
+     [
+      859,
+      548
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Glass corner element",
+    "baseM": 27.43,
+    "topM": 34.1,
+    "view": "plan",
+    "ring": [
+     [
+      989,
+      200
+     ],
+     [
+      1027,
+      200
+     ],
+     [
+      1027,
+      243
+     ],
+     [
+      989,
+      243
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the zoning drawings (Ex. 3F, ZC 20-12, dated 2020-05-22): two 90 ft towers, senior apartments on the east and market-rate apartments on the west, above a church and lobby base, with a court between them. The order approves 123 senior units and 99 others. Penthouse outlines are approximate."
+ },
+ {
+  "id": "1207-h-st-ne",
+  "origin": [
+   -76.9894,
+   38.89995
+  ],
+  "views": {
+   "plan": {
+    "page": "20943/34A2:6",
+    "control": [
+     [
+      [
+       231,
+       319
+      ],
+      [
+       -56.3,
+       15.1
+      ]
+     ],
+     [
+      [
+       1323,
+       319
+      ],
+      [
+       57.8,
+       14.1
+      ]
+     ],
+     [
+      [
+       231,
+       584
+      ],
+      [
+       -57.4,
+       -13.4
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Retail, lobby and ground floor units",
+    "baseM": 0,
+    "topM": 4.9,
+    "view": "plan",
+    "ring": [
+     [
+      231,
+      320
+     ],
+     [
+      1323,
+      320
+     ],
+     [
+      1323,
+      548
+     ],
+     [
+      231,
+      548
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment floors 2 to 6, 70 ft",
+    "baseM": 4.9,
+    "topM": 21.34,
+    "view": "plan",
+    "ring": [
+     [
+      231,
+      320
+     ],
+     [
+      1323,
+      320
+     ],
+     [
+      1323,
+      532
+     ],
+     [
+      231,
+      532
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse apartments and amenity",
+    "baseM": 21.34,
+    "topM": 25,
+    "view": "plan",
+    "ring": [
+     [
+      404,
+      355
+     ],
+     [
+      1287,
+      355
+     ],
+     [
+      1287,
+      492
+     ],
+     [
+      404,
+      492
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Mechanical screen",
+    "baseM": 25,
+    "topM": 27,
+    "view": "plan",
+    "ring": [
+     [
+      520,
+      385
+     ],
+     [
+      1150,
+      385
+     ],
+     [
+      1150,
+      462
+     ],
+     [
+      520,
+      462
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the updated plans (Ex. 34A, BZA 20943, dated 2023-09-08): a six-story, 70 ft building filling the H Street frontage east of 12th Street, set 12 ft off the rear property line, with a set-back penthouse. Bay windows are not modeled. Units: 210 per the board, 200 per the city list.",
+  "heightFt": 70
+ },
+ {
+  "id": "1250-u-st-nw",
+  "origin": [
+   -77.02907,
+   38.91675
+  ],
+  "views": {
+   "plan": {
+    "page": "22-29/28A2:9",
+    "control": [
+     [
+      [
+       766,
+       150
+      ],
+      [
+       -32.2,
+       15.7
+      ]
+     ],
+     [
+      [
+       1236,
+       150
+      ],
+      [
+       33.5,
+       14.8
+      ]
+     ],
+     [
+      [
+       1236,
+       372
+      ],
+      [
+       32.7,
+       -16.8
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Retail and lodging floors 1 and 2, open to the Metro plaza",
+    "baseM": 0,
+    "topM": 9,
+    "view": "plan",
+    "ring": [
+     [
+      766,
+      149
+     ],
+     [
+      789,
+      149
+     ],
+     [
+      893,
+      221
+     ],
+     [
+      1172,
+      221
+     ],
+     [
+      1172,
+      149
+     ],
+     [
+      1235,
+      149
+     ],
+     [
+      1235,
+      369
+     ],
+     [
+      755,
+      369
+     ],
+     [
+      755,
+      299
+     ],
+     [
+      766,
+      299
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Lodging floor 3",
+    "baseM": 9,
+    "topM": 12.3,
+    "view": "plan",
+    "ring": [
+     [
+      767,
+      145
+     ],
+     [
+      850,
+      145
+     ],
+     [
+      850,
+      153
+     ],
+     [
+      1174,
+      153
+     ],
+     [
+      1174,
+      150
+     ],
+     [
+      1224,
+      150
+     ],
+     [
+      1224,
+      163
+     ],
+     [
+      1236,
+      163
+     ],
+     [
+      1236,
+      312
+     ],
+     [
+      1214,
+      312
+     ],
+     [
+      1214,
+      371
+     ],
+     [
+      1104,
+      371
+     ],
+     [
+      1104,
+      361
+     ],
+     [
+      1090,
+      361
+     ],
+     [
+      1090,
+      371
+     ],
+     [
+      1037,
+      371
+     ],
+     [
+      1037,
+      315
+     ],
+     [
+      954,
+      315
+     ],
+     [
+      954,
+      371
+     ],
+     [
+      767,
+      371
+     ],
+     [
+      767,
+      283
+     ],
+     [
+      786,
+      283
+     ],
+     [
+      786,
+      243
+     ],
+     [
+      767,
+      243
+     ]
+    ],
+    "use": "hotel",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment floors 4 to 8",
+    "baseM": 12.3,
+    "topM": 26.2,
+    "view": "plan",
+    "ring": [
+     [
+      766,
+      144
+     ],
+     [
+      850,
+      144
+     ],
+     [
+      850,
+      150
+     ],
+     [
+      881,
+      150
+     ],
+     [
+      881,
+      159
+     ],
+     [
+      893,
+      159
+     ],
+     [
+      893,
+      152
+     ],
+     [
+      918,
+      152
+     ],
+     [
+      918,
+      144
+     ],
+     [
+      946,
+      144
+     ],
+     [
+      946,
+      152
+     ],
+     [
+      972,
+      152
+     ],
+     [
+      972,
+      144
+     ],
+     [
+      1000,
+      144
+     ],
+     [
+      1000,
+      152
+     ],
+     [
+      1026,
+      152
+     ],
+     [
+      1026,
+      144
+     ],
+     [
+      1055,
+      144
+     ],
+     [
+      1055,
+      152
+     ],
+     [
+      1081,
+      152
+     ],
+     [
+      1081,
+      144
+     ],
+     [
+      1109,
+      144
+     ],
+     [
+      1109,
+      152
+     ],
+     [
+      1135,
+      152
+     ],
+     [
+      1135,
+      144
+     ],
+     [
+      1162,
+      144
+     ],
+     [
+      1162,
+      155
+     ],
+     [
+      1173,
+      155
+     ],
+     [
+      1173,
+      150
+     ],
+     [
+      1223,
+      150
+     ],
+     [
+      1223,
+      161
+     ],
+     [
+      1235,
+      161
+     ],
+     [
+      1235,
+      311
+     ],
+     [
+      1213,
+      311
+     ],
+     [
+      1213,
+      371
+     ],
+     [
+      1089,
+      371
+     ],
+     [
+      1089,
+      361
+     ],
+     [
+      1036,
+      361
+     ],
+     [
+      1036,
+      315
+     ],
+     [
+      953,
+      315
+     ],
+     [
+      953,
+      371
+     ],
+     [
+      829,
+      371
+     ],
+     [
+      829,
+      361
+     ],
+     [
+      810,
+      361
+     ],
+     [
+      810,
+      299
+     ],
+     [
+      821,
+      299
+     ],
+     [
+      821,
+      282
+     ],
+     [
+      785,
+      282
+     ],
+     [
+      785,
+      244
+     ],
+     [
+      766,
+      244
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Ninth floor, set back with terraces, 96 ft 10 in",
+    "baseM": 26.2,
+    "topM": 29.5,
+    "view": "plan",
+    "ring": [
+     [
+      785,
+      150
+     ],
+     [
+      881,
+      150
+     ],
+     [
+      881,
+      164
+     ],
+     [
+      1164,
+      164
+     ],
+     [
+      1174,
+      150
+     ],
+     [
+      1223,
+      150
+     ],
+     [
+      1223,
+      292
+     ],
+     [
+      1213,
+      292
+     ],
+     [
+      1213,
+      371
+     ],
+     [
+      1101,
+      371
+     ],
+     [
+      1101,
+      361
+     ],
+     [
+      1037,
+      361
+     ],
+     [
+      1037,
+      315
+     ],
+     [
+      954,
+      315
+     ],
+     [
+      954,
+      361
+     ],
+     [
+      811,
+      361
+     ],
+     [
+      811,
+      282
+     ],
+     [
+      785,
+      282
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 29.5,
+    "topM": 33.2,
+    "view": "plan",
+    "ring": [
+     [
+      812,
+      178
+     ],
+     [
+      855,
+      178
+     ],
+     [
+      855,
+      190
+     ],
+     [
+      1196,
+      190
+     ],
+     [
+      1196,
+      265
+     ],
+     [
+      1184,
+      265
+     ],
+     [
+      1184,
+      307
+     ],
+     [
+      1097,
+      307
+     ],
+     [
+      1097,
+      314
+     ],
+     [
+      952,
+      314
+     ],
+     [
+      952,
+      333
+     ],
+     [
+      848,
+      333
+     ],
+     [
+      848,
+      293
+     ],
+     [
+      823,
+      293
+     ],
+     [
+      823,
+      282
+     ],
+     [
+      812,
+      282
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Mechanical penthouse",
+    "baseM": 33.2,
+    "topM": 35.6,
+    "view": "plan",
+    "ring": [
+     [
+      871,
+      211
+     ],
+     [
+      1163,
+      211
+     ],
+     [
+      1163,
+      313
+     ],
+     [
+      871,
+      313
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Temperance Avenue townhouses, west row",
+    "baseM": 0,
+    "topM": 9.14,
+    "view": "plan",
+    "ring": [
+     [
+      1023,
+      415
+     ],
+     [
+      1115,
+      415
+     ],
+     [
+      1115,
+      842
+     ],
+     [
+      1023,
+      842
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Temperance Avenue townhouses, east group",
+    "baseM": 0,
+    "topM": 9.14,
+    "view": "plan",
+    "ring": [
+     [
+      1185,
+      632
+     ],
+     [
+      1283,
+      632
+     ],
+     [
+      1283,
+      757
+     ],
+     [
+      1185,
+      757
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the updated plans (Ex. 28A, ZC 22-29, dated 2023-02-24): a nine-story U Street building, 96 ft 10 in to the main roof, open to the Metro plaza on the lower floors, with penthouses, and the townhouses on Temperance Avenue (30 ft). The retained rowhouse fronts on 13th Street are not modeled. Units: about 131 in the order, 146 in the city list."
+ },
+ {
+  "id": "ladybird-4330-48th-st-nw",
+  "origin": [
+   -77.09504,
+   38.94542
+  ],
+  "views": {
+   "plan": {
+    "page": "19-10/194:11",
+    "control": [
+     [
+      [
+       490,
+       168
+      ],
+      [
+       -47.2,
+       84.2
+      ]
+     ],
+     [
+      [
+       1032,
+       168
+      ],
+      [
+       46.4,
+       83.8
+      ]
+     ],
+     [
+      [
+       527,
+       730
+      ],
+      [
+       -39,
+       -13.7
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Grocery level and apartment floors 1 to 3 around a courtyard",
+    "baseM": 0,
+    "topM": 10.2,
+    "view": "plan",
+    "ring": [
+     [
+      685,
+      170
+     ],
+     [
+      818,
+      170
+     ],
+     [
+      818,
+      196
+     ],
+     [
+      898,
+      196
+     ],
+     [
+      898,
+      183
+     ],
+     [
+      975,
+      183
+     ],
+     [
+      975,
+      170
+     ],
+     [
+      1032,
+      170
+     ],
+     [
+      1032,
+      237
+     ],
+     [
+      960,
+      237
+     ],
+     [
+      960,
+      316
+     ],
+     [
+      1032,
+      316
+     ],
+     [
+      1032,
+      383
+     ],
+     [
+      960,
+      383
+     ],
+     [
+      960,
+      465
+     ],
+     [
+      1032,
+      465
+     ],
+     [
+      1032,
+      530
+     ],
+     [
+      972,
+      530
+     ],
+     [
+      972,
+      570
+     ],
+     [
+      960,
+      570
+     ],
+     [
+      960,
+      608
+     ],
+     [
+      908,
+      608
+     ],
+     [
+      908,
+      636
+     ],
+     [
+      848,
+      636
+     ],
+     [
+      848,
+      537
+     ],
+     [
+      833,
+      525
+     ],
+     [
+      555,
+      525
+     ],
+     [
+      507,
+      478
+     ],
+     [
+      507,
+      443
+     ],
+     [
+      545,
+      443
+     ],
+     [
+      545,
+      292
+     ],
+     [
+      507,
+      290
+     ],
+     [
+      507,
+      198
+     ],
+     [
+      685,
+      198
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat",
+    "holes": [
+     [
+      [
+       672,
+       312
+      ],
+      [
+       833,
+       312
+      ],
+      [
+       848,
+       330
+      ],
+      [
+       848,
+       396
+      ],
+      [
+       833,
+       410
+      ],
+      [
+       672,
+       410
+      ],
+      [
+       660,
+       396
+      ],
+      [
+       660,
+       330
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Fourth floor, set back at the Yuma Street west corner, 43.5 ft",
+    "baseM": 10.2,
+    "topM": 13.26,
+    "view": "plan",
+    "ring": [
+     [
+      685,
+      170
+     ],
+     [
+      818,
+      170
+     ],
+     [
+      818,
+      196
+     ],
+     [
+      898,
+      196
+     ],
+     [
+      898,
+      183
+     ],
+     [
+      975,
+      183
+     ],
+     [
+      975,
+      170
+     ],
+     [
+      1032,
+      170
+     ],
+     [
+      1032,
+      237
+     ],
+     [
+      960,
+      237
+     ],
+     [
+      960,
+      316
+     ],
+     [
+      1032,
+      316
+     ],
+     [
+      1032,
+      383
+     ],
+     [
+      960,
+      383
+     ],
+     [
+      960,
+      465
+     ],
+     [
+      1032,
+      465
+     ],
+     [
+      1032,
+      530
+     ],
+     [
+      972,
+      530
+     ],
+     [
+      972,
+      570
+     ],
+     [
+      960,
+      570
+     ],
+     [
+      960,
+      608
+     ],
+     [
+      908,
+      608
+     ],
+     [
+      908,
+      636
+     ],
+     [
+      848,
+      636
+     ],
+     [
+      848,
+      537
+     ],
+     [
+      833,
+      525
+     ],
+     [
+      555,
+      525
+     ],
+     [
+      507,
+      478
+     ],
+     [
+      507,
+      443
+     ],
+     [
+      545,
+      443
+     ],
+     [
+      545,
+      222
+     ],
+     [
+      685,
+      222
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat",
+    "holes": [
+     [
+      [
+       672,
+       312
+      ],
+      [
+       833,
+       312
+      ],
+      [
+       848,
+       330
+      ],
+      [
+       848,
+       396
+      ],
+      [
+       833,
+       410
+      ],
+      [
+       672,
+       410
+      ],
+      [
+       660,
+       396
+      ],
+      [
+       660,
+       330
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Penthouse apartments",
+    "baseM": 13.26,
+    "topM": 16.9,
+    "view": "plan",
+    "ring": [
+     [
+      707,
+      204
+     ],
+     [
+      798,
+      204
+     ],
+     [
+      798,
+      224
+     ],
+     [
+      898,
+      224
+     ],
+     [
+      898,
+      203
+     ],
+     [
+      938,
+      203
+     ],
+     [
+      938,
+      338
+     ],
+     [
+      970,
+      338
+     ],
+     [
+      970,
+      362
+     ],
+     [
+      938,
+      362
+     ],
+     [
+      938,
+      485
+     ],
+     [
+      968,
+      485
+     ],
+     [
+      968,
+      510
+     ],
+     [
+      938,
+      510
+     ],
+     [
+      938,
+      588
+     ],
+     [
+      869,
+      588
+     ],
+     [
+      869,
+      512
+     ],
+     [
+      600,
+      505
+     ],
+     [
+      555,
+      503
+     ],
+     [
+      530,
+      475
+     ],
+     [
+      530,
+      443
+     ],
+     [
+      565,
+      443
+     ],
+     [
+      565,
+      258
+     ],
+     [
+      707,
+      258
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse",
+    "holes": [
+     [
+      [
+       672,
+       312
+      ],
+      [
+       833,
+       312
+      ],
+      [
+       848,
+       330
+      ],
+      [
+       848,
+       396
+      ],
+      [
+       833,
+       410
+      ],
+      [
+       672,
+       410
+      ],
+      [
+       660,
+       396
+      ],
+      [
+       660,
+       330
+      ]
+     ]
+    ]
+   },
+   {
+    "name": "Five townhouses on 48th Street",
+    "baseM": 0,
+    "topM": 11.2,
+    "view": "plan",
+    "ring": [
+     [
+      935,
+      612
+     ],
+     [
+      1003,
+      612
+     ],
+     [
+      1003,
+      724
+     ],
+     [
+      1030,
+      724
+     ],
+     [
+      1030,
+      752
+     ],
+     [
+      962,
+      752
+     ],
+     [
+      962,
+      724
+     ],
+     [
+      935,
+      724
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the applicant's hearing presentation (Ex. 194, ZC 19-10, plans dated 2019-09-17): apartments over a grocery around a pool courtyard, with pavilions and small courts facing 48th Street, a penthouse, and five townhouses at the south end. The plans are placed by matching the property lines and the neighboring PNC Bank. Heights are measured from the 48th Street curb; the grade falls to the west, where more of the grocery level shows than is drawn here. The order says about 219 units; the permit and the pipeline list say 234 (234 modeled). The order date and the status date should be confirmed.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      490,
+      168
+     ],
+     [
+      1032,
+      168
+     ],
+     [
+      1032,
+      835
+     ],
+     [
+      750,
+      548
+     ],
+     [
+      500,
+      546
+     ],
+     [
+      490,
+      530
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "6th-street-jbg-gallaudet",
+  "origin": [
+   -76.99735,
+   38.90801
+  ],
+  "views": {
+   "plan": {
+    "page": "15-24C/27A1:6",
+    "control": [
+     [
+      [
+       631,
+       362
+      ],
+      [
+       -50.4,
+       70.7
+      ]
+     ],
+     [
+      [
+       816,
+       546
+      ],
+      [
+       69.6,
+       106.5
+      ]
+     ],
+     [
+      [
+       314,
+       537
+      ],
+      [
+       -48.2,
+       -101.5
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Parcel 3 shops, north of Tapscott Street",
+    "baseM": 0,
+    "topM": 5.2,
+    "view": "plan",
+    "ring": [
+     [
+      597,
+      362
+     ],
+     [
+      597,
+      542.6587999999999
+     ],
+     [
+      546.6672,
+      542.6587999999999
+     ],
+     [
+      546.6672,
+      362
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Parcel 3 shops and lobby, south of Tapscott Street",
+    "baseM": 0,
+    "topM": 5.2,
+    "view": "plan",
+    "ring": [
+     [
+      515.2092,
+      363.498
+     ],
+     [
+      515.2092,
+      542.0596
+     ],
+     [
+      392.9724,
+      542.0596
+     ],
+     [
+      392.3732,
+      491.12760000000003
+     ],
+     [
+      466.37440000000004,
+      491.12760000000003
+     ],
+     [
+      464.8764,
+      400.948
+     ],
+     [
+      452.2932,
+      400.948
+     ],
+     [
+      451.694,
+      364.3968
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Parcel 3 apartment floors 2 to 11, 120 ft",
+    "baseM": 5.2,
+    "topM": 36.6,
+    "view": "plan",
+    "ring": [
+     [
+      597,
+      362
+     ],
+     [
+      597,
+      542.6587999999999
+     ],
+     [
+      546.6672,
+      542.6587999999999
+     ],
+     [
+      546.6672,
+      394.3568
+     ],
+     [
+      515.2092,
+      394.3568
+     ],
+     [
+      515.2092,
+      542.0596
+     ],
+     [
+      392.9724,
+      542.0596
+     ],
+     [
+      392.3732,
+      491.12760000000003
+     ],
+     [
+      466.37440000000004,
+      491.12760000000003
+     ],
+     [
+      464.8764,
+      400.948
+     ],
+     [
+      452.2932,
+      400.948
+     ],
+     [
+      451.694,
+      364.3968
+     ],
+     [
+      515.2092,
+      363.498
+     ],
+     [
+      515.2092,
+      372.486
+     ],
+     [
+      546.6672,
+      372.486
+     ],
+     [
+      546.6672,
+      362
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Parcel 3 bridge over Tapscott Street",
+    "baseM": 8.9,
+    "topM": 12,
+    "view": "plan",
+    "ring": [
+     [
+      546.6672,
+      513.298
+     ],
+     [
+      546.6672,
+      522.2860000000001
+     ],
+     [
+      515.2092,
+      522.2860000000001
+     ],
+     [
+      515.2092,
+      513.298
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Parcel 3 penthouse, north",
+    "baseM": 36.6,
+    "topM": 40.2,
+    "view": "plan",
+    "ring": [
+     [
+      587.7124,
+      373.984
+     ],
+     [
+      587.7124,
+      532.7719999999999
+     ],
+     [
+      552.6592,
+      532.7719999999999
+     ],
+     [
+      552.6592,
+      373.984
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Parcel 3 penthouse, south",
+    "baseM": 36.6,
+    "topM": 40.2,
+    "view": "plan",
+    "ring": [
+     [
+      509.2172,
+      373.984
+     ],
+     [
+      509.2172,
+      532.7719999999999
+     ],
+     [
+      401.36120000000005,
+      532.7719999999999
+     ],
+     [
+      401.36120000000005,
+      501.31399999999996
+     ],
+     [
+      473.2652,
+      501.31399999999996
+     ],
+     [
+      473.2652,
+      373.984
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Parcel 4 apartments over shops, 120 ft",
+    "baseM": 0,
+    "topM": 36.6,
+    "view": "plan",
+    "ring": [
+     [
+      816,
+      371
+     ],
+     [
+      840,
+      371
+     ],
+     [
+      840,
+      361
+     ],
+     [
+      891,
+      361
+     ],
+     [
+      891,
+      407
+     ],
+     [
+      949,
+      407
+     ],
+     [
+      949,
+      361
+     ],
+     [
+      998,
+      361
+     ],
+     [
+      998,
+      552
+     ],
+     [
+      949,
+      552
+     ],
+     [
+      949,
+      464
+     ],
+     [
+      892,
+      464
+     ],
+     [
+      892,
+      549
+     ],
+     [
+      839,
+      549
+     ],
+     [
+      839,
+      419
+     ],
+     [
+      816,
+      419
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Parcel 4 penthouse",
+    "baseM": 36.6,
+    "topM": 40,
+    "view": "plan",
+    "ring": [
+     [
+      989.09,
+      370.009
+     ],
+     [
+      989.09,
+      402.496
+     ],
+     [
+      984.5,
+      402.496
+     ],
+     [
+      984.5,
+      510.331
+     ],
+     [
+      989.09,
+      510.331
+     ],
+     [
+      989.09,
+      543.364
+     ],
+     [
+      957.23,
+      543.364
+     ],
+     [
+      958.04,
+      462.55600000000004
+     ],
+     [
+      951.29,
+      462.55600000000004
+     ],
+     [
+      951.29,
+      459.28
+     ],
+     [
+      882.44,
+      459.28
+     ],
+     [
+      882.44,
+      518.521
+     ],
+     [
+      861.38,
+      518.521
+     ],
+     [
+      861.38,
+      481.666
+     ],
+     [
+      851.93,
+      481.666
+     ],
+     [
+      851.93,
+      411.505
+     ],
+     [
+      867.59,
+      411.505
+     ],
+     [
+      867.59,
+      404.407
+     ],
+     [
+      882.44,
+      404.407
+     ],
+     [
+      882.44,
+      422.971
+     ],
+     [
+      957.23,
+      422.971
+     ],
+     [
+      957.23,
+      370.009
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Building 2A1, shops and university base",
+    "baseM": 0,
+    "topM": 7,
+    "view": "plan",
+    "ring": [
+     [
+      296,
+      598
+     ],
+     [
+      380.36,
+      598
+     ],
+     [
+      380.36,
+      692.62
+     ],
+     [
+      296,
+      692.62
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 2A1 apartments, 65 ft",
+    "baseM": 7,
+    "topM": 19.8,
+    "view": "plan",
+    "ring": [
+     [
+      296,
+      598
+     ],
+     [
+      380.36,
+      598
+     ],
+     [
+      380.36,
+      643.885
+     ],
+     [
+      342.17,
+      643.885
+     ],
+     [
+      342.17,
+      674.095
+     ],
+     [
+      296,
+      674.095
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 2A2, shops and university base",
+    "baseM": 0,
+    "topM": 7,
+    "view": "plan",
+    "ring": [
+     [
+      404.87,
+      598
+     ],
+     [
+      503.48,
+      598
+     ],
+     [
+      503.48,
+      692.62
+     ],
+     [
+      404.87,
+      692.62
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 2A2 apartments, 65 ft",
+    "baseM": 7,
+    "topM": 19.8,
+    "view": "plan",
+    "ring": [
+     [
+      404.87,
+      598
+     ],
+     [
+      503.48,
+      598
+     ],
+     [
+      503.48,
+      674.095
+     ],
+     [
+      457.025,
+      674.095
+     ],
+     [
+      457.025,
+      643.885
+     ],
+     [
+      404.87,
+      643.885
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Bridge between 2A1 and 2A2",
+    "baseM": 7,
+    "topM": 10.2,
+    "view": "plan",
+    "ring": [
+     [
+      380.36,
+      618.805
+     ],
+     [
+      404.87,
+      618.805
+     ],
+     [
+      404.87,
+      635.905
+     ],
+     [
+      380.36,
+      635.905
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 2B, 70 ft",
+    "baseM": 0,
+    "topM": 21.3,
+    "view": "plan",
+    "ring": [
+     [
+      535.97,
+      598.57
+     ],
+     [
+      591.545,
+      598.57
+     ],
+     [
+      591.545,
+      692.62
+     ],
+     [
+      535.97,
+      692.62
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "2A1 penthouse",
+    "baseM": 19.8,
+    "topM": 23.3,
+    "view": "plan",
+    "ring": [
+     [
+      303.695,
+      605.98
+     ],
+     [
+      372.38,
+      605.98
+     ],
+     [
+      372.38,
+      636.19
+     ],
+     [
+      334.475,
+      636.19
+     ],
+     [
+      334.475,
+      666.115
+     ],
+     [
+      303.695,
+      666.115
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "2A2 penthouse",
+    "baseM": 19.8,
+    "topM": 23.3,
+    "view": "plan",
+    "ring": [
+     [
+      412.565,
+      605.98
+     ],
+     [
+      495.78499999999997,
+      605.98
+     ],
+     [
+      495.78499999999997,
+      666.115
+     ],
+     [
+      465.005,
+      666.115
+     ],
+     [
+      465.005,
+      636.19
+     ],
+     [
+      412.565,
+      636.19
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "2B penthouse",
+    "baseM": 21.3,
+    "topM": 27,
+    "view": "plan",
+    "ring": [
+     [
+      543.665,
+      605.98
+     ],
+     [
+      584.135,
+      605.98
+     ],
+     [
+      584.135,
+      684.0699999999999
+     ],
+     [
+      543.665,
+      684.0699999999999
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the second-stage plans for Parcel 2 (Ex. 49G) and Parcel 3 (Ex. 36A and 49H), ZC 15-24B, and Parcel 4 (Ex. 27A, ZC 15-24C, dated 2023-02-27): 11 to 12 story buildings at 120 ft on Parcels 3 and 4, and three buildings of 65 to 70 ft on Parcel 2 across 6th Street. The plans are placed by matching Union Market, its north building and 550 Morse Street. Balconies are not modeled and Parcel 4 is simplified at ground level. Parcel 1 (a university building) is not shown. About 1,487 apartments in all; the orders allow plus or minus 10%. The city's affordable housing list repeats this project as a separate entry, which is not added.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      394,
+      364
+     ],
+     [
+      596,
+      364
+     ],
+     [
+      596,
+      541
+     ],
+     [
+      394,
+      541
+     ]
+    ]
+   },
+   {
+    "view": "plan",
+    "ring": [
+     [
+      817,
+      362
+     ],
+     [
+      997,
+      362
+     ],
+     [
+      997,
+      551
+     ],
+     [
+      817,
+      551
+     ]
+    ]
+   },
+   {
+    "view": "plan",
+    "ring": [
+     [
+      297,
+      597
+     ],
+     [
+      591,
+      597
+     ],
+     [
+      591,
+      695
+     ],
+     [
+      297,
+      695
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "5151-wisconsin-pud-building",
+  "origin": [
+   -77.0832,
+   38.9566
+  ],
+  "views": {
+   "plan": {
+    "page": "24-12/23A2:6",
+    "control": [
+     [
+      [
+       814,
+       708
+      ],
+      [
+       39,
+       -57.2
+      ]
+     ],
+     [
+      [
+       626,
+       708
+      ],
+      [
+       8.2,
+       -57.4
+      ]
+     ],
+     [
+      [
+       399,
+       708
+      ],
+      [
+       -30.3,
+       -57
+      ]
+     ]
+    ],
+    "crop": [
+     0.02,
+     0.03,
+     0.98,
+     0.9
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Apartments, four floors with three courtyards",
+    "baseM": 0,
+    "topM": 15.3,
+    "view": "plan",
+    "ring": [
+     [
+      918,
+      170
+     ],
+     [
+      1117,
+      170
+     ],
+     [
+      1117,
+      265
+     ],
+     [
+      1042,
+      265
+     ],
+     [
+      1042,
+      320
+     ],
+     [
+      1117,
+      320
+     ],
+     [
+      1117,
+      414
+     ],
+     [
+      1042,
+      414
+     ],
+     [
+      1042,
+      470
+     ],
+     [
+      1117,
+      470
+     ],
+     [
+      1117,
+      566
+     ],
+     [
+      1042,
+      566
+     ],
+     [
+      1042,
+      622
+     ],
+     [
+      1117,
+      622
+     ],
+     [
+      1117,
+      710
+     ],
+     [
+      918,
+      710
+     ],
+     [
+      918,
+      640
+     ],
+     [
+      909,
+      640
+     ],
+     [
+      909,
+      290
+     ],
+     [
+      918,
+      290
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Roof screen",
+    "baseM": 15.3,
+    "topM": 17.7,
+    "view": "plan",
+    "ring": [
+     [
+      948,
+      251
+     ],
+     [
+      990,
+      251
+     ],
+     [
+      990,
+      640
+     ],
+     [
+      948,
+      640
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Amenity room, elevator and stair",
+    "baseM": 15.3,
+    "topM": 18.1,
+    "view": "plan",
+    "ring": [
+     [
+      952,
+      645
+     ],
+     [
+      1076,
+      645
+     ],
+     [
+      1076,
+      678
+     ],
+     [
+      952,
+      678
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the second-stage plans (ZC 24-12, Ex. 23A2, 2025): four floors to 50 ft with three courtyards opening to 42nd Street, a roof screen and a small penthouse at the south end. Pitched roof details are not modeled. The second building on the Fox 5 lot; placed by matching the existing buildings that stay.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      885,
+      168
+     ],
+     [
+      1137,
+      168
+     ],
+     [
+      1137,
+      710
+     ],
+     [
+      885,
+      710
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fox-5-redevelopment-5151-wisconsin-ave-nw",
+  "origin": [
+   -77.0832,
+   38.9566
+  ],
+  "views": {
+   "plan": {
+    "page": "24-12/23A2:6",
+    "control": [
+     [
+      [
+       814,
+       708
+      ],
+      [
+       39,
+       -57.2
+      ]
+     ],
+     [
+      [
+       626,
+       708
+      ],
+      [
+       8.2,
+       -57.4
+      ]
+     ],
+     [
+      [
+       399,
+       708
+      ],
+      [
+       -30.3,
+       -57
+      ]
+     ]
+    ],
+    "crop": [
+     0.02,
+     0.03,
+     0.98,
+     0.9
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Apartments over shops and lobby, six floors",
+    "baseM": 0,
+    "topM": 20.7,
+    "view": "plan",
+    "ring": [
+     [
+      419,
+      162.6
+     ],
+     [
+      466.5,
+      151.9
+     ],
+     [
+      826.6,
+      152.7
+     ],
+     [
+      859.1,
+      195.5
+     ],
+     [
+      859.1,
+      404.1
+     ],
+     [
+      806.9,
+      425
+     ],
+     [
+      745.5,
+      448.8
+     ],
+     [
+      727.7,
+      401.3
+     ],
+     [
+      727.7,
+      290.5
+     ],
+     [
+      737.6,
+      289.7
+     ],
+     [
+      737.6,
+      276.6
+     ],
+     [
+      703.9,
+      276.6
+     ],
+     [
+      703.9,
+      279.8
+     ],
+     [
+      605,
+      279.8
+     ],
+     [
+      605,
+      270.7
+     ],
+     [
+      559.5,
+      270.7
+     ],
+     [
+      581.2,
+      296.4
+     ],
+     [
+      609,
+      324.1
+     ],
+     [
+      654.5,
+      446.8
+     ],
+     [
+      670.3,
+      486.4
+     ],
+     [
+      557.5,
+      526
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse floor",
+    "baseM": 20.7,
+    "topM": 24.4,
+    "view": "plan",
+    "ring": [
+     [
+      442.7,
+      182.4
+     ],
+     [
+      820.7,
+      183.2
+     ],
+     [
+      834.6,
+      200.2
+     ],
+     [
+      834.6,
+      410.4
+     ],
+     [
+      745.5,
+      446
+     ],
+     [
+      730.1,
+      401.3
+     ],
+     [
+      730.1,
+      278.2
+     ],
+     [
+      703.9,
+      272.7
+     ],
+     [
+      605,
+      272.7
+     ],
+     [
+      559.5,
+      268.7
+     ],
+     [
+      583.6,
+      297.2
+     ],
+     [
+      611.3,
+      324.9
+     ],
+     [
+      656.5,
+      447.6
+     ],
+     [
+      661.2,
+      483.2
+     ],
+     [
+      562.2,
+      522
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the roof plan filed in ZC 24-12 (Ex. 23A2, 2025), which shows this building (BZA 20638) next to the second one, with heights from the section in BZA 20638 (Ex. 28A, 2022): six floors to a parapet about 68 ft above the Wisconsin Avenue side and a set-back penthouse to 80 ft. The plan is placed by matching the existing buildings that stay. The 126-unit Garrison Street building on the same lot is a separate entry. Units: 210 in the board order and permit, 177 in an earlier filing. Approved: the 2025 aerial photo shows the old office building still standing and no construction permit beyond soil drilling and extensions was found. UrbanTurf (April 2026) and the city list disagree on status, so demolition after the photo cannot be ruled out.",
+  "heightFt": 68
+ },
+ {
+  "id": "benning-road-metro-4435-benning-rd-ne",
+  "origin": [
+   -76.93913,
+   38.89116
+  ],
+  "views": {
+   "plan": {
+    "page": "22-08/23A1:13",
+    "control": [
+     [
+      [
+       101,
+       145
+      ],
+      [
+       -25.7,
+       36.4
+      ]
+     ],
+     [
+      [
+       1137,
+       91
+      ],
+      [
+       33.4,
+       -6.3
+      ]
+     ],
+     [
+      [
+       1063,
+       705
+      ],
+      [
+       1.8,
+       -36.7
+      ]
+     ],
+     [
+      [
+       434,
+       697
+      ],
+      [
+       -32.6,
+       -11
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor: lobby, offices and parking",
+    "baseM": 0,
+    "topM": 4.6,
+    "view": "plan",
+    "ring": [
+     [
+      236,
+      325
+     ],
+     [
+      1068,
+      308
+     ],
+     [
+      1050,
+      690
+     ],
+     [
+      434,
+      688
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment floors 2 to 9, court facing Benning Road",
+    "baseM": 4.6,
+    "topM": 28.5,
+    "view": "plan",
+    "ring": [
+     [
+      236,
+      317
+     ],
+     [
+      554,
+      306
+     ],
+     [
+      610,
+      397
+     ],
+     [
+      815,
+      397
+     ],
+     [
+      820,
+      299
+     ],
+     [
+      1069,
+      289
+     ],
+     [
+      1050,
+      690
+     ],
+     [
+      434,
+      687
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse floor",
+    "baseM": 28.5,
+    "topM": 31.5,
+    "view": "plan",
+    "ring": [
+     [
+      330,
+      369
+     ],
+     [
+      525,
+      360
+     ],
+     [
+      573,
+      442
+     ],
+     [
+      813,
+      442
+     ],
+     [
+      815,
+      349
+     ],
+     [
+      1012,
+      340
+     ],
+     [
+      977,
+      632
+     ],
+     [
+      490,
+      632
+     ],
+     [
+      424,
+      519
+     ],
+     [
+      440,
+      511
+     ],
+     [
+      372,
+      450
+     ],
+     [
+      382,
+      444
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Elevator and mechanical enclosure",
+    "baseM": 31.5,
+    "topM": 34.1,
+    "view": "plan",
+    "ring": [
+     [
+      570,
+      474
+     ],
+     [
+      782,
+      474
+     ],
+     [
+      782,
+      575
+     ],
+     [
+      570,
+      575
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the revised plans (ZC 22-08, Ex. 23A1, 2022): a ground floor, eight floors above it around a court facing Benning Road, and a set-back penthouse. Height 93 ft 6 in plus an 18 ft 4 in penthouse, 109 units all affordable at 30, 50 and 80% MFI, from the order; 9 stories from the permit and the press. The plan is placed by fitting its property lines to the current lot 5085 0074."
+ },
+ {
+  "id": "dance-loft-4618-14th-st-nw",
+  "origin": [
+   -77.03343,
+   38.94666
+  ],
+  "views": {
+   "plan": {
+    "page": "21-18/795A:3",
+    "control": [
+     [
+      [
+       1147,
+       640
+      ],
+      [
+       45.2,
+       -19.6
+      ]
+     ],
+     [
+      [
+       283,
+       640
+      ],
+      [
+       -43.2,
+       -19.2
+      ]
+     ],
+     [
+      [
+       1147,
+       328
+      ],
+      [
+       45.5,
+       13.3
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor: grocery, lobby, theater and parking",
+    "baseM": 0,
+    "topM": 6.1,
+    "view": "plan",
+    "ring": [
+     [
+      283,
+      350
+     ],
+     [
+      915,
+      350
+     ],
+     [
+      915,
+      330
+     ],
+     [
+      1147,
+      330
+     ],
+     [
+      1147,
+      640
+     ],
+     [
+      283,
+      640
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment floors 2 to 5",
+    "baseM": 6.1,
+    "topM": 20.3,
+    "view": "plan",
+    "ring": [
+     [
+      326,
+      402
+     ],
+     [
+      958,
+      402
+     ],
+     [
+      958,
+      332
+     ],
+     [
+      1147,
+      332
+     ],
+     [
+      1147,
+      638
+     ],
+     [
+      950,
+      638
+     ],
+     [
+      950,
+      590
+     ],
+     [
+      326,
+      590
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse floor",
+    "baseM": 20.3,
+    "topM": 23.4,
+    "view": "plan",
+    "ring": [
+     [
+      361,
+      435
+     ],
+     [
+      993,
+      435
+     ],
+     [
+      993,
+      365
+     ],
+     [
+      1114,
+      365
+     ],
+     [
+      1114,
+      602
+     ],
+     [
+      993,
+      602
+     ],
+     [
+      993,
+      553
+     ],
+     [
+      361,
+      553
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Elevator overrun",
+    "baseM": 23.4,
+    "topM": 24,
+    "view": "plan",
+    "ring": [
+     [
+      958,
+      455
+     ],
+     [
+      1040,
+      455
+     ],
+     [
+      1040,
+      485
+     ],
+     [
+      958,
+      485
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the plans and sections filed after the hearing (ZC 21-18, Ex. 795A, 2022): a ground floor covering the site, four set-back floors above it and a penthouse, with 66 ft 8 in to the roof. Grade rises to the west and is not modeled. The plan is placed by fitting its property lines to the old block and its neighbors. A grocery store fronts 14th Street, replacing a one- to three-story dance studio and retail block. No permit or construction news found.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      283,
+      350
+     ],
+     [
+      915,
+      350
+     ],
+     [
+      915,
+      330
+     ],
+     [
+      1147,
+      330
+     ],
+     [
+      1147,
+      640
+     ],
+     [
+      283,
+      640
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "congress-heights-metro-residential",
+  "origin": [
+   -76.98803,
+   38.84449
+  ],
+  "views": {
+   "plan": {
+    "page": "13-08D/02C:22",
+    "control": [
+     [
+      [
+       352,
+       251
+      ],
+      [
+       -29.8,
+       7.3
+      ]
+     ],
+     [
+      [
+       1447,
+       251
+      ],
+      [
+       28.7,
+       27.55
+      ]
+     ]
+    ],
+    "crop": [
+     0.54,
+     0.13,
+     0.95,
+     0.66
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Apartments over ground floor shops, courtyard facing south",
+    "baseM": 0,
+    "topM": 27.4,
+    "view": "plan",
+    "ring": [
+     [
+      360,
+      275
+     ],
+     [
+      1072,
+      275
+     ],
+     [
+      1085,
+      292
+     ],
+     [
+      1112,
+      285
+     ],
+     [
+      1150,
+      292
+     ],
+     [
+      1178,
+      315
+     ],
+     [
+      1192,
+      350
+     ],
+     [
+      1188,
+      385
+     ],
+     [
+      1178,
+      405
+     ],
+     [
+      1178,
+      770
+     ],
+     [
+      1300,
+      770
+     ],
+     [
+      1372,
+      1090
+     ],
+     [
+      840,
+      1090
+     ],
+     [
+      840,
+      645
+     ],
+     [
+      690,
+      650
+     ],
+     [
+      560,
+      607
+     ],
+     [
+      450,
+      1090
+     ],
+     [
+      118,
+      975
+     ],
+     [
+      355,
+      285
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Ground floor under the courtyard",
+    "baseM": 0,
+    "topM": 4.2,
+    "view": "plan",
+    "ring": [
+     [
+      560,
+      607
+     ],
+     [
+      690,
+      650
+     ],
+     [
+      840,
+      645
+     ],
+     [
+      840,
+      1090
+     ],
+     [
+      450,
+      1090
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 27.4,
+    "topM": 32.3,
+    "view": "plan",
+    "ring": [
+     [
+      440,
+      490
+     ],
+     [
+      1018,
+      492
+     ],
+     [
+      1018,
+      622
+     ],
+     [
+      935,
+      622
+     ],
+     [
+      935,
+      600
+     ],
+     [
+      440,
+      600
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "West stair and mechanical room",
+    "baseM": 27.4,
+    "topM": 30.5,
+    "view": "plan",
+    "ring": [
+     [
+      300,
+      752
+     ],
+     [
+      380,
+      785
+     ],
+     [
+      340,
+      880
+     ],
+     [
+      262,
+      845
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "South-east stair and mechanical room",
+    "baseM": 27.4,
+    "topM": 30.5,
+    "view": "plan",
+    "ring": [
+     [
+      1058,
+      845
+     ],
+     [
+      1180,
+      845
+     ],
+     [
+      1180,
+      902
+     ],
+     [
+      1058,
+      902
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the modified plans (ZC 13-08D, Ex. 2C, dated 2023-12-01): nine floors to 90 ft around a courtyard facing south, a rounded corner beside the Metro entrance and a small penthouse. Placed by fitting the plan's property line to Alabama Avenue and 13th Street on the current lot. Only the residential building; the approved eight-story office building next to it is not modeled.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      352,
+      251
+     ],
+     [
+      1335,
+      251
+     ],
+     [
+      1400,
+      555
+     ],
+     [
+      1290,
+      670
+     ],
+     [
+      1385,
+      1090
+     ],
+     [
+      1260,
+      1205
+     ],
+     [
+      20,
+      1205
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "301-m-st-sw-north-tower",
+  "origin": [
+   -77.015,
+   38.877
+  ],
+  "views": {
+   "plan": {
+    "page": "12-14/41A3:10",
+    "control": [
+     [
+      [
+       906,
+       269
+      ],
+      [
+       -95,
+       82
+      ]
+     ],
+     [
+      [
+       1011,
+       625
+      ],
+      [
+       -34,
+       100.2
+      ]
+     ],
+     [
+      [
+       451,
+       269
+      ],
+      [
+       -95,
+       3.5
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "North Tower, eleven floors",
+    "baseM": 0,
+    "topM": 33.5,
+    "view": "plan",
+    "ring": [
+     [
+      1147,
+      277
+     ],
+     [
+      1256,
+      277
+     ],
+     [
+      1256,
+      300
+     ],
+     [
+      1274,
+      300
+     ],
+     [
+      1274,
+      585
+     ],
+     [
+      1256,
+      585
+     ],
+     [
+      1256,
+      616
+     ],
+     [
+      1147,
+      616
+     ],
+     [
+      1147,
+      585
+     ],
+     [
+      1130,
+      585
+     ],
+     [
+      1130,
+      300
+     ],
+     [
+      1147,
+      300
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "West end bay, nine floors",
+    "baseM": 0,
+    "topM": 27.3,
+    "view": "plan",
+    "ring": [
+     [
+      1147,
+      268
+     ],
+     [
+      1256,
+      268
+     ],
+     [
+      1256,
+      277
+     ],
+     [
+      1147,
+      277
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "East end bay, nine floors",
+    "baseM": 0,
+    "topM": 27.3,
+    "view": "plan",
+    "ring": [
+     [
+      1147,
+      616
+     ],
+     [
+      1256,
+      616
+     ],
+     [
+      1256,
+      625
+     ],
+     [
+      1147,
+      625
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Porte cochere",
+    "baseM": 0,
+    "topM": 4.5,
+    "view": "plan",
+    "ring": [
+     [
+      1149,
+      240
+     ],
+     [
+      1256,
+      240
+     ],
+     [
+      1256,
+      268
+     ],
+     [
+      1149,
+      268
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Glass link to the existing building",
+    "baseM": 0,
+    "topM": 4.5,
+    "view": "plan",
+    "ring": [
+     [
+      1010,
+      428
+     ],
+     [
+      1130,
+      428
+     ],
+     [
+      1130,
+      468
+     ],
+     [
+      1010,
+      468
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Roof screen, west",
+    "baseM": 33.5,
+    "topM": 38.1,
+    "view": "plan",
+    "ring": [
+     [
+      1176,
+      297
+     ],
+     [
+      1228,
+      297
+     ],
+     [
+      1228,
+      388
+     ],
+     [
+      1176,
+      388
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Penthouse, middle",
+    "baseM": 33.5,
+    "topM": 39.2,
+    "view": "plan",
+    "ring": [
+     [
+      1180,
+      388
+     ],
+     [
+      1210,
+      388
+     ],
+     [
+      1210,
+      505
+     ],
+     [
+      1180,
+      505
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Roof screen, east",
+    "baseM": 33.5,
+    "topM": 38.1,
+    "view": "plan",
+    "ring": [
+     [
+      1176,
+      505
+     ],
+     [
+      1228,
+      505
+     ],
+     [
+      1228,
+      598
+     ],
+     [
+      1176,
+      598
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the revised plans (ZC 12-14, Ex. 41A, dated 2013-09-17): eleven floors to 110 ft, a penthouse to 18 ft 6 in above the roof, a porte cochere and a one-story glass link to the existing apartment building. Placed by matching the two existing buildings that stay. The South Tower is not modeled, and later changes (ZC 12-14F) were not checked against these plans.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      1127,
+      238
+     ],
+     [
+      1283,
+      238
+     ],
+     [
+      1283,
+      628
+     ],
+     [
+      1127,
+      628
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "mcmillan-parcel-4",
+  "origin": [
+   -77.00975,
+   38.92479
+  ],
+  "views": {
+   "plan": {
+    "page": "13-14E/03F:3",
+    "control": [
+     [
+      [
+       499,
+       237
+      ],
+      [
+       -35.1,
+       51.4
+      ]
+     ],
+     [
+      [
+       951,
+       237
+      ],
+      [
+       41.6,
+       51.4
+      ]
+     ],
+     [
+      [
+       951,
+       839
+      ],
+      [
+       41.6,
+       -50.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Grocery and retail base, north part",
+    "baseM": 0,
+    "topM": 8.7,
+    "view": "plan",
+    "ring": [
+     [
+      512,
+      243
+     ],
+     [
+      902,
+      243
+     ],
+     [
+      902,
+      610
+     ],
+     [
+      512,
+      610
+     ]
+    ],
+    "use": "retail",
+    "roof": "flat"
+   },
+   {
+    "name": "Retail, lobby and loading base, south part",
+    "baseM": 0,
+    "topM": 5.4,
+    "view": "plan",
+    "ring": [
+     [
+      512,
+      610
+     ],
+     [
+      902,
+      610
+     ],
+     [
+      902,
+      825
+     ],
+     [
+      512,
+      825
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "South wing, lower floors",
+    "baseM": 5.4,
+    "topM": 8.7,
+    "view": "plan",
+    "ring": [
+     [
+      512,
+      610
+     ],
+     [
+      640,
+      610
+     ],
+     [
+      640,
+      707
+     ],
+     [
+      902,
+      707
+     ],
+     [
+      902,
+      825
+     ],
+     [
+      512,
+      825
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment wings around two courts, 84 ft",
+    "baseM": 8.7,
+    "topM": 25.6,
+    "view": "plan",
+    "ring": [
+     [
+      512,
+      279
+     ],
+     [
+      902,
+      279
+     ],
+     [
+      902,
+      392
+     ],
+     [
+      640,
+      392
+     ],
+     [
+      640,
+      493
+     ],
+     [
+      902,
+      493
+     ],
+     [
+      902,
+      610
+     ],
+     [
+      640,
+      610
+     ],
+     [
+      640,
+      707
+     ],
+     [
+      902,
+      707
+     ],
+     [
+      902,
+      825
+     ],
+     [
+      512,
+      825
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "West penthouse",
+    "baseM": 25.6,
+    "topM": 29.9,
+    "view": "plan",
+    "ring": [
+     [
+      547,
+      304
+     ],
+     [
+      624,
+      304
+     ],
+     [
+      624,
+      365
+     ],
+     [
+      599,
+      365
+     ],
+     [
+      599,
+      708
+     ],
+     [
+      589,
+      708
+     ],
+     [
+      589,
+      740
+     ],
+     [
+      584,
+      740
+     ],
+     [
+      584,
+      762
+     ],
+     [
+      547,
+      762
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "North wing penthouse",
+    "baseM": 25.6,
+    "topM": 29.9,
+    "view": "plan",
+    "ring": [
+     [
+      722,
+      304
+     ],
+     [
+      876,
+      304
+     ],
+     [
+      876,
+      368
+     ],
+     [
+      722,
+      368
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Middle wing penthouse",
+    "baseM": 25.6,
+    "topM": 29.9,
+    "view": "plan",
+    "ring": [
+     [
+      722,
+      519
+     ],
+     [
+      876,
+      519
+     ],
+     [
+      876,
+      583
+     ],
+     [
+      722,
+      583
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "South wing penthouse",
+    "baseM": 25.6,
+    "topM": 29.9,
+    "view": "plan",
+    "ring": [
+     [
+      822,
+      733
+     ],
+     [
+      876,
+      733
+     ],
+     [
+      876,
+      798
+     ],
+     [
+      822,
+      798
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Elevator overrun",
+    "baseM": 25.6,
+    "topM": 31.2,
+    "view": "plan",
+    "ring": [
+     [
+      589,
+      708
+     ],
+     [
+      617,
+      708
+     ],
+     [
+      617,
+      740
+     ],
+     [
+      589,
+      740
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Massing is traced from the Parcel 4 modification plans approved in ZC 13-14E (Ex. 3F, dated 2024-11-27): an E-shaped building with three wings toward North Capitol Street on a grocery and retail base, 84 ft to the roof. The order allows 324 apartments plus or minus 10% and moves the senior units to Parcel 2; the earlier approval had about 281 units at 78 ft 8 in. Placed by fitting the zoning diagram's lot boundary to the current lot. Balconies are not modeled.",
+  "heightFt": 84,
+  "stories": 7,
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      499,
+      237
+     ],
+     [
+      951,
+      237
+     ],
+     [
+      951,
+      839
+     ],
+     [
+      499,
+      839
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "145-kennedy-st-nw",
+  "origin": [
+   -77.01335,
+   38.95684
+  ],
+  "views": {
+   "plan": {
+    "page": "22-14/18B1:14",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       529,
+       181
+      ],
+      [
+       -17.2,
+       17.3
+      ]
+     ],
+     [
+      [
+       1037,
+       181
+      ],
+      [
+       17.9,
+       17.3
+      ]
+     ],
+     [
+      [
+       1037,
+       690
+      ],
+      [
+       17.9,
+       -17.8
+      ]
+     ],
+     [
+      [
+       529,
+       690
+      ],
+      [
+       -17.1,
+       -17.8
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Five-story building",
+    "baseM": 0,
+    "topM": 18.36,
+    "view": "plan",
+    "ring": [
+     [
+      600,
+      186
+     ],
+     [
+      856,
+      186
+     ],
+     [
+      856,
+      320
+     ],
+     [
+      923,
+      320
+     ],
+     [
+      923,
+      296
+     ],
+     [
+      967,
+      296
+     ],
+     [
+      967,
+      620
+     ],
+     [
+      600,
+      620
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Rooftop equipment screen",
+    "baseM": 18.36,
+    "topM": 20.2,
+    "view": "plan",
+    "ring": [
+     [
+      703,
+      413
+     ],
+     [
+      875,
+      413
+     ],
+     [
+      875,
+      524
+     ],
+     [
+      703,
+      524
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. New five-story building with about 36 all-affordable units and 5,500 sf for the fraternity's headquarters. The city list says 61 units; the order and both permits say 36, so 36 is modeled. The lot (13,225 sf) is current lot 3390 0121 and matches the order. Massing is traced from the July 2022 roof plan (Ex. 18B): one five-story block set back 15 ft from the streets and alley, with a low equipment screen. Balconies are not modeled and the screen height is assumed. Raze and crane permits exist but no report of work starting was found, so the status stays approved."
+ },
+ {
+  "id": "wagner-senior-2419-25th-st-se",
+  "origin": [
+   -76.97044,
+   38.85908
+  ],
+  "views": {
+   "plan": {
+    "page": "20-09/30A2:6",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       451,
+       283
+      ],
+      [
+       -33.4,
+       16.7
+      ]
+     ],
+     [
+      [
+       452,
+       578
+      ],
+      [
+       -35.2,
+       -13.7
+      ]
+     ],
+     [
+      [
+       1040,
+       578
+      ],
+      [
+       25.2,
+       -18.7
+      ]
+     ],
+     [
+      [
+       1022,
+       283
+      ],
+      [
+       25.8,
+       11.9
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "East block, five stories",
+    "baseM": 0,
+    "topM": 16.76,
+    "view": "plan",
+    "ring": [
+     [
+      842,
+      328
+     ],
+     [
+      1019,
+      328
+     ],
+     [
+      1019,
+      546
+     ],
+     [
+      842,
+      546
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Middle block",
+    "baseM": 0,
+    "topM": 13.5,
+    "view": "plan",
+    "ring": [
+     [
+      646,
+      355
+     ],
+     [
+      842,
+      355
+     ],
+     [
+      842,
+      546
+     ],
+     [
+      646,
+      546
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "West block",
+    "baseM": 0,
+    "topM": 11.2,
+    "view": "plan",
+    "ring": [
+     [
+      582,
+      368
+     ],
+     [
+      646,
+      368
+     ],
+     [
+      646,
+      540
+     ],
+     [
+      582,
+      540
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Elevator overrun",
+    "baseM": 16.76,
+    "topM": 18.6,
+    "view": "plan",
+    "ring": [
+     [
+      885,
+      403
+     ],
+     [
+      922,
+      403
+     ],
+     [
+      922,
+      445
+     ],
+     [
+      885,
+      445
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Five-story building of 67 senior affordable units (order: 55 ft; the permit calls it 6 stories counting the basement). DCHFA closed construction financing in August 2025, so work has probably started, but no report of a groundbreaking was found, so the status stays approved. The lot (19,601 sf) is current lot 5740 0337, which matches the order. Massing is traced from the post-hearing roof plan (Ex. 30A, 2020-10-15): three blocks stepping down to the west, with surface parking at the west end. The lower block heights come from the roof elevations on the plan."
+ },
+ {
+  "id": "2229-m-st-ne",
+  "origin": [
+   -76.97203,
+   38.90535
+  ],
+  "views": {
+   "plan": {
+    "page": "22-21/47B2:11",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       90,
+       178
+      ],
+      [
+       -20.1,
+       17.3
+      ]
+     ],
+     [
+      [
+       833,
+       178
+      ],
+      [
+       20.9,
+       17.3
+      ]
+     ],
+     [
+      [
+       833,
+       883
+      ],
+      [
+       20.9,
+       -21.7
+      ]
+     ],
+     [
+      [
+       90,
+       710
+      ],
+      [
+       -20.1,
+       -12.1
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Seven-story building",
+    "baseM": 0,
+    "topM": 21.79,
+    "view": "plan",
+    "ring": [
+     [
+      94,
+      182
+     ],
+     [
+      610,
+      182
+     ],
+     [
+      610,
+      157
+     ],
+     [
+      773,
+      157
+     ],
+     [
+      773,
+      246
+     ],
+     [
+      803,
+      246
+     ],
+     [
+      803,
+      608
+     ],
+     [
+      792,
+      608
+     ],
+     [
+      792,
+      677
+     ],
+     [
+      471,
+      677
+     ],
+     [
+      471,
+      509
+     ],
+     [
+      94,
+      509
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 21.79,
+    "topM": 25.4,
+    "view": "plan",
+    "ring": [
+     [
+      150,
+      238
+     ],
+     [
+      730,
+      238
+     ],
+     [
+      730,
+      600
+     ],
+     [
+      531,
+      600
+     ],
+     [
+      531,
+      449
+     ],
+     [
+      150,
+      449
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. All-affordable senior (55+) building replacing a former child-development centre and a two-story building. Height 71.5 ft and 7 stories from the order (reduced from 8 stories and 87.5 ft during review); 92 units from the order and permit. The lot (15,068 sf) matches current lot 4465 0040. Massing is traced from the roof plan in the post-hearing set (Ex. 47B, dated 2023-03-10); the penthouse height is assumed. The press search found no article for this project, so the second source is the order itself and the status stays approved."
+ },
+ {
+  "id": "tenleytown-apartments-4611-41st-st-nw",
+  "origin": [
+   -77.07991,
+   38.9501
+  ],
+  "views": {
+   "plan": {
+    "page": "18-03/41A2:5",
+    "crop": [
+     0,
+     0,
+     0.9,
+     0.9
+    ],
+    "control": [
+     [
+      [
+       489,
+       295
+      ],
+      [
+       -21.7,
+       8.8
+      ]
+     ],
+     [
+      [
+       1217,
+       295
+      ],
+      [
+       14.4,
+       8.8
+      ]
+     ],
+     [
+      [
+       1217,
+       716
+      ],
+      [
+       14.4,
+       -12.1
+      ]
+     ],
+     [
+      [
+       489,
+       583
+      ],
+      [
+       -21.7,
+       -5.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground and second floors (restaurant and parking)",
+    "baseM": 0,
+    "topM": 7.6,
+    "view": "plan",
+    "ring": [
+     [
+      489,
+      295
+     ],
+     [
+      1124,
+      295
+     ],
+     [
+      1124,
+      694
+     ],
+     [
+      489,
+      583
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartments, floors 3 to 8",
+    "baseM": 7.6,
+    "topM": 24.18,
+    "view": "plan",
+    "ring": [
+     [
+      489,
+      295
+     ],
+     [
+      1124,
+      295
+     ],
+     [
+      1124,
+      692
+     ],
+     [
+      948,
+      662
+     ],
+     [
+      938,
+      539
+     ],
+     [
+      683,
+      539
+     ],
+     [
+      668,
+      611
+     ],
+     [
+      489,
+      583
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse lounge",
+    "baseM": 24.18,
+    "topM": 27.9,
+    "view": "plan",
+    "ring": [
+     [
+      561,
+      369
+     ],
+     [
+      682,
+      369
+     ],
+     [
+      682,
+      397
+     ],
+     [
+      792,
+      397
+     ],
+     [
+      792,
+      369
+     ],
+     [
+      951,
+      369
+     ],
+     [
+      951,
+      424
+     ],
+     [
+      1024,
+      424
+     ],
+     [
+      1024,
+      484
+     ],
+     [
+      1046,
+      484
+     ],
+     [
+      1046,
+      576
+     ],
+     [
+      960,
+      576
+     ],
+     [
+      960,
+      520
+     ],
+     [
+      912,
+      520
+     ],
+     [
+      912,
+      487
+     ],
+     [
+      561,
+      487
+     ]
+    ],
+    "use": "retail",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. New building replacing the Dancing Crab building (raze application, per UrbanTurf). Height is 79 ft 4 in not including the penthouse (restaurant/bar use on the roof), 8 stories above a cellar, about 41 units (the permit also says 41), 34,535 sf GFA on a 6,855 sf lot (matches lot 1769 0032). Early press called it seven stories; the order and the permit say eight. Massing is traced from the post-hearing plans (Ex. 41A, 2018-11-16): a two-story base, apartments around a courtyard open to the south, and the penthouse lounge; its height and the base height are read from the elevations. Set to approved on 2026-12-21: the 2025 aerial photo shows the lot with demolition rubble and no excavation, and no shoring, foundation or crane permit was found. The new-building permit was extended 2026-11-24, so the approval is live. The city list says under construction."
+ },
+ {
+  "id": "450-5th-st-nw",
+  "origin": [
+   -77.01947,
+   38.89559
+  ],
+  "views": {
+   "plan": {
+    "page": "78-17A/3B6:4",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       828,
+       255
+      ],
+      [
+       -22.2,
+       47.2
+      ]
+     ],
+     [
+      [
+       828,
+       666
+      ],
+      [
+       34.6,
+       47.2
+      ]
+     ],
+     [
+      [
+       155,
+       666
+      ],
+      [
+       34.7,
+       -46
+      ]
+     ],
+     [
+      [
+       155,
+       255
+      ],
+      [
+       -22.1,
+       -47.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Main building",
+    "baseM": 0,
+    "topM": 36.58,
+    "view": "plan",
+    "ring": [
+     [
+      183,
+      268
+     ],
+     [
+      297,
+      268
+     ],
+     [
+      297,
+      287
+     ],
+     [
+      356,
+      287
+     ],
+     [
+      356,
+      268
+     ],
+     [
+      430,
+      268
+     ],
+     [
+      430,
+      330
+     ],
+     [
+      556,
+      330
+     ],
+     [
+      556,
+      268
+     ],
+     [
+      628,
+      268
+     ],
+     [
+      628,
+      287
+     ],
+     [
+      687,
+      287
+     ],
+     [
+      687,
+      268
+     ],
+     [
+      820,
+      268
+     ],
+     [
+      820,
+      571
+     ],
+     [
+      687,
+      571
+     ],
+     [
+      687,
+      480
+     ],
+     [
+      670,
+      480
+     ],
+     [
+      670,
+      455
+     ],
+     [
+      626,
+      455
+     ],
+     [
+      626,
+      608
+     ],
+     [
+      554,
+      608
+     ],
+     [
+      554,
+      509
+     ],
+     [
+      429,
+      509
+     ],
+     [
+      429,
+      608
+     ],
+     [
+      356,
+      608
+     ],
+     [
+      356,
+      480
+     ],
+     [
+      341,
+      480
+     ],
+     [
+      341,
+      455
+     ],
+     [
+      300,
+      455
+     ],
+     [
+      300,
+      480
+     ],
+     [
+      294,
+      480
+     ],
+     [
+      294,
+      571
+     ],
+     [
+      183,
+      571
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Glass entry vestibule",
+    "baseM": 0,
+    "topM": 5,
+    "view": "plan",
+    "ring": [
+     [
+      464,
+      509
+     ],
+     [
+      519,
+      509
+     ],
+     [
+      519,
+      618
+     ],
+     [
+      464,
+      618
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "notes": "Unreviewed draft. The 1981 Judiciary Plaza office building (the Justice Department was the tenant) is converted to about 500 apartments with the Brutalist exterior kept, new windows and a rooftop pool; the order cuts a new court into the floor plate, which is not shown here. Press lists it as planned and no permit was found, so it stays approved. Massing is traced from the civil site plan dated 2025-05-01 (Ex. 3B6): the building with its courtyards and the glass entry vestibule. No roof plan was traced, so there is no penthouse, and the vestibule height is assumed."
+ },
+ {
+  "id": "1000-h-st-ne",
+  "origin": [
+   -76.99225,
+   38.90051
+  ],
+  "views": {
+   "plan": {
+    "page": "20880/43A1:11",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       157,
+       321
+      ],
+      [
+       -21.9,
+       4.3
+      ]
+     ],
+     [
+      [
+       157,
+       541
+      ],
+      [
+       -21.9,
+       -20.1
+      ]
+     ],
+     [
+      [
+       616,
+       541
+      ],
+      [
+       28.9,
+       -20.1
+      ]
+     ],
+     [
+      [
+       616,
+       294
+      ],
+      [
+       28.9,
+       7.4
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Five-story building",
+    "baseM": 0,
+    "topM": 18.29,
+    "view": "plan",
+    "ring": [
+     [
+      159,
+      363
+     ],
+     [
+      390,
+      363
+     ],
+     [
+      390,
+      354
+     ],
+     [
+      614,
+      354
+     ],
+     [
+      614,
+      541
+     ],
+     [
+      159,
+      541
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse apartments",
+    "baseM": 18.29,
+    "topM": 21.5,
+    "view": "plan",
+    "ring": [
+     [
+      198,
+      394
+     ],
+     [
+      422,
+      394
+     ],
+     [
+      422,
+      384
+     ],
+     [
+      585,
+      384
+     ],
+     [
+      585,
+      508
+     ],
+     [
+      198,
+      508
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. New mixed-use building with five stories, a cellar and a penthouse. The order gives no height; 60 ft is an estimate. No permit or construction news found. Massing is traced from the revised zoning plans dated 2023-04-25 (Ex. 43A); the drawn lot line matches the present lots 0958/0057 and 0958/0058 together. Bays and balconies are not modeled, and the penthouse height is assumed."
+ },
+ {
+  "id": "on-fourteenth-806-14th-st-ne",
+  "origin": [
+   -76.98584,
+   38.90062
+  ],
+  "views": {
+   "plan": {
+    "page": "20744/022:6",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       215,
+       740
+      ],
+      [
+       13.6,
+       -17
+      ]
+     ],
+     [
+      [
+       943,
+       740
+      ],
+      [
+       13.6,
+       10.4
+      ]
+     ],
+     [
+      [
+       215,
+       260
+      ],
+      [
+       -4.5,
+       -17
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Six-story building",
+    "baseM": 0,
+    "topM": 21.34,
+    "view": "plan",
+    "ring": [
+     [
+      216,
+      394
+     ],
+     [
+      706,
+      394
+     ],
+     [
+      808,
+      222
+     ],
+     [
+      1135,
+      418
+     ],
+     [
+      1075,
+      520
+     ],
+     [
+      1080,
+      532
+     ],
+     [
+      1040,
+      600
+     ],
+     [
+      1015,
+      585
+     ],
+     [
+      930,
+      740
+     ],
+     [
+      765,
+      740
+     ],
+     [
+      765,
+      772
+     ],
+     [
+      216,
+      772
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse apartments",
+    "baseM": 21.34,
+    "topM": 24.4,
+    "view": "plan",
+    "ring": [
+     [
+      216,
+      510
+     ],
+     [
+      257,
+      510
+     ],
+     [
+      257,
+      463
+     ],
+     [
+      752,
+      463
+     ],
+     [
+      866,
+      268
+     ],
+     [
+      1062,
+      384
+     ],
+     [
+      985,
+      515
+     ],
+     [
+      998,
+      535
+     ],
+     [
+      935,
+      700
+     ],
+     [
+      870,
+      670
+     ],
+     [
+      790,
+      625
+     ],
+     [
+      766,
+      615
+     ],
+     [
+      766,
+      688
+     ],
+     [
+      257,
+      688
+     ],
+     [
+      257,
+      580
+     ],
+     [
+      216,
+      580
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. The height (70 ft) is an estimate for six floors plus a penthouse. The permit was issued in 2025, but no report of work was found, so the status stays approved. Massing is traced from the updated floor plans in the zoning case (Ex. 22): a wing along 14th Street, a wing angled along Florida Avenue, and a set-back penthouse level. The penthouse height is assumed."
+ },
+ {
+  "id": "1232-4th-st-ne",
+  "origin": [
+   -77.00098,
+   38.90635
+  ],
+  "views": {
+   "plan": {
+    "page": "22-32/29A2:5",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       268,
+       299
+      ],
+      [
+       -22.8,
+       -0.5
+      ]
+     ],
+     [
+      [
+       1095,
+       299
+      ],
+      [
+       22.8,
+       -0.5
+      ]
+     ],
+     [
+      [
+       1095,
+       630
+      ],
+      [
+       22.8,
+       -18.8
+      ]
+     ],
+     [
+      [
+       268,
+       630
+      ],
+      [
+       -22.8,
+       -18.8
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ten-story building",
+    "baseM": 0,
+    "topM": 32,
+    "view": "plan",
+    "ring": [
+     [
+      271,
+      310
+     ],
+     [
+      536,
+      310
+     ],
+     [
+      536,
+      336
+     ],
+     [
+      662,
+      336
+     ],
+     [
+      662,
+      425
+     ],
+     [
+      766,
+      425
+     ],
+     [
+      766,
+      310
+     ],
+     [
+      1097,
+      310
+     ],
+     [
+      1097,
+      322
+     ],
+     [
+      1119,
+      322
+     ],
+     [
+      1119,
+      383
+     ],
+     [
+      1097,
+      383
+     ],
+     [
+      1097,
+      434
+     ],
+     [
+      1119,
+      434
+     ],
+     [
+      1119,
+      515
+     ],
+     [
+      1097,
+      515
+     ],
+     [
+      1097,
+      640
+     ],
+     [
+      766,
+      640
+     ],
+     [
+      766,
+      510
+     ],
+     [
+      684,
+      510
+     ],
+     [
+      684,
+      591
+     ],
+     [
+      614,
+      591
+     ],
+     [
+      614,
+      640
+     ],
+     [
+      271,
+      640
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 32,
+    "topM": 35.7,
+    "view": "plan",
+    "ring": [
+     [
+      335,
+      366
+     ],
+     [
+      659,
+      366
+     ],
+     [
+      659,
+      415
+     ],
+     [
+      769,
+      415
+     ],
+     [
+      769,
+      366
+     ],
+     [
+      1028,
+      366
+     ],
+     [
+      1028,
+      564
+     ],
+     [
+      769,
+      564
+     ],
+     [
+      769,
+      500
+     ],
+     [
+      701,
+      500
+     ],
+     [
+      701,
+      564
+     ],
+     [
+      335,
+      564
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. The order says about 96 affordable units and 105 ft plus a 20 ft penthouse; the city list says 98. The existing two-story building on the lot would be removed. The extension (22-32A) is pending, so the approval is alive; no permit found. Massing is traced from the post-hearing plans dated 2023-06-20 (Ex. 29A), on lot 17 of square 772: a ten-story bar with two light courts, bays on 4th Street and a penthouse. The penthouse height is assumed.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      268,
+      299
+     ],
+     [
+      1095,
+      299
+     ],
+     [
+      1095,
+      630
+     ],
+     [
+      268,
+      630
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2033-11th-st-nw",
+  "origin": [
+   -77.02667,
+   38.91794
+  ],
+  "views": {
+   "plan": {
+    "page": "21208/25A:16",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       727,
+       186
+      ],
+      [
+       -15,
+       7.3
+      ]
+     ],
+     [
+      [
+       1169,
+       186
+      ],
+      [
+       15.4,
+       7.3
+      ]
+     ],
+     [
+      [
+       727,
+       601
+      ],
+      [
+       -15,
+       -21.2
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Seven-story building",
+    "baseM": 0,
+    "topM": 21.34,
+    "view": "plan",
+    "ring": [
+     [
+      727,
+      196
+     ],
+     [
+      756,
+      196
+     ],
+     [
+      756,
+      187
+     ],
+     [
+      920,
+      187
+     ],
+     [
+      967,
+      174
+     ],
+     [
+      1015,
+      170
+     ],
+     [
+      1015,
+      195
+     ],
+     [
+      1058,
+      195
+     ],
+     [
+      1058,
+      170
+     ],
+     [
+      1169,
+      170
+     ],
+     [
+      1169,
+      601
+     ],
+     [
+      912,
+      601
+     ],
+     [
+      912,
+      494
+     ],
+     [
+      951,
+      494
+     ],
+     [
+      951,
+      451
+     ],
+     [
+      858,
+      451
+     ],
+     [
+      858,
+      477
+     ],
+     [
+      778,
+      477
+     ],
+     [
+      778,
+      449
+     ],
+     [
+      727,
+      449
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 21.34,
+    "topM": 25,
+    "view": "plan",
+    "ring": [
+     [
+      802,
+      233
+     ],
+     [
+      1122,
+      233
+     ],
+     [
+      1122,
+      601
+     ],
+     [
+      912,
+      601
+     ],
+     [
+      912,
+      494
+     ],
+     [
+      951,
+      494
+     ],
+     [
+      951,
+      451
+     ],
+     [
+      858,
+      451
+     ],
+     [
+      858,
+      477
+     ],
+     [
+      778,
+      477
+     ],
+     [
+      778,
+      413
+     ],
+     [
+      802,
+      413
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Check it first. Massing is traced from the zoning plans for the Board of Zoning Adjustment (Ex. 25A): seven stories around a south court, with a set-back penthouse. The penthouse height is assumed.",
+  "demolition": [
+   {
+    "view": "plan",
+    "ring": [
+     [
+      727,
+      186
+     ],
+     [
+      1169,
+      186
+     ],
+     [
+      1169,
+      601
+     ],
+     [
+      727,
+      601
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "2100-m-st-nw",
+  "origin": [
+   -77.04715,
+   38.90486
+  ],
+  "views": {
+   "plan": {
+    "page": "26-05/3E1:21",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       138,
+       722
+      ],
+      [
+       30.8,
+       -44.5
+      ]
+     ],
+     [
+      [
+       138,
+       320
+      ],
+      [
+       -9.3,
+       -44.5
+      ]
+     ],
+     [
+      [
+       885,
+       191
+      ],
+      [
+       -22.2,
+       30.7
+      ]
+     ],
+     [
+      [
+       1003,
+       267
+      ],
+      [
+       -13.7,
+       42.4
+      ]
+     ],
+     [
+      [
+       1220,
+       722
+      ],
+      [
+       30.7,
+       64.1
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ten-story office building",
+    "baseM": 0,
+    "topM": 39.62,
+    "view": "plan",
+    "ring": [
+     [
+      225,
+      366
+     ],
+     [
+      538,
+      366
+     ],
+     [
+      538,
+      413
+     ],
+     [
+      775,
+      413
+     ],
+     [
+      810,
+      366
+     ],
+     [
+      1048,
+      366
+     ],
+     [
+      1215,
+      720
+     ],
+     [
+      560,
+      722
+     ],
+     [
+      500,
+      730
+     ],
+     [
+      388,
+      685
+     ],
+     [
+      270,
+      685
+     ],
+     [
+      225,
+      590
+     ]
+    ],
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "North wing, one floor lower",
+    "baseM": 0,
+    "topM": 35.8,
+    "view": "plan",
+    "ring": [
+     [
+      775,
+      413
+     ],
+     [
+      923,
+      213
+     ],
+     [
+      1003,
+      268
+     ],
+     [
+      1048,
+      366
+     ],
+     [
+      810,
+      366
+     ]
+    ],
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 39.62,
+    "topM": 45.7,
+    "view": "plan",
+    "ring": [
+     [
+      290,
+      430
+     ],
+     [
+      490,
+      430
+     ],
+     [
+      490,
+      478
+     ],
+     [
+      808,
+      478
+     ],
+     [
+      845,
+      430
+     ],
+     [
+      1003,
+      430
+     ],
+     [
+      1115,
+      658
+     ],
+     [
+      490,
+      658
+     ],
+     [
+      388,
+      620
+     ],
+     [
+      313,
+      620
+     ],
+     [
+      290,
+      578
+     ]
+    ],
+    "use": "office",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Replaces a vacant office building. No final order was among the exhibits, so approval rests on the zoning case layer. Office floor area is 8.0 FAR on the 41,496 sf lot, less the retail. Plans are filed but were not read. Massing is traced from the roof and floor plans filed with the design review application (Ex. 3E1, dated May 2026): a ten-story building on the whole lot, a north wing that stops a floor lower, and a set-back penthouse. The wing and penthouse heights are read from the floor plans and are approximate."
+ },
+ {
+  "id": "2715-pennsylvania-ave-nw",
+  "origin": [
+   -77.0566,
+   38.90503
+  ],
+  "views": {
+   "plan": {
+    "page": "15-18/44A:6",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       579,
+       320
+      ],
+      [
+       -6.8,
+       12.1
+      ]
+     ],
+     [
+      [
+       993,
+       130
+      ],
+      [
+       18.4,
+       12.1
+      ]
+     ],
+     [
+      [
+       1048,
+       250
+      ],
+      [
+       18.4,
+       4.8
+      ]
+     ],
+     [
+      [
+       1020,
+       710
+      ],
+      [
+       6.4,
+       -17.7
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "One-story wing",
+    "baseM": 0,
+    "topM": 5.2,
+    "view": "plan",
+    "ring": [
+     [
+      579,
+      320
+     ],
+     [
+      993,
+      130
+     ],
+     [
+      1048,
+      250
+     ],
+     [
+      1018,
+      313
+     ],
+     [
+      595,
+      313
+     ]
+    ],
+    "use": "retail",
+    "roof": "flat"
+   },
+   {
+    "name": "North part, four stories",
+    "baseM": 0,
+    "topM": 15,
+    "view": "plan",
+    "ring": [
+     [
+      595,
+      313
+     ],
+     [
+      1018,
+      313
+     ],
+     [
+      1018,
+      460
+     ],
+     [
+      720,
+      460
+     ],
+     [
+      720,
+      512
+     ],
+     [
+      595,
+      512
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "South part, five stories",
+    "baseM": 0,
+    "topM": 18.29,
+    "view": "plan",
+    "ring": [
+     [
+      595,
+      512
+     ],
+     [
+      720,
+      512
+     ],
+     [
+      720,
+      460
+     ],
+     [
+      1018,
+      460
+     ],
+     [
+      1018,
+      708
+     ],
+     [
+      595,
+      708
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 18.29,
+    "topM": 21.3,
+    "view": "plan",
+    "ring": [
+     [
+      722,
+      460
+     ],
+     [
+      967,
+      460
+     ],
+     [
+      967,
+      655
+     ],
+     [
+      722,
+      655
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but five stories. Height (60 ft) is from the 2017 order. Massing is traced from the post-hearing roof plan dated 2016-08-04 (Ex. 44A): a one-story north wing, four- and five-story parts, and a penthouse, with heights from the roof elevations on the plan."
+ },
+ {
+  "id": "4915-quarles-st-ne",
+  "origin": [
+   -76.92987,
+   38.90808
+  ],
+  "views": {
+   "plan": {
+    "page": "20898/22A2:3",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       125,
+       97
+      ],
+      [
+       10.3,
+       39.2
+      ]
+     ],
+     [
+      [
+       125,
+       682
+      ],
+      [
+       -12.6,
+       39.2
+      ]
+     ],
+     [
+      [
+       1400,
+       97
+      ],
+      [
+       10.3,
+       -10.8
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Three-story building",
+    "baseM": 0,
+    "topM": 9.75,
+    "view": "plan",
+    "ring": [
+     [
+      226,
+      194
+     ],
+     [
+      1175,
+      194
+     ],
+     [
+      1175,
+      585
+     ],
+     [
+      226,
+      585
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "notes": "Unreviewed draft. The order describes a new building after a raze; the permit calls it an addition to the house. Height (32 ft) is from the zoning case. Massing is traced from the updated roof plan in the zoning case (Ex. 22A). The roof deck and equipment are not modeled."
+ },
+ {
+  "id": "2200-40th-pl-nw",
+  "origin": [
+   -77.08001,
+   38.91954
+  ],
+  "views": {
+   "plan": {
+    "page": "21312/16A:12",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       87,
+       66
+      ],
+      [
+       -19.7,
+       -30.6
+      ]
+     ],
+     [
+      [
+       1242,
+       66
+      ],
+      [
+       -19.7,
+       29.7
+      ]
+     ],
+     [
+      [
+       1242,
+       710
+      ],
+      [
+       13.8,
+       29.7
+      ]
+     ],
+     [
+      [
+       87,
+       710
+      ],
+      [
+       13.8,
+       -30.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Two wings and link",
+    "baseM": 0,
+    "topM": 12.19,
+    "view": "plan",
+    "ring": [
+     [
+      186,
+      204
+     ],
+     [
+      611,
+      204
+     ],
+     [
+      611,
+      325
+     ],
+     [
+      750,
+      325
+     ],
+     [
+      750,
+      204
+     ],
+     [
+      1175,
+      204
+     ],
+     [
+      1175,
+      558
+     ],
+     [
+      749,
+      558
+     ],
+     [
+      749,
+      480
+     ],
+     [
+      722,
+      480
+     ],
+     [
+      722,
+      424
+     ],
+     [
+      647,
+      424
+     ],
+     [
+      647,
+      482
+     ],
+     [
+      611,
+      482
+     ],
+     [
+      611,
+      565
+     ],
+     [
+      186,
+      565
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "notes": "Unreviewed draft. Modeled as one block over the four houses. Height (40 ft) is from the plans' stated maximum. Massing is traced from the revised roof plan filed for the Board of Zoning Adjustment (Ex. 16A): two wings joined by a link. Window wells and entry stairs are not modeled."
+ },
+ {
+  "id": "917-6th-st-nw",
+  "origin": [
+   -77.01962,
+   38.90213
+  ],
+  "views": {
+   "plan": {
+    "page": "21001/29A:14",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       489,
+       173
+      ],
+      [
+       -9.4,
+       9.1
+      ]
+     ],
+     [
+      [
+       1047,
+       173
+      ],
+      [
+       9.8,
+       9.1
+      ]
+     ],
+     [
+      [
+       489,
+       683
+      ],
+      [
+       -9.4,
+       -8.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Hotel",
+    "baseM": 0,
+    "topM": 36.58,
+    "view": "plan",
+    "ring": [
+     [
+      497,
+      178
+     ],
+     [
+      1043,
+      178
+     ],
+     [
+      1043,
+      677
+     ],
+     [
+      497,
+      677
+     ]
+    ],
+    "use": "hotel",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 36.58,
+    "topM": 39.9,
+    "view": "plan",
+    "ring": [
+     [
+      590,
+      180
+     ],
+     [
+      946,
+      180
+     ],
+     [
+      946,
+      677
+     ],
+     [
+      590,
+      677
+     ]
+    ],
+    "use": "hotel",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Mechanical roof screen",
+    "baseM": 39.9,
+    "topM": 42.7,
+    "view": "plan",
+    "ring": [
+     [
+      667,
+      180
+     ],
+     [
+      865,
+      180
+     ],
+     [
+      865,
+      675
+     ],
+     [
+      667,
+      675
+     ]
+    ],
+    "use": "hotel",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Room count not found. The Office of Planning report gives 120 ft. The building covers nearly the whole narrow lot. Massing is traced from the revised roof plan dated 2023-11-15 (Ex. 29A): the 120 ft hotel on its whole lot and two penthouse steps to 131 and 140 ft."
+ },
+ {
+  "id": "2329-champlain-st-nw",
+  "origin": [
+   -77.04089,
+   38.92129
+  ],
+  "views": {
+   "plan": {
+    "page": "20584/52A:11",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       1110,
+       151
+      ],
+      [
+       -16.4,
+       -22.5
+      ]
+     ],
+     [
+      [
+       527,
+       151
+      ],
+      [
+       14.8,
+       -14.7
+      ]
+     ],
+     [
+      [
+       396,
+       582
+      ],
+      [
+       16.2,
+       9.3
+      ]
+     ],
+     [
+      [
+       1110,
+       685
+      ],
+      [
+       -23.6,
+       5.4
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Four-story building",
+    "baseM": 0,
+    "topM": 15.34,
+    "view": "plan",
+    "ring": [
+     [
+      626,
+      151
+     ],
+     [
+      992,
+      151
+     ],
+     [
+      1017,
+      175
+     ],
+     [
+      988,
+      292
+     ],
+     [
+      968,
+      298
+     ],
+     [
+      968,
+      435
+     ],
+     [
+      1010,
+      440
+     ],
+     [
+      1016,
+      550
+     ],
+     [
+      1048,
+      555
+     ],
+     [
+      1069,
+      660
+     ],
+     [
+      1048,
+      680
+     ],
+     [
+      885,
+      680
+     ],
+     [
+      890,
+      592
+     ],
+     [
+      540,
+      580
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Two-story front along Champlain Street",
+    "baseM": 0,
+    "topM": 7.5,
+    "view": "plan",
+    "ring": [
+     [
+      992,
+      151
+     ],
+     [
+      1108,
+      151
+     ],
+     [
+      1108,
+      605
+     ],
+     [
+      1055,
+      605
+     ],
+     [
+      1048,
+      555
+     ],
+     [
+      1016,
+      550
+     ],
+     [
+      1010,
+      440
+     ],
+     [
+      968,
+      435
+     ],
+     [
+      968,
+      298
+     ],
+     [
+      988,
+      292
+     ],
+     [
+      1017,
+      175
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 15.34,
+    "topM": 18.6,
+    "view": "plan",
+    "ring": [
+     [
+      740,
+      194
+     ],
+     [
+      862,
+      194
+     ],
+     [
+      862,
+      508
+     ],
+     [
+      910,
+      508
+     ],
+     [
+      910,
+      568
+     ],
+     [
+      826,
+      568
+     ],
+     [
+      826,
+      508
+     ],
+     [
+      782,
+      508
+     ],
+     [
+      782,
+      400
+     ],
+     [
+      700,
+      398
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. The order describes an expansion of the two-story building, but a raze permit followed; recorded as an expansion. No confirmed sign of new work. Height about 50 ft 4 in from the plans. Massing is traced from the revised plans dated 2022-03-15 (Ex. 52A): four stories set back from Champlain Street behind a two-story front, with a penthouse. The front and penthouse heights are read from the elevations."
+ },
+ {
+  "id": "4730-benning-rd-se",
+  "origin": [
+   -76.93306,
+   38.88334
+  ],
+  "views": {
+   "plan": {
+    "page": "21377/36A1:5",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       150,
+       748
+      ],
+      [
+       -41.1,
+       -97.3
+      ]
+     ],
+     [
+      [
+       1360,
+       750
+      ],
+      [
+       141,
+       5.4
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Three-story building",
+    "baseM": 0,
+    "topM": 11.58,
+    "view": "plan",
+    "ring": [
+     [
+      519,
+      354
+     ],
+     [
+      816,
+      354
+     ],
+     [
+      816,
+      451
+     ],
+     [
+      519,
+      451
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 11.58,
+    "topM": 14.8,
+    "view": "plan",
+    "ring": [
+     [
+      525,
+      360
+     ],
+     [
+      810,
+      360
+     ],
+     [
+      810,
+      445
+     ],
+     [
+      525,
+      445
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Height is an estimate for three floors and a penthouse. Massing is traced from the schematic site plan dated 2026-01-23 (Ex. 36A): one bar of three stories and a penthouse with parking to the south. The penthouse outline and height are assumed."
+ },
+ {
+  "id": "2384-champlain-st-nw",
+  "origin": [
+   -77.04155,
+   38.92212
+  ],
+  "views": {
+   "plan": {
+    "page": "25-18/3G1:20",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       187,
+       353
+      ],
+      [
+       -35.8,
+       6.2
+      ]
+     ],
+     [
+      [
+       1026,
+       353
+      ],
+      [
+       10.5,
+       8.2
+      ]
+     ],
+     [
+      [
+       1026,
+       629
+      ],
+      [
+       11.2,
+       -7.1
+      ]
+     ],
+     [
+      [
+       246,
+       629
+      ],
+      [
+       -32,
+       -8.7
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Five-story building",
+    "baseM": 0,
+    "topM": 15.24,
+    "view": "plan",
+    "ring": [
+     [
+      298,
+      354
+     ],
+     [
+      544,
+      354
+     ],
+     [
+      544,
+      398
+     ],
+     [
+      815,
+      398
+     ],
+     [
+      815,
+      354
+     ],
+     [
+      1026,
+      354
+     ],
+     [
+      1026,
+      628
+     ],
+     [
+      357,
+      628
+     ]
+    ],
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Mechanical screen",
+    "baseM": 15.24,
+    "topM": 17.3,
+    "view": "plan",
+    "ring": [
+     [
+      541,
+      430
+     ],
+     [
+      818,
+      430
+     ],
+     [
+      818,
+      625
+     ],
+     [
+      541,
+      625
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Replaces a 32-unit building: 44 units, all affordable (32 replacement and 12 new). Height 50 ft and 5 stories with a 12 ft / 15 ft mechanical penthouse are from the plans (zoning summary p. 10; parapet 216.00 ft, mechanical top 222.50 ft on the roof plan p. 20). The lot was renumbered, so the outline follows the existing building. Massing is traced from the PUD roof plan dated 2025-09-18 (Ex. 3G): a bar filling the lot between Champlain Street and the alley, with a closed court on the north side and a rooftop mechanical screen. The screen height is read from the roof elevations."
+ },
+ {
+  "id": "1371-h-st-ne",
+  "origin": [
+   -76.98599,
+   38.89986
+  ],
+  "views": {
+   "plan": {
+    "page": "20967/23A:16",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       1151,
+       256
+      ],
+      [
+       -8.8,
+       24.2
+      ]
+     ],
+     [
+      [
+       1151,
+       677
+      ],
+      [
+       6.7,
+       24.2
+      ]
+     ],
+     [
+      [
+       503,
+       677
+      ],
+      [
+       6.7,
+       0.3
+      ]
+     ],
+     [
+      [
+       503,
+       256
+      ],
+      [
+       -8.8,
+       0.3
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Six-story building",
+    "baseM": 0,
+    "topM": 21.34,
+    "view": "plan",
+    "ring": [
+     [
+      503,
+      256
+     ],
+     [
+      1151,
+      256
+     ],
+     [
+      1151,
+      677
+     ],
+     [
+      503,
+      677
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Stair penthouse",
+    "baseM": 21.34,
+    "topM": 24.4,
+    "view": "plan",
+    "ring": [
+     [
+      887,
+      598
+     ],
+     [
+      1033,
+      598
+     ],
+     [
+      1033,
+      677
+     ],
+     [
+      887,
+      677
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. An existing building on the lot had a certificate of occupancy in 2026, so no work has begun on the approval. Massing is traced from the schematic roof plan dated 2023-09-13 (Ex. 23A): one block on the H Street frontage with a rear yard and a stair penthouse. The penthouse height is assumed."
+ },
+ {
+  "id": "2502-mlk-jr-ave-se",
+  "origin": [
+   -76.99392,
+   38.86098
+  ],
+  "views": {
+   "plan": {
+    "page": "21406/24A:11",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       27,
+       612
+      ],
+      [
+       3.4,
+       27.6
+      ]
+     ],
+     [
+      [
+       27,
+       568
+      ],
+      [
+       7.4,
+       25.5
+      ]
+     ],
+     [
+      [
+       436,
+       613
+      ],
+      [
+       -15.5,
+       -10.2
+      ]
+     ],
+     [
+      [
+       538,
+       490
+      ],
+      [
+       -8.8,
+       -25.5
+      ]
+     ],
+     [
+      [
+       491,
+       257
+      ],
+      [
+       14.7,
+       -32
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Four-story building",
+    "baseM": 0,
+    "topM": 15.09,
+    "view": "plan",
+    "ring": [
+     [
+      52,
+      548
+     ],
+     [
+      210,
+      440
+     ],
+     [
+      284,
+      395
+     ],
+     [
+      338,
+      395
+     ],
+     [
+      338,
+      398
+     ],
+     [
+      483,
+      398
+     ],
+     [
+      511,
+      492
+     ],
+     [
+      511,
+      520
+     ],
+     [
+      458,
+      601
+     ],
+     [
+      52,
+      601
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse apartments",
+    "baseM": 15.09,
+    "topM": 18.3,
+    "view": "plan",
+    "ring": [
+     [
+      123,
+      548
+     ],
+     [
+      285,
+      433
+     ],
+     [
+      467,
+      433
+     ],
+     [
+      480,
+      515
+     ],
+     [
+      420,
+      565
+     ],
+     [
+      123,
+      565
+     ]
+    ],
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Height (49 ft 6 in) is from the approved elevations. The lot now holds a small office trailer. Massing is traced from the updated floor plans dated 2026-01-27 (Ex. 24A, option 1): a wedge following the lot, with a set-back penthouse floor. The penthouse height is assumed."
+ },
+ {
+  "id": "mcmillan-parcel-1",
+  "origin": [
+   -77.01044,
+   38.92591
+  ],
+  "views": {
+   "plan": {
+    "page": "13-14F/03G:14",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       224,
+       663
+      ],
+      [
+       -127.8,
+       -29.1
+      ]
+     ],
+     [
+      [
+       1133,
+       663
+      ],
+      [
+       57.3,
+       -29.1
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "West building",
+    "baseM": 0,
+    "topM": 34.44,
+    "view": "plan",
+    "ring": [
+     [
+      224,
+      384
+     ],
+     [
+      327,
+      384
+     ],
+     [
+      327,
+      538
+     ],
+     [
+      520,
+      538
+     ],
+     [
+      520,
+      457
+     ],
+     [
+      623,
+      457
+     ],
+     [
+      623,
+      641
+     ],
+     [
+      327,
+      641
+     ],
+     [
+      327,
+      663
+     ],
+     [
+      224,
+      663
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "East building",
+    "baseM": 0,
+    "topM": 34.44,
+    "view": "plan",
+    "ring": [
+     [
+      728,
+      457
+     ],
+     [
+      831,
+      457
+     ],
+     [
+      831,
+      538
+     ],
+     [
+      1030,
+      538
+     ],
+     [
+      1030,
+      269
+     ],
+     [
+      1133,
+      269
+     ],
+     [
+      1133,
+      663
+     ],
+     [
+      1030,
+      663
+     ],
+     [
+      1030,
+      641
+     ],
+     [
+      728,
+      641
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "West mechanical space",
+    "baseM": 34.44,
+    "topM": 39,
+    "view": "plan",
+    "ring": [
+     [
+      253,
+      413
+     ],
+     [
+      297,
+      413
+     ],
+     [
+      297,
+      567
+     ],
+     [
+      549,
+      567
+     ],
+     [
+      549,
+      486
+     ],
+     [
+      593,
+      486
+     ],
+     [
+      593,
+      612
+     ],
+     [
+      297,
+      612
+     ],
+     [
+      297,
+      633
+     ],
+     [
+      253,
+      633
+     ]
+    ],
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "East mechanical space",
+    "baseM": 34.44,
+    "topM": 39,
+    "view": "plan",
+    "ring": [
+     [
+      757,
+      486
+     ],
+     [
+      802,
+      486
+     ],
+     [
+      802,
+      567
+     ],
+     [
+      1059,
+      567
+     ],
+     [
+      1059,
+      298
+     ],
+     [
+      1104,
+      298
+     ],
+     [
+      1104,
+      633
+     ],
+     [
+      1059,
+      633
+     ],
+     [
+      1059,
+      612
+     ],
+     [
+      757,
+      612
+     ]
+    ],
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Vacant, with stormwater ponds. A modification (13-14F) was pending and could change the design. Massing is traced from the representative residential massing in the pending modification (13-14F, Ex. 3G, dated 2026-10-15): two U-shaped buildings with rooftop mechanical space. It is one of three illustrative options (office, residential and office with lodging), not a building design, and its placement is good to a few metres. The penthouse height is assumed."
+ },
+ {
+  "id": "yards-parcel-f-office-110-n-st-se",
+  "origin": [
+   -77.00532,
+   38.87504
+  ],
+  "views": {
+   "plan": {
+    "page": "20-28/15G3:16",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       672,
+       742
+      ],
+      [
+       -35,
+       -29.5
+      ]
+     ],
+     [
+      [
+       1300,
+       742
+      ],
+      [
+       34.8,
+       -29.5
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Office floors 1 to 3",
+    "baseM": 0,
+    "topM": 14,
+    "view": "plan",
+    "ring": [
+     [
+      675,
+      207
+     ],
+     [
+      1297,
+      207
+     ],
+     [
+      1297,
+      735
+     ],
+     [
+      675,
+      735
+     ]
+    ],
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "Southwest wing, floor 4",
+    "baseM": 14,
+    "topM": 18.3,
+    "view": "plan",
+    "ring": [
+     [
+      675,
+      207
+     ],
+     [
+      1297,
+      207
+     ],
+     [
+      1297,
+      540
+     ],
+     [
+      915,
+      540
+     ],
+     [
+      915,
+      735
+     ],
+     [
+      675,
+      735
+     ]
+    ],
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "Southwest wing, floor 5",
+    "baseM": 18.3,
+    "topM": 22.6,
+    "view": "plan",
+    "ring": [
+     [
+      675,
+      207
+     ],
+     [
+      1297,
+      207
+     ],
+     [
+      1297,
+      540
+     ],
+     [
+      915,
+      540
+     ],
+     [
+      915,
+      640
+     ],
+     [
+      675,
+      640
+     ]
+    ],
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "Floor 6",
+    "baseM": 22.6,
+    "topM": 26.8,
+    "view": "plan",
+    "ring": [
+     [
+      675,
+      207
+     ],
+     [
+      1297,
+      207
+     ],
+     [
+      1297,
+      520
+     ],
+     [
+      835,
+      520
+     ],
+     [
+      835,
+      640
+     ],
+     [
+      675,
+      640
+     ]
+    ],
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "North bar, floors 7 to 9",
+    "baseM": 26.8,
+    "topM": 39.62,
+    "view": "plan",
+    "ring": [
+     [
+      675,
+      207
+     ],
+     [
+      1297,
+      207
+     ],
+     [
+      1297,
+      520
+     ],
+     [
+      835,
+      520
+     ],
+     [
+      835,
+      495
+     ],
+     [
+      675,
+      495
+     ]
+    ],
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 39.62,
+    "topM": 45.6,
+    "view": "plan",
+    "ring": [
+     [
+      760,
+      260
+     ],
+     [
+      1215,
+      260
+     ],
+     [
+      1215,
+      465
+     ],
+     [
+      760,
+      465
+     ]
+    ],
+    "use": "office",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. The site is still a parking lot on the 2025 aerial although a city list calls it under construction. Massing is traced from the design review floor plans dated 2021-01-18 (Ex. 15G): a nine-story office building that steps down to the south in terraces, with a penthouse. Level heights are divided evenly within 130 ft, and the building is placed at the corner of N and 1st Streets from the plan, not surveyed."
+ },
+ {
+  "id": "3000-m-st-nw",
+  "origin": [
+   -77.05962,
+   38.90485
+  ],
+  "views": {
+   "plan": {
+    "page": "22-16/3G3:7",
+    "crop": [
+     0,
+     0,
+     1,
+     1
+    ],
+    "control": [
+     [
+      [
+       915,
+       884
+      ],
+      [
+       30.6,
+       -14.3
+      ]
+     ],
+     [
+      [
+       915,
+       259
+      ],
+      [
+       30.6,
+       28.5
+      ]
+     ],
+     [
+      [
+       375,
+       884
+      ],
+      [
+       -6,
+       -14.6
+      ]
+     ]
+    ]
+   }
+  },
+  "masses": [
+   {
+    "name": "Ground floor",
+    "baseM": 0,
+    "topM": 4.24,
+    "view": "plan",
+    "ring": [
+     [
+      299,
+      259
+     ],
+     [
+      915,
+      259
+     ],
+     [
+      915,
+      815
+     ],
+     [
+      287,
+      815
+     ],
+     [
+      287,
+      690
+     ],
+     [
+      299,
+      690
+     ]
+    ],
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Northwest wing, floors 2 and 3",
+    "baseM": 4.24,
+    "topM": 10.13,
+    "view": "plan",
+    "ring": [
+     [
+      299,
+      259
+     ],
+     [
+      450,
+      259
+     ],
+     [
+      450,
+      537
+     ],
+     [
+      299,
+      537
+     ]
+    ],
+    "use": "hotel",
+    "roof": "flat"
+   },
+   {
+    "name": "Northeast wing, floors 2 and 3",
+    "baseM": 4.24,
+    "topM": 10.13,
+    "view": "plan",
+    "ring": [
+     [
+      758,
+      259
+     ],
+     [
+      915,
+      259
+     ],
+     [
+      915,
+      537
+     ],
+     [
+      758,
+      537
+     ]
+    ],
+    "use": "hotel",
+    "roof": "flat"
+   },
+   {
+    "name": "North middle wing, floors 2 to 4",
+    "baseM": 4.24,
+    "topM": 13.08,
+    "view": "plan",
+    "ring": [
+     [
+      652,
+      259
+     ],
+     [
+      758,
+      259
+     ],
+     [
+      758,
+      537
+     ],
+     [
+      652,
+      537
+     ]
+    ],
+    "use": "hotel",
+    "roof": "flat"
+   },
+   {
+    "name": "South bar, floors 2 to 6",
+    "baseM": 4.24,
+    "topM": 19.6,
+    "view": "plan",
+    "ring": [
+     [
+      299,
+      537
+     ],
+     [
+      888,
+      537
+     ],
+     [
+      888,
+      810
+     ],
+     [
+      287,
+      810
+     ],
+     [
+      287,
+      688
+     ],
+     [
+      299,
+      688
+     ]
+    ],
+    "use": "hotel",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "baseM": 19.6,
+    "topM": 23.3,
+    "view": "plan",
+    "ring": [
+     [
+      470,
+      575
+     ],
+     [
+      860,
+      575
+     ],
+     [
+      860,
+      700
+     ],
+     [
+      470,
+      700
+     ]
+    ],
+    "use": "hotel",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "notes": "Unreviewed draft. Replaces the Latham Hotel, demolished under permit D2300137; the 2025 photo shows a cleared site. No building permit for the new hotel was found. Massing is traced from the floor plans and elevations dated 2022-03-23 (Ex. 3G3): a one-story base, three north wings of different heights around a court, a six-story bar along the south side and a penthouse, with level heights from the elevations."
+ }
+]

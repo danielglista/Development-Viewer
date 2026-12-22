@@ -5,7 +5,7 @@
     "approved": "2025-10-23"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "stories",
@@ -39,69 +39,351 @@
     "residentialUnits": 233
   },
   "heightFt": 75,
-  "stories": 7,
+  "stories": 6,
   "masses": [
     {
-      "name": "Seven-story apartment building (75 ft with step-backs; the stories are an estimate)",
+      "name": "Ground floor and courtyard deck",
+      "baseM": 0,
+      "topM": 4.45,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.993357,
-              38.931597
+              -76.993549,
+              38.932306
             ],
             [
-              -76.993105,
-              38.93161
+              -76.9927,
+              38.93235
             ],
             [
-              -76.99313,
-              38.931945
+              -76.992675,
+              38.931963
             ],
             [
-              -76.993125,
-              38.931975
+              -76.992917,
+              38.931954
             ],
             [
-              -76.993106,
-              38.932001
+              -76.99293,
+              38.932153
             ],
             [
-              -76.993092,
-              38.932011
+              -76.993097,
+              38.932146
             ],
             [
               -76.993057,
-              38.932024
+              38.931532
             ],
             [
-              -76.992785,
-              38.93204
+              -76.993508,
+              38.931515
             ],
             [
-              -76.992805,
-              38.932297
+              -76.993527,
+              38.931627
             ],
             [
-              -76.993484,
-              38.932261
+              -76.993571,
+              38.932305
             ],
             [
-              -76.993433,
-              38.931593
-            ],
-            [
-              -76.993357,
-              38.931597
+              -76.993549,
+              38.932306
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Apartment floors 2 to 5 around two west courtyards",
+      "baseM": 4.45,
+      "topM": 17.85,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993549,
+              38.932306
+            ],
+            [
+              -76.993443,
+              38.932321
+            ],
+            [
+              -76.9927,
+              38.93235
+            ],
+            [
+              -76.992694,
+              38.932256
+            ],
+            [
+              -76.9927,
+              38.932248
+            ],
+            [
+              -76.992684,
+              38.932002
+            ],
+            [
+              -76.992923,
+              38.931993
+            ],
+            [
+              -76.992934,
+              38.932153
+            ],
+            [
+              -76.993097,
+              38.932146
+            ],
+            [
+              -76.993057,
+              38.931536
+            ],
+            [
+              -76.993508,
+              38.931526
+            ],
+            [
+              -76.993515,
+              38.931627
+            ],
+            [
+              -76.993527,
+              38.931627
+            ],
+            [
+              -76.993532,
+              38.931704
+            ],
+            [
+              -76.993295,
+              38.931713
+            ],
+            [
+              -76.993302,
+              38.931824
+            ],
+            [
+              -76.993386,
+              38.931821
+            ],
+            [
+              -76.993388,
+              38.931841
+            ],
+            [
+              -76.993541,
+              38.931835
+            ],
+            [
+              -76.993551,
+              38.931992
+            ],
+            [
+              -76.993219,
+              38.932005
+            ],
+            [
+              -76.993228,
+              38.932144
+            ],
+            [
+              -76.993423,
+              38.932136
+            ],
+            [
+              -76.993424,
+              38.932147
+            ],
+            [
+              -76.993538,
+              38.932143
+            ],
+            [
+              -76.993549,
+              38.932306
+            ],
+            [
+              -76.993549,
+              38.932306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Sixth floor, set back with terraces, 75 ft",
+      "baseM": 17.85,
       "topM": 22.86,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993549,
+              38.932306
+            ],
+            [
+              -76.993443,
+              38.932321
+            ],
+            [
+              -76.9927,
+              38.93235
+            ],
+            [
+              -76.992694,
+              38.932256
+            ],
+            [
+              -76.99272,
+              38.932247
+            ],
+            [
+              -76.992705,
+              38.93202
+            ],
+            [
+              -76.992925,
+              38.932012
+            ],
+            [
+              -76.992934,
+              38.932153
+            ],
+            [
+              -76.993116,
+              38.932137
+            ],
+            [
+              -76.993079,
+              38.931558
+            ],
+            [
+              -76.993508,
+              38.931526
+            ],
+            [
+              -76.993515,
+              38.931627
+            ],
+            [
+              -76.993527,
+              38.931627
+            ],
+            [
+              -76.993532,
+              38.931704
+            ],
+            [
+              -76.993295,
+              38.931713
+            ],
+            [
+              -76.993302,
+              38.931824
+            ],
+            [
+              -76.993386,
+              38.931821
+            ],
+            [
+              -76.993388,
+              38.931841
+            ],
+            [
+              -76.993541,
+              38.931835
+            ],
+            [
+              -76.993551,
+              38.931992
+            ],
+            [
+              -76.993219,
+              38.932005
+            ],
+            [
+              -76.993228,
+              38.932144
+            ],
+            [
+              -76.993423,
+              38.932136
+            ],
+            [
+              -76.993424,
+              38.932147
+            ],
+            [
+              -76.993538,
+              38.932143
+            ],
+            [
+              -76.993549,
+              38.932306
+            ],
+            [
+              -76.993549,
+              38.932306
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Stair and elevator penthouse",
+      "baseM": 22.86,
+      "topM": 26,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993438,
+              38.93166
+            ],
+            [
+              -76.993352,
+              38.931664
+            ],
+            [
+              -76.99335,
+              38.931639
+            ],
+            [
+              -76.993167,
+              38.931646
+            ],
+            [
+              -76.993164,
+              38.931594
+            ],
+            [
+              -76.993433,
+              38.931584
+            ],
+            [
+              -76.993438,
+              38.93166
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -187,7 +469,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. The order allows 75 ft with step-backs beginning at about 60 ft; the stories (7) are an estimate. The lot is current lot 3829 0023 (5,570 m2) and the footprint is that lot shrunk to about 3,000 m2, not the plan outline. Both sources are from this zoning case; no press, city list entry or permit was found.",
+  "notes": "Unreviewed draft. Massing is traced from the hearing presentation (Ex. 106A, dated 2025-06-23): a six-story building, 75 ft, with two courtyards facing 9th Street, a south-facing court off Monroe Street and a set-back top floor. The existing houses on 10th Street are outside the building. The order (ZC 24-15) is the controlling approval.",
   "batch": 2,
   "groundElevationM": 19.2
 }

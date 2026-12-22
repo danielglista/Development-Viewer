@@ -5,7 +5,7 @@
     "approved": "2025-09-08"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "status",
@@ -46,41 +46,188 @@
   "stories": 13,
   "masses": [
     {
-      "name": "Mass timber apartment building (13 floors; outline is a guess within the lot)",
+      "name": "Ground floor",
+      "baseM": 0,
+      "topM": 4.4,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.999137,
-              38.864733
+              -76.999015,
+              38.864997
             ],
             [
-              -76.998261,
-              38.86451
+              -76.998778,
+              38.864905
             ],
             [
-              -76.998261,
-              38.864693
+              -76.998592,
+              38.864834
             ],
             [
-              -76.998336,
-              38.864708
+              -76.998355,
+              38.864742
             ],
             [
-              -76.999032,
-              38.864983
+              -76.998455,
+              38.8645
             ],
             [
-              -76.999137,
-              38.864733
+              -76.999149,
+              38.864673
+            ],
+            [
+              -76.999015,
+              38.864997
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "U-shaped apartment floors 2 to 13 around a north courtyard, 130 ft",
+      "baseM": 4.4,
       "topM": 39.62,
-      "use": "mixed"
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.999015,
+              38.864997
+            ],
+            [
+              -76.998778,
+              38.864905
+            ],
+            [
+              -76.99883,
+              38.864778
+            ],
+            [
+              -76.998636,
+              38.864729
+            ],
+            [
+              -76.998592,
+              38.864834
+            ],
+            [
+              -76.998355,
+              38.864742
+            ],
+            [
+              -76.998455,
+              38.8645
+            ],
+            [
+              -76.999149,
+              38.864673
+            ],
+            [
+              -76.999015,
+              38.864997
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse and mechanical screen",
+      "baseM": 39.62,
+      "topM": 43.6,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.999018,
+              38.864823
+            ],
+            [
+              -76.998827,
+              38.864775
+            ],
+            [
+              -76.99884,
+              38.864744
+            ],
+            [
+              -76.998611,
+              38.864687
+            ],
+            [
+              -76.99857,
+              38.864787
+            ],
+            [
+              -76.998409,
+              38.864727
+            ],
+            [
+              -76.998485,
+              38.864543
+            ],
+            [
+              -76.998999,
+              38.864672
+            ],
+            [
+              -76.998993,
+              38.864687
+            ],
+            [
+              -76.999066,
+              38.864706
+            ],
+            [
+              -76.999018,
+              38.864823
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Elevator overrun, 150 ft",
+      "baseM": 43.6,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998942,
+              38.8648
+            ],
+            [
+              -76.998832,
+              38.864773
+            ],
+            [
+              -76.998853,
+              38.864722
+            ],
+            [
+              -76.998963,
+              38.864749
+            ],
+            [
+              -76.998942,
+              38.8648
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -170,6 +317,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. New construction on a vacant parcel; press describes it as the first full-height mass timber building in DC. ZC 25-07 allows up to 130 ft (the NHR zone maximum); the plans show a 133'-11\" measurement for the rear yard, which includes the roof, so confirm. 13 floors above grade and 272 units are from the permit and UrbanTurf. 239,328 sf GFA on a 33,326 sf lot. The record lot for the site was renumbered, so the outline is the west part of the current lot 5860 0099, shrunk to about 1,800 m2 (GFA divided by 13 floors); position and shape are approximate.",
+  "notes": "Unreviewed draft. Massing is traced from the design review drawings (Ex. 11A, ZC 25-07, 2025): a U-shaped building around a courtyard open to the north, 130 ft to the roof with a penthouse to 150 ft. The site is the western 258 ft of record lot 5860 0099, matched by the property line lengths on the plans. Balconies are not modeled. Press describes it as the first full-height mass timber building in DC. 13 floors above grade and 272 units are from the permit and UrbanTurf; 239,328 sf GFA on a 33,326 sf lot.",
   "groundElevationM": -28
 }

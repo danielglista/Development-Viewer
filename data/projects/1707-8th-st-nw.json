@@ -6,7 +6,7 @@
     "approved": "2023-02-09"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -45,38 +45,228 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Nine-story apartment building (six stories at the S St property line)",
+      "name": "Floors 1 to 6",
+      "baseM": 0,
+      "topM": 18.8,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.022485,
-              38.912875
+              -77.022773,
+              38.913983
             ],
             [
-              -77.022485,
-              38.913954
+              -77.022497,
+              38.913983
             ],
             [
-              -77.022745,
-              38.913954
+              -77.022498,
+              38.913154
             ],
             [
-              -77.022745,
-              38.912875
+              -77.022528,
+              38.913154
             ],
             [
-              -77.022485,
-              38.912875
+              -77.022528,
+              38.913096
+            ],
+            [
+              -77.022518,
+              38.913096
+            ],
+            [
+              -77.022519,
+              38.912849
+            ],
+            [
+              -77.022774,
+              38.912849
+            ],
+            [
+              -77.022774,
+              38.913217
+            ],
+            [
+              -77.022737,
+              38.913217
+            ],
+            [
+              -77.022736,
+              38.913308
+            ],
+            [
+              -77.022774,
+              38.913308
+            ],
+            [
+              -77.022773,
+              38.913983
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Floors 7 to 9, set back at the north end and west side, 90 ft",
+      "baseM": 18.8,
       "topM": 27.43,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02274,
+              38.913898
+            ],
+            [
+              -77.022497,
+              38.913898
+            ],
+            [
+              -77.022498,
+              38.913154
+            ],
+            [
+              -77.022528,
+              38.913154
+            ],
+            [
+              -77.022528,
+              38.913096
+            ],
+            [
+              -77.022518,
+              38.913096
+            ],
+            [
+              -77.022519,
+              38.912849
+            ],
+            [
+              -77.022774,
+              38.912849
+            ],
+            [
+              -77.022774,
+              38.913217
+            ],
+            [
+              -77.022737,
+              38.913217
+            ],
+            [
+              -77.022736,
+              38.913308
+            ],
+            [
+              -77.022741,
+              38.913308
+            ],
+            [
+              -77.02274,
+              38.913898
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse floor",
+      "baseM": 27.43,
+      "topM": 31.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022699,
+              38.913866
+            ],
+            [
+              -77.022541,
+              38.913866
+            ],
+            [
+              -77.022541,
+              38.913338
+            ],
+            [
+              -77.022537,
+              38.913338
+            ],
+            [
+              -77.022537,
+              38.91323
+            ],
+            [
+              -77.022562,
+              38.91323
+            ],
+            [
+              -77.022563,
+              38.913067
+            ],
+            [
+              -77.02273,
+              38.913067
+            ],
+            [
+              -77.022729,
+              38.913338
+            ],
+            [
+              -77.022699,
+              38.913338
+            ],
+            [
+              -77.022699,
+              38.913866
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Rooftop mechanical level",
+      "baseM": 31.1,
+      "topM": 33.5,
+      "use": "mixed",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022673,
+              38.913844
+            ],
+            [
+              -77.022571,
+              38.913844
+            ],
+            [
+              -77.022572,
+              38.913179
+            ],
+            [
+              -77.022674,
+              38.913179
+            ],
+            [
+              -77.022673,
+              38.913844
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -156,6 +346,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. Approved nine-story building replacing three vacant three-story garden apartment buildings (about 50 units) next to the Shaw Metro station. The order says 317 units and a maximum height of 90 ft; UrbanTurf says 316. The lot (36,312 sf) is current lot 0419 0034; the footprint is that lot shrunk to about 2,700 m2 (about 261,000 sf over 9 floors), not the plan outline. Press lists it as planned, so the status stays approved; the order was extended in 2025.",
+  "notes": "Unreviewed draft. Massing is traced from the supplemental plans (Ex. 24A, dated 2022-09-28): a long narrow building, six stories at the north end and nine stories (90 ft) to the south, with a west-side setback above the sixth floor and a two-level penthouse. Balconies and bays are not modeled.",
   "groundElevationM": -7.8
 }

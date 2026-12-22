@@ -6,7 +6,7 @@
     "approved": "2026-03-23"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.topM",
@@ -46,38 +46,192 @@
   "stories": 11,
   "masses": [
     {
-      "name": "Existing 11-story Brutalist office building (kept)",
+      "name": "Main building",
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.019211,
-              38.895176
+              -77.019705,
+              38.895205
             ],
             [
-              -77.019214,
-              38.896012
+              -77.019706,
+              38.895347
             ],
             [
-              -77.019724,
-              38.896011
+              -77.019675,
+              38.895347
             ],
             [
-              -77.019721,
-              38.895175
+              -77.019676,
+              38.895421
             ],
             [
-              -77.019211,
-              38.895176
+              -77.019706,
+              38.895421
+            ],
+            [
+              -77.019707,
+              38.895514
+            ],
+            [
+              -77.019607,
+              38.895514
+            ],
+            [
+              -77.019608,
+              38.895672
+            ],
+            [
+              -77.019708,
+              38.895671
+            ],
+            [
+              -77.019708,
+              38.895761
+            ],
+            [
+              -77.019678,
+              38.895762
+            ],
+            [
+              -77.019678,
+              38.895835
+            ],
+            [
+              -77.019709,
+              38.895835
+            ],
+            [
+              -77.01971,
+              38.896002
+            ],
+            [
+              -77.019223,
+              38.896003
+            ],
+            [
+              -77.019222,
+              38.895837
+            ],
+            [
+              -77.019368,
+              38.895836
+            ],
+            [
+              -77.019368,
+              38.895815
+            ],
+            [
+              -77.019408,
+              38.895815
+            ],
+            [
+              -77.019408,
+              38.89576
+            ],
+            [
+              -77.019162,
+              38.895761
+            ],
+            [
+              -77.019161,
+              38.895671
+            ],
+            [
+              -77.01932,
+              38.89567
+            ],
+            [
+              -77.019319,
+              38.895514
+            ],
+            [
+              -77.01916,
+              38.895514
+            ],
+            [
+              -77.01916,
+              38.895423
+            ],
+            [
+              -77.019366,
+              38.895422
+            ],
+            [
+              -77.019365,
+              38.895404
+            ],
+            [
+              -77.019406,
+              38.895403
+            ],
+            [
+              -77.019405,
+              38.895352
+            ],
+            [
+              -77.019365,
+              38.895352
+            ],
+            [
+              -77.019365,
+              38.895345
+            ],
+            [
+              -77.019219,
+              38.895345
+            ],
+            [
+              -77.019218,
+              38.895206
+            ],
+            [
+              -77.019705,
+              38.895205
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Glass entry vestibule",
       "baseM": 0,
-      "topM": 36.58,
-      "use": "residential",
-      "roof": "mechanical_penthouse"
+      "topM": 5,
+      "use": "mixed",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.01932,
+              38.895558
+            ],
+            [
+              -77.01932,
+              38.895626
+            ],
+            [
+              -77.019145,
+              38.895627
+            ],
+            [
+              -77.019144,
+              38.895558
+            ],
+            [
+              -77.01932,
+              38.895558
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -149,6 +303,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. The 1981 Judiciary Plaza office building (the Justice Department was the tenant) is converted to about 500 apartments with the Brutalist exterior kept, new windows and a rooftop pool; the order cuts a new court into the floor plate, which is not shown here. The outline is the city footprint of the main building; the 120 ft top is from the order (city lidar reads 142 ft including rooftop equipment). Press lists it as planned and no permit was found, so it stays approved.",
+  "notes": "Unreviewed draft. The 1981 Judiciary Plaza office building (the Justice Department was the tenant) is converted to about 500 apartments with the Brutalist exterior kept, new windows and a rooftop pool; the order cuts a new court into the floor plate, which is not shown here. Press lists it as planned and no permit was found, so it stays approved. Massing is traced from the civil site plan dated 2025-05-01 (Ex. 3B6): the building with its courtyards and the glass entry vestibule. No roof plan was traced, so there is no penthouse, and the vestibule height is assumed.",
   "groundElevationM": -19.1
 }

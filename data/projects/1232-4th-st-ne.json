@@ -5,7 +5,7 @@
     "approved": "2023-07-27"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "stories",
@@ -43,38 +43,184 @@
   "stories": 10,
   "masses": [
     {
-      "name": "Apartment building (105 ft plus a 20 ft penthouse; the stories are an estimate)",
+      "name": "Ten-story building",
+      "baseM": 0,
+      "topM": 32,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.001216,
-              38.906489
+              -77.001241,
+              38.90634
             ],
             [
-              -77.001216,
-              38.906202
+              -77.001073,
+              38.90634
             ],
             [
-              -77.000744,
-              38.906202
+              -77.001073,
+              38.906327
             ],
             [
-              -77.000744,
-              38.906489
+              -77.000992,
+              38.906327
             ],
             [
-              -77.001216,
-              38.906489
+              -77.000992,
+              38.906283
+            ],
+            [
+              -77.000926,
+              38.906283
+            ],
+            [
+              -77.000926,
+              38.90634
+            ],
+            [
+              -77.000715,
+              38.90634
+            ],
+            [
+              -77.000715,
+              38.906334
+            ],
+            [
+              -77.000701,
+              38.906334
+            ],
+            [
+              -77.000701,
+              38.906304
+            ],
+            [
+              -77.000715,
+              38.906304
+            ],
+            [
+              -77.000715,
+              38.906278
+            ],
+            [
+              -77.000701,
+              38.906278
+            ],
+            [
+              -77.000701,
+              38.906238
+            ],
+            [
+              -77.000715,
+              38.906238
+            ],
+            [
+              -77.000715,
+              38.906176
+            ],
+            [
+              -77.000926,
+              38.906176
+            ],
+            [
+              -77.000926,
+              38.906241
+            ],
+            [
+              -77.000978,
+              38.906241
+            ],
+            [
+              -77.000978,
+              38.906201
+            ],
+            [
+              -77.001023,
+              38.906201
+            ],
+            [
+              -77.001023,
+              38.906176
+            ],
+            [
+              -77.001241,
+              38.906176
+            ],
+            [
+              -77.001241,
+              38.90634
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 32,
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 32,
+      "topM": 35.7,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.001201,
+              38.906312
+            ],
+            [
+              -77.000994,
+              38.906312
+            ],
+            [
+              -77.000994,
+              38.906288
+            ],
+            [
+              -77.000924,
+              38.906288
+            ],
+            [
+              -77.000924,
+              38.906312
+            ],
+            [
+              -77.000759,
+              38.906312
+            ],
+            [
+              -77.000759,
+              38.906214
+            ],
+            [
+              -77.000924,
+              38.906214
+            ],
+            [
+              -77.000924,
+              38.906246
+            ],
+            [
+              -77.000968,
+              38.906246
+            ],
+            [
+              -77.000968,
+              38.906214
+            ],
+            [
+              -77.001201,
+              38.906214
+            ],
+            [
+              -77.001201,
+              38.906312
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -84,43 +230,23 @@
         [
           [
             -77.001243,
-            38.906519
-          ],
-          [
-            -77.001251,
-            38.906517
-          ],
-          [
-            -77.001255,
-            38.90651
-          ],
-          [
-            -77.001255,
-            38.906181
-          ],
-          [
-            -77.00125,
-            38.906173
+            38.906345
           ],
           [
             -77.000717,
-            38.906172
+            38.906345
           ],
           [
-            -77.000706,
-            38.906177
-          ],
-          [
-            -77.000705,
-            38.90651
-          ],
-          [
-            -77.000711,
-            38.906518
+            -77.000717,
+            38.906181
           ],
           [
             -77.001243,
-            38.906519
+            38.906181
+          ],
+          [
+            -77.001243,
+            38.906345
           ]
         ]
       ]
@@ -140,7 +266,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. The order says about 96 affordable units and 105 ft plus a 20 ft penthouse; the city list says 98. Ten stories is an estimate. The footprint is the two adjacent lots 0016 and 0017 (1,668 m2) shrunk to about 1,300 m2. The existing two-story building on the lot would be removed. The extension (22-32A) is pending, so the approval is alive; no permit found.",
+  "notes": "Unreviewed draft. The order says about 96 affordable units and 105 ft plus a 20 ft penthouse; the city list says 98. The existing two-story building on the lot would be removed. The extension (22-32A) is pending, so the approval is alive; no permit found. Massing is traced from the post-hearing plans dated 2023-06-20 (Ex. 29A), on lot 17 of square 772: a ten-story bar with two light courts, bays on 4th Street and a penthouse. The penthouse height is assumed.",
   "batch": 2,
   "groundElevationM": -11.8
 }

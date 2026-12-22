@@ -32,42 +32,236 @@
   "stories": 8,
   "masses": [
     {
-      "name": "Healthcare and office building",
+      "name": "West building",
+      "baseM": 0,
+      "topM": 34.44,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.009662,
-              38.92575
+              -77.011916,
+              38.926159
             ],
             [
-              -77.009492,
-              38.92575
+              -77.011674,
+              38.926159
             ],
             [
-              -77.009492,
-              38.926312
+              -77.011674,
+              38.925877
             ],
             [
-              -77.011768,
-              38.926008
+              -77.01122,
+              38.925877
             ],
             [
-              -77.011768,
-              38.925747
+              -77.01122,
+              38.926025
             ],
             [
-              -77.009662,
-              38.92575
+              -77.010978,
+              38.926025
+            ],
+            [
+              -77.010978,
+              38.925689
+            ],
+            [
+              -77.011674,
+              38.925689
+            ],
+            [
+              -77.011674,
+              38.925649
+            ],
+            [
+              -77.011916,
+              38.925649
+            ],
+            [
+              -77.011916,
+              38.926159
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "East building",
       "baseM": 0,
       "topM": 34.44,
-      "use": "office",
-      "roof": "mechanical_penthouse"
+      "use": "mixed",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010731,
+              38.926025
+            ],
+            [
+              -77.010488,
+              38.926025
+            ],
+            [
+              -77.010488,
+              38.925877
+            ],
+            [
+              -77.010021,
+              38.925877
+            ],
+            [
+              -77.010021,
+              38.926369
+            ],
+            [
+              -77.009778,
+              38.926369
+            ],
+            [
+              -77.009778,
+              38.925649
+            ],
+            [
+              -77.010021,
+              38.925649
+            ],
+            [
+              -77.010021,
+              38.925689
+            ],
+            [
+              -77.010731,
+              38.925689
+            ],
+            [
+              -77.010731,
+              38.926025
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West mechanical space",
+      "baseM": 34.44,
+      "topM": 39,
+      "use": "mixed",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011848,
+              38.926106
+            ],
+            [
+              -77.011744,
+              38.926106
+            ],
+            [
+              -77.011744,
+              38.925824
+            ],
+            [
+              -77.011152,
+              38.925824
+            ],
+            [
+              -77.011152,
+              38.925972
+            ],
+            [
+              -77.011048,
+              38.925972
+            ],
+            [
+              -77.011048,
+              38.925742
+            ],
+            [
+              -77.011744,
+              38.925742
+            ],
+            [
+              -77.011744,
+              38.925703
+            ],
+            [
+              -77.011848,
+              38.925703
+            ],
+            [
+              -77.011848,
+              38.926106
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East mechanical space",
+      "baseM": 34.44,
+      "topM": 39,
+      "use": "mixed",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010662,
+              38.925972
+            ],
+            [
+              -77.010557,
+              38.925972
+            ],
+            [
+              -77.010557,
+              38.925824
+            ],
+            [
+              -77.009952,
+              38.925824
+            ],
+            [
+              -77.009952,
+              38.926316
+            ],
+            [
+              -77.009847,
+              38.926316
+            ],
+            [
+              -77.009847,
+              38.925703
+            ],
+            [
+              -77.009952,
+              38.925703
+            ],
+            [
+              -77.009952,
+              38.925742
+            ],
+            [
+              -77.010662,
+              38.925742
+            ],
+            [
+              -77.010662,
+              38.925972
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -147,7 +341,7 @@
   ],
   "credits": {},
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "groundElevationM",
@@ -158,7 +352,7 @@
       "stories"
     ]
   },
-  "notes": "Unreviewed draft. Vacant, with stormwater ponds. A modification (13-14F) was pending and could change the design. Stories and footprint are estimates.",
+  "notes": "Unreviewed draft. Vacant, with stormwater ponds. A modification (13-14F) was pending and could change the design. Massing is traced from the representative residential massing in the pending modification (13-14F, Ex. 3G, dated 2026-10-15): two U-shaped buildings with rooftop mechanical space. It is one of three illustrative options (office, residential and office with lodging), not a building design, and its placement is good to a few metres. The penthouse height is assumed.",
   "batch": 6,
   "groundElevationM": 20.3
 }

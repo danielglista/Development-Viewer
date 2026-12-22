@@ -6,7 +6,7 @@
     "approved": "2022-12-21"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -47,46 +47,358 @@
   "stories": 13,
   "masses": [
     {
-      "name": "13-story apartment building plus penthouse (the footprint is a guess)",
+      "name": "Ground floor (retail, entries and back of house)",
+      "baseM": 0,
+      "topM": 5,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.019528,
-              38.902786
+              -77.019718,
+              38.903465
             ],
             [
-              -77.019131,
-              38.902786
+              -77.019668,
+              38.903465
             ],
             [
-              -77.019132,
-              38.903554
+              -77.019634,
+              38.903477
             ],
             [
-              -77.019216,
-              38.903554
+              -77.01923,
+              38.903621
             ],
             [
-              -77.019631,
-              38.903408
+              -77.019049,
+              38.90362
             ],
             [
-              -77.019631,
-              38.902786
+              -77.019056,
+              38.902719
             ],
             [
-              -77.019528,
-              38.902786
+              -77.019723,
+              38.902722
+            ],
+            [
+              -77.019718,
+              38.903465
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "West wing (6th Street), 130 ft",
       "baseM": 0,
       "topM": 39.62,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019718,
+              38.903465
+            ],
+            [
+              -77.019668,
+              38.903465
+            ],
+            [
+              -77.019668,
+              38.90345
+            ],
+            [
+              -77.019634,
+              38.90345
+            ],
+            [
+              -77.019633,
+              38.903493
+            ],
+            [
+              -77.019481,
+              38.903492
+            ],
+            [
+              -77.019487,
+              38.902723
+            ],
+            [
+              -77.019535,
+              38.902723
+            ],
+            [
+              -77.019535,
+              38.902737
+            ],
+            [
+              -77.019569,
+              38.902737
+            ],
+            [
+              -77.01957,
+              38.902723
+            ],
+            [
+              -77.019723,
+              38.902724
+            ],
+            [
+              -77.019718,
+              38.903465
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East wing (5th Street), 130 ft",
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019287,
+              38.903613
+            ],
+            [
+              -77.019238,
+              38.903613
+            ],
+            [
+              -77.019238,
+              38.903597
+            ],
+            [
+              -77.019201,
+              38.903597
+            ],
+            [
+              -77.019201,
+              38.903621
+            ],
+            [
+              -77.019049,
+              38.90362
+            ],
+            [
+              -77.019054,
+              38.902883
+            ],
+            [
+              -77.019104,
+              38.902884
+            ],
+            [
+              -77.019104,
+              38.902898
+            ],
+            [
+              -77.019138,
+              38.902898
+            ],
+            [
+              -77.019139,
+              38.902874
+            ],
+            [
+              -77.019292,
+              38.902874
+            ],
+            [
+              -77.019287,
+              38.903613
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Retail pavilion at K and 5th Streets",
+      "baseM": 0,
+      "topM": 7.9,
+      "use": "retail",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019292,
+              38.902874
+            ],
+            [
+              -77.019139,
+              38.902874
+            ],
+            [
+              -77.019138,
+              38.902884
+            ],
+            [
+              -77.019054,
+              38.902883
+            ],
+            [
+              -77.019056,
+              38.902719
+            ],
+            [
+              -77.019293,
+              38.90272
+            ],
+            [
+              -77.019292,
+              38.902874
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Rooftop bridge between the wings",
+      "baseM": 37.8,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019482,
+              38.903348
+            ],
+            [
+              -77.019289,
+              38.903347
+            ],
+            [
+              -77.019289,
+              38.903267
+            ],
+            [
+              -77.019483,
+              38.903268
+            ],
+            [
+              -77.019482,
+              38.903348
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West wing penthouse",
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019647,
+              38.903397
+            ],
+            [
+              -77.01955,
+              38.903396
+            ],
+            [
+              -77.01955,
+              38.903348
+            ],
+            [
+              -77.019541,
+              38.903348
+            ],
+            [
+              -77.019542,
+              38.903268
+            ],
+            [
+              -77.019551,
+              38.903268
+            ],
+            [
+              -77.019555,
+              38.902789
+            ],
+            [
+              -77.019652,
+              38.90279
+            ],
+            [
+              -77.019647,
+              38.903397
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East wing penthouse",
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019216,
+              38.903544
+            ],
+            [
+              -77.01912,
+              38.903544
+            ],
+            [
+              -77.019124,
+              38.903037
+            ],
+            [
+              -77.01922,
+              38.903038
+            ],
+            [
+              -77.019218,
+              38.903267
+            ],
+            [
+              -77.019228,
+              38.903267
+            ],
+            [
+              -77.019227,
+              38.903347
+            ],
+            [
+              -77.019218,
+              38.903347
+            ],
+            [
+              -77.019216,
+              38.903544
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -166,6 +478,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. 550 apartments in one building on a surface parking lot (the former planned office site). The summary order says 14 stories, the Office of Planning report 13 stories plus penthouse up to 130 ft; 13 stories and 130 ft are modeled. The lot (square 483 lot 9, 56,300 sf) is much larger than the building, so the footprint is that lot shrunk to about 3,400 m2 (about 550 units over 13 floors); the real outline is in the plans (Ex. 30A) and should replace it. The press says design was early in 2022 and no construction date has been announced.",
+  "notes": "Unreviewed draft. 550 apartments in one building on a surface parking lot (the former planned office site). The summary order says 14 stories, the Office of Planning report 13 stories plus penthouse up to 130 ft; 13 stories and 130 ft are modeled. Massing is traced from the post-hearing revised plans (Ex. 30A, dated 2022-12-21): two wings joined by a rooftop bridge over a ground floor that fills the lot, a low retail pavilion at K and 5th Streets, and penthouses about 20 ft above the roof. Facade bays are not modeled, and the ground floor and pavilion heights are read from the sections. The press says design was early in 2022 and no construction date has been announced.",
   "groundElevationM": -14.9
 }

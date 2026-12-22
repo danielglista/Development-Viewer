@@ -5,7 +5,7 @@
     "approved": "2022-07-28"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "status",
@@ -46,38 +46,88 @@
   "stories": 5,
   "masses": [
     {
-      "name": "Five-story building over garage (penthouse not modeled)",
+      "name": "Five-story building",
+      "baseM": 0,
+      "topM": 18.36,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.013165,
-              38.956697
+              -77.013492,
+              38.956992
             ],
             [
-              -77.013165,
-              38.956979
+              -77.013288,
+              38.956992
             ],
             [
-              -77.013527,
-              38.956979
+              -77.013288,
+              38.956909
             ],
             [
-              -77.013527,
-              38.956697
+              -77.013234,
+              38.956909
             ],
             [
-              -77.013165,
-              38.956697
+              -77.013234,
+              38.956924
+            ],
+            [
+              -77.013199,
+              38.956924
+            ],
+            [
+              -77.013199,
+              38.956724
+            ],
+            [
+              -77.013491,
+              38.956723
+            ],
+            [
+              -77.013492,
+              38.956992
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 18.36,
+      }
+    },
+    {
+      "name": "Rooftop equipment screen",
+      "baseM": 18.36,
+      "topM": 20.2,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013409,
+              38.956852
+            ],
+            [
+              -77.013272,
+              38.956852
+            ],
+            [
+              -77.013272,
+              38.956783
+            ],
+            [
+              -77.013409,
+              38.956783
+            ],
+            [
+              -77.013409,
+              38.956852
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -157,6 +207,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. New five-story building with about 36 all-affordable units and 5,500 sf for the fraternity's headquarters. The city list says 61 units; the order and both permits say 36, so 36 is modeled. The lot (13,225 sf) is current lot 3390 0121 and matches the order; the footprint is that lot shrunk to about 980 m2 (the order says FAR 3.0, which is not enough to pin the plan outline). Raze and crane permits exist but no report of work starting was found, so the status stays approved.",
+  "notes": "Unreviewed draft. New five-story building with about 36 all-affordable units and 5,500 sf for the fraternity's headquarters. The city list says 61 units; the order and both permits say 36, so 36 is modeled. The lot (13,225 sf) is current lot 3390 0121 and matches the order. Massing is traced from the July 2022 roof plan (Ex. 18B): one five-story block set back 15 ft from the streets and alley, with a low equipment screen. Balconies are not modeled and the screen height is assumed. Raze and crane permits exist but no report of work starting was found, so the status stays approved.",
   "groundElevationM": 32.8
 }

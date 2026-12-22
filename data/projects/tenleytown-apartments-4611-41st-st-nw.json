@@ -5,7 +5,7 @@
     "approved": "2018-10-29"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -47,41 +47,170 @@
   "stories": 8,
   "masses": [
     {
-      "name": "Eight-story building with ground-floor and rooftop restaurant",
+      "name": "Ground and second floors (restaurant and parking)",
+      "baseM": 0,
+      "topM": 7.6,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.079759,
-              38.950124
+              -77.080161,
+              38.950179
             ],
             [
-              -77.079759,
-              38.950167
+              -77.079797,
+              38.950179
             ],
             [
-              -77.080145,
-              38.950167
+              -77.079797,
+              38.950001
             ],
             [
-              -77.080145,
-              38.95006
+              -77.080161,
+              38.95005
             ],
             [
-              -77.079759,
-              38.950005
-            ],
-            [
-              -77.079759,
-              38.950124
+              -77.080161,
+              38.950179
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Apartments, floors 3 to 8",
+      "baseM": 7.6,
       "topM": 24.18,
-      "use": "mixed"
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.080161,
+              38.950179
+            ],
+            [
+              -77.079797,
+              38.950179
+            ],
+            [
+              -77.079797,
+              38.950002
+            ],
+            [
+              -77.079898,
+              38.950015
+            ],
+            [
+              -77.079903,
+              38.95007
+            ],
+            [
+              -77.08005,
+              38.95007
+            ],
+            [
+              -77.080058,
+              38.950038
+            ],
+            [
+              -77.080161,
+              38.95005
+            ],
+            [
+              -77.080161,
+              38.950179
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse lounge",
+      "baseM": 24.18,
+      "topM": 27.9,
+      "use": "retail",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.08012,
+              38.950146
+            ],
+            [
+              -77.08005,
+              38.950146
+            ],
+            [
+              -77.08005,
+              38.950133
+            ],
+            [
+              -77.079987,
+              38.950133
+            ],
+            [
+              -77.079987,
+              38.950146
+            ],
+            [
+              -77.079896,
+              38.950146
+            ],
+            [
+              -77.079896,
+              38.950121
+            ],
+            [
+              -77.079854,
+              38.950121
+            ],
+            [
+              -77.079854,
+              38.950095
+            ],
+            [
+              -77.079842,
+              38.950095
+            ],
+            [
+              -77.079841,
+              38.950054
+            ],
+            [
+              -77.079891,
+              38.950054
+            ],
+            [
+              -77.079891,
+              38.950079
+            ],
+            [
+              -77.079918,
+              38.950079
+            ],
+            [
+              -77.079918,
+              38.950093
+            ],
+            [
+              -77.08012,
+              38.950093
+            ],
+            [
+              -77.08012,
+              38.950146
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -167,6 +296,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. New building replacing the Dancing Crab building (raze application, per UrbanTurf). Height is 79 ft 4 in not including the penthouse (restaurant/bar use on the roof), 8 stories above a cellar, about 41 units (the permit also says 41), 34,535 sf GFA on a 6,855 sf lot (matches lot 1769 0032). Early press called it seven stories; the order and the permit say eight. The footprint is the lot shrunk to about 500 m2; the building is probably a little smaller or larger. Set to approved on 2026-12-21: the 2025 aerial photo shows the lot with demolition rubble and no excavation, and no shoring, foundation or crane permit was found. The new-building permit was extended 2026-11-24, so the approval is live. The city list says under construction.",
+  "notes": "Unreviewed draft. New building replacing the Dancing Crab building (raze application, per UrbanTurf). Height is 79 ft 4 in not including the penthouse (restaurant/bar use on the roof), 8 stories above a cellar, about 41 units (the permit also says 41), 34,535 sf GFA on a 6,855 sf lot (matches lot 1769 0032). Early press called it seven stories; the order and the permit say eight. Massing is traced from the post-hearing plans (Ex. 41A, 2018-11-16): a two-story base, apartments around a courtyard open to the south, and the penthouse lounge; its height and the base height are read from the elevations. Set to approved on 2026-12-21: the 2025 aerial photo shows the lot with demolition rubble and no excavation, and no shoring, foundation or crane permit was found. The new-building permit was extended 2026-11-24, so the approval is live. The city list says under construction.",
   "groundElevationM": 90
 }

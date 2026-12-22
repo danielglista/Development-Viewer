@@ -21,7 +21,9 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith('.json')).sort()) {
   for (const field of p.ownerSet ?? []) {
     if (!(field in Project.shape)) errors.push(`${file}: ownerSet names an unknown field "${field}"`);
   }
-  const tallestFt = Math.max(...p.masses.map((m) => m.topM)) / 0.3048;
+  // Rooftop structures (penthouses) start at the roof and do not count toward the building height.
+  const roofM = p.heightFt * 0.3048 * 0.95;
+  const tallestFt = Math.max(...p.masses.filter((m) => m.baseM < roofM).map((m) => m.topM)) / 0.3048;
   if (Math.abs(tallestFt - p.heightFt) / p.heightFt > 0.05) {
     errors.push(`${file}: tallest mass is ${tallestFt.toFixed(0)} ft but heightFt is ${p.heightFt}`);
   }

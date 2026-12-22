@@ -30,42 +30,104 @@
   "stories": 4,
   "masses": [
     {
-      "name": "Mixed-use apartment building",
+      "name": "Four-story building",
+      "baseM": 0,
+      "topM": 15.09,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.994089,
-              38.860888
+              -76.993826,
+              38.86118
             ],
             [
-              -76.994035,
-              38.860791
+              -76.993794,
+              38.861004
             ],
             [
-              -76.993776,
-              38.860791
+              -76.993786,
+              38.860923
             ],
             [
-              -76.993843,
-              38.861205
+              -76.993815,
+              38.860878
             ],
             [
-              -76.993877,
-              38.861218
+              -76.993818,
+              38.86088
             ],
             [
-              -76.994089,
-              38.860888
+              -76.993895,
+              38.860759
+            ],
+            [
+              -76.994011,
+              38.860775
+            ],
+            [
+              -76.994041,
+              38.860786
+            ],
+            [
+              -76.994099,
+              38.860864
+            ],
+            [
+              -76.993882,
+              38.861202
+            ],
+            [
+              -76.993826,
+              38.86118
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 15.09,
+      }
+    },
+    {
+      "name": "Penthouse apartments",
+      "baseM": 15.09,
+      "topM": 18.3,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993863,
+              38.861121
+            ],
+            [
+              -76.993827,
+              38.860938
+            ],
+            [
+              -76.993924,
+              38.860787
+            ],
+            [
+              -76.994019,
+              38.86081
+            ],
+            [
+              -76.99404,
+              38.860881
+            ],
+            [
+              -76.993882,
+              38.861128
+            ],
+            [
+              -76.993863,
+              38.861121
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -140,14 +202,14 @@
     "architect": "Michael Graves"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "groundElevationM",
       "masses.footprint"
     ]
   },
-  "notes": "Unreviewed draft. Height (49 ft 6 in) is from the approved elevations. The footprint follows the plan's 8,424 sq ft area but is cut from the lot, not traced. Penthouse not shown separately. The lot now holds a small office trailer.",
+  "notes": "Unreviewed draft. Height (49 ft 6 in) is from the approved elevations. The lot now holds a small office trailer. Massing is traced from the updated floor plans dated 2026-01-27 (Ex. 24A, option 1): a wedge following the lot, with a set-back penthouse floor. The penthouse height is assumed.",
   "batch": 7,
   "groundElevationM": -22
 }

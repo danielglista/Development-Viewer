@@ -6,7 +6,7 @@
     "constructionStart": "2025-06-26"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -49,58 +49,160 @@
   "stories": 5,
   "masses": [
     {
-      "name": "Five-story mixed-use building",
+      "name": "One-story wing",
+      "baseM": 0,
+      "topM": 5.2,
+      "use": "retail",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.056469,
-              38.904977
+              -77.056679,
+              38.905139
             ],
             [
-              -77.056402,
-              38.905076
+              -77.056388,
+              38.905139
             ],
             [
-              -77.056402,
-              38.905128
+              -77.056388,
+              38.905073
             ],
             [
-              -77.056668,
-              38.905128
+              -77.056422,
+              38.905051
             ],
             [
-              -77.056685,
-              38.905087
+              -77.056667,
+              38.905138
             ],
             [
-              -77.05671,
-              38.905042
-            ],
-            [
-              -77.056739,
-              38.904998
-            ],
-            [
-              -77.056764,
-              38.904968
-            ],
-            [
-              -77.056533,
-              38.904885
-            ],
-            [
-              -77.056469,
-              38.904977
+              -77.056679,
+              38.905139
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "North part, four stories",
+      "baseM": 0,
+      "topM": 15,
+      "use": "mixed",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.056667,
+              38.905138
+            ],
+            [
+              -77.056422,
+              38.905051
+            ],
+            [
+              -77.056461,
+              38.904984
+            ],
+            [
+              -77.056634,
+              38.905046
+            ],
+            [
+              -77.056648,
+              38.905023
+            ],
+            [
+              -77.05672,
+              38.905049
+            ],
+            [
+              -77.056667,
+              38.905138
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South part, five stories",
       "baseM": 0,
       "topM": 18.29,
       "use": "mixed",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.05672,
+              38.905049
+            ],
+            [
+              -77.056648,
+              38.905023
+            ],
+            [
+              -77.056634,
+              38.905046
+            ],
+            [
+              -77.056461,
+              38.904984
+            ],
+            [
+              -77.056527,
+              38.904872
+            ],
+            [
+              -77.056772,
+              38.90496
+            ],
+            [
+              -77.05672,
+              38.905049
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 18.29,
+      "topM": 21.3,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.056633,
+              38.905046
+            ],
+            [
+              -77.05649,
+              38.904995
+            ],
+            [
+              -77.056542,
+              38.904907
+            ],
+            [
+              -77.056685,
+              38.904958
+            ],
+            [
+              -77.056633,
+              38.905046
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -178,7 +280,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Under the 20-unit cutoff but five stories. Height (60 ft) is from the 2017 order. The footprint is the lot shrunk, not the plan outline.",
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but five stories. Height (60 ft) is from the 2017 order. Massing is traced from the post-hearing roof plan dated 2016-08-04 (Ex. 44A): a one-story north wing, four- and five-story parts, and a penthouse, with heights from the roof elevations on the plan.",
   "batch": 4,
   "groundElevationM": -22.8
 }

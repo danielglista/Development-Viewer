@@ -5,7 +5,7 @@
     "approved": "2026-05-14"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -41,38 +41,308 @@
   "stories": 11,
   "masses": [
     {
-      "name": "North Tower",
+      "name": "North Tower, eleven floors",
+      "baseM": 0,
+      "topM": 33.5,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.01612,
-              38.878079
+              -77.016083,
+              38.878109
             ],
             [
-              -77.015451,
-              38.878079
+              -77.016084,
+              38.878278
             ],
             [
-              -77.015451,
-              38.878276
+              -77.016038,
+              38.878278
             ],
             [
-              -77.01612,
-              38.878276
+              -77.016038,
+              38.878306
             ],
             [
-              -77.01612,
-              38.878079
+              -77.015472,
+              38.878307
+            ],
+            [
+              -77.015472,
+              38.878279
+            ],
+            [
+              -77.01541,
+              38.878279
+            ],
+            [
+              -77.01541,
+              38.87811
+            ],
+            [
+              -77.015471,
+              38.87811
+            ],
+            [
+              -77.015471,
+              38.878084
+            ],
+            [
+              -77.016037,
+              38.878083
+            ],
+            [
+              -77.016038,
+              38.878109
+            ],
+            [
+              -77.016083,
+              38.878109
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "West end bay, nine floors",
       "baseM": 0,
-      "topM": 33.53,
+      "topM": 27.3,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.016101,
+              38.878109
+            ],
+            [
+              -77.016102,
+              38.878278
+            ],
+            [
+              -77.016084,
+              38.878278
+            ],
+            [
+              -77.016083,
+              38.878109
+            ],
+            [
+              -77.016101,
+              38.878109
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East end bay, nine floors",
+      "baseM": 0,
+      "topM": 27.3,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.01541,
+              38.87811
+            ],
+            [
+              -77.01541,
+              38.878279
+            ],
+            [
+              -77.015392,
+              38.878279
+            ],
+            [
+              -77.015392,
+              38.87811
+            ],
+            [
+              -77.01541,
+              38.87811
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Porte cochere",
+      "baseM": 0,
+      "topM": 4.5,
+      "use": "mixed",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.016157,
+              38.878112
+            ],
+            [
+              -77.016157,
+              38.878277
+            ],
+            [
+              -77.016102,
+              38.878278
+            ],
+            [
+              -77.016101,
+              38.878112
+            ],
+            [
+              -77.016157,
+              38.878112
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Glass link to the existing building",
+      "baseM": 0,
+      "topM": 4.5,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.015783,
+              38.877898
+            ],
+            [
+              -77.015783,
+              38.878083
+            ],
+            [
+              -77.015704,
+              38.878083
+            ],
+            [
+              -77.015703,
+              38.877898
+            ],
+            [
+              -77.015783,
+              38.877898
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Roof screen, west",
+      "baseM": 33.5,
+      "topM": 38.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.016044,
+              38.878154
+            ],
+            [
+              -77.016044,
+              38.878234
+            ],
+            [
+              -77.015863,
+              38.878235
+            ],
+            [
+              -77.015863,
+              38.878154
+            ],
+            [
+              -77.016044,
+              38.878154
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, middle",
+      "baseM": 33.5,
+      "topM": 39.2,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.015863,
+              38.87816
+            ],
+            [
+              -77.015863,
+              38.878207
+            ],
+            [
+              -77.015631,
+              38.878207
+            ],
+            [
+              -77.01563,
+              38.878161
+            ],
+            [
+              -77.015863,
+              38.87816
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Roof screen, east",
+      "baseM": 33.5,
+      "topM": 38.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.01563,
+              38.878155
+            ],
+            [
+              -77.015631,
+              38.878235
+            ],
+            [
+              -77.015446,
+              38.878236
+            ],
+            [
+              -77.015446,
+              38.878155
+            ],
+            [
+              -77.01563,
+              38.878155
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -81,24 +351,24 @@
       "coordinates": [
         [
           [
-            -77.016143,
-            38.878061
+            -77.016161,
+            38.878078
           ],
           [
-            -77.015428,
-            38.878061
+            -77.016161,
+            38.878319
           ],
           [
-            -77.015428,
-            38.878294
+            -77.015386,
+            38.878321
           ],
           [
-            -77.016143,
-            38.878294
+            -77.015386,
+            38.878079
           ],
           [
-            -77.016143,
-            38.878061
+            -77.016161,
+            38.878078
           ]
         ]
       ]
@@ -118,7 +388,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Placed by eye on the parking lot at the north end of the site. The South Tower is not modeled.",
+  "notes": "Unreviewed draft. Massing is traced from the revised plans (ZC 12-14, Ex. 41A, dated 2013-09-17): eleven floors to 110 ft, a penthouse to 18 ft 6 in above the roof, a porte cochere and a one-story glass link to the existing apartment building. Placed by matching the two existing buildings that stay. The South Tower is not modeled, and later changes (ZC 12-14F) were not checked against these plans.",
   "batch": 5,
   "groundElevationM": -27.6
 }

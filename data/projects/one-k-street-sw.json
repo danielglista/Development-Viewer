@@ -5,7 +5,7 @@
     "approved": "2023-12-22"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -51,73 +51,478 @@
   "stories": 13,
   "masses": [
     {
-      "name": "Residential building, 13 floors (setbacks above 110 ft on South Capitol St not modeled)",
+      "name": "Ground floor",
+      "baseM": 0,
+      "topM": 3.4,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.010047,
-              38.878795
+              -77.010449,
+              38.878824
             ],
             [
-              -77.010434,
-              38.878795
+              -77.009353,
+              38.87881
             ],
             [
-              -77.010476,
-              38.8787
+              -77.009353,
+              38.878758
             ],
             [
-              -77.010476,
-              38.878545
+              -77.009324,
+              38.878753
             ],
             [
-              -77.009309,
-              38.878545
+              -77.009324,
+              38.878546
             ],
             [
-              -77.009309,
-              38.878768
+              -77.009369,
+              38.878524
             ],
             [
-              -77.009415,
-              38.878768
+              -77.010507,
+              38.878517
             ],
             [
-              -77.009428,
-              38.878774
+              -77.010513,
+              38.878613
             ],
             [
-              -77.009434,
-              38.878782
+              -77.010499,
+              38.878739
             ],
             [
-              -77.009599,
-              38.878782
+              -77.010469,
+              38.878742
             ],
             [
-              -77.009616,
-              38.878787
-            ],
-            [
-              -77.010026,
-              38.878786
-            ],
-            [
-              -77.010036,
-              38.878788
-            ],
-            [
-              -77.010047,
-              38.878795
+              -77.010449,
+              38.878824
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "E-shaped apartment floors, levels 2 to 11",
+      "baseM": 3.4,
+      "topM": 33.4,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010449,
+              38.878824
+            ],
+            [
+              -77.010233,
+              38.878819
+            ],
+            [
+              -77.010233,
+              38.878734
+            ],
+            [
+              -77.010249,
+              38.878734
+            ],
+            [
+              -77.010249,
+              38.878697
+            ],
+            [
+              -77.010206,
+              38.878697
+            ],
+            [
+              -77.010206,
+              38.878709
+            ],
+            [
+              -77.010055,
+              38.878709
+            ],
+            [
+              -77.010055,
+              38.878697
+            ],
+            [
+              -77.010025,
+              38.878697
+            ],
+            [
+              -77.010025,
+              38.878814
+            ],
+            [
+              -77.009797,
+              38.878814
+            ],
+            [
+              -77.009797,
+              38.878696
+            ],
+            [
+              -77.009756,
+              38.878696
+            ],
+            [
+              -77.009756,
+              38.878709
+            ],
+            [
+              -77.009625,
+              38.878709
+            ],
+            [
+              -77.009625,
+              38.878696
+            ],
+            [
+              -77.009595,
+              38.878696
+            ],
+            [
+              -77.009595,
+              38.878813
+            ],
+            [
+              -77.009353,
+              38.87881
+            ],
+            [
+              -77.009353,
+              38.878758
+            ],
+            [
+              -77.009324,
+              38.878753
+            ],
+            [
+              -77.009324,
+              38.878546
+            ],
+            [
+              -77.009369,
+              38.878524
+            ],
+            [
+              -77.010507,
+              38.878517
+            ],
+            [
+              -77.010513,
+              38.878613
+            ],
+            [
+              -77.010499,
+              38.878739
+            ],
+            [
+              -77.010469,
+              38.878742
+            ],
+            [
+              -77.010449,
+              38.878824
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Levels 12 and 13, set back on South Capitol Street, 130 ft",
+      "baseM": 33.4,
       "topM": 39.62,
-      "use": "mixed"
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010449,
+              38.878824
+            ],
+            [
+              -77.010233,
+              38.878819
+            ],
+            [
+              -77.010233,
+              38.878734
+            ],
+            [
+              -77.010249,
+              38.878734
+            ],
+            [
+              -77.010249,
+              38.878697
+            ],
+            [
+              -77.010206,
+              38.878697
+            ],
+            [
+              -77.010206,
+              38.878709
+            ],
+            [
+              -77.010055,
+              38.878709
+            ],
+            [
+              -77.010055,
+              38.878697
+            ],
+            [
+              -77.010025,
+              38.878697
+            ],
+            [
+              -77.010025,
+              38.878814
+            ],
+            [
+              -77.009797,
+              38.878814
+            ],
+            [
+              -77.009797,
+              38.878696
+            ],
+            [
+              -77.009756,
+              38.878696
+            ],
+            [
+              -77.009756,
+              38.878709
+            ],
+            [
+              -77.009625,
+              38.878709
+            ],
+            [
+              -77.009625,
+              38.878696
+            ],
+            [
+              -77.009595,
+              38.878696
+            ],
+            [
+              -77.009595,
+              38.878813
+            ],
+            [
+              -77.009399,
+              38.87881
+            ],
+            [
+              -77.009399,
+              38.878524
+            ],
+            [
+              -77.010507,
+              38.878517
+            ],
+            [
+              -77.010513,
+              38.878613
+            ],
+            [
+              -77.010499,
+              38.878739
+            ],
+            [
+              -77.010469,
+              38.878742
+            ],
+            [
+              -77.010449,
+              38.878824
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West amenity and mechanical penthouse",
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010457,
+              38.878752
+            ],
+            [
+              -77.010346,
+              38.878752
+            ],
+            [
+              -77.010346,
+              38.878671
+            ],
+            [
+              -77.010089,
+              38.878664
+            ],
+            [
+              -77.010089,
+              38.87861
+            ],
+            [
+              -77.010457,
+              38.878572
+            ],
+            [
+              -77.010457,
+              38.878752
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Center mechanical penthouse",
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010001,
+              38.878791
+            ],
+            [
+              -77.009881,
+              38.878791
+            ],
+            [
+              -77.009881,
+              38.878786
+            ],
+            [
+              -77.009807,
+              38.878786
+            ],
+            [
+              -77.009807,
+              38.878659
+            ],
+            [
+              -77.010001,
+              38.878659
+            ],
+            [
+              -77.010001,
+              38.878791
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South mechanical penthouse",
+      "baseM": 39.62,
+      "topM": 43.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009888,
+              38.87864
+            ],
+            [
+              -77.009585,
+              38.87864
+            ],
+            [
+              -77.009585,
+              38.878586
+            ],
+            [
+              -77.009888,
+              38.878587
+            ],
+            [
+              -77.009888,
+              38.87864
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East amenity penthouse",
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009583,
+              38.878755
+            ],
+            [
+              -77.009437,
+              38.878755
+            ],
+            [
+              -77.009437,
+              38.878572
+            ],
+            [
+              -77.009583,
+              38.878572
+            ],
+            [
+              -77.009583,
+              38.87864
+            ],
+            [
+              -77.009526,
+              38.87864
+            ],
+            [
+              -77.009526,
+              38.878679
+            ],
+            [
+              -77.009583,
+              38.878679
+            ],
+            [
+              -77.009583,
+              38.878755
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -223,6 +628,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. New building on a former surface lot. 130 ft and 13 floors from the order and OP report and a WDG news item; the permit says 11-13 stories and WDG's project page says 15, so the story count is soft. 352 units plus or minus 10%, 372,076 sf GFA on a 35,546 sf lot (matches current lot 0646 0012). The footprint is the lot shrunk to about 2,700 m2 (GFA over 13 floors). The approved plans have a 15 ft setback along South Capitol St and a 1:1 setback above 110 ft, which are not shown, so the top is probably narrower than drawn.",
+  "notes": "Unreviewed draft. Massing is traced from the applicant's 2023 hearing presentation (Ex. 22A, dated 2023-04-10): an E-shaped building with its two courts facing north toward the Capitol Skyline Hotel, the top two floors set back on South Capitol Street above 110 ft, and penthouses up to 20 ft above the 130 ft roof. Balconies and projecting bays are not modeled.",
   "groundElevationM": -26.8
 }

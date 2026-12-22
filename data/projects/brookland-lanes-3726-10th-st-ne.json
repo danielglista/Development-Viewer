@@ -5,7 +5,7 @@
     "approved": "2023-11-30"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
       "stories",
@@ -40,45 +40,331 @@
     "residentialUnits": 337
   },
   "heightFt": 59,
-  "stories": 5,
+  "stories": 6,
   "masses": [
     {
-      "name": "Five-story apartment building (59 ft; the stories are an estimate)",
+      "name": "North building (Building A), 45 ft",
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.993959,
-              38.936111
+              -76.993735,
+              38.936874
             ],
             [
-              -76.993886,
-              38.935926
+              -76.993545,
+              38.936388
             ],
             [
-              -76.993421,
-              38.936037
+              -76.993968,
+              38.936288
             ],
             [
-              -76.993529,
-              38.936314
+              -76.994164,
+              38.936772
             ],
             [
-              -76.993933,
-              38.936218
+              -76.993735,
+              38.936874
+            ]
+          ],
+          [
+            [
+              -76.993874,
+              38.93666
             ],
             [
-              -76.993959,
-              38.936111
+              -76.993823,
+              38.936531
+            ],
+            [
+              -76.994026,
+              38.936483
+            ],
+            [
+              -76.994077,
+              38.936612
+            ],
+            [
+              -76.993874,
+              38.93666
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "North building penthouse",
+      "baseM": 13.7,
+      "topM": 17.4,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.99373,
+              38.936753
+            ],
+            [
+              -76.993597,
+              38.936412
+            ],
+            [
+              -76.993936,
+              38.936331
+            ],
+            [
+              -76.993985,
+              38.936457
+            ],
+            [
+              -76.993769,
+              38.936508
+            ],
+            [
+              -76.993864,
+              38.936751
+            ],
+            [
+              -76.993948,
+              38.936731
+            ],
+            [
+              -76.993957,
+              38.936757
+            ],
+            [
+              -76.993898,
+              38.936771
+            ],
+            [
+              -76.993888,
+              38.936746
+            ],
+            [
+              -76.993809,
+              38.936764
+            ],
+            [
+              -76.993798,
+              38.936737
+            ],
+            [
+              -76.99373,
+              38.936753
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South building (Building B), ground-floor retail",
       "baseM": 0,
+      "topM": 4.7,
+      "use": "retail",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993397,
+              38.936012
+            ],
+            [
+              -76.993151,
+              38.93543
+            ],
+            [
+              -76.99356,
+              38.935094
+            ],
+            [
+              -76.993891,
+              38.935902
+            ],
+            [
+              -76.99356,
+              38.93598
+            ],
+            [
+              -76.993397,
+              38.936012
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South building (Building B), apartments, 59 ft",
+      "baseM": 4.7,
       "topM": 17.98,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993397,
+              38.936012
+            ],
+            [
+              -76.993151,
+              38.93543
+            ],
+            [
+              -76.99356,
+              38.935094
+            ],
+            [
+              -76.993891,
+              38.935902
+            ],
+            [
+              -76.99356,
+              38.93598
+            ],
+            [
+              -76.993397,
+              38.936012
+            ]
+          ],
+          [
+            [
+              -76.993533,
+              38.93582
+            ],
+            [
+              -76.993401,
+              38.935484
+            ],
+            [
+              -76.993425,
+              38.935478
+            ],
+            [
+              -76.993411,
+              38.93544
+            ],
+            [
+              -76.993574,
+              38.935354
+            ],
+            [
+              -76.993737,
+              38.935771
+            ],
+            [
+              -76.993533,
+              38.93582
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South building penthouse",
+      "baseM": 17.98,
+      "topM": 21.6,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993408,
+              38.935928
+            ],
+            [
+              -76.993187,
+              38.935507
+            ],
+            [
+              -76.993156,
+              38.935429
+            ],
+            [
+              -76.993416,
+              38.93522
+            ],
+            [
+              -76.993569,
+              38.935184
+            ],
+            [
+              -76.993819,
+              38.935823
+            ],
+            [
+              -76.993744,
+              38.935841
+            ],
+            [
+              -76.993789,
+              38.935956
+            ],
+            [
+              -76.993644,
+              38.935991
+            ],
+            [
+              -76.993629,
+              38.935954
+            ],
+            [
+              -76.993562,
+              38.93597
+            ],
+            [
+              -76.993533,
+              38.935898
+            ],
+            [
+              -76.993408,
+              38.935928
+            ]
+          ],
+          [
+            [
+              -76.993533,
+              38.93582
+            ],
+            [
+              -76.993401,
+              38.935484
+            ],
+            [
+              -76.993425,
+              38.935478
+            ],
+            [
+              -76.993411,
+              38.93544
+            ],
+            [
+              -76.993574,
+              38.935354
+            ],
+            [
+              -76.993737,
+              38.935771
+            ],
+            [
+              -76.993533,
+              38.93582
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -87,44 +373,51 @@
       "coordinates": [
         [
           [
-            -76.993986,
-            38.936112
-          ],
-          [
-            -76.993908,
-            38.935908
-          ],
-          [
-            -76.993898,
-            38.935902
-          ],
-          [
-            -76.993398,
-            38.93602
-          ],
-          [
-            -76.99339,
-            38.936028
-          ],
-          [
-            -76.993508,
-            38.936332
+            -76.993729,
+            38.936893
           ],
           [
             -76.993518,
-            38.936338
+            38.936354
           ],
           [
-            -76.993952,
-            38.936235
+            -76.993973,
+            38.936246
           ],
           [
-            -76.993958,
-            38.936229
+            -76.994184,
+            38.936785
           ],
           [
-            -76.993986,
-            38.936112
+            -76.993729,
+            38.936893
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.993398,
+            38.93606
+          ],
+          [
+            -76.993147,
+            38.935432
+          ],
+          [
+            -76.993565,
+            38.935088
+          ],
+          [
+            -76.993914,
+            38.935938
+          ],
+          [
+            -76.993398,
+            38.93606
           ]
         ]
       ]
@@ -144,7 +437,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. The order sets 59 ft on the southern part and lower heights toward the neighbors; the whole building is shown at 59 ft and five stories (an estimate). The footprint is the largest connected piece of three lots matched by position (about 1,330 m2), which is far too small for a 337-unit building; the spec (data/dc-batch4-spec.json) has a corrected footprint from three adjacent lots (about 2,100 m2) that was not yet regenerated because the city parcel service was down. Check the site first. Check the site first. No permit or construction news found.",
+  "notes": "Unreviewed draft. Massing is traced from the revised plans (Ex. 10A, dated 2023-10-03): a north building and a taller south building, with ground-floor retail, on either side of the historic Brookland bowling alley, which stays and is left as an existing building. The order describes six stories counting the penthouse level. The plans have no surveyed tie to the city map, so the drawing is placed using the bowling alley's outline; expect errors of a few metres. The order covers lots 22-27, 31, 33, 35, 37, 802 and 809 in square 3822. No permit or construction news found.",
   "batch": 2,
   "groundElevationM": 10
 }

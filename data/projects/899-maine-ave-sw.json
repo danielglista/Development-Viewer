@@ -6,7 +6,7 @@
     "approved": "2023-02-09"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "stories",
@@ -58,100 +58,320 @@
   ],
   "masses": [
     {
-      "name": "Maine Ave side (130 ft)",
+      "name": "Maine Ave ground floor (retail and lobby)",
+      "baseM": 0,
+      "topM": 5,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.024532,
+              -77.024595,
               38.880404
             ],
             [
-              -77.023857,
-              38.879873
+              -77.024361,
+              38.880634
             ],
             [
-              -77.023857,
-              38.880373
+              -77.023961,
+              38.880625
             ],
             [
-              -77.023864,
-              38.880382
+              -77.023963,
+              38.880423
             ],
             [
-              -77.023868,
-              38.880395
+              -77.023895,
+              38.880423
             ],
             [
-              -77.023868,
-              38.880494
+              -77.023901,
+              38.879858
             ],
             [
-              -77.024444,
-              38.880494
-            ],
-            [
-              -77.024532,
+              -77.024595,
               38.880404
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 39.62,
-      "use": "residential",
-      "roof": "mechanical_penthouse"
+      }
     },
     {
-      "name": "G St side (90 ft)",
-      "footprint": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -77.024444,
-              38.880494
-            ],
-            [
-              -77.023868,
-              38.880494
-            ],
-            [
-              -77.023868,
-              38.881014
-            ],
-            [
-              -77.023861,
-              38.881032
-            ],
-            [
-              -77.02379,
-              38.881115
-            ],
-            [
-              -77.023885,
-              38.881115
-            ],
-            [
-              -77.024158,
-              38.88079
-            ],
-            [
-              -77.024223,
-              38.88072
-            ],
-            [
-              -77.024444,
-              38.880494
-            ]
-          ]
-        ]
-      },
+      "name": "G Street wing, 90 ft",
       "baseM": 0,
       "topM": 27.43,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0239,
+              38.881152
+            ],
+            [
+              -77.023742,
+              38.881151
+            ],
+            [
+              -77.023879,
+              38.880988
+            ],
+            [
+              -77.023882,
+              38.880624
+            ],
+            [
+              -77.024131,
+              38.880626
+            ],
+            [
+              -77.02413,
+              38.880721
+            ],
+            [
+              -77.024162,
+              38.880721
+            ],
+            [
+              -77.024234,
+              38.880759
+            ],
+            [
+              -77.0239,
+              38.881152
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Maine Ave building around the courtyard, 130 ft",
+      "baseM": 5,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024595,
+              38.880404
+            ],
+            [
+              -77.024361,
+              38.880634
+            ],
+            [
+              -77.024314,
+              38.880604
+            ],
+            [
+              -77.024287,
+              38.880627
+            ],
+            [
+              -77.023961,
+              38.880625
+            ],
+            [
+              -77.023963,
+              38.880423
+            ],
+            [
+              -77.023895,
+              38.880423
+            ],
+            [
+              -77.023899,
+              38.880022
+            ],
+            [
+              -77.02404,
+              38.879964
+            ],
+            [
+              -77.024267,
+              38.880143
+            ],
+            [
+              -77.024134,
+              38.880238
+            ],
+            [
+              -77.024136,
+              38.880424
+            ],
+            [
+              -77.024264,
+              38.880425
+            ],
+            [
+              -77.024273,
+              38.880358
+            ],
+            [
+              -77.024409,
+              38.880256
+            ],
+            [
+              -77.024595,
+              38.880404
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "South tip, 120 ft",
+      "baseM": 5,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02404,
+              38.879964
+            ],
+            [
+              -77.023899,
+              38.880022
+            ],
+            [
+              -77.023901,
+              38.879858
+            ],
+            [
+              -77.02404,
+              38.879964
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Maine Ave penthouse, about 20 ft above the roof",
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024384,
+              38.880435
+            ],
+            [
+              -77.024329,
+              38.880548
+            ],
+            [
+              -77.024275,
+              38.880589
+            ],
+            [
+              -77.02401,
+              38.880589
+            ],
+            [
+              -77.024012,
+              38.880401
+            ],
+            [
+              -77.023944,
+              38.880384
+            ],
+            [
+              -77.023947,
+              38.88009
+            ],
+            [
+              -77.024043,
+              38.880017
+            ],
+            [
+              -77.024189,
+              38.880137
+            ],
+            [
+              -77.024102,
+              38.880205
+            ],
+            [
+              -77.024088,
+              38.880205
+            ],
+            [
+              -77.024086,
+              38.880401
+            ],
+            [
+              -77.02424,
+              38.88042
+            ],
+            [
+              -77.024322,
+              38.880386
+            ],
+            [
+              -77.024384,
+              38.880435
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "G Street penthouse, about 14 ft above the roof",
+      "baseM": 27.43,
+      "topM": 31.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024221,
+              38.880759
+            ],
+            [
+              -77.023919,
+              38.88107
+            ],
+            [
+              -77.023923,
+              38.880711
+            ],
+            [
+              -77.024088,
+              38.880712
+            ],
+            [
+              -77.024088,
+              38.88074
+            ],
+            [
+              -77.024156,
+              38.880741
+            ],
+            [
+              -77.024221,
+              38.880759
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -249,6 +469,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. Replaces a four-story office building. The order sets 130 ft along Maine Ave stepping down to 90 ft along G St; the split is modeled as a south half at 130 ft and a north half at 90 ft, assuming Maine Ave is on the south side of the lot, which should be checked against the plans. The story count (12) is an estimate from the height. The lot (53,363 sf) is current lot 0390 0053; the footprint is that lot shrunk to about 4,000 m2, cut in two, not the plan outline. Press (UrbanTurf, at filing) said 100 to 120 ft, 244 parking spaces and a rooftop pool; no permit or construction news found.",
+  "notes": "Unreviewed draft. Massing is traced from the post-hearing plans (Ex. 119A, dated 2022-11-28): a 90 ft wing toward G Street and a 130 ft building around a courtyard that opens to Maine Avenue, dropping to 120 ft at the south tip, with penthouses 14 and 20 ft above the roofs as labeled in the massing diagram. The south tip boundary and the one-story base height are estimates. Balconies and facade bays are not modeled.",
   "groundElevationM": -26
 }

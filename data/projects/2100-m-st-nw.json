@@ -6,7 +6,7 @@
     "approved": "2026-07-27"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "status",
@@ -43,62 +43,170 @@
   "stories": 10,
   "masses": [
     {
-      "name": "Ten-story office building, 130 ft",
+      "name": "Ten-story office building",
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "office",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.046795,
-              38.904461
+              -77.047204,
+              38.90454
             ],
             [
-              -77.046795,
-              38.905436
+              -77.047203,
+              38.904822
             ],
             [
-              -77.047308,
-              38.905241
+              -77.047149,
+              38.904822
             ],
             [
-              -77.047406,
-              38.905136
+              -77.047148,
+              38.905035
             ],
             [
-              -77.047146,
-              38.904988
+              -77.047203,
+              38.905067
             ],
             [
-              -77.047146,
-              38.904823
+              -77.047202,
+              38.905281
             ],
             [
-              -77.047216,
-              38.904823
+              -77.046792,
+              38.90543
             ],
             [
-              -77.047216,
-              38.904631
+              -77.046792,
+              38.904841
             ],
             [
-              -77.047258,
-              38.904631
+              -77.046783,
+              38.904787
             ],
             [
-              -77.047258,
-              38.90446
+              -77.046835,
+              38.904686
             ],
             [
-              -77.046795,
-              38.904461
+              -77.046835,
+              38.90458
+            ],
+            [
+              -77.046945,
+              38.90454
+            ],
+            [
+              -77.047204,
+              38.90454
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "North wing, one floor lower",
       "baseM": 0,
-      "topM": 39.62,
+      "topM": 35.8,
       "use": "office",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.047148,
+              38.905035
+            ],
+            [
+              -77.047379,
+              38.905169
+            ],
+            [
+              -77.047315,
+              38.905241
+            ],
+            [
+              -77.047202,
+              38.905281
+            ],
+            [
+              -77.047203,
+              38.905067
+            ],
+            [
+              -77.047148,
+              38.905035
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse",
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "office",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.04713,
+              38.904599
+            ],
+            [
+              -77.04713,
+              38.904779
+            ],
+            [
+              -77.047074,
+              38.904778
+            ],
+            [
+              -77.047073,
+              38.905065
+            ],
+            [
+              -77.047129,
+              38.905098
+            ],
+            [
+              -77.047128,
+              38.90524
+            ],
+            [
+              -77.046864,
+              38.90534
+            ],
+            [
+              -77.046866,
+              38.904778
+            ],
+            [
+              -77.04691,
+              38.904686
+            ],
+            [
+              -77.04691,
+              38.904619
+            ],
+            [
+              -77.046959,
+              38.904598
+            ],
+            [
+              -77.04713,
+              38.904599
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -200,7 +308,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Replaces a vacant office building. No final order was among the exhibits, so approval rests on the zoning case layer. Office floor area is 8.0 FAR on the 41,496 sf lot, less the retail. The footprint is the whole record lot; setbacks and courts are not shown. Plans are filed but were not read.",
+  "notes": "Unreviewed draft. Replaces a vacant office building. No final order was among the exhibits, so approval rests on the zoning case layer. Office floor area is 8.0 FAR on the 41,496 sf lot, less the retail. Plans are filed but were not read. Massing is traced from the roof and floor plans filed with the design review application (Ex. 3E1, dated May 2026): a ten-story building on the whole lot, a north wing that stops a floor lower, and a set-back penthouse. The wing and penthouse heights are read from the floor plans and are approximate.",
   "batch": 3,
   "groundElevationM": -15.3
 }

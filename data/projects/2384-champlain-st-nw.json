@@ -31,38 +31,88 @@
   "stories": 5,
   "masses": [
     {
-      "name": "Apartment building (five stories, mechanical penthouse not modeled)",
+      "name": "Five-story building",
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.041762,
-              38.922053
+              -77.041893,
+              38.922178
             ],
             [
-              -77.041329,
-              38.922053
+              -77.041736,
+              38.922183
             ],
             [
-              -77.041329,
-              38.922184
+              -77.041735,
+              38.922161
             ],
             [
-              -77.041762,
-              38.922184
+              -77.041562,
+              38.922167
             ],
             [
-              -77.041762,
-              38.922053
+              -77.041563,
+              38.922189
+            ],
+            [
+              -77.041428,
+              38.922193
+            ],
+            [
+              -77.041421,
+              38.922057
+            ],
+            [
+              -77.041848,
+              38.922044
+            ],
+            [
+              -77.041893,
+              38.922178
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 15.24,
+      }
+    },
+    {
+      "name": "Mechanical screen",
+      "baseM": 15.24,
+      "topM": 17.3,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041736,
+              38.922146
+            ],
+            [
+              -77.041559,
+              38.922151
+            ],
+            [
+              -77.041554,
+              38.922054
+            ],
+            [
+              -77.041731,
+              38.922049
+            ],
+            [
+              -77.041736,
+              38.922146
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -107,7 +157,7 @@
     "architect": "Torti Gallas + Partners (the T\\W sheet mark; confirm)"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "status",
@@ -117,6 +167,6 @@
       "groundElevationM"
     ]
   },
-  "notes": "Unreviewed draft. Replaces a 32-unit building: 44 units, all affordable (32 replacement and 12 new). Height 50 ft and 5 stories with a 12 ft / 15 ft mechanical penthouse are from the plans (zoning summary p. 10; parapet 216.00 ft, mechanical top 222.50 ft on the roof plan p. 20). Lot occupancy 80% of a 7,348 sf lot; the footprint is a simple rectangle of that area, so the closed court and light courts are not shown. The lot was renumbered, so the outline follows the existing building.",
+  "notes": "Unreviewed draft. Replaces a 32-unit building: 44 units, all affordable (32 replacement and 12 new). Height 50 ft and 5 stories with a 12 ft / 15 ft mechanical penthouse are from the plans (zoning summary p. 10; parapet 216.00 ft, mechanical top 222.50 ft on the roof plan p. 20). The lot was renumbered, so the outline follows the existing building. Massing is traced from the PUD roof plan dated 2025-09-18 (Ex. 3G): a bar filling the lot between Champlain Street and the alley, with a closed court on the north side and a rooftop mechanical screen. The screen height is read from the roof elevations.",
   "groundElevationM": 18
 }

@@ -5,10 +5,9 @@
     "approved": "2022-03-02"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-20",
     "lowConfidenceFields": [
-      "heightFt",
       "stories",
       "masses.footprint",
       "status",
@@ -49,202 +48,188 @@
   "program": {
     "residentialUnits": 210
   },
-  "heightFt": 70,
+  "heightFt": 68,
   "stories": 6,
   "masses": [
     {
-      "name": "Six-story apartment building with ground-floor retail (the old office building's outline stands in for the footprint)",
+      "name": "Apartments over shops and lobby, six floors",
+      "baseM": 0,
+      "topM": 20.7,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.083341,
-              38.956891
-            ],
-            [
-              -77.083371,
-              38.956947
-            ],
-            [
-              -77.083445,
-              38.956924
+              -77.083506,
+              38.956906
             ],
             [
               -77.083414,
-              38.956863
+              38.956921
             ],
             [
-              -77.083494,
-              38.956838
+              -77.082719,
+              38.956919
             ],
             [
-              -77.08336,
-              38.956576
+              -77.082657,
+              38.956854
             ],
             [
-              -77.083386,
-              38.956568
+              -77.082658,
+              38.956541
             ],
             [
-              -77.083371,
-              38.956538
-            ],
-            [
-              -77.083369,
-              38.956534
-            ],
-            [
-              -77.083342,
-              38.956542
-            ],
-            [
-              -77.083247,
-              38.956357
-            ],
-            [
-              -77.082761,
+              -77.082759,
               38.95651
             ],
             [
-              -77.08275,
-              38.956488
+              -77.082878,
+              38.956475
             ],
             [
-              -77.082745,
-              38.95649
+              -77.082912,
+              38.956546
             ],
             [
-              -77.082742,
-              38.956485
+              -77.082911,
+              38.956712
             ],
             [
-              -77.082744,
-              38.956485
+              -77.082892,
+              38.956713
             ],
             [
-              -77.082741,
-              38.956465
+              -77.082892,
+              38.956733
             ],
             [
-              -77.082636,
-              38.956473
+              -77.082957,
+              38.956733
             ],
             [
-              -77.082638,
-              38.956492
+              -77.082957,
+              38.956728
             ],
             [
-              -77.082648,
-              38.956491
+              -77.083148,
+              38.956729
             ],
             [
-              -77.082662,
-              38.956526
+              -77.083148,
+              38.956743
             ],
             [
-              -77.08263,
-              38.956536
+              -77.083236,
+              38.956743
             ],
             [
-              -77.082666,
-              38.956606
+              -77.083194,
+              38.956704
             ],
             [
-              -77.082676,
-              38.956603
+              -77.08314,
+              38.956662
             ],
             [
-              -77.082678,
-              38.956607
+              -77.083053,
+              38.956478
             ],
             [
-              -77.082663,
-              38.956612
+              -77.083023,
+              38.956418
             ],
             [
-              -77.082671,
-              38.956627
+              -77.083241,
+              38.95636
             ],
             [
-              -77.082685,
-              38.956622
-            ],
-            [
-              -77.082707,
-              38.956664
-            ],
-            [
-              -77.082703,
-              38.956665
-            ],
-            [
-              -77.082828,
-              38.956908
-            ],
-            [
-              -77.082944,
-              38.956872
-            ],
-            [
-              -77.082963,
-              38.956909
-            ],
-            [
-              -77.083,
-              38.956897
-            ],
-            [
-              -77.083017,
-              38.95693
-            ],
-            [
-              -77.083062,
-              38.956916
-            ],
-            [
-              -77.083044,
-              38.956882
-            ],
-            [
-              -77.083054,
-              38.956879
-            ],
-            [
-              -77.083069,
-              38.956908
-            ],
-            [
-              -77.083085,
-              38.956903
-            ],
-            [
-              -77.083096,
-              38.956924
-            ],
-            [
-              -77.083244,
-              38.956878
-            ],
-            [
-              -77.08326,
-              38.956909
-            ],
-            [
-              -77.083339,
-              38.956885
-            ],
-            [
-              -77.083341,
-              38.956891
+              -77.083506,
+              38.956906
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 21.34,
+      }
+    },
+    {
+      "name": "Penthouse floor",
+      "baseM": 20.7,
+      "topM": 24.4,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.08346,
+              38.956876
+            ],
+            [
+              -77.082731,
+              38.956873
+            ],
+            [
+              -77.082704,
+              38.956847
+            ],
+            [
+              -77.082705,
+              38.956532
+            ],
+            [
+              -77.082878,
+              38.956479
+            ],
+            [
+              -77.082907,
+              38.956546
+            ],
+            [
+              -77.082906,
+              38.956731
+            ],
+            [
+              -77.082957,
+              38.956739
+            ],
+            [
+              -77.083148,
+              38.95674
+            ],
+            [
+              -77.083236,
+              38.956746
+            ],
+            [
+              -77.083189,
+              38.956703
+            ],
+            [
+              -77.083136,
+              38.956661
+            ],
+            [
+              -77.083049,
+              38.956477
+            ],
+            [
+              -77.083041,
+              38.956423
+            ],
+            [
+              -77.083232,
+              38.956366
+            ],
+            [
+              -77.08346,
+              38.956876
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -502,7 +487,7 @@
       "retrieved": "2026-12-20"
     }
   ],
-  "notes": "Unreviewed draft, no plans read. The 210-unit, six-story building is the BZA 20638 case; a second PUD (ZC 24-12, approved 2025) covers a 126-unit building on the Garrison St side of the same lot and is not modeled here. Heights are estimates: the permit says five residential levels over a two-story podium, early press said 65 ft, and a later filing 50 ft plus penthouse. The footprint is the outline of the existing building at the permit point (118863, 3,076 m2), a stand-in for the new building, and it is also the demolition area. Units: 210 in the board order and permit, 177 in an earlier filing. Set to approved on 2026-12-21: the 2025 aerial photo shows the old office building still standing and no construction permit beyond soil drilling and extensions was found. UrbanTurf (April 2026) and the city list disagree on status (under construction; pipeline), so demolition after the photo cannot be ruled out.",
+  "notes": "Unreviewed draft. Massing is traced from the roof plan filed in ZC 24-12 (Ex. 23A2, 2025), which shows this building (BZA 20638) next to the second one, with heights from the section in BZA 20638 (Ex. 28A, 2022): six floors to a parapet about 68 ft above the Wisconsin Avenue side and a set-back penthouse to 80 ft. The plan is placed by matching the existing buildings that stay. The 126-unit Garrison Street building on the same lot is a separate entry. Units: 210 in the board order and permit, 177 in an earlier filing. Approved: the 2025 aerial photo shows the old office building still standing and no construction permit beyond soil drilling and extensions was found. UrbanTurf (April 2026) and the city list disagree on status, so demolition after the photo cannot be ruled out.",
   "batch": 2,
   "groundElevationM": 71.7
 }
