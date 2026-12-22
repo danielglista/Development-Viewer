@@ -1,0 +1,1045 @@
+[
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "midline-at-reston-station",
+    "name": "Midline at Reston Station",
+    "caseNumbers": [
+      "003729-SP-007-3-1"
+    ],
+    "address": "Reston Station Blvd & Bunsen St",
+    "neighborhood": "Reston (Wiehle-Reston East)",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2023-02-23",
+        "note": "Site plan approved"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-12-02",
+        "note": "Developers announced groundbreaking"
+      }
+    ],
+    "dates": {
+      "approved": "2023-02-23",
+      "constructionStart": "2026-12-02",
+      "expectedCompletion": "2028"
+    },
+    "program": {
+      "residentialUnits": 229,
+      "retailSqFt": 5000
+    },
+    "heightFt": 81,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$planned": 115471
+        },
+        "baseM": 0,
+        "topM": 24.69,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=115471&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "FFXnow: Developers break ground on new Midline at Reston Station apartment building",
+        "url": "https://www.ffxnow.com/2026/12/03/developers-break-ground-on-new-midline-at-reston-station-apartment-building/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "EYA, Rockefeller Group, Bernstein",
+      "architect": "Design Collective"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (no courtyard)",
+        "program.retailSqFt"
+      ]
+    },
+    "notes": "Summer 2028 completion expected. 192 market-rate, 31 workforce and 6 affordable units."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "west-falls-church-metro-building-d",
+    "name": "West Falls Church Metro, Rushmark apartments",
+    "caseNumbers": [
+      "SP-2024-00021"
+    ],
+    "address": "7101 West Falls Station Blvd",
+    "neighborhood": "West Falls Church Metro",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-06-10",
+        "note": "Site plan approved"
+      },
+      {
+        "status": "under_construction",
+        "date": "2025-11-19",
+        "note": "Groundbreaking for the station redevelopment, starting with streets and utilities"
+      }
+    ],
+    "dates": {
+      "approved": "2026-06-10",
+      "expectedCompletion": "2028"
+    },
+    "program": {
+      "residentialUnits": 305
+    },
+    "heightFt": 79.5,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Building D",
+        "footprint": {
+          "$planned": 134403
+        },
+        "baseM": 0,
+        "topM": 24.23,
+        "use": "mixed",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=134403&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "FFXnow: Construction begins on mixed-use development at West Falls Church Metro station",
+        "url": "https://www.ffxnow.com/2025/11/19/construction-begins-on-mixed-use-development-at-west-falls-church-metro-station/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Rushmark Properties"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "status (the building itself may not have started)",
+        "stories (county layer says 6, news says 7)",
+        "masses (no courtyard)"
+      ]
+    },
+    "notes": "First apartment building of the station redevelopment (Falls Church Gateway Partners), due in the second quarter of 2028. A second, 266-unit building and townhomes are not included here."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "alexandria-crossing",
+    "name": "Alexandria Crossing",
+    "caseNumbers": [
+      "SP-2023-00043"
+    ],
+    "address": "6239 Shields Ave",
+    "neighborhood": "Penn Daw",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-01-16",
+        "note": "Site plan approved"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-05-28",
+        "note": "Developer announced groundbreaking"
+      }
+    ],
+    "dates": {
+      "approved": "2026-01-16",
+      "constructionStart": "2026-05"
+    },
+    "program": {
+      "residentialUnits": 466
+    },
+    "heightFt": 79,
+    "stories": 7,
+    "structures": [
+      {
+        "name": "Apartments",
+        "heightFt": 79,
+        "stories": 7
+      },
+      {
+        "name": "Stacked townhomes",
+        "heightFt": 60,
+        "stories": 3
+      }
+    ],
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$planned": 134389
+        },
+        "baseM": 0,
+        "topM": 23.96,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 1",
+        "footprint": {
+          "$planned": 134384
+        },
+        "baseM": 0,
+        "topM": 18.29,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 2",
+        "footprint": {
+          "$planned": 134386
+        },
+        "baseM": 0,
+        "topM": 18.29,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 3",
+        "footprint": {
+          "$planned": 134387
+        },
+        "baseM": 0,
+        "topM": 18.29,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 4",
+        "footprint": {
+          "$planned": 134388
+        },
+        "baseM": 0,
+        "topM": 18.29,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=134389,134384,134386,134387,134388&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "PR Newswire: Quarterra and PGIM celebrate groundbreaking at Alexandria Crossing",
+        "url": "https://www.prnewswire.com/news-releases/quarterra-and-pgim-celebrate-groundbreaking-at-alexandria-crossing-apartments-302783858.html",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Quarterra, PGIM; townhomes by Lennar"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "program.residentialUnits (385 apartments; townhome counts differ between sources)",
+        "masses (townhome heights and count)",
+        "demolition"
+      ]
+    },
+    "notes": "385 apartments by Quarterra, plus townhomes by Lennar. The county lists 466 units in all."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "hunters-branch",
+    "name": "Hunters Branch",
+    "caseNumbers": [
+      "SP-2025-00013"
+    ],
+    "address": "9300 & 9302 Lee Highway (Route 29)",
+    "neighborhood": "Oakton (Vienna Metro)",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-06-10",
+        "note": "Board of Supervisors approval"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-05-20",
+        "note": "Insight Property Group announced groundbreaking"
+      }
+    ],
+    "dates": {
+      "approved": "2025-06-10",
+      "constructionStart": "2026-05"
+    },
+    "program": {
+      "residentialUnits": 528,
+      "retailSqFt": 6700
+    },
+    "heightFt": 81,
+    "stories": 5,
+    "structures": [
+      {
+        "name": "Apartments",
+        "heightFt": 81,
+        "stories": 5
+      },
+      {
+        "name": "Stacked townhomes",
+        "heightFt": 45,
+        "stories": 4
+      }
+    ],
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$planned": 134816
+        },
+        "baseM": 0,
+        "topM": 24.81,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 1",
+        "footprint": {
+          "$planned": 134818
+        },
+        "baseM": 0,
+        "topM": 13.72,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 2",
+        "footprint": {
+          "$planned": 134819
+        },
+        "baseM": 0,
+        "topM": 13.72,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 3",
+        "footprint": {
+          "$planned": 134820
+        },
+        "baseM": 0,
+        "topM": 13.72,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 4",
+        "footprint": {
+          "$planned": 134821
+        },
+        "baseM": 0,
+        "topM": 13.72,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Stacked townhomes 5",
+        "footprint": {
+          "$planned": 134822
+        },
+        "baseM": 0,
+        "topM": 13.72,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Retail pavilion 1",
+        "footprint": {
+          "$planned": 134814
+        },
+        "baseM": 0,
+        "topM": 4.57,
+        "use": "retail",
+        "roof": "flat"
+      },
+      {
+        "name": "Retail pavilion 2",
+        "footprint": {
+          "$planned": 134815
+        },
+        "baseM": 0,
+        "topM": 4.57,
+        "use": "retail",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=134816,134818,134819,134820,134821,134822,134814,134815&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "FFXnow: Plan to redevelop former ICF offices in Oakton wins county board\u2019s blessing",
+        "url": "https://www.ffxnow.com/2025/06/12/plan-to-redevelop-former-icf-offices-in-oakton-wins-county-boards-blessing/",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "REBusinessOnline: Insight Property Group breaks ground on Hunters Branch redevelopment",
+        "url": "https://rebusinessonline.com/insight-property-group-breaks-ground-on-174-6m-office-to-residential-conversion-in-fairfax-virginia/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Insight Property Group; townhomes by Toll Brothers"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "heightFt (county layer says 81 ft and 8 floors; news says 5 stories)",
+        "stories",
+        "program.residentialUnits (452 or 472 apartments, plus 76 townhomes)",
+        "masses (townhome and retail heights)",
+        "demolition"
+      ]
+    },
+    "notes": "Replaces two 12-story office buildings. One parking garage north of the new apartments stays."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "isaac-newton-square-block-n2",
+    "name": "Isaac Newton Square, Block N2",
+    "caseNumbers": [
+      "SP-2025-00025"
+    ],
+    "address": "11410 Isaac Newton Square N",
+    "neighborhood": "Reston (Wiehle Ave)",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-09-16",
+        "note": "Site plan approved (county GIS)"
+      }
+    ],
+    "dates": {
+      "approved": "2026-09-16"
+    },
+    "program": {
+      "residentialUnits": 345,
+      "parkingSpaces": 400
+    },
+    "heightFt": 82.6,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Block N2 apartments",
+        "footprint": {
+          "$planned": 135627
+        },
+        "baseM": 0,
+        "topM": 25.18,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=135627&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "FFXnow: Work starts in Reston on first phase of Isaac Newton Square development",
+        "url": "https://www.ffxnow.com/2025/10/23/work-starts-in-reston-on-first-phase-of-isaac-newton-square-development/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "JLB Partners"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "status (vertical construction not reported started)",
+        "masses (no courtyard)"
+      ]
+    },
+    "notes": "Site and street work for the wider redevelopment began in late 2025. The developer expected to start this building in 2026."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "woodland-park-east-block-e",
+    "name": "Woodland Park East, Block E",
+    "caseNumbers": [
+      "SP-2025-00032"
+    ],
+    "address": "12810 Woodland View Dr",
+    "neighborhood": "Herndon (Herndon Metro)",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-10-14",
+        "note": "Board of Supervisors rezoning approval"
+      },
+      {
+        "status": "approved",
+        "date": "2026-09-21",
+        "note": "Site plan approved (county GIS)"
+      }
+    ],
+    "dates": {
+      "approved": "2025-10-14"
+    },
+    "program": {
+      "residentialUnits": 306,
+      "parkingSpaces": 414
+    },
+    "heightFt": 84.75,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$planned": 136028
+        },
+        "baseM": 0,
+        "topM": 25.83,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Attached garage / storage wing",
+        "footprint": {
+          "$planned": 136027
+        },
+        "baseM": 0,
+        "topM": 17.14,
+        "use": "parking",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=136028,136027&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "FFXnow: Housing with self-storage facility approved for final Woodland Park parcel in Herndon",
+        "url": "https://www.ffxnow.com/2025/10/15/housing-with-self-storage-facility-approved-for-final-woodland-park-parcel-in-herndon/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Trammell Crow Residential"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "program.residentialUnits (approval said 314, county layer says 306)",
+        "masses (which part is the self-storage phase)"
+      ]
+    },
+    "notes": "A second phase would attach a 117,000 sq ft self-storage building."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "kindred-crossing",
+    "name": "Kindred Crossing",
+    "caseNumbers": [
+      "SP-2025-00011"
+    ],
+    "address": "6163 Leesburg Pike",
+    "neighborhood": "Seven Corners / Lake Barcroft",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-12-10",
+        "note": "Site plan approved (county GIS); zoning approved in 2023"
+      }
+    ],
+    "dates": {
+      "approved": "2023"
+    },
+    "program": {
+      "residentialUnits": 95,
+      "parkingSpaces": 84
+    },
+    "heightFt": 50,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "Senior apartments",
+        "footprint": {
+          "$planned": 136054
+        },
+        "baseM": 0,
+        "topM": 15.24,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=136054&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "FFXnow: Planned Lake Barcroft independent living complex lands financing",
+        "url": "https://www.ffxnow.com/2025/12/16/planned-lake-barcroft-independent-living-complex-lands-financing/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Wesley Housing"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "status (financing was due to close in spring 2026; no start reported)"
+      ]
+    },
+    "notes": "Affordable independent living for people 62 and older, with space for the Culmore Clinic."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "mora-and-prose-at-the-boro",
+    "name": "Mora and Prose at The Boro",
+    "caseNumbers": [
+      "000826-SP-014-1"
+    ],
+    "address": "Boro Pl & Westpark Dr",
+    "neighborhood": "Tysons (Greensboro)",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2023-09-21",
+        "note": "Site plan approved (county GIS)"
+      }
+    ],
+    "dates": {
+      "approved": "2023-09-21"
+    },
+    "program": {
+      "residentialUnits": 543,
+      "retailSqFt": 34000,
+      "parkingSpaces": 750
+    },
+    "heightFt": 84,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Building I",
+        "footprint": {
+          "$planned": 125477
+        },
+        "baseM": 0,
+        "topM": 25.24,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Building K-North",
+        "footprint": {
+          "$planned": 125476
+        },
+        "baseM": 0,
+        "topM": 25.54,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Building K-South",
+        "footprint": {
+          "$planned": 125479
+        },
+        "baseM": 0,
+        "topM": 25.42,
+        "use": "mixed",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=125477,125476,125479&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Akridge: Mora and Prose at The Boro",
+        "url": "https://akridge.com/portfolio/mora-and-prose-at-the-boro/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "The Meridian Group, Akridge"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "status (developers aimed to start in Q3 2026; not confirmed)",
+        "program.retailSqFt",
+        "heightFt (the developer calls these towers; the county layer says 7 floors)"
+      ]
+    },
+    "notes": "Second residential phase of The Boro."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "converge-west-falls",
+    "name": "Converge West Falls",
+    "caseNumbers": [
+      "SP-2023-00073",
+      "SP-2023-00074"
+    ],
+    "address": "7054 Haycock Rd (West Falls Station Blvd)",
+    "neighborhood": "West Falls Church Metro",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-01-15",
+        "note": "HITT headquarters site plan approved"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-11-16",
+        "note": "Under construction, completion due in the first half of 2027"
+      }
+    ],
+    "dates": {
+      "expectedCompletion": "2027"
+    },
+    "program": {
+      "residentialUnits": 438,
+      "officeSqFt": 270000,
+      "retailSqFt": 17500
+    },
+    "heightFt": 141,
+    "stories": 13,
+    "structures": [
+      {
+        "name": "Residential building",
+        "heightFt": 141,
+        "stories": 13
+      },
+      {
+        "name": "HITT headquarters",
+        "heightFt": 96,
+        "stories": 6
+      }
+    ],
+    "masses": [
+      {
+        "name": "Residential building",
+        "footprint": {
+          "$planned": 132766
+        },
+        "baseM": 0,
+        "topM": 43.1,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "HITT headquarters",
+        "footprint": {
+          "$planned": 132748
+        },
+        "baseM": 0,
+        "topM": 29.41,
+        "use": "office",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "gis",
+        "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+        "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=132766,132748&outFields=*&f=html",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Converge West Falls project site",
+        "url": "https://www.convergewestfalls.com/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "HITT Contracting, Rushmark Properties"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "stories (county layer says 14, developer says 13)",
+        "dates.approved",
+        "statusHistory dates",
+        "masses (no courtyard or setbacks)"
+      ]
+    },
+    "notes": "On the former Virginia Tech campus next to the West Falls Church Metro station."
+  },
+  {
+    "jurisdiction": "fairfax-county",
+    "batch": 10,
+    "draft": true,
+    "id": "the-exchange-at-spring-hill-station",
+    "name": "The Exchange at Spring Hill Station",
+    "caseNumbers": [],
+    "address": "8711 & 8721 Boone Blvd",
+    "neighborhood": "Tysons (Spring Hill)",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2023",
+        "note": "Approved by Fairfax County"
+      },
+      {
+        "status": "under_construction",
+        "date": "2023-12-19",
+        "note": "Groundbreaking ceremony"
+      }
+    ],
+    "dates": {
+      "approved": "2023",
+      "constructionStart": "2023-12",
+      "expectedCompletion": "2027"
+    },
+    "program": {
+      "residentialUnits": 516
+    },
+    "heightFt": 213,
+    "stories": 20,
+    "masses": [
+      {
+        "name": "Podium",
+        "footprint": {
+          "$trace": [
+            [
+              -77.246294,
+              38.927444
+            ],
+            [
+              -77.24566,
+              38.927596
+            ],
+            [
+              -77.245205,
+              38.927114
+            ],
+            [
+              -77.24568,
+              38.926804
+            ],
+            [
+              -77.245938,
+              38.927028
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 10.67,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "North tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.246228,
+              38.927438
+            ],
+            [
+              -77.24568,
+              38.927569
+            ],
+            [
+              -77.245535,
+              38.927411
+            ],
+            [
+              -77.246069,
+              38.927213
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 64.92,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "South tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.245845,
+              38.927081
+            ],
+            [
+              -77.24539,
+              38.927345
+            ],
+            [
+              -77.245238,
+              38.927127
+            ],
+            [
+              -77.24568,
+              38.926837
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 64.92,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "news",
+        "title": "FFXnow: Waitlist opens for affordable units in forthcoming Spring Hill Metro apartment high-rises",
+        "url": "https://www.ffxnow.com/2026/06/01/waitlist-opens-for-affordable-units-in-forthcoming-spring-hill-metro-apartment-high-rises/",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "FCRHA: The Exchange at Spring Hill Station",
+        "url": "https://www.fcrha.org/properties/the-exchange-at-spring-hill-station/1",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "True Ground: groundbreaking ceremony",
+        "url": "https://truegroundhousing.org/newsroom/the-exchange-at-spring-hill-station-formerly-dominion-square-celebrates-groundbreaking-ceremony/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "True Ground Housing Partners, FCRHA",
+      "architect": "KGD Architecture"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "heightFt (estimated from 20 stories; no source gives feet)",
+        "masses (traced from an aerial photo of the construction site)",
+        "stories (some sources say 21)"
+      ]
+    },
+    "notes": "All 516 units are affordable. Includes a county community center of about 33,000 sq ft. Previously called Dominion Square West."
+  }
+]

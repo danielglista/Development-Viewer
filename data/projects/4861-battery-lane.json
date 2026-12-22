@@ -1,0 +1,282 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "4861-battery-lane",
+  "name": "4861 Battery Lane",
+  "caseNumbers": [
+    "820260110",
+    "120260110"
+  ],
+  "address": "4861 Battery Lane",
+  "neighborhood": "Woodmont Triangle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-10-08",
+      "note": "Planning Board hearing on the preliminary and site plans"
+    }
+  ],
+  "dates": {
+    "approved": "2026-10-08"
+  },
+  "program": {
+    "residentialUnits": 446
+  },
+  "heightFt": 120,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098721,
+              38.993564
+            ],
+            [
+              -77.098107,
+              38.993564
+            ],
+            [
+              -77.098107,
+              38.993414
+            ],
+            [
+              -77.098446,
+              38.993414
+            ],
+            [
+              -77.098446,
+              38.993029
+            ],
+            [
+              -77.098097,
+              38.993029
+            ],
+            [
+              -77.098097,
+              38.992822
+            ],
+            [
+              -77.098721,
+              38.992822
+            ],
+            [
+              -77.098721,
+              38.993564
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.098062,
+            38.992822
+          ],
+          [
+            -77.098062,
+            38.993029
+          ],
+          [
+            -77.098062,
+            38.993029
+          ],
+          [
+            -77.098072,
+            38.993564
+          ],
+          [
+            -77.098073,
+            38.99357
+          ],
+          [
+            -77.098075,
+            38.993575
+          ],
+          [
+            -77.098078,
+            38.993579
+          ],
+          [
+            -77.098083,
+            38.993583
+          ],
+          [
+            -77.098088,
+            38.993587
+          ],
+          [
+            -77.098094,
+            38.993589
+          ],
+          [
+            -77.0981,
+            38.99359
+          ],
+          [
+            -77.098107,
+            38.993591
+          ],
+          [
+            -77.098721,
+            38.993591
+          ],
+          [
+            -77.098728,
+            38.99359
+          ],
+          [
+            -77.098734,
+            38.993589
+          ],
+          [
+            -77.09874,
+            38.993586
+          ],
+          [
+            -77.098746,
+            38.993583
+          ],
+          [
+            -77.09875,
+            38.993579
+          ],
+          [
+            -77.098753,
+            38.993574
+          ],
+          [
+            -77.098755,
+            38.993569
+          ],
+          [
+            -77.098756,
+            38.993564
+          ],
+          [
+            -77.098756,
+            38.992822
+          ],
+          [
+            -77.098755,
+            38.992817
+          ],
+          [
+            -77.098753,
+            38.992812
+          ],
+          [
+            -77.09875,
+            38.992807
+          ],
+          [
+            -77.098746,
+            38.992803
+          ],
+          [
+            -77.09874,
+            38.9928
+          ],
+          [
+            -77.098734,
+            38.992797
+          ],
+          [
+            -77.098728,
+            38.992796
+          ],
+          [
+            -77.098721,
+            38.992795
+          ],
+          [
+            -77.098097,
+            38.992795
+          ],
+          [
+            -77.09809,
+            38.992796
+          ],
+          [
+            -77.098084,
+            38.992797
+          ],
+          [
+            -77.098078,
+            38.9928
+          ],
+          [
+            -77.098072,
+            38.992803
+          ],
+          [
+            -77.098068,
+            38.992807
+          ],
+          [
+            -77.098065,
+            38.992812
+          ],
+          [
+            -77.098063,
+            38.992817
+          ],
+          [
+            -77.098062,
+            38.992822
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, site plan 820260110",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/09/4861-Battery-Lane-SR-FINAL.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "Planning Board resolution MCPB No. 26-94 (preliminary plan)",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/11/4861-Battery-Preliminary-Plan-120260110-MCPB-No.-26-94.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 446-unit building could replace a 1960s apartment complex",
+      "url": "https://dc.urbanturf.com/articles/blog/446-unit_building_could_replace_a_1960s_apartment_complex_in_bethesda/24543",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Kossow Management, The Gelman Cos.",
+    "architect": "The Architects Collaborative"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (press)",
+      "credits.developer (press)"
+    ]
+  },
+  "notes": "Replaces an 84-unit apartment complex.",
+  "groundElevationM": 65.8
+}

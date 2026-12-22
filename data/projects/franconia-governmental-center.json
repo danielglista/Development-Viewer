@@ -1,0 +1,327 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "franconia-governmental-center",
+  "name": "Franconia Governmental Center apartments",
+  "caseNumbers": [
+    "RZ-2025-FR-00005",
+    "FDP-2025-FR-00005"
+  ],
+  "address": "6121 Franconia Rd",
+  "neighborhood": "Franconia",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-03-17",
+      "note": "Board of Supervisors approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2026-03-17"
+  },
+  "program": {
+    "residentialUnits": 120
+  },
+  "heightFt": 48,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.148311,
+              38.781201
+            ],
+            [
+              -77.147631,
+              38.781309
+            ],
+            [
+              -77.147558,
+              38.781048
+            ],
+            [
+              -77.147977,
+              38.780981
+            ],
+            [
+              -77.147903,
+              38.780624
+            ],
+            [
+              -77.14818,
+              38.780579
+            ],
+            [
+              -77.148311,
+              38.781201
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.63,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.147441,
+            38.780189
+          ],
+          [
+            -77.147745,
+            38.780086
+          ],
+          [
+            -77.147752,
+            38.780097
+          ],
+          [
+            -77.147759,
+            38.780108
+          ],
+          [
+            -77.147769,
+            38.780119
+          ],
+          [
+            -77.147779,
+            38.780127
+          ],
+          [
+            -77.14779,
+            38.780135
+          ],
+          [
+            -77.1478,
+            38.780144
+          ],
+          [
+            -77.147814,
+            38.78015
+          ],
+          [
+            -77.147828,
+            38.780158
+          ],
+          [
+            -77.147842,
+            38.780164
+          ],
+          [
+            -77.147856,
+            38.780166
+          ],
+          [
+            -77.14787,
+            38.780169
+          ],
+          [
+            -77.147887,
+            38.780172
+          ],
+          [
+            -77.147901,
+            38.780172
+          ],
+          [
+            -77.147919,
+            38.780173
+          ],
+          [
+            -77.147933,
+            38.780173
+          ],
+          [
+            -77.147947,
+            38.78017
+          ],
+          [
+            -77.147964,
+            38.780168
+          ],
+          [
+            -77.147978,
+            38.780165
+          ],
+          [
+            -77.147993,
+            38.78016
+          ],
+          [
+            -77.148007,
+            38.780154
+          ],
+          [
+            -77.148017,
+            38.780149
+          ],
+          [
+            -77.148032,
+            38.780141
+          ],
+          [
+            -77.148042,
+            38.780133
+          ],
+          [
+            -77.148053,
+            38.780122
+          ],
+          [
+            -77.148064,
+            38.780114
+          ],
+          [
+            -77.148071,
+            38.780103
+          ],
+          [
+            -77.148078,
+            38.780092
+          ],
+          [
+            -77.148085,
+            38.780081
+          ],
+          [
+            -77.148278,
+            38.780262
+          ],
+          [
+            -77.148005,
+            38.780437
+          ],
+          [
+            -77.147994,
+            38.780445
+          ],
+          [
+            -77.148378,
+            38.780549
+          ],
+          [
+            -77.148392,
+            38.780585
+          ],
+          [
+            -77.14853,
+            38.781042
+          ],
+          [
+            -77.148533,
+            38.781059
+          ],
+          [
+            -77.148537,
+            38.781064
+          ],
+          [
+            -77.148652,
+            38.78145
+          ],
+          [
+            -77.148561,
+            38.781452
+          ],
+          [
+            -77.148311,
+            38.781501
+          ],
+          [
+            -77.148132,
+            38.781537
+          ],
+          [
+            -77.148064,
+            38.781569
+          ],
+          [
+            -77.147973,
+            38.781588
+          ],
+          [
+            -77.147635,
+            38.781655
+          ],
+          [
+            -77.147492,
+            38.7812
+          ],
+          [
+            -77.147429,
+            38.780999
+          ],
+          [
+            -77.147426,
+            38.780974
+          ],
+          [
+            -77.147433,
+            38.780433
+          ],
+          [
+            -77.147441,
+            38.780228
+          ],
+          [
+            -77.147441,
+            38.780189
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2025-FR-00005",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-FR-00005%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Affordable housing approved for emptying Franconia Governmental Center site",
+      "url": "https://www.ffxnow.com/2026/03/18/affordable-housing-approved-for-emptying-franconia-governmental-center-site/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: County loan approved to help finance Franconia affordable housing project",
+      "url": "https://www.ffxnow.com/2026/08/27/county-loan-approved-to-help-finance-franconia-affordable-housing-project/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Franconia Governmental Center redevelopment divides residents, affordable housing advocates",
+      "url": "https://www.ffxnow.com/2024/09/19/franconia-governmental-center-redevelopment-divides-residents-affordable-housing-advocates/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "SCG Development, NFP Affordable Housing Corp., Good Shepherd Housing"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "stories (from a 2024 report, before the rezoning)",
+      "heightFt (estimated)",
+      "masses (placeholder shape within the site)"
+    ]
+  },
+  "notes": "All affordable housing on county land, replacing the former governmental center. Construction might not start until late 2027 or 2028.",
+  "groundElevationM": 42.3
+}

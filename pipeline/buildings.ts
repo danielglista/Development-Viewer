@@ -7,6 +7,8 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { basename } from 'node:path';
 import type { Jurisdiction } from '../src/shared/schema.ts';
 import { loadDcFootprints } from './dc/footprints.ts';
+import { loadFairfaxCountyFootprints } from './fairfax-county/footprints.ts';
+import { loadMontgomeryFootprints } from './montgomery/footprints.ts';
 
 const SCALE = 1e6; // coordinates are stored as integer micro-degrees, delta-encoded
 const FT_PER_STORY = 3.2 / 0.3048; // Alexandria: 3.2 m per story
@@ -59,6 +61,22 @@ export const SOURCES: Record<Jurisdiction, Source> = {
       const stories = Number(a.LEVELS);
       return (stories > 0 ? stories : usual) * FT_PER_STORY;
     },
+  },
+  'fairfax-county': {
+    // Many county footprints have no height; pipeline/fairfax-county/footprints.ts fills them in.
+    url: '',
+    page: 0,
+    fields: '',
+    feet: (a) => Number(a.feet ?? 0),
+    load: loadFairfaxCountyFootprints,
+  },
+  montgomery: {
+    // The county footprints have no heights; pipeline/montgomery/footprints.ts fills them in.
+    url: '',
+    page: 0,
+    fields: '',
+    feet: (a) => Number(a.feet ?? 0),
+    load: loadMontgomeryFootprints,
   },
   'falls-church': {
     url: 'https://services1.arcgis.com/2hmXRAz4ofcdQP6p/arcgis/rest/services/Buildings_public/FeatureServer/0/query',

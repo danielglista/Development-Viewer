@@ -1,0 +1,283 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 14,
+  "draft": true,
+  "id": "battery-district-site-c",
+  "name": "Battery District Site C",
+  "caseNumbers": [
+    "820220230",
+    "120190240"
+  ],
+  "address": "4890 & 4900 Battery Lane",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-02-16",
+      "note": "Planning Board approved the site plan (resolution MCPB No. 23-011)"
+    }
+  ],
+  "dates": {
+    "approved": "2023-02-16"
+  },
+  "program": {
+    "residentialUnits": 315,
+    "parkingSpaces": 213
+  },
+  "heightFt": 120,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.099274,
+              38.992352
+            ],
+            [
+              -77.098511,
+              38.992428
+            ],
+            [
+              -77.098485,
+              38.992269
+            ],
+            [
+              -77.098441,
+              38.992237
+            ],
+            [
+              -77.098379,
+              38.991671
+            ],
+            [
+              -77.09861,
+              38.991648
+            ],
+            [
+              -77.098687,
+              38.992212
+            ],
+            [
+              -77.099,
+              38.992187
+            ],
+            [
+              -77.098969,
+              38.991996
+            ],
+            [
+              -77.09918,
+              38.991975
+            ],
+            [
+              -77.099226,
+              38.99225
+            ],
+            [
+              -77.099262,
+              38.992277
+            ],
+            [
+              -77.099274,
+              38.992352
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Two-story base",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.099301,
+              38.992349
+            ],
+            [
+              -77.098492,
+              38.99243
+            ],
+            [
+              -77.09834,
+              38.991675
+            ],
+            [
+              -77.098373,
+              38.991544
+            ],
+            [
+              -77.099021,
+              38.991479
+            ],
+            [
+              -77.099183,
+              38.991631
+            ],
+            [
+              -77.099301,
+              38.992349
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 7.32,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.099038,
+            38.992458
+          ],
+          [
+            -77.098844,
+            38.992476
+          ],
+          [
+            -77.098657,
+            38.992494
+          ],
+          [
+            -77.098587,
+            38.9925
+          ],
+          [
+            -77.098459,
+            38.992512
+          ],
+          [
+            -77.098275,
+            38.99253
+          ],
+          [
+            -77.098193,
+            38.992014
+          ],
+          [
+            -77.098192,
+            38.992008
+          ],
+          [
+            -77.098107,
+            38.99148
+          ],
+          [
+            -77.098178,
+            38.991468
+          ],
+          [
+            -77.098254,
+            38.991455
+          ],
+          [
+            -77.098286,
+            38.991449
+          ],
+          [
+            -77.098351,
+            38.991438
+          ],
+          [
+            -77.098439,
+            38.991423
+          ],
+          [
+            -77.098472,
+            38.991417
+          ],
+          [
+            -77.098518,
+            38.991409
+          ],
+          [
+            -77.098599,
+            38.991395
+          ],
+          [
+            -77.098663,
+            38.991384
+          ],
+          [
+            -77.098699,
+            38.991378
+          ],
+          [
+            -77.098771,
+            38.991365
+          ],
+          [
+            -77.098846,
+            38.991352
+          ],
+          [
+            -77.098856,
+            38.991351
+          ],
+          [
+            -77.099038,
+            38.991321
+          ],
+          [
+            -77.09921,
+            38.991294
+          ],
+          [
+            -77.09941,
+            38.992422
+          ],
+          [
+            -77.099038,
+            38.992458
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, site plan 820220230",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/02/820220230-SR-Battery-Lane-Site-C.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Development review record for plan 820220230 (approval and resolution MCPB No. 23-011)",
+      "url": "https://mcatlas.org/Development_Info/default.aspx?apno=820220230",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Aldon Management"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (estimated from the 120 ft limit)",
+      "credits.developer (press)",
+      "status (no construction start found)"
+    ]
+  },
+  "notes": "First phase of the Battery Lane District redevelopment. Replaces two four-story apartment buildings.",
+  "groundElevationM": 68.6
+}

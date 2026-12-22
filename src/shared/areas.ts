@@ -25,6 +25,16 @@ export const AREAS: Record<Jurisdiction, Area> = {
     home: { lon: -77.3, lat: 38.852, range: 7000 },
     buildingsCredit: 'City of Fairfax GIS',
   },
+  'fairfax-county': {
+    label: 'Fairfax County',
+    home: { lon: -77.23, lat: 38.89, range: 30000 },
+    buildingsCredit: 'Fairfax County GIS',
+  },
+  montgomery: {
+    label: 'Montgomery County',
+    home: { lon: -77.07, lat: 38.99, range: 12000 },
+    buildingsCredit: 'Montgomery County GIS, OpenStreetMap',
+  },
   'falls-church': {
     label: 'Falls Church',
     home: { lon: -77.175, lat: 38.886, range: 5000 },

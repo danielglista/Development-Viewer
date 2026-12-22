@@ -1,0 +1,295 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "1950-old-gallows-road",
+  "name": "1950 Old Gallows Road apartments",
+  "caseNumbers": [
+    "RZ-2025-PR-00014",
+    "FDP-2025-PR-00014"
+  ],
+  "address": "1950 Old Gallows Rd",
+  "neighborhood": "Tysons",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-05-19",
+      "note": "Board of Supervisors approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2026-05-19"
+  },
+  "program": {
+    "residentialUnits": 304
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.223442,
+              38.911747
+            ],
+            [
+              -77.222982,
+              38.911551
+            ],
+            [
+              -77.223055,
+              38.911398
+            ],
+            [
+              -77.222645,
+              38.911223
+            ],
+            [
+              -77.222982,
+              38.910525
+            ],
+            [
+              -77.223935,
+              38.910765
+            ],
+            [
+              -77.223442,
+              38.911747
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.223453,
+            38.91175
+          ],
+          [
+            -77.223946,
+            38.910768
+          ],
+          [
+            -77.223946,
+            38.910767
+          ],
+          [
+            -77.223947,
+            38.910765
+          ],
+          [
+            -77.223946,
+            38.910763
+          ],
+          [
+            -77.223945,
+            38.910761
+          ],
+          [
+            -77.223944,
+            38.91076
+          ],
+          [
+            -77.223943,
+            38.910758
+          ],
+          [
+            -77.223941,
+            38.910757
+          ],
+          [
+            -77.223939,
+            38.910756
+          ],
+          [
+            -77.222986,
+            38.910516
+          ],
+          [
+            -77.222983,
+            38.910516
+          ],
+          [
+            -77.222981,
+            38.910516
+          ],
+          [
+            -77.222979,
+            38.910516
+          ],
+          [
+            -77.222977,
+            38.910517
+          ],
+          [
+            -77.222975,
+            38.910518
+          ],
+          [
+            -77.222973,
+            38.910519
+          ],
+          [
+            -77.222972,
+            38.91052
+          ],
+          [
+            -77.222971,
+            38.910522
+          ],
+          [
+            -77.222634,
+            38.91122
+          ],
+          [
+            -77.222634,
+            38.911222
+          ],
+          [
+            -77.222633,
+            38.911223
+          ],
+          [
+            -77.222634,
+            38.911225
+          ],
+          [
+            -77.222635,
+            38.911227
+          ],
+          [
+            -77.222636,
+            38.911229
+          ],
+          [
+            -77.222638,
+            38.91123
+          ],
+          [
+            -77.222639,
+            38.911231
+          ],
+          [
+            -77.223041,
+            38.911402
+          ],
+          [
+            -77.222971,
+            38.911548
+          ],
+          [
+            -77.222971,
+            38.91155
+          ],
+          [
+            -77.22297,
+            38.911551
+          ],
+          [
+            -77.222971,
+            38.911553
+          ],
+          [
+            -77.222972,
+            38.911555
+          ],
+          [
+            -77.222973,
+            38.911557
+          ],
+          [
+            -77.222975,
+            38.911558
+          ],
+          [
+            -77.222976,
+            38.911559
+          ],
+          [
+            -77.223436,
+            38.911755
+          ],
+          [
+            -77.223438,
+            38.911756
+          ],
+          [
+            -77.223441,
+            38.911756
+          ],
+          [
+            -77.223443,
+            38.911756
+          ],
+          [
+            -77.223445,
+            38.911756
+          ],
+          [
+            -77.223447,
+            38.911755
+          ],
+          [
+            -77.223449,
+            38.911754
+          ],
+          [
+            -77.22345,
+            38.911753
+          ],
+          [
+            -77.223452,
+            38.911752
+          ],
+          [
+            -77.223453,
+            38.91175
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2025-PR-00014",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-PR-00014%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: County board approves apartments to replace offices at gateway to Tysons",
+      "url": "https://www.ffxnow.com/2026/05/20/county-board-approves-apartments-to-replace-offices-at-gateway-to-tysons/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Insight Property Group, Southern Management"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (capped at 95 ft; estimated)",
+      "stories (up to six levels)",
+      "masses (placed by hand within the site)"
+    ]
+  },
+  "notes": "Replaces an eight-story office building and a house used as a dentist office. The existing garage is kept.",
+  "groundElevationM": 113.5
+}

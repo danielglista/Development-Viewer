@@ -1,0 +1,1095 @@
+[
+  {
+    "jurisdiction": "montgomery",
+    "batch": 14,
+    "draft": true,
+    "id": "4901-battery-lane",
+    "name": "4901 Battery Lane",
+    "caseNumbers": [
+      "820220160",
+      "120220100"
+    ],
+    "address": "4901 Battery Lane",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2022-12-15",
+        "note": "Planning Board approved the site plan"
+      }
+    ],
+    "dates": {
+      "approved": "2022-12-15"
+    },
+    "program": {
+      "residentialUnits": 372
+    },
+    "heightFt": 120,
+    "stories": 12,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -77.099496,
+              38.993548
+            ],
+            [
+              -77.098989,
+              38.993594
+            ],
+            [
+              -77.09896,
+              38.993403
+            ],
+            [
+              -77.099112,
+              38.993389
+            ],
+            [
+              -77.099086,
+              38.993216
+            ],
+            [
+              -77.098934,
+              38.99323
+            ],
+            [
+              -77.098908,
+              38.99306
+            ],
+            [
+              -77.09906,
+              38.993046
+            ],
+            [
+              -77.099033,
+              38.992864
+            ],
+            [
+              -77.098876,
+              38.992878
+            ],
+            [
+              -77.098846,
+              38.992677
+            ],
+            [
+              -77.09936,
+              38.99263
+            ],
+            [
+              -77.09939,
+              38.992831
+            ],
+            [
+              -77.099274,
+              38.992842
+            ],
+            [
+              -77.099354,
+              38.993367
+            ],
+            [
+              -77.099467,
+              38.993356
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 36.58,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098673,
+              38.992629
+            ],
+            [
+              -77.098861,
+              38.992611
+            ],
+            [
+              -77.099037,
+              38.992594
+            ],
+            [
+              -77.099393,
+              38.99256
+            ],
+            [
+              -77.099396,
+              38.992586
+            ],
+            [
+              -77.099573,
+              38.993708
+            ],
+            [
+              -77.098856,
+              38.993725
+            ],
+            [
+              -77.098855,
+              38.99372
+            ],
+            [
+              -77.098673,
+              38.992629
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, preliminary plan 120220100 and site plan 820220160",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2022/12/4901-Battery-Lane-Staff-Report-FINAL-.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Montgomery County development pipeline (approval date, units not yet built)",
+        "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "WC Smith"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape; step-backs at floors 3 and 10 not drawn)",
+        "status (no building permit or construction start found)"
+      ]
+    },
+    "notes": "Replaces two garden apartment buildings with 87 units. The existing buildings were still standing in the latest county aerial photos."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 14,
+    "draft": true,
+    "id": "battery-district-site-c",
+    "name": "Battery District Site C",
+    "caseNumbers": [
+      "820220230",
+      "120190240"
+    ],
+    "address": "4890 & 4900 Battery Lane",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2023-02-16",
+        "note": "Planning Board approved the site plan (resolution MCPB No. 23-011)"
+      }
+    ],
+    "dates": {
+      "approved": "2023-02-16"
+    },
+    "program": {
+      "residentialUnits": 315,
+      "parkingSpaces": 213
+    },
+    "heightFt": 120,
+    "stories": 12,
+    "masses": [
+      {
+        "name": "Tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.099274,
+              38.992352
+            ],
+            [
+              -77.098511,
+              38.992428
+            ],
+            [
+              -77.098485,
+              38.992269
+            ],
+            [
+              -77.098441,
+              38.992237
+            ],
+            [
+              -77.098379,
+              38.991671
+            ],
+            [
+              -77.09861,
+              38.991648
+            ],
+            [
+              -77.098687,
+              38.992212
+            ],
+            [
+              -77.099,
+              38.992187
+            ],
+            [
+              -77.098969,
+              38.991996
+            ],
+            [
+              -77.09918,
+              38.991975
+            ],
+            [
+              -77.099226,
+              38.99225
+            ],
+            [
+              -77.099262,
+              38.992277
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 36.58,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Two-story base",
+        "footprint": {
+          "$trace": [
+            [
+              -77.099301,
+              38.992349
+            ],
+            [
+              -77.098492,
+              38.99243
+            ],
+            [
+              -77.09834,
+              38.991675
+            ],
+            [
+              -77.098373,
+              38.991544
+            ],
+            [
+              -77.099021,
+              38.991479
+            ],
+            [
+              -77.099183,
+              38.991631
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 7.32,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.099038,
+              38.992458
+            ],
+            [
+              -77.098844,
+              38.992476
+            ],
+            [
+              -77.098657,
+              38.992494
+            ],
+            [
+              -77.098587,
+              38.9925
+            ],
+            [
+              -77.098459,
+              38.992512
+            ],
+            [
+              -77.098275,
+              38.99253
+            ],
+            [
+              -77.098193,
+              38.992014
+            ],
+            [
+              -77.098192,
+              38.992008
+            ],
+            [
+              -77.098107,
+              38.99148
+            ],
+            [
+              -77.098178,
+              38.991468
+            ],
+            [
+              -77.098254,
+              38.991455
+            ],
+            [
+              -77.098286,
+              38.991449
+            ],
+            [
+              -77.098351,
+              38.991438
+            ],
+            [
+              -77.098439,
+              38.991423
+            ],
+            [
+              -77.098472,
+              38.991417
+            ],
+            [
+              -77.098518,
+              38.991409
+            ],
+            [
+              -77.098599,
+              38.991395
+            ],
+            [
+              -77.098663,
+              38.991384
+            ],
+            [
+              -77.098699,
+              38.991378
+            ],
+            [
+              -77.098771,
+              38.991365
+            ],
+            [
+              -77.098846,
+              38.991352
+            ],
+            [
+              -77.098856,
+              38.991351
+            ],
+            [
+              -77.099038,
+              38.991321
+            ],
+            [
+              -77.09921,
+              38.991294
+            ],
+            [
+              -77.09941,
+              38.992422
+            ],
+            [
+              -77.099038,
+              38.992458
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, site plan 820220230",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/02/820220230-SR-Battery-Lane-Site-C.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Development review record for plan 820220230 (approval and resolution MCPB No. 23-011)",
+        "url": "https://mcatlas.org/Development_Info/default.aspx?apno=820220230",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Aldon Management"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (estimated from the 120 ft limit)",
+        "credits.developer (press)",
+        "status (no construction start found)"
+      ]
+    },
+    "notes": "First phase of the Battery Lane District redevelopment. Replaces two four-story apartment buildings."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 14,
+    "draft": true,
+    "id": "4702-chevy-chase-drive",
+    "name": "4702 Chevy Chase Drive",
+    "caseNumbers": [
+      "820230120",
+      "12021001A"
+    ],
+    "address": "4702 Chevy Chase Drive",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2024-02-29",
+        "note": "Planning Board approved the site plan for up to 49 units"
+      }
+    ],
+    "dates": {
+      "approved": "2024-02-29"
+    },
+    "program": {
+      "residentialUnits": 49,
+      "parkingSpaces": 54
+    },
+    "heightFt": 70,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Seven stories",
+        "footprint": {
+          "$trace": [
+            [
+              -77.092264,
+              38.976826
+            ],
+            [
+              -77.091984,
+              38.976889
+            ],
+            [
+              -77.091927,
+              38.97651
+            ],
+            [
+              -77.092216,
+              38.976486
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 21.34,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Step-down",
+        "footprint": {
+          "$trace": [
+            [
+              -77.092216,
+              38.976486
+            ],
+            [
+              -77.091927,
+              38.97651
+            ],
+            [
+              -77.09192,
+              38.976458
+            ],
+            [
+              -77.092176,
+              38.976443
+            ],
+            [
+              -77.092209,
+              38.97644
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.76,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Three stories by Nottingham Drive",
+        "footprint": {
+          "$trace": [
+            [
+              -77.092176,
+              38.976443
+            ],
+            [
+              -77.09192,
+              38.976458
+            ],
+            [
+              -77.09191,
+              38.976407
+            ],
+            [
+              -77.09217,
+              38.976397
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 10.67,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.091938,
+              38.976928
+            ],
+            [
+              -77.091863,
+              38.976388
+            ],
+            [
+              -77.092201,
+              38.97638
+            ],
+            [
+              -77.09227,
+              38.976847
+            ],
+            [
+              -77.092183,
+              38.976869
+            ],
+            [
+              -77.09207,
+              38.976902
+            ],
+            [
+              -77.091958,
+              38.976939
+            ],
+            [
+              -77.091941,
+              38.976945
+            ],
+            [
+              -77.091938,
+              38.976928
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, site plan 820230120",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/02/820230120-4702-CC-drive-final-SR.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Development review record for plan 820230120",
+        "url": "https://www.mcatlas.org/Development_Info/default.aspx?apno=820230120",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Winthrop Investment Group",
+      "architect": "Lessard Design"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape and step-down heights)",
+        "status (no construction start found)"
+      ]
+    },
+    "notes": "Earlier sketch and preliminary plans allowed 70 units; the site plan approved 49."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 14,
+    "draft": true,
+    "id": "831-university-blvd-e",
+    "name": "831 University Blvd E",
+    "caseNumbers": [
+      "620260090",
+      "E20260010",
+      "320250010"
+    ],
+    "address": "831 University Blvd E",
+    "neighborhood": "Long Branch",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-07-23",
+        "note": "Planning Board approval under the expedited process"
+      }
+    ],
+    "dates": {
+      "approved": "2026-07-23"
+    },
+    "program": {
+      "residentialUnits": 148,
+      "parkingSpaces": 113
+    },
+    "heightFt": 60,
+    "stories": 6,
+    "masses": [
+      {
+        "name": "Wing A",
+        "footprint": {
+          "$trace": [
+            [
+              -76.993295,
+              38.994465
+            ],
+            [
+              -76.993098,
+              38.994484
+            ],
+            [
+              -76.993019,
+              38.994419
+            ],
+            [
+              -76.992945,
+              38.994272
+            ],
+            [
+              -76.992903,
+              38.994098
+            ],
+            [
+              -76.992891,
+              38.993945
+            ],
+            [
+              -76.992905,
+              38.993769
+            ],
+            [
+              -76.992932,
+              38.993749
+            ],
+            [
+              -76.993038,
+              38.993756
+            ],
+            [
+              -76.99337,
+              38.993782
+            ],
+            [
+              -76.99336,
+              38.993945
+            ],
+            [
+              -76.993127,
+              38.993941
+            ],
+            [
+              -76.993146,
+              38.994116
+            ],
+            [
+              -76.993192,
+              38.994269
+            ],
+            [
+              -76.993251,
+              38.994378
+            ],
+            [
+              -76.993351,
+              38.994462
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 18.29,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Wing B",
+        "footprint": {
+          "$trace": [
+            [
+              -76.993646,
+              38.994566
+            ],
+            [
+              -76.993151,
+              38.994647
+            ],
+            [
+              -76.993098,
+              38.994484
+            ],
+            [
+              -76.993295,
+              38.994465
+            ],
+            [
+              -76.993611,
+              38.994414
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 13.72,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993744,
+              38.994327
+            ],
+            [
+              -76.993796,
+              38.994521
+            ],
+            [
+              -76.993798,
+              38.994527
+            ],
+            [
+              -76.993799,
+              38.994542
+            ],
+            [
+              -76.993795,
+              38.994557
+            ],
+            [
+              -76.993785,
+              38.99457
+            ],
+            [
+              -76.993771,
+              38.99458
+            ],
+            [
+              -76.993754,
+              38.994587
+            ],
+            [
+              -76.993537,
+              38.994622
+            ],
+            [
+              -76.993313,
+              38.994658
+            ],
+            [
+              -76.993162,
+              38.994682
+            ],
+            [
+              -76.99315,
+              38.994686
+            ],
+            [
+              -76.993131,
+              38.994688
+            ],
+            [
+              -76.993112,
+              38.994686
+            ],
+            [
+              -76.993095,
+              38.99468
+            ],
+            [
+              -76.993081,
+              38.99467
+            ],
+            [
+              -76.993071,
+              38.994658
+            ],
+            [
+              -76.99306,
+              38.99463
+            ],
+            [
+              -76.992989,
+              38.994449
+            ],
+            [
+              -76.992987,
+              38.994443
+            ],
+            [
+              -76.992935,
+              38.99445
+            ],
+            [
+              -76.992942,
+              38.994432
+            ],
+            [
+              -76.992949,
+              38.994374
+            ],
+            [
+              -76.992891,
+              38.994264
+            ],
+            [
+              -76.992841,
+              38.99415
+            ],
+            [
+              -76.992868,
+              38.994143
+            ],
+            [
+              -76.992855,
+              38.994113
+            ],
+            [
+              -76.992828,
+              38.994121
+            ],
+            [
+              -76.992786,
+              38.994033
+            ],
+            [
+              -76.992761,
+              38.993966
+            ],
+            [
+              -76.992856,
+              38.993587
+            ],
+            [
+              -76.993551,
+              38.993687
+            ],
+            [
+              -76.993744,
+              38.994327
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, expedited approval plan E20260010",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/07/SoninaApts_StaffReport-FINAL.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "Bethesda Today: Plans to redevelop Silver Spring office into 148-unit apartment building advance",
+        "url": "https://bethesdamagazine.com/2026/07/29/redevelopment-plans-silver-spring-office-to-apartments/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Sonina Properties",
+      "architect": "Eric Colbert & Associates"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "program.parkingSpaces (staff report vehicle spaces)",
+        "status (no construction start found)"
+      ]
+    },
+    "notes": "Replaces a vacant medical office building."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 14,
+    "draft": true,
+    "id": "elizabeth-house-iv",
+    "name": "Elizabeth House IV (Elizabeth Square)",
+    "caseNumbers": [
+      "820170140",
+      "82017014A",
+      "82017014B",
+      "12015003B"
+    ],
+    "address": "Second Ave & Fenwick Lane",
+    "neighborhood": "Downtown Silver Spring",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2017-12-07",
+        "note": "Planning Board approved the Elizabeth Square site plan"
+      }
+    ],
+    "dates": {
+      "approved": "2017-12-07"
+    },
+    "program": {
+      "residentialUnits": 334
+    },
+    "heightFt": 218,
+    "stories": 23,
+    "masses": [
+      {
+        "name": "Elizabeth House IV",
+        "footprint": {
+          "$trace": [
+            [
+              -77.033277,
+              38.996584
+            ],
+            [
+              -77.032852,
+              38.996715
+            ],
+            [
+              -77.032653,
+              38.996628
+            ],
+            [
+              -77.032473,
+              38.996397
+            ],
+            [
+              -77.032665,
+              38.996359
+            ],
+            [
+              -77.032804,
+              38.996557
+            ],
+            [
+              -77.033196,
+              38.996434
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 66.45,
+        "use": "mixed",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.033277,
+              38.996584
+            ],
+            [
+              -77.032852,
+              38.996715
+            ],
+            [
+              -77.032653,
+              38.996628
+            ],
+            [
+              -77.032473,
+              38.996397
+            ],
+            [
+              -77.032665,
+              38.996359
+            ],
+            [
+              -77.032804,
+              38.996557
+            ],
+            [
+              -77.033196,
+              38.996434
+            ],
+            [
+              -77.033277,
+              38.996584
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, Elizabeth Square sketch, preliminary and site plans",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2017/11/Elizabeth-Square-Joint-Staff-Report-final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Housing Opportunities Commission: Elizabeth Square redevelopment (old tower demolished June 2026)",
+        "url": "https://www.hocmc.org/portfolio/elizabeth-square-redevelopment/",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Development review record for pending site plan amendment 82017014B",
+        "url": "https://www.mcatlas.org/Development_Info/default.aspx?apno=82017014B",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Housing Opportunities Commission of Montgomery County"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (placed on the old building's footprint, not traced from plans)",
+        "program.residentialUnits (2017 plan; HOC is reworking this phase)",
+        "heightFt (approved average maximum)",
+        "stories (2017 plan)"
+      ]
+    },
+    "notes": "Last phase of Elizabeth Square. HOC says it is still planning this phase, and a site plan amendment filed in August 2026 is pending, so the design may change. The county outline of the old tower is joined to Alexander House, so it still shows inside the new tower."
+  }
+]

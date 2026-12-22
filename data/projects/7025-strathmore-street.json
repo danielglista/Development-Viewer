@@ -1,0 +1,270 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "7025-strathmore-street",
+  "name": "7025 Strathmore Street",
+  "caseNumbers": [
+    "820250080",
+    "120250120"
+  ],
+  "address": "7025-7039 Strathmore St",
+  "neighborhood": "South Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-11-13",
+      "note": "Planning Board hearing on the preliminary and site plans"
+    }
+  ],
+  "dates": {
+    "approved": "2025-11-13"
+  },
+  "program": {
+    "residentialUnits": 172
+  },
+  "heightFt": 70,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.093122,
+              38.979698
+            ],
+            [
+              -77.093067,
+              38.979764
+            ],
+            [
+              -77.092947,
+              38.979792
+            ],
+            [
+              -77.092883,
+              38.97975
+            ],
+            [
+              -77.092557,
+              38.97909
+            ],
+            [
+              -77.092758,
+              38.979029
+            ],
+            [
+              -77.093122,
+              38.979698
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.09275,
+            38.979012
+          ],
+          [
+            -77.092549,
+            38.979073
+          ],
+          [
+            -77.092545,
+            38.979075
+          ],
+          [
+            -77.092541,
+            38.979077
+          ],
+          [
+            -77.092538,
+            38.97908
+          ],
+          [
+            -77.092536,
+            38.979083
+          ],
+          [
+            -77.092534,
+            38.979086
+          ],
+          [
+            -77.092534,
+            38.97909
+          ],
+          [
+            -77.092534,
+            38.979093
+          ],
+          [
+            -77.092535,
+            38.979096
+          ],
+          [
+            -77.092861,
+            38.979756
+          ],
+          [
+            -77.092863,
+            38.979759
+          ],
+          [
+            -77.092865,
+            38.979762
+          ],
+          [
+            -77.092868,
+            38.979764
+          ],
+          [
+            -77.092932,
+            38.979806
+          ],
+          [
+            -77.092936,
+            38.979808
+          ],
+          [
+            -77.09294,
+            38.979809
+          ],
+          [
+            -77.092945,
+            38.97981
+          ],
+          [
+            -77.092949,
+            38.97981
+          ],
+          [
+            -77.092954,
+            38.979809
+          ],
+          [
+            -77.093074,
+            38.979781
+          ],
+          [
+            -77.093077,
+            38.97978
+          ],
+          [
+            -77.093081,
+            38.979778
+          ],
+          [
+            -77.093084,
+            38.979776
+          ],
+          [
+            -77.093086,
+            38.979774
+          ],
+          [
+            -77.093141,
+            38.979708
+          ],
+          [
+            -77.093143,
+            38.979705
+          ],
+          [
+            -77.093145,
+            38.979701
+          ],
+          [
+            -77.093145,
+            38.979698
+          ],
+          [
+            -77.093145,
+            38.979694
+          ],
+          [
+            -77.093143,
+            38.979691
+          ],
+          [
+            -77.092779,
+            38.979022
+          ],
+          [
+            -77.092777,
+            38.979019
+          ],
+          [
+            -77.092774,
+            38.979016
+          ],
+          [
+            -77.092771,
+            38.979014
+          ],
+          [
+            -77.092767,
+            38.979012
+          ],
+          [
+            -77.092763,
+            38.979011
+          ],
+          [
+            -77.092758,
+            38.979011
+          ],
+          [
+            -77.092754,
+            38.979011
+          ],
+          [
+            -77.09275,
+            38.979012
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, site plan 820250080",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/10/7025-Strathmore-Street-staff-report-final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Bethesda Magazine: Plans for 172-unit apartment project move forward",
+      "url": "https://bethesdamagazine.com/2025/11/13/strathmore-street-project-moves-forward/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Kossow Management, The Gelman Cos."
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (press)"
+    ]
+  },
+  "notes": "Replaces a 32-unit garden apartment building.",
+  "groundElevationM": 69.5
+}

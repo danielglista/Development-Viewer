@@ -1,0 +1,292 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "cavalier-club-addition",
+  "name": "Cavalier Club, new apartment building",
+  "caseNumbers": [
+    "RZ-2024-MA-00013",
+    "FDP-2024-MA-00013"
+  ],
+  "address": "6200 Wilson Blvd",
+  "neighborhood": "Seven Corners",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-07-14",
+      "note": "Board of Supervisors approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2026-07-14"
+  },
+  "program": {
+    "residentialUnits": 238,
+    "retailSqFt": 5000
+  },
+  "heightFt": 110,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "New building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.148615,
+              38.873803
+            ],
+            [
+              -77.148257,
+              38.873803
+            ],
+            [
+              -77.148032,
+              38.873855
+            ],
+            [
+              -77.147696,
+              38.873855
+            ],
+            [
+              -77.147388,
+              38.873607
+            ],
+            [
+              -77.147388,
+              38.873484
+            ],
+            [
+              -77.148615,
+              38.873484
+            ],
+            [
+              -77.148615,
+              38.873803
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.148627,
+            38.873803
+          ],
+          [
+            -77.148627,
+            38.873484
+          ],
+          [
+            -77.148626,
+            38.873482
+          ],
+          [
+            -77.148626,
+            38.873481
+          ],
+          [
+            -77.148625,
+            38.873479
+          ],
+          [
+            -77.148623,
+            38.873478
+          ],
+          [
+            -77.148621,
+            38.873477
+          ],
+          [
+            -77.148619,
+            38.873476
+          ],
+          [
+            -77.148617,
+            38.873475
+          ],
+          [
+            -77.148615,
+            38.873475
+          ],
+          [
+            -77.147388,
+            38.873475
+          ],
+          [
+            -77.147386,
+            38.873475
+          ],
+          [
+            -77.147384,
+            38.873476
+          ],
+          [
+            -77.147382,
+            38.873477
+          ],
+          [
+            -77.14738,
+            38.873478
+          ],
+          [
+            -77.147378,
+            38.873479
+          ],
+          [
+            -77.147377,
+            38.873481
+          ],
+          [
+            -77.147377,
+            38.873482
+          ],
+          [
+            -77.147376,
+            38.873484
+          ],
+          [
+            -77.147376,
+            38.873607
+          ],
+          [
+            -77.147377,
+            38.873609
+          ],
+          [
+            -77.147377,
+            38.87361
+          ],
+          [
+            -77.147378,
+            38.873612
+          ],
+          [
+            -77.14738,
+            38.873613
+          ],
+          [
+            -77.147688,
+            38.873861
+          ],
+          [
+            -77.147689,
+            38.873862
+          ],
+          [
+            -77.147691,
+            38.873863
+          ],
+          [
+            -77.147694,
+            38.873864
+          ],
+          [
+            -77.147696,
+            38.873864
+          ],
+          [
+            -77.148032,
+            38.873864
+          ],
+          [
+            -77.148035,
+            38.873864
+          ],
+          [
+            -77.148259,
+            38.873812
+          ],
+          [
+            -77.148615,
+            38.873812
+          ],
+          [
+            -77.148617,
+            38.873812
+          ],
+          [
+            -77.148619,
+            38.873811
+          ],
+          [
+            -77.148621,
+            38.87381
+          ],
+          [
+            -77.148623,
+            38.873809
+          ],
+          [
+            -77.148625,
+            38.873808
+          ],
+          [
+            -77.148626,
+            38.873806
+          ],
+          [
+            -77.148626,
+            38.873805
+          ],
+          [
+            -77.148627,
+            38.873803
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2024-MA-00013",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2024-MA-00013%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Planning commission backs expanding Seven Corners apartment complex",
+      "url": "https://www.ffxnow.com/2026/06/30/planning-commission-won-over-by-creative-solution-to-expanding-seven-corners-apartment-complex/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Annandale Today: Board of Supervisors approves a new building at the Cavalier Club",
+      "url": "https://annandaletoday.com/board-of-supervisors-approves-a-new-building-at-the-cavalier-club/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Additional housing, retail proposed at Seven Corners apartments",
+      "url": "https://www.ffxnow.com/2024/06/12/additional-housing-retail-proposed-at-seven-corners-apartments/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Southern Management, EYA"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (from the 2024 application, for 250 units)",
+      "program.retailSqFt",
+      "masses (placed by hand on the south parking lot)"
+    ]
+  },
+  "notes": "The existing 12-story building stays. A new parking garage and townhomes on the Arlington side are not modeled.",
+  "groundElevationM": 89
+}

@@ -1,0 +1,377 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "8001-wisconsin-ave",
+  "name": "8001 Wisconsin Ave",
+  "caseNumbers": [
+    "120210140",
+    "320210050"
+  ],
+  "address": "8001 Wisconsin Ave",
+  "neighborhood": "Woodmont Triangle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-01-26",
+      "note": "Planning Board approved the sketch and preliminary plans"
+    }
+  ],
+  "dates": {
+    "approved": "2023-01-26"
+  },
+  "program": {
+    "residentialUnits": 350,
+    "retailSqFt": 15000
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Wisconsin Ave wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09533,
+              38.9907
+            ],
+            [
+              -77.0948,
+              38.99072
+            ],
+            [
+              -77.0948,
+              38.99117
+            ],
+            [
+              -77.09544,
+              38.99115
+            ],
+            [
+              -77.09533,
+              38.9907
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "North wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0948,
+              38.99093
+            ],
+            [
+              -77.0943,
+              38.99095
+            ],
+            [
+              -77.0943,
+              38.99118
+            ],
+            [
+              -77.0948,
+              38.99117
+            ],
+            [
+              -77.0948,
+              38.99093
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Middle wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0948,
+              38.99072
+            ],
+            [
+              -77.09466,
+              38.990725
+            ],
+            [
+              -77.09466,
+              38.99094
+            ],
+            [
+              -77.0948,
+              38.99093
+            ],
+            [
+              -77.0948,
+              38.99072
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0945,
+              38.99073
+            ],
+            [
+              -77.0943,
+              38.99074
+            ],
+            [
+              -77.0943,
+              38.99095
+            ],
+            [
+              -77.0945,
+              38.99094
+            ],
+            [
+              -77.0945,
+              38.99073
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.095329,
+            38.990682
+          ],
+          [
+            -77.094499,
+            38.990712
+          ],
+          [
+            -77.094499,
+            38.990712
+          ],
+          [
+            -77.094299,
+            38.990722
+          ],
+          [
+            -77.094294,
+            38.990723
+          ],
+          [
+            -77.09429,
+            38.990724
+          ],
+          [
+            -77.094286,
+            38.990725
+          ],
+          [
+            -77.094283,
+            38.990728
+          ],
+          [
+            -77.09428,
+            38.99073
+          ],
+          [
+            -77.094278,
+            38.990733
+          ],
+          [
+            -77.094277,
+            38.990737
+          ],
+          [
+            -77.094277,
+            38.99074
+          ],
+          [
+            -77.094277,
+            38.99118
+          ],
+          [
+            -77.094277,
+            38.991184
+          ],
+          [
+            -77.094279,
+            38.991187
+          ],
+          [
+            -77.094281,
+            38.99119
+          ],
+          [
+            -77.094284,
+            38.991193
+          ],
+          [
+            -77.094287,
+            38.991195
+          ],
+          [
+            -77.094292,
+            38.991197
+          ],
+          [
+            -77.094296,
+            38.991198
+          ],
+          [
+            -77.094301,
+            38.991198
+          ],
+          [
+            -77.094801,
+            38.991188
+          ],
+          [
+            -77.094801,
+            38.991188
+          ],
+          [
+            -77.095441,
+            38.991168
+          ],
+          [
+            -77.095445,
+            38.991168
+          ],
+          [
+            -77.095449,
+            38.991166
+          ],
+          [
+            -77.095453,
+            38.991165
+          ],
+          [
+            -77.095457,
+            38.991162
+          ],
+          [
+            -77.095459,
+            38.99116
+          ],
+          [
+            -77.095461,
+            38.991157
+          ],
+          [
+            -77.095463,
+            38.991153
+          ],
+          [
+            -77.095463,
+            38.99115
+          ],
+          [
+            -77.095463,
+            38.991147
+          ],
+          [
+            -77.095353,
+            38.990697
+          ],
+          [
+            -77.095351,
+            38.990693
+          ],
+          [
+            -77.095349,
+            38.99069
+          ],
+          [
+            -77.095346,
+            38.990687
+          ],
+          [
+            -77.095342,
+            38.990685
+          ],
+          [
+            -77.095338,
+            38.990683
+          ],
+          [
+            -77.095334,
+            38.990682
+          ],
+          [
+            -77.095329,
+            38.990682
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, sketch plan 320210050 and preliminary plan 120210140",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/01/8001-Wisconsin-Sketch-Prelimin-staff-report-final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: B.F. Saul pumps the brakes on 350-unit Bethesda development",
+      "url": "https://dc.urbanturf.com/articles/blog/bf_saul_pumps_the_brakes_on_350-unit_bethesda_development/24443",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 8001 Wisconsin Avenue",
+      "url": "https://dc.urbanturf.com/pipeline/871/8001_Wisconsin_Avenue",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "B.F. Saul",
+    "architect": "Torti Gallas + Partners"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (press)",
+      "status (stalled)"
+    ]
+  },
+  "notes": "On hold: in March 2026 the developer asked to extend the approvals to 2031-32.",
+  "groundElevationM": 74.8
+}

@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-const lonLat = z.tuple([z.number().min(-77.35).max(-76.9), z.number().min(38.78).max(39.0)]);
+const lonLat = z.tuple([z.number().min(-77.55).max(-76.9), z.number().min(38.6).max(39.07)]);
 
 export const Polygon = z.object({
   type: z.literal('Polygon'),
@@ -10,7 +10,7 @@ export const Polygon = z.object({
 /** `expired`: the approval lapsed or was discontinued, so nothing is expected to be built as shown. */
 export const Status = z.enum(['proposed', 'approved', 'under_construction', 'complete', 'expired']);
 
-export const Jurisdiction = z.enum(['arlington', 'alexandria', 'dc', 'fairfax-city', 'falls-church']);
+export const Jurisdiction = z.enum(['arlington', 'alexandria', 'dc', 'fairfax-city', 'falls-church', 'fairfax-county', 'montgomery']);
 
 /** `conversion`: an existing building is reused (adaptive reuse); its masses start from the existing outlines, at the existing height or, where the project adds floors (e.g. 2051 Jamieson Ave), the new height. */
 export const Kind = z.enum(['new', 'conversion']);

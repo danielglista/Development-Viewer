@@ -1,0 +1,380 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "bethesda-crescent",
+  "name": "Bethesda Crescent",
+  "caseNumbers": [
+    "620260160"
+  ],
+  "address": "7475 Wisconsin Ave & 4650 East-West Hwy",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-07-23",
+      "note": "Planning Board approval"
+    }
+  ],
+  "dates": {
+    "approved": "2026-07-23"
+  },
+  "program": {
+    "residentialUnits": 420,
+    "parkingSpaces": 274
+  },
+  "heightFt": 302,
+  "stories": 29,
+  "masses": [
+    {
+      "name": "Corner tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09396,
+              38.984497
+            ],
+            [
+              -77.093957,
+              38.984488
+            ],
+            [
+              -77.093953,
+              38.98448
+            ],
+            [
+              -77.093947,
+              38.984472
+            ],
+            [
+              -77.093935,
+              38.984463
+            ],
+            [
+              -77.09393,
+              38.98446
+            ],
+            [
+              -77.093946,
+              38.984439
+            ],
+            [
+              -77.093857,
+              38.984237
+            ],
+            [
+              -77.09385,
+              38.984221
+            ],
+            [
+              -77.093826,
+              38.984165
+            ],
+            [
+              -77.093715,
+              38.984165
+            ],
+            [
+              -77.09372,
+              38.984172
+            ],
+            [
+              -77.093725,
+              38.984178
+            ],
+            [
+              -77.093733,
+              38.984192
+            ],
+            [
+              -77.093735,
+              38.9842
+            ],
+            [
+              -77.093737,
+              38.984207
+            ],
+            [
+              -77.093738,
+              38.984215
+            ],
+            [
+              -77.093738,
+              38.984223
+            ],
+            [
+              -77.093737,
+              38.98423
+            ],
+            [
+              -77.093735,
+              38.984238
+            ],
+            [
+              -77.093733,
+              38.984245
+            ],
+            [
+              -77.09373,
+              38.984252
+            ],
+            [
+              -77.09373,
+              38.984253
+            ],
+            [
+              -77.093726,
+              38.98426
+            ],
+            [
+              -77.093721,
+              38.984266
+            ],
+            [
+              -77.093715,
+              38.984273
+            ],
+            [
+              -77.093709,
+              38.984278
+            ],
+            [
+              -77.093657,
+              38.984294
+            ],
+            [
+              -77.093633,
+              38.984301
+            ],
+            [
+              -77.09352,
+              38.984331
+            ],
+            [
+              -77.09352,
+              38.984617
+            ],
+            [
+              -77.093592,
+              38.984607
+            ],
+            [
+              -77.09385,
+              38.984571
+            ],
+            [
+              -77.093845,
+              38.984557
+            ],
+            [
+              -77.093875,
+              38.984553
+            ],
+            [
+              -77.093881,
+              38.984554
+            ],
+            [
+              -77.093887,
+              38.984554
+            ],
+            [
+              -77.093892,
+              38.984555
+            ],
+            [
+              -77.093898,
+              38.984555
+            ],
+            [
+              -77.093904,
+              38.984554
+            ],
+            [
+              -77.093909,
+              38.984553
+            ],
+            [
+              -77.093915,
+              38.984552
+            ],
+            [
+              -77.09392,
+              38.984551
+            ],
+            [
+              -77.09393,
+              38.984547
+            ],
+            [
+              -77.093935,
+              38.984544
+            ],
+            [
+              -77.093947,
+              38.984535
+            ],
+            [
+              -77.09395,
+              38.984531
+            ],
+            [
+              -77.093955,
+              38.984523
+            ],
+            [
+              -77.093959,
+              38.984515
+            ],
+            [
+              -77.09396,
+              38.984506
+            ],
+            [
+              -77.09396,
+              38.984497
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 92.05,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Mid-block wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09352,
+              38.984331
+            ],
+            [
+              -77.093507,
+              38.984335
+            ],
+            [
+              -77.093488,
+              38.98434
+            ],
+            [
+              -77.093476,
+              38.984344
+            ],
+            [
+              -77.093128,
+              38.9844
+            ],
+            [
+              -77.093189,
+              38.984662
+            ],
+            [
+              -77.093488,
+              38.984621
+            ],
+            [
+              -77.09352,
+              38.984617
+            ],
+            [
+              -77.09352,
+              38.984331
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 57,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.09352,
+            38.98433149206349
+          ],
+          [
+            -77.093507,
+            38.984335
+          ],
+          [
+            -77.093488,
+            38.98434
+          ],
+          [
+            -77.093476,
+            38.984344
+          ],
+          [
+            -77.093128,
+            38.9844
+          ],
+          [
+            -77.093189,
+            38.984662
+          ],
+          [
+            -77.093488,
+            38.984621
+          ],
+          [
+            -77.09352,
+            38.98461669230769
+          ],
+          [
+            -77.09352,
+            38.98433149206349
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "MRP Realty concept plan, Design Advisory Panel submittal (Dec 2025)",
+      "url": "https://montgomeryplanning.org/wp-content/uploads/2026/05/2025-12-10_MRP-Realty_BDAP-Submission_Presentation-Final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: Renderings revealed for 420-unit development in middle of Bethesda",
+      "url": "https://dc.urbanturf.com/articles/blog/renderings_revealed_for_420-unit_development_in_middle_of_bethesda/24664",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development pipeline",
+      "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "MRP Realty, Prime Finance",
+    "architect": "SK+I Architecture"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "heightFt (from press and design submittal, not an approval document)",
+      "status (approval date from press)"
+    ]
+  },
+  "notes": "302 ft at the Wisconsin Ave and East-West Hwy corner, 187 ft mid-block. The attached 7401 Wisconsin Ave office building stays.",
+  "groundElevationM": 75
+}

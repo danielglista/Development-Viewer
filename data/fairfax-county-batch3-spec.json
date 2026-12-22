@@ -1,0 +1,1276 @@
+[
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "tysons-concourse",
+  "name": "Tysons Concourse redevelopment",
+  "caseNumbers": [
+   "RZ-2026-HM-00003",
+   "FDP-2026-HM-00003"
+  ],
+  "address": "1593 Spring Hill Rd",
+  "neighborhood": "Tysons (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-12-08",
+    "note": "Board of Supervisors approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-12-08"
+  },
+  "program": {
+   "residentialUnits": 889,
+   "retailSqFt": 30000
+  },
+  "heightFt": 225,
+  "stories": 21,
+  "masses": [
+   {
+    "name": "West apartment tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.246123,
+       38.926424
+      ],
+      [
+       -77.24556,
+       38.926806
+      ],
+      [
+       -77.245215,
+       38.926503
+      ],
+      [
+       -77.245778,
+       38.926118
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 68.58,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "East apartment tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.245099,
+       38.926594
+      ],
+      [
+       -77.244762,
+       38.926792
+      ],
+      [
+       -77.24429,
+       38.926311
+      ],
+      [
+       -77.244635,
+       38.926107
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 68.58,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.244902,
+      38.926905
+     ],
+     [
+      -77.244899,
+      38.926916
+     ],
+     [
+      -77.244891,
+      38.926927
+     ],
+     [
+      -77.244884,
+      38.926935
+     ],
+     [
+      -77.244874,
+      38.92694
+     ],
+     [
+      -77.244863,
+      38.926948
+     ],
+     [
+      -77.244835,
+      38.926959
+     ],
+     [
+      -77.243564,
+      38.925652
+     ],
+     [
+      -77.243596,
+      38.925625
+     ],
+     [
+      -77.2436,
+      38.925625
+     ],
+     [
+      -77.243728,
+      38.925516
+     ],
+     [
+      -77.243856,
+      38.925413
+     ],
+     [
+      -77.243881,
+      38.925392
+     ],
+     [
+      -77.243906,
+      38.925411
+     ],
+     [
+      -77.243916,
+      38.92542
+     ],
+     [
+      -77.243994,
+      38.925354
+     ],
+     [
+      -77.244971,
+      38.924588
+     ],
+     [
+      -77.246122,
+      38.925103
+     ],
+     [
+      -77.247094,
+      38.925838
+     ],
+     [
+      -77.247062,
+      38.92586
+     ],
+     [
+      -77.246564,
+      38.926156
+     ],
+     [
+      -77.245777,
+      38.926722
+     ],
+     [
+      -77.245774,
+      38.926722
+     ],
+     [
+      -77.245621,
+      38.926808
+     ],
+     [
+      -77.245462,
+      38.926891
+     ],
+     [
+      -77.245302,
+      38.926972
+     ],
+     [
+      -77.245299,
+      38.926947
+     ],
+     [
+      -77.245292,
+      38.926925
+     ],
+     [
+      -77.245279,
+      38.926903
+     ],
+     [
+      -77.245261,
+      38.926884
+     ],
+     [
+      -77.245241,
+      38.926864
+     ],
+     [
+      -77.245216,
+      38.926848
+     ],
+     [
+      -77.245188,
+      38.926834
+     ],
+     [
+      -77.245157,
+      38.926825
+     ],
+     [
+      -77.245125,
+      38.926816
+     ],
+     [
+      -77.24509,
+      38.926816
+     ],
+     [
+      -77.245059,
+      38.926818
+     ],
+     [
+      -77.245027,
+      38.926824
+     ],
+     [
+      -77.244995,
+      38.926834
+     ],
+     [
+      -77.244967,
+      38.926848
+     ],
+     [
+      -77.244942,
+      38.926864
+     ],
+     [
+      -77.24492,
+      38.926883
+     ],
+     [
+      -77.244902,
+      38.926905
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2026-HM-00003",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2026-HM-00003%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: High-rise apartments, townhomes to replace Tysons Concourse office buildings",
+    "url": "https://www.ffxnow.com/2026/12/16/high-rise-apartments-townhomes-to-replace-tysons-concourse-office-buildings/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Patch: Tysons Concourse developer proposes 1,098-unit residential rezoning near Spring Hill Metro",
+    "url": "https://patch.com/virginia/mclean/amp/33977696/tysons-concourse-developer-proposes-1-098-unit-residential-rezoning-near-spring-hill-metro-station",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Berman Enterprises"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (from the earlier proposal, not confirmed for the approved plan)",
+    "stories (same)",
+    "masses (tower shapes and positions are placeholders in the north part of the site)"
+   ]
+  },
+  "notes": "Two apartment buildings with 889 units, in two phases, replacing two seven-story office buildings and their garages. The plan also has about 100 to 135 townhouses and stacked homes, not drawn."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "575-herndon-parkway",
+  "name": "575 Herndon Parkway",
+  "caseNumbers": [],
+  "address": "575 Herndon Pkwy",
+  "neighborhood": "Herndon (Herndon Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-04-28",
+    "note": "Herndon Town Council approved the plan"
+   }
+  ],
+  "dates": {
+   "approved": "2026-04-28"
+  },
+  "program": {
+   "residentialUnits": 525,
+   "retailSqFt": 9200,
+   "officeSqFt": 6000
+  },
+  "heightFt": 77,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.38403,
+       38.954629
+      ],
+      [
+       -77.382908,
+       38.954458
+      ],
+      [
+       -77.383104,
+       38.953501
+      ],
+      [
+       -77.384296,
+       38.953698
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 23.47,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.383173,
+      38.953822
+     ],
+     [
+      -77.383233,
+      38.953595
+     ],
+     [
+      -77.383236,
+      38.95359
+     ],
+     [
+      -77.38324,
+      38.953586
+     ],
+     [
+      -77.383245,
+      38.953582
+     ],
+     [
+      -77.38325,
+      38.953579
+     ],
+     [
+      -77.383255,
+      38.953576
+     ],
+     [
+      -77.383261,
+      38.953573
+     ],
+     [
+      -77.383268,
+      38.953571
+     ],
+     [
+      -77.383274,
+      38.95357
+     ],
+     [
+      -77.383281,
+      38.95357
+     ],
+     [
+      -77.383589,
+      38.953556
+     ],
+     [
+      -77.383663,
+      38.953614
+     ],
+     [
+      -77.383724,
+      38.953609
+     ],
+     [
+      -77.383784,
+      38.953632
+     ],
+     [
+      -77.383883,
+      38.953601
+     ],
+     [
+      -77.3839,
+      38.953608
+     ],
+     [
+      -77.383989,
+      38.953643
+     ],
+     [
+      -77.384147,
+      38.953706
+     ],
+     [
+      -77.384153,
+      38.953707
+     ],
+     [
+      -77.384159,
+      38.95371
+     ],
+     [
+      -77.384165,
+      38.953712
+     ],
+     [
+      -77.38417,
+      38.953715
+     ],
+     [
+      -77.384174,
+      38.953719
+     ],
+     [
+      -77.384178,
+      38.953723
+     ],
+     [
+      -77.384182,
+      38.953727
+     ],
+     [
+      -77.384184,
+      38.953732
+     ],
+     [
+      -77.384187,
+      38.953736
+     ],
+     [
+      -77.384188,
+      38.953741
+     ],
+     [
+      -77.384189,
+      38.953746
+     ],
+     [
+      -77.38413,
+      38.953971
+     ],
+     [
+      -77.384128,
+      38.953976
+     ],
+     [
+      -77.384125,
+      38.95398
+     ],
+     [
+      -77.384121,
+      38.953984
+     ],
+     [
+      -77.384117,
+      38.953988
+     ],
+     [
+      -77.384112,
+      38.953991
+     ],
+     [
+      -77.384107,
+      38.953994
+     ],
+     [
+      -77.384102,
+      38.953996
+     ],
+     [
+      -77.384096,
+      38.953998
+     ],
+     [
+      -77.38409,
+      38.953999
+     ],
+     [
+      -77.384083,
+      38.954
+     ],
+     [
+      -77.384077,
+      38.954
+     ],
+     [
+      -77.384071,
+      38.953999
+     ],
+     [
+      -77.383736,
+      38.953946
+     ],
+     [
+      -77.383665,
+      38.953935
+     ],
+     [
+      -77.383624,
+      38.953928
+     ],
+     [
+      -77.383551,
+      38.953917
+     ],
+     [
+      -77.383208,
+      38.953863
+     ],
+     [
+      -77.383202,
+      38.95386
+     ],
+     [
+      -77.383196,
+      38.953857
+     ],
+     [
+      -77.38319,
+      38.953854
+     ],
+     [
+      -77.383185,
+      38.95385
+     ],
+     [
+      -77.383181,
+      38.953845
+     ],
+     [
+      -77.383177,
+      38.953841
+     ],
+     [
+      -77.383174,
+      38.953836
+     ],
+     [
+      -77.383172,
+      38.95383
+     ],
+     [
+      -77.383173,
+      38.953822
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Approved apartment building will deliver half of Herndon Metro promenade",
+    "url": "https://www.ffxnow.com/2026/05/12/approved-apartment-building-will-deliver-half-of-herndon-metro-promenade/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Bristol Capital Corporation, Woodland Development Company"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from 7 stories)",
+    "masses (placeholder block within the site)"
+   ]
+  },
+  "notes": "In the Town of Herndon. Replaces a former Booz Allen Hamilton office building. The garage is inside the building."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "high-ridge-fair-oaks",
+  "name": "High Ridge apartments",
+  "caseNumbers": [
+   "RZ-2025-SP-00003",
+   "FDP-2025-SP-00003"
+  ],
+  "address": "3877 Fairfax Ridge Rd",
+  "neighborhood": "Fair Oaks",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-03-03",
+    "note": "Board of Supervisors approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-03-03"
+  },
+  "program": {
+   "residentialUnits": 400,
+   "retailSqFt": 5000
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.337166,
+       38.862067
+      ],
+      [
+       -77.336677,
+       38.862102
+      ],
+      [
+       -77.336602,
+       38.861464
+      ],
+      [
+       -77.336424,
+       38.86114
+      ],
+      [
+       -77.33684,
+       38.860746
+      ],
+      [
+       -77.337403,
+       38.860352
+      ],
+      [
+       -77.33773,
+       38.860618
+      ],
+      [
+       -77.337225,
+       38.860989
+      ],
+      [
+       -77.337018,
+       38.861047
+      ],
+      [
+       -77.336944,
+       38.861232
+      ],
+      [
+       -77.337122,
+       38.861372
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 21.34,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.336552,
+      38.861184
+     ],
+     [
+      -77.336628,
+      38.86103
+     ],
+     [
+      -77.336635,
+      38.861016
+     ],
+     [
+      -77.336741,
+      38.860802
+     ],
+     [
+      -77.336862,
+      38.860839
+     ],
+     [
+      -77.336927,
+      38.860857
+     ],
+     [
+      -77.337027,
+      38.860796
+     ],
+     [
+      -77.336969,
+      38.860738
+     ],
+     [
+      -77.337517,
+      38.860386
+     ],
+     [
+      -77.337774,
+      38.860621
+     ],
+     [
+      -77.337216,
+      38.860995
+     ],
+     [
+      -77.337068,
+      38.860987
+     ],
+     [
+      -77.336953,
+      38.861219
+     ],
+     [
+      -77.337072,
+      38.861289
+     ],
+     [
+      -77.337151,
+      38.861782
+     ],
+     [
+      -77.336829,
+      38.861813
+     ],
+     [
+      -77.336738,
+      38.86124
+     ],
+     [
+      -77.336552,
+      38.861184
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2025-SP-00003",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-SP-00003%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Rezoning vote allows apartments to replace Fair Oaks-area office building",
+    "url": "https://www.ffxnow.com/2026/03/05/rezoning-vote-allows-apartments-to-replace-fair-oaks-area-office-building/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Time Equities"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from 6 stories)",
+    "masses (placeholder shape where the office building stands)"
+   ]
+  },
+  "notes": "Replaces a four-story office building. The existing parking garage is kept."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "franconia-governmental-center",
+  "name": "Franconia Governmental Center apartments",
+  "caseNumbers": [
+   "RZ-2025-FR-00005",
+   "FDP-2025-FR-00005"
+  ],
+  "address": "6121 Franconia Rd",
+  "neighborhood": "Franconia",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-03-17",
+    "note": "Board of Supervisors approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-03-17"
+  },
+  "program": {
+   "residentialUnits": 120
+  },
+  "heightFt": 48,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.148311,
+       38.781201
+      ],
+      [
+       -77.147631,
+       38.781309
+      ],
+      [
+       -77.147558,
+       38.781048
+      ],
+      [
+       -77.147977,
+       38.780981
+      ],
+      [
+       -77.147903,
+       38.780624
+      ],
+      [
+       -77.14818,
+       38.780579
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 14.63,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.147441,
+      38.780189
+     ],
+     [
+      -77.147745,
+      38.780086
+     ],
+     [
+      -77.147752,
+      38.780097
+     ],
+     [
+      -77.147759,
+      38.780108
+     ],
+     [
+      -77.147769,
+      38.780119
+     ],
+     [
+      -77.147779,
+      38.780127
+     ],
+     [
+      -77.14779,
+      38.780135
+     ],
+     [
+      -77.1478,
+      38.780144
+     ],
+     [
+      -77.147814,
+      38.78015
+     ],
+     [
+      -77.147828,
+      38.780158
+     ],
+     [
+      -77.147842,
+      38.780164
+     ],
+     [
+      -77.147856,
+      38.780166
+     ],
+     [
+      -77.14787,
+      38.780169
+     ],
+     [
+      -77.147887,
+      38.780172
+     ],
+     [
+      -77.147901,
+      38.780172
+     ],
+     [
+      -77.147919,
+      38.780173
+     ],
+     [
+      -77.147933,
+      38.780173
+     ],
+     [
+      -77.147947,
+      38.78017
+     ],
+     [
+      -77.147964,
+      38.780168
+     ],
+     [
+      -77.147978,
+      38.780165
+     ],
+     [
+      -77.147993,
+      38.78016
+     ],
+     [
+      -77.148007,
+      38.780154
+     ],
+     [
+      -77.148017,
+      38.780149
+     ],
+     [
+      -77.148032,
+      38.780141
+     ],
+     [
+      -77.148042,
+      38.780133
+     ],
+     [
+      -77.148053,
+      38.780122
+     ],
+     [
+      -77.148064,
+      38.780114
+     ],
+     [
+      -77.148071,
+      38.780103
+     ],
+     [
+      -77.148078,
+      38.780092
+     ],
+     [
+      -77.148085,
+      38.780081
+     ],
+     [
+      -77.148278,
+      38.780262
+     ],
+     [
+      -77.148005,
+      38.780437
+     ],
+     [
+      -77.147994,
+      38.780445
+     ],
+     [
+      -77.148378,
+      38.780549
+     ],
+     [
+      -77.148392,
+      38.780585
+     ],
+     [
+      -77.14853,
+      38.781042
+     ],
+     [
+      -77.148533,
+      38.781059
+     ],
+     [
+      -77.148537,
+      38.781064
+     ],
+     [
+      -77.148652,
+      38.78145
+     ],
+     [
+      -77.148561,
+      38.781452
+     ],
+     [
+      -77.148311,
+      38.781501
+     ],
+     [
+      -77.148132,
+      38.781537
+     ],
+     [
+      -77.148064,
+      38.781569
+     ],
+     [
+      -77.147973,
+      38.781588
+     ],
+     [
+      -77.147635,
+      38.781655
+     ],
+     [
+      -77.147492,
+      38.7812
+     ],
+     [
+      -77.147429,
+      38.780999
+     ],
+     [
+      -77.147426,
+      38.780974
+     ],
+     [
+      -77.147433,
+      38.780433
+     ],
+     [
+      -77.147441,
+      38.780228
+     ],
+     [
+      -77.147441,
+      38.780189
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2025-FR-00005",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-FR-00005%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Affordable housing approved for emptying Franconia Governmental Center site",
+    "url": "https://www.ffxnow.com/2026/03/18/affordable-housing-approved-for-emptying-franconia-governmental-center-site/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: County loan approved to help finance Franconia affordable housing project",
+    "url": "https://www.ffxnow.com/2026/08/27/county-loan-approved-to-help-finance-franconia-affordable-housing-project/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Franconia Governmental Center redevelopment divides residents, affordable housing advocates",
+    "url": "https://www.ffxnow.com/2024/09/19/franconia-governmental-center-redevelopment-divides-residents-affordable-housing-advocates/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "SCG Development, NFP Affordable Housing Corp., Good Shepherd Housing"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "stories (from a 2024 report, before the rezoning)",
+    "heightFt (estimated)",
+    "masses (placeholder shape within the site)"
+   ]
+  },
+  "notes": "All affordable housing on county land, replacing the former governmental center. Construction might not start until late 2027 or 2028."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "mclean-office-center",
+  "name": "McLean Office Center apartments",
+  "caseNumbers": [
+   "RZ-2025-DR-00016",
+   "FDP-2025-DR-00016"
+  ],
+  "address": "1368 Beverly Rd",
+  "neighborhood": "McLean (downtown)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-03-17",
+    "note": "Board of Supervisors approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-03-17"
+  },
+  "program": {
+   "residentialUnits": 56,
+   "retailSqFt": 2120
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.179657,
+       38.935991
+      ],
+      [
+       -77.179389,
+       38.936231
+      ],
+      [
+       -77.178947,
+       38.935931
+      ],
+      [
+       -77.179114,
+       38.935789
+      ],
+      [
+       -77.179302,
+       38.935764
+      ],
+      [
+       -77.179455,
+       38.935852
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 24.38,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.178906,
+      38.93593
+     ],
+     [
+      -77.179153,
+      38.935729
+     ],
+     [
+      -77.179163,
+      38.935716
+     ],
+     [
+      -77.179192,
+      38.935697
+     ],
+     [
+      -77.17922,
+      38.935689
+     ],
+     [
+      -77.179238,
+      38.935686
+     ],
+     [
+      -77.179255,
+      38.935686
+     ],
+     [
+      -77.179276,
+      38.935698
+     ],
+     [
+      -77.179304,
+      38.935714
+     ],
+     [
+      -77.179703,
+      38.935988
+     ],
+     [
+      -77.1797,
+      38.935991
+     ],
+     [
+      -77.1797,
+      38.935993
+     ],
+     [
+      -77.179389,
+      38.936259
+     ],
+     [
+      -77.178906,
+      38.93593
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2025-DR-00016",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-DR-00016%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: More housing approved for McLean from office redevelopment, new subdivision",
+    "url": "https://www.ffxnow.com/2026/03/25/more-housing-approved-for-mclean-from-office-redevelopment-new-subdivision/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Cypress Real Estate Company"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from 7 stories)",
+    "masses (placeholder shape, with the plaza left open at Beverly Road and Elm Street)"
+   ]
+  },
+  "notes": "Replaces two small office buildings, including the 1934 Corner House at 6830 Elm Street."
+ }
+]

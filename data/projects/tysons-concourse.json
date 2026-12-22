@@ -1,0 +1,316 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "tysons-concourse",
+  "name": "Tysons Concourse redevelopment",
+  "caseNumbers": [
+    "RZ-2026-HM-00003",
+    "FDP-2026-HM-00003"
+  ],
+  "address": "1593 Spring Hill Rd",
+  "neighborhood": "Tysons (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-08",
+      "note": "Board of Supervisors approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2026-12-08"
+  },
+  "program": {
+    "residentialUnits": 889,
+    "retailSqFt": 30000
+  },
+  "heightFt": 225,
+  "stories": 21,
+  "masses": [
+    {
+      "name": "West apartment tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.246123,
+              38.926424
+            ],
+            [
+              -77.24556,
+              38.926806
+            ],
+            [
+              -77.245215,
+              38.926503
+            ],
+            [
+              -77.245778,
+              38.926118
+            ],
+            [
+              -77.246123,
+              38.926424
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 68.58,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "East apartment tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.245099,
+              38.926594
+            ],
+            [
+              -77.244762,
+              38.926792
+            ],
+            [
+              -77.24429,
+              38.926311
+            ],
+            [
+              -77.244635,
+              38.926107
+            ],
+            [
+              -77.245099,
+              38.926594
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 68.58,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.244902,
+            38.926905
+          ],
+          [
+            -77.244899,
+            38.926916
+          ],
+          [
+            -77.244891,
+            38.926927
+          ],
+          [
+            -77.244884,
+            38.926935
+          ],
+          [
+            -77.244874,
+            38.92694
+          ],
+          [
+            -77.244863,
+            38.926948
+          ],
+          [
+            -77.244835,
+            38.926959
+          ],
+          [
+            -77.243564,
+            38.925652
+          ],
+          [
+            -77.243596,
+            38.925625
+          ],
+          [
+            -77.2436,
+            38.925625
+          ],
+          [
+            -77.243728,
+            38.925516
+          ],
+          [
+            -77.243856,
+            38.925413
+          ],
+          [
+            -77.243881,
+            38.925392
+          ],
+          [
+            -77.243906,
+            38.925411
+          ],
+          [
+            -77.243916,
+            38.92542
+          ],
+          [
+            -77.243994,
+            38.925354
+          ],
+          [
+            -77.244971,
+            38.924588
+          ],
+          [
+            -77.246122,
+            38.925103
+          ],
+          [
+            -77.247094,
+            38.925838
+          ],
+          [
+            -77.247062,
+            38.92586
+          ],
+          [
+            -77.246564,
+            38.926156
+          ],
+          [
+            -77.245777,
+            38.926722
+          ],
+          [
+            -77.245774,
+            38.926722
+          ],
+          [
+            -77.245621,
+            38.926808
+          ],
+          [
+            -77.245462,
+            38.926891
+          ],
+          [
+            -77.245302,
+            38.926972
+          ],
+          [
+            -77.245299,
+            38.926947
+          ],
+          [
+            -77.245292,
+            38.926925
+          ],
+          [
+            -77.245279,
+            38.926903
+          ],
+          [
+            -77.245261,
+            38.926884
+          ],
+          [
+            -77.245241,
+            38.926864
+          ],
+          [
+            -77.245216,
+            38.926848
+          ],
+          [
+            -77.245188,
+            38.926834
+          ],
+          [
+            -77.245157,
+            38.926825
+          ],
+          [
+            -77.245125,
+            38.926816
+          ],
+          [
+            -77.24509,
+            38.926816
+          ],
+          [
+            -77.245059,
+            38.926818
+          ],
+          [
+            -77.245027,
+            38.926824
+          ],
+          [
+            -77.244995,
+            38.926834
+          ],
+          [
+            -77.244967,
+            38.926848
+          ],
+          [
+            -77.244942,
+            38.926864
+          ],
+          [
+            -77.24492,
+            38.926883
+          ],
+          [
+            -77.244902,
+            38.926905
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2026-HM-00003",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2026-HM-00003%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: High-rise apartments, townhomes to replace Tysons Concourse office buildings",
+      "url": "https://www.ffxnow.com/2026/12/16/high-rise-apartments-townhomes-to-replace-tysons-concourse-office-buildings/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Patch: Tysons Concourse developer proposes 1,098-unit residential rezoning near Spring Hill Metro",
+      "url": "https://patch.com/virginia/mclean/amp/33977696/tysons-concourse-developer-proposes-1-098-unit-residential-rezoning-near-spring-hill-metro-station",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Berman Enterprises"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (from the earlier proposal, not confirmed for the approved plan)",
+      "stories (same)",
+      "masses (tower shapes and positions are placeholders in the north part of the site)"
+    ]
+  },
+  "notes": "Two apartment buildings with 889 units, in two phases, replacing two seven-story office buildings and their garages. The plan also has about 100 to 135 townhouses and stacked homes, not drawn.",
+  "groundElevationM": 84.1
+}

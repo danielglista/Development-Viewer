@@ -1,0 +1,350 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 10,
+  "draft": true,
+  "id": "midline-at-reston-station",
+  "name": "Midline at Reston Station",
+  "caseNumbers": [
+    "003729-SP-007-3-1"
+  ],
+  "address": "Reston Station Blvd & Bunsen St",
+  "neighborhood": "Reston (Wiehle-Reston East)",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-02-23",
+      "note": "Site plan approved"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-02",
+      "note": "Developers announced groundbreaking"
+    }
+  ],
+  "dates": {
+    "approved": "2023-02-23",
+    "constructionStart": "2026-12-02",
+    "expectedCompletion": "2028"
+  },
+  "program": {
+    "residentialUnits": 229,
+    "retailSqFt": 5000
+  },
+  "heightFt": 81,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.334693,
+              38.948909
+            ],
+            [
+              -77.334076,
+              38.948695
+            ],
+            [
+              -77.334339,
+              38.948227
+            ],
+            [
+              -77.334403,
+              38.948248
+            ],
+            [
+              -77.334481,
+              38.948104
+            ],
+            [
+              -77.334924,
+              38.948256
+            ],
+            [
+              -77.334893,
+              38.948419
+            ],
+            [
+              -77.334956,
+              38.948442
+            ],
+            [
+              -77.334693,
+              38.948909
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.69,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.334704,
+            38.948913
+          ],
+          [
+            -77.334967,
+            38.948446
+          ],
+          [
+            -77.334967,
+            38.948444
+          ],
+          [
+            -77.334968,
+            38.948442
+          ],
+          [
+            -77.334967,
+            38.948441
+          ],
+          [
+            -77.334967,
+            38.948439
+          ],
+          [
+            -77.334966,
+            38.948437
+          ],
+          [
+            -77.334964,
+            38.948436
+          ],
+          [
+            -77.334963,
+            38.948435
+          ],
+          [
+            -77.334961,
+            38.948434
+          ],
+          [
+            -77.334906,
+            38.948414
+          ],
+          [
+            -77.334935,
+            38.948257
+          ],
+          [
+            -77.334936,
+            38.948256
+          ],
+          [
+            -77.334935,
+            38.948254
+          ],
+          [
+            -77.334935,
+            38.948252
+          ],
+          [
+            -77.334934,
+            38.948251
+          ],
+          [
+            -77.334932,
+            38.94825
+          ],
+          [
+            -77.334931,
+            38.948249
+          ],
+          [
+            -77.334929,
+            38.948248
+          ],
+          [
+            -77.334486,
+            38.948096
+          ],
+          [
+            -77.334483,
+            38.948095
+          ],
+          [
+            -77.334481,
+            38.948095
+          ],
+          [
+            -77.334479,
+            38.948095
+          ],
+          [
+            -77.334477,
+            38.948096
+          ],
+          [
+            -77.334475,
+            38.948096
+          ],
+          [
+            -77.334473,
+            38.948098
+          ],
+          [
+            -77.334471,
+            38.948099
+          ],
+          [
+            -77.33447,
+            38.948101
+          ],
+          [
+            -77.334397,
+            38.948236
+          ],
+          [
+            -77.334343,
+            38.948219
+          ],
+          [
+            -77.334341,
+            38.948218
+          ],
+          [
+            -77.334339,
+            38.948218
+          ],
+          [
+            -77.334337,
+            38.948218
+          ],
+          [
+            -77.334335,
+            38.948219
+          ],
+          [
+            -77.334333,
+            38.948219
+          ],
+          [
+            -77.334331,
+            38.948221
+          ],
+          [
+            -77.33433,
+            38.948222
+          ],
+          [
+            -77.334328,
+            38.948223
+          ],
+          [
+            -77.334065,
+            38.948691
+          ],
+          [
+            -77.334065,
+            38.948693
+          ],
+          [
+            -77.334064,
+            38.948695
+          ],
+          [
+            -77.334065,
+            38.948697
+          ],
+          [
+            -77.334065,
+            38.948698
+          ],
+          [
+            -77.334066,
+            38.9487
+          ],
+          [
+            -77.334068,
+            38.948701
+          ],
+          [
+            -77.334069,
+            38.948702
+          ],
+          [
+            -77.334071,
+            38.948703
+          ],
+          [
+            -77.334688,
+            38.948917
+          ],
+          [
+            -77.33469,
+            38.948918
+          ],
+          [
+            -77.334693,
+            38.948918
+          ],
+          [
+            -77.334695,
+            38.948918
+          ],
+          [
+            -77.334697,
+            38.948917
+          ],
+          [
+            -77.334699,
+            38.948917
+          ],
+          [
+            -77.334701,
+            38.948915
+          ],
+          [
+            -77.334702,
+            38.948914
+          ],
+          [
+            -77.334704,
+            38.948913
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=115471&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Developers break ground on new Midline at Reston Station apartment building",
+      "url": "https://www.ffxnow.com/2026/12/03/developers-break-ground-on-new-midline-at-reston-station-apartment-building/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "EYA, Rockefeller Group, Bernstein",
+    "architect": "Design Collective"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (no courtyard)",
+      "program.retailSqFt"
+    ]
+  },
+  "notes": "Summer 2028 completion expected. 192 market-rate, 31 workforce and 6 affordable units.",
+  "groundElevationM": 86.5
+}

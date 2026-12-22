@@ -1,0 +1,292 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "westbard-square-apartments",
+  "name": "Westbard Square apartments",
+  "caseNumbers": [
+    "82018019A",
+    "820180190"
+  ],
+  "address": "5400 Westbard Ave",
+  "neighborhood": "Westbard",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-05-15",
+      "note": "Site plan amendment for the apartment building approved"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-04",
+      "note": "Construction underway"
+    }
+  ],
+  "dates": {
+    "approved": "2025-05-15",
+    "constructionStart": "2026-04",
+    "expectedCompletion": "2027"
+  },
+  "program": {
+    "residentialUnits": 200
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Apartments over retail",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.106865,
+              38.963843
+            ],
+            [
+              -77.107058,
+              38.964203
+            ],
+            [
+              -77.107169,
+              38.96447
+            ],
+            [
+              -77.107245,
+              38.964705
+            ],
+            [
+              -77.10731,
+              38.964988
+            ],
+            [
+              -77.107925,
+              38.964906
+            ],
+            [
+              -77.107666,
+              38.963735
+            ],
+            [
+              -77.106865,
+              38.963843
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.106863,
+            38.963834
+          ],
+          [
+            -77.106861,
+            38.963835
+          ],
+          [
+            -77.106859,
+            38.963835
+          ],
+          [
+            -77.106857,
+            38.963837
+          ],
+          [
+            -77.106855,
+            38.963838
+          ],
+          [
+            -77.106854,
+            38.963839
+          ],
+          [
+            -77.106854,
+            38.963841
+          ],
+          [
+            -77.106853,
+            38.963843
+          ],
+          [
+            -77.106854,
+            38.963845
+          ],
+          [
+            -77.106854,
+            38.963846
+          ],
+          [
+            -77.107047,
+            38.964206
+          ],
+          [
+            -77.107158,
+            38.964472
+          ],
+          [
+            -77.107234,
+            38.964707
+          ],
+          [
+            -77.107299,
+            38.96499
+          ],
+          [
+            -77.107299,
+            38.964991
+          ],
+          [
+            -77.1073,
+            38.964993
+          ],
+          [
+            -77.107302,
+            38.964994
+          ],
+          [
+            -77.107303,
+            38.964995
+          ],
+          [
+            -77.107305,
+            38.964996
+          ],
+          [
+            -77.107307,
+            38.964997
+          ],
+          [
+            -77.10731,
+            38.964997
+          ],
+          [
+            -77.107312,
+            38.964997
+          ],
+          [
+            -77.107927,
+            38.964915
+          ],
+          [
+            -77.107929,
+            38.964914
+          ],
+          [
+            -77.107931,
+            38.964914
+          ],
+          [
+            -77.107933,
+            38.964913
+          ],
+          [
+            -77.107934,
+            38.964911
+          ],
+          [
+            -77.107936,
+            38.96491
+          ],
+          [
+            -77.107936,
+            38.964908
+          ],
+          [
+            -77.107937,
+            38.964906
+          ],
+          [
+            -77.107936,
+            38.964904
+          ],
+          [
+            -77.107677,
+            38.963733
+          ],
+          [
+            -77.107677,
+            38.963732
+          ],
+          [
+            -77.107676,
+            38.96373
+          ],
+          [
+            -77.107674,
+            38.963729
+          ],
+          [
+            -77.107673,
+            38.963728
+          ],
+          [
+            -77.107671,
+            38.963727
+          ],
+          [
+            -77.107669,
+            38.963726
+          ],
+          [
+            -77.107666,
+            38.963726
+          ],
+          [
+            -77.107664,
+            38.963726
+          ],
+          [
+            -77.106863,
+            38.963834
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, site plan amendment 82018019C (describes the approved apartment building)",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/10/SITE-PLAN-AMENDMENT-NO.-82018019C-Westwood-Shopping-Center-Staff-Report-Final-SD-EHM.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "SK&A: Westbard Residential breaks ground in Bethesda",
+      "url": "https://skaengineers.com/project-updates/westbard-residential-breaks-ground-in-bethesda/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Robert Dyer @ Bethesda Row: Tower crane erected at Westbard Square",
+      "url": "https://robertdyer.blogspot.com/2026/06/tower-crane-erected-at-westbard-square.html",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Greystar",
+    "architect": "MV+A Architects"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (no official figure found)"
+    ]
+  },
+  "notes": "Final phase of the Westwood Shopping Center redevelopment, due in mid-2027. Retail floor area was reduced in 2025 and is left out.",
+  "groundElevationM": 48.6
+}

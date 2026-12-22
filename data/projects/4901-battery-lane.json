@@ -1,0 +1,186 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 14,
+  "draft": true,
+  "id": "4901-battery-lane",
+  "name": "4901 Battery Lane",
+  "caseNumbers": [
+    "820220160",
+    "120220100"
+  ],
+  "address": "4901 Battery Lane",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-15",
+      "note": "Planning Board approved the site plan"
+    }
+  ],
+  "dates": {
+    "approved": "2022-12-15"
+  },
+  "program": {
+    "residentialUnits": 372
+  },
+  "heightFt": 120,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.099496,
+              38.993548
+            ],
+            [
+              -77.098989,
+              38.993594
+            ],
+            [
+              -77.09896,
+              38.993403
+            ],
+            [
+              -77.099112,
+              38.993389
+            ],
+            [
+              -77.099086,
+              38.993216
+            ],
+            [
+              -77.098934,
+              38.99323
+            ],
+            [
+              -77.098908,
+              38.99306
+            ],
+            [
+              -77.09906,
+              38.993046
+            ],
+            [
+              -77.099033,
+              38.992864
+            ],
+            [
+              -77.098876,
+              38.992878
+            ],
+            [
+              -77.098846,
+              38.992677
+            ],
+            [
+              -77.09936,
+              38.99263
+            ],
+            [
+              -77.09939,
+              38.992831
+            ],
+            [
+              -77.099274,
+              38.992842
+            ],
+            [
+              -77.099354,
+              38.993367
+            ],
+            [
+              -77.099467,
+              38.993356
+            ],
+            [
+              -77.099496,
+              38.993548
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.098673,
+            38.992629
+          ],
+          [
+            -77.098861,
+            38.992611
+          ],
+          [
+            -77.099037,
+            38.992594
+          ],
+          [
+            -77.099393,
+            38.99256
+          ],
+          [
+            -77.099396,
+            38.992586
+          ],
+          [
+            -77.099573,
+            38.993708
+          ],
+          [
+            -77.098856,
+            38.993725
+          ],
+          [
+            -77.098855,
+            38.99372
+          ],
+          [
+            -77.098673,
+            38.992629
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, preliminary plan 120220100 and site plan 820220160",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2022/12/4901-Battery-Lane-Staff-Report-FINAL-.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development pipeline (approval date, units not yet built)",
+      "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "WC Smith"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape; step-backs at floors 3 and 10 not drawn)",
+      "status (no building permit or construction start found)"
+    ]
+  },
+  "notes": "Replaces two garden apartment buildings with 87 units. The existing buildings were still standing in the latest county aerial photos.",
+  "groundElevationM": 67.3
+}

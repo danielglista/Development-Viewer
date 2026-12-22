@@ -1,0 +1,302 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "7126-wisconsin-ave",
+  "name": "7126 Wisconsin Ave",
+  "caseNumbers": [
+    "820230020",
+    "120230020"
+  ],
+  "address": "7126 Wisconsin Ave",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-03-07",
+      "note": "Planning Board approved the preliminary and site plans"
+    }
+  ],
+  "dates": {
+    "approved": "2024-03-07"
+  },
+  "program": {
+    "residentialUnits": 330,
+    "retailSqFt": 11487
+  },
+  "heightFt": 225,
+  "stories": 24,
+  "masses": [
+    {
+      "name": "Wisconsin Ave tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09305,
+              38.980629
+            ],
+            [
+              -77.092638,
+              38.980666
+            ],
+            [
+              -77.092796,
+              38.98097
+            ],
+            [
+              -77.09305,
+              38.980961
+            ],
+            [
+              -77.09305,
+              38.980629
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 68.58,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "West side",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.093521,
+              38.980944
+            ],
+            [
+              -77.093492,
+              38.980612
+            ],
+            [
+              -77.093186,
+              38.980632
+            ],
+            [
+              -77.093078,
+              38.980626
+            ],
+            [
+              -77.09305,
+              38.980629
+            ],
+            [
+              -77.09305,
+              38.980961
+            ],
+            [
+              -77.093521,
+              38.980944
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 60.96,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.093491,
+            38.980594
+          ],
+          [
+            -77.093077,
+            38.980608
+          ],
+          [
+            -77.093075,
+            38.980608
+          ],
+          [
+            -77.092635,
+            38.980648
+          ],
+          [
+            -77.092631,
+            38.980649
+          ],
+          [
+            -77.092626,
+            38.98065
+          ],
+          [
+            -77.092623,
+            38.980653
+          ],
+          [
+            -77.092619,
+            38.980655
+          ],
+          [
+            -77.092617,
+            38.980658
+          ],
+          [
+            -77.092615,
+            38.980662
+          ],
+          [
+            -77.092615,
+            38.980666
+          ],
+          [
+            -77.092615,
+            38.980669
+          ],
+          [
+            -77.092617,
+            38.980673
+          ],
+          [
+            -77.092775,
+            38.980977
+          ],
+          [
+            -77.092777,
+            38.98098
+          ],
+          [
+            -77.09278,
+            38.980983
+          ],
+          [
+            -77.092784,
+            38.980985
+          ],
+          [
+            -77.092788,
+            38.980987
+          ],
+          [
+            -77.092792,
+            38.980988
+          ],
+          [
+            -77.092797,
+            38.980988
+          ],
+          [
+            -77.093051,
+            38.980979
+          ],
+          [
+            -77.093522,
+            38.980962
+          ],
+          [
+            -77.093527,
+            38.980961
+          ],
+          [
+            -77.093531,
+            38.98096
+          ],
+          [
+            -77.093535,
+            38.980958
+          ],
+          [
+            -77.093538,
+            38.980956
+          ],
+          [
+            -77.093541,
+            38.980953
+          ],
+          [
+            -77.093543,
+            38.98095
+          ],
+          [
+            -77.093544,
+            38.980946
+          ],
+          [
+            -77.093544,
+            38.980943
+          ],
+          [
+            -77.093515,
+            38.980611
+          ],
+          [
+            -77.093514,
+            38.980607
+          ],
+          [
+            -77.093513,
+            38.980604
+          ],
+          [
+            -77.09351,
+            38.980601
+          ],
+          [
+            -77.093507,
+            38.980599
+          ],
+          [
+            -77.093504,
+            38.980597
+          ],
+          [
+            -77.0935,
+            38.980595
+          ],
+          [
+            -77.093495,
+            38.980594
+          ],
+          [
+            -77.093491,
+            38.980594
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, site plan 820230020",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/02/7126-Wisconsin-Ave-Staff-Report-FINAL-2-26-2024-AB.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development pipeline",
+      "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Foulger-Pratt"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (one engineering firm page)",
+      "status (no construction start found)"
+    ]
+  },
+  "notes": "200 ft on the western side, up to 225 ft along Wisconsin Ave. No construction start found.",
+  "groundElevationM": 71.7
+}

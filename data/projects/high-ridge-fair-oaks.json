@@ -1,0 +1,203 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "high-ridge-fair-oaks",
+  "name": "High Ridge apartments",
+  "caseNumbers": [
+    "RZ-2025-SP-00003",
+    "FDP-2025-SP-00003"
+  ],
+  "address": "3877 Fairfax Ridge Rd",
+  "neighborhood": "Fair Oaks",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-03-03",
+      "note": "Board of Supervisors approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2026-03-03"
+  },
+  "program": {
+    "residentialUnits": 400,
+    "retailSqFt": 5000
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.337166,
+              38.862067
+            ],
+            [
+              -77.336677,
+              38.862102
+            ],
+            [
+              -77.336602,
+              38.861464
+            ],
+            [
+              -77.336424,
+              38.86114
+            ],
+            [
+              -77.33684,
+              38.860746
+            ],
+            [
+              -77.337403,
+              38.860352
+            ],
+            [
+              -77.33773,
+              38.860618
+            ],
+            [
+              -77.337225,
+              38.860989
+            ],
+            [
+              -77.337018,
+              38.861047
+            ],
+            [
+              -77.336944,
+              38.861232
+            ],
+            [
+              -77.337122,
+              38.861372
+            ],
+            [
+              -77.337166,
+              38.862067
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.336552,
+            38.861184
+          ],
+          [
+            -77.336628,
+            38.86103
+          ],
+          [
+            -77.336635,
+            38.861016
+          ],
+          [
+            -77.336741,
+            38.860802
+          ],
+          [
+            -77.336862,
+            38.860839
+          ],
+          [
+            -77.336927,
+            38.860857
+          ],
+          [
+            -77.337027,
+            38.860796
+          ],
+          [
+            -77.336969,
+            38.860738
+          ],
+          [
+            -77.337517,
+            38.860386
+          ],
+          [
+            -77.337774,
+            38.860621
+          ],
+          [
+            -77.337216,
+            38.860995
+          ],
+          [
+            -77.337068,
+            38.860987
+          ],
+          [
+            -77.336953,
+            38.861219
+          ],
+          [
+            -77.337072,
+            38.861289
+          ],
+          [
+            -77.337151,
+            38.861782
+          ],
+          [
+            -77.336829,
+            38.861813
+          ],
+          [
+            -77.336738,
+            38.86124
+          ],
+          [
+            -77.336552,
+            38.861184
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2025-SP-00003",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-SP-00003%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Rezoning vote allows apartments to replace Fair Oaks-area office building",
+      "url": "https://www.ffxnow.com/2026/03/05/rezoning-vote-allows-apartments-to-replace-fair-oaks-area-office-building/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Time Equities"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from 6 stories)",
+      "masses (placeholder shape where the office building stands)"
+    ]
+  },
+  "notes": "Replaces a four-story office building. The existing parking garage is kept.",
+  "groundElevationM": 101.1
+}

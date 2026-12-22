@@ -1,0 +1,362 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "bethesda-lot-25",
+  "name": "Bethesda Lot 25",
+  "caseNumbers": [
+    "820250030",
+    "120250040",
+    "MR2025005"
+  ],
+  "address": "Highland Ave & Maple Ave (county parking lot 25)",
+  "neighborhood": "Woodmont Triangle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-03-27",
+      "note": "Planning Board approved the preliminary and site plans"
+    }
+  ],
+  "dates": {
+    "approved": "2025-03-27"
+  },
+  "program": {
+    "residentialUnits": 235,
+    "parkingSpaces": 145
+  },
+  "heightFt": 83,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Maple Ave step-down",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.095104,
+              38.991828
+            ],
+            [
+              -77.094352,
+              38.991828
+            ],
+            [
+              -77.094352,
+              38.991743
+            ],
+            [
+              -77.095104,
+              38.991743
+            ],
+            [
+              -77.095104,
+              38.991828
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Highland Ave side",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.095104,
+              38.991586
+            ],
+            [
+              -77.094352,
+              38.991586
+            ],
+            [
+              -77.094352,
+              38.991407
+            ],
+            [
+              -77.095104,
+              38.991407
+            ],
+            [
+              -77.095104,
+              38.991586
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.3,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "West wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.095104,
+              38.991743
+            ],
+            [
+              -77.094985,
+              38.991743
+            ],
+            [
+              -77.094985,
+              38.991586
+            ],
+            [
+              -77.095104,
+              38.991586
+            ],
+            [
+              -77.095104,
+              38.991743
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.3,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094618,
+              38.991743
+            ],
+            [
+              -77.094352,
+              38.991743
+            ],
+            [
+              -77.094352,
+              38.991586
+            ],
+            [
+              -77.094618,
+              38.991586
+            ],
+            [
+              -77.094618,
+              38.991743
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.094329,
+            38.991407
+          ],
+          [
+            -77.094329,
+            38.991828
+          ],
+          [
+            -77.094329,
+            38.991832
+          ],
+          [
+            -77.094331,
+            38.991835
+          ],
+          [
+            -77.094333,
+            38.991838
+          ],
+          [
+            -77.094336,
+            38.991841
+          ],
+          [
+            -77.094339,
+            38.991843
+          ],
+          [
+            -77.094343,
+            38.991845
+          ],
+          [
+            -77.094347,
+            38.991846
+          ],
+          [
+            -77.094352,
+            38.991846
+          ],
+          [
+            -77.095104,
+            38.991846
+          ],
+          [
+            -77.095109,
+            38.991846
+          ],
+          [
+            -77.095113,
+            38.991845
+          ],
+          [
+            -77.095117,
+            38.991843
+          ],
+          [
+            -77.09512,
+            38.991841
+          ],
+          [
+            -77.095123,
+            38.991838
+          ],
+          [
+            -77.095125,
+            38.991835
+          ],
+          [
+            -77.095127,
+            38.991832
+          ],
+          [
+            -77.095127,
+            38.991828
+          ],
+          [
+            -77.095127,
+            38.991407
+          ],
+          [
+            -77.095127,
+            38.991403
+          ],
+          [
+            -77.095125,
+            38.9914
+          ],
+          [
+            -77.095123,
+            38.991397
+          ],
+          [
+            -77.09512,
+            38.991394
+          ],
+          [
+            -77.095117,
+            38.991392
+          ],
+          [
+            -77.095113,
+            38.99139
+          ],
+          [
+            -77.095109,
+            38.991389
+          ],
+          [
+            -77.095104,
+            38.991389
+          ],
+          [
+            -77.094352,
+            38.991389
+          ],
+          [
+            -77.094347,
+            38.991389
+          ],
+          [
+            -77.094343,
+            38.99139
+          ],
+          [
+            -77.094339,
+            38.991392
+          ],
+          [
+            -77.094336,
+            38.991394
+          ],
+          [
+            -77.094333,
+            38.991397
+          ],
+          [
+            -77.094331,
+            38.9914
+          ],
+          [
+            -77.094329,
+            38.991403
+          ],
+          [
+            -77.094329,
+            38.991407
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, PLD Lot 25 redevelopment",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/03/PLD-lot-25-staff-report-final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "Planning Board resolution MCPB No. 25-043",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/05/PLD-Lot-25-Redevelopment-Site-Plan-No.-820250030-MCPB-No.-25-043.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 235-unit development with public park gets green light",
+      "url": "https://dc.urbanturf.com/articles/blog/235-unit_development_with_public_park_pitched_for_downtown_bethesda_gets_gr/23343",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Monument Realty, Mosaic Realty Partners",
+    "architect": "Torti Gallas + Partners"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (press)",
+      "program.parkingSpaces (public spaces only, up to)"
+    ]
+  },
+  "notes": "Includes up to 145 public parking spaces and a new section of the Eastern Greenway park.",
+  "groundElevationM": 73.6
+}

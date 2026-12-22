@@ -1,0 +1,156 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 14,
+  "draft": true,
+  "id": "elizabeth-house-iv",
+  "name": "Elizabeth House IV (Elizabeth Square)",
+  "caseNumbers": [
+    "820170140",
+    "82017014A",
+    "82017014B",
+    "12015003B"
+  ],
+  "address": "Second Ave & Fenwick Lane",
+  "neighborhood": "Downtown Silver Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2017-12-07",
+      "note": "Planning Board approved the Elizabeth Square site plan"
+    }
+  ],
+  "dates": {
+    "approved": "2017-12-07"
+  },
+  "program": {
+    "residentialUnits": 334
+  },
+  "heightFt": 218,
+  "stories": 23,
+  "masses": [
+    {
+      "name": "Elizabeth House IV",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.033277,
+              38.996584
+            ],
+            [
+              -77.032852,
+              38.996715
+            ],
+            [
+              -77.032653,
+              38.996628
+            ],
+            [
+              -77.032473,
+              38.996397
+            ],
+            [
+              -77.032665,
+              38.996359
+            ],
+            [
+              -77.032804,
+              38.996557
+            ],
+            [
+              -77.033196,
+              38.996434
+            ],
+            [
+              -77.033277,
+              38.996584
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 66.45,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.033277,
+            38.996584
+          ],
+          [
+            -77.032852,
+            38.996715
+          ],
+          [
+            -77.032653,
+            38.996628
+          ],
+          [
+            -77.032473,
+            38.996397
+          ],
+          [
+            -77.032665,
+            38.996359
+          ],
+          [
+            -77.032804,
+            38.996557
+          ],
+          [
+            -77.033196,
+            38.996434
+          ],
+          [
+            -77.033277,
+            38.996584
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, Elizabeth Square sketch, preliminary and site plans",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2017/11/Elizabeth-Square-Joint-Staff-Report-final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Housing Opportunities Commission: Elizabeth Square redevelopment (old tower demolished June 2026)",
+      "url": "https://www.hocmc.org/portfolio/elizabeth-square-redevelopment/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Development review record for pending site plan amendment 82017014B",
+      "url": "https://www.mcatlas.org/Development_Info/default.aspx?apno=82017014B",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Housing Opportunities Commission of Montgomery County"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (placed on the old building's footprint, not traced from plans)",
+      "program.residentialUnits (2017 plan; HOC is reworking this phase)",
+      "heightFt (approved average maximum)",
+      "stories (2017 plan)"
+    ]
+  },
+  "notes": "Last phase of Elizabeth Square. HOC says it is still planning this phase, and a site plan amendment filed in August 2026 is pending, so the design may change. The county outline of the old tower is joined to Alexander House, so it still shows inside the new tower.",
+  "groundElevationM": 71.9
+}

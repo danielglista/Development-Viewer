@@ -1,0 +1,1775 @@
+[
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "westbard-square-apartments",
+    "name": "Westbard Square apartments",
+    "caseNumbers": [
+      "82018019A",
+      "820180190"
+    ],
+    "address": "5400 Westbard Ave",
+    "neighborhood": "Westbard",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-05-15",
+        "note": "Site plan amendment for the apartment building approved"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-04",
+        "note": "Construction underway"
+      }
+    ],
+    "dates": {
+      "approved": "2025-05-15",
+      "constructionStart": "2026-04",
+      "expectedCompletion": "2027"
+    },
+    "program": {
+      "residentialUnits": 200
+    },
+    "heightFt": 60,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "Apartments over retail",
+        "footprint": {
+          "$trace": [
+            [
+              -77.10686485605102,
+              38.96384265949806
+            ],
+            [
+              -77.10705820893418,
+              38.96420314270762
+            ],
+            [
+              -77.1071692649415,
+              38.96446953705791
+            ],
+            [
+              -77.10724499551712,
+              38.96470463000444
+            ],
+            [
+              -77.10730998325157,
+              38.96498843975969
+            ],
+            [
+              -77.10792459256353,
+              38.96490568984531
+            ],
+            [
+              -77.10766624633668,
+              38.96373464258574
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 18.29,
+        "use": "mixed",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, site plan amendment 82018019C (describes the approved apartment building)",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/10/SITE-PLAN-AMENDMENT-NO.-82018019C-Westwood-Shopping-Center-Staff-Report-Final-SD-EHM.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "SK&A: Westbard Residential breaks ground in Bethesda",
+        "url": "https://skaengineers.com/project-updates/westbard-residential-breaks-ground-in-bethesda/",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "Robert Dyer @ Bethesda Row: Tower crane erected at Westbard Square",
+        "url": "https://robertdyer.blogspot.com/2026/06/tower-crane-erected-at-westbard-square.html",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Greystar",
+      "architect": "MV+A Architects"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (no official figure found)"
+      ]
+    },
+    "notes": "Final phase of the Westwood Shopping Center redevelopment, due in mid-2027. Retail floor area was reduced in 2025 and is left out."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "bethesda-crescent",
+    "name": "Bethesda Crescent",
+    "caseNumbers": [
+      "620260160"
+    ],
+    "address": "7475 Wisconsin Ave & 4650 East-West Hwy",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-07-23",
+        "note": "Planning Board approval"
+      }
+    ],
+    "dates": {
+      "approved": "2026-07-23"
+    },
+    "program": {
+      "residentialUnits": 420,
+      "parkingSpaces": 274
+    },
+    "heightFt": 302,
+    "stories": 29,
+    "masses": [
+      {
+        "name": "Corner tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09396,
+              38.984497
+            ],
+            [
+              -77.093957,
+              38.984488
+            ],
+            [
+              -77.093953,
+              38.98448
+            ],
+            [
+              -77.093947,
+              38.984472
+            ],
+            [
+              -77.093935,
+              38.984463
+            ],
+            [
+              -77.09393,
+              38.98446
+            ],
+            [
+              -77.093946,
+              38.984439
+            ],
+            [
+              -77.093857,
+              38.984237
+            ],
+            [
+              -77.09385,
+              38.984221
+            ],
+            [
+              -77.0938259375,
+              38.984165
+            ],
+            [
+              -77.093715,
+              38.984165
+            ],
+            [
+              -77.09372,
+              38.984172
+            ],
+            [
+              -77.093725,
+              38.984178
+            ],
+            [
+              -77.093733,
+              38.984192
+            ],
+            [
+              -77.093735,
+              38.9842
+            ],
+            [
+              -77.093737,
+              38.984207
+            ],
+            [
+              -77.093738,
+              38.984215
+            ],
+            [
+              -77.093738,
+              38.984223
+            ],
+            [
+              -77.093737,
+              38.98423
+            ],
+            [
+              -77.093735,
+              38.984238
+            ],
+            [
+              -77.093733,
+              38.984245
+            ],
+            [
+              -77.09373,
+              38.984252
+            ],
+            [
+              -77.09373,
+              38.984253
+            ],
+            [
+              -77.093726,
+              38.98426
+            ],
+            [
+              -77.093721,
+              38.984266
+            ],
+            [
+              -77.093715,
+              38.984273
+            ],
+            [
+              -77.093709,
+              38.984278
+            ],
+            [
+              -77.093657,
+              38.984294
+            ],
+            [
+              -77.093633,
+              38.984301
+            ],
+            [
+              -77.09352,
+              38.98433149206349
+            ],
+            [
+              -77.09352,
+              38.98461669230769
+            ],
+            [
+              -77.093592,
+              38.984607
+            ],
+            [
+              -77.09385,
+              38.984571
+            ],
+            [
+              -77.093845,
+              38.984557
+            ],
+            [
+              -77.093875,
+              38.984553
+            ],
+            [
+              -77.093881,
+              38.984554
+            ],
+            [
+              -77.093887,
+              38.984554
+            ],
+            [
+              -77.093892,
+              38.984555
+            ],
+            [
+              -77.093898,
+              38.984555
+            ],
+            [
+              -77.093904,
+              38.984554
+            ],
+            [
+              -77.093909,
+              38.984553
+            ],
+            [
+              -77.093915,
+              38.984552
+            ],
+            [
+              -77.09392,
+              38.984551
+            ],
+            [
+              -77.09393,
+              38.984547
+            ],
+            [
+              -77.093935,
+              38.984544
+            ],
+            [
+              -77.093947,
+              38.984535
+            ],
+            [
+              -77.09395,
+              38.984531
+            ],
+            [
+              -77.093955,
+              38.984523
+            ],
+            [
+              -77.093959,
+              38.984515
+            ],
+            [
+              -77.09396,
+              38.984506
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 92.05,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Mid-block wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09352,
+              38.98433149206349
+            ],
+            [
+              -77.093507,
+              38.984335
+            ],
+            [
+              -77.093488,
+              38.98434
+            ],
+            [
+              -77.093476,
+              38.984344
+            ],
+            [
+              -77.093128,
+              38.9844
+            ],
+            [
+              -77.093189,
+              38.984662
+            ],
+            [
+              -77.093488,
+              38.984621
+            ],
+            [
+              -77.09352,
+              38.98461669230769
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 57,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09352,
+              38.98433149206349
+            ],
+            [
+              -77.093507,
+              38.984335
+            ],
+            [
+              -77.093488,
+              38.98434
+            ],
+            [
+              -77.093476,
+              38.984344
+            ],
+            [
+              -77.093128,
+              38.9844
+            ],
+            [
+              -77.093189,
+              38.984662
+            ],
+            [
+              -77.093488,
+              38.984621
+            ],
+            [
+              -77.09352,
+              38.98461669230769
+            ],
+            [
+              -77.09352,
+              38.98433149206349
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "other",
+        "title": "MRP Realty concept plan, Design Advisory Panel submittal (Dec 2025)",
+        "url": "https://montgomeryplanning.org/wp-content/uploads/2026/05/2025-12-10_MRP-Realty_BDAP-Submission_Presentation-Final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf: Renderings revealed for 420-unit development in middle of Bethesda",
+        "url": "https://dc.urbanturf.com/articles/blog/renderings_revealed_for_420-unit_development_in_middle_of_bethesda/24664",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Montgomery County development pipeline",
+        "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "MRP Realty, Prime Finance",
+      "architect": "SK+I Architecture"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "heightFt (from press and design submittal, not an approval document)",
+        "status (approval date from press)"
+      ]
+    },
+    "notes": "302 ft at the Wisconsin Ave and East-West Hwy corner, 187 ft mid-block. The attached 7401 Wisconsin Ave office building stays."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "7201-wisconsin-ave",
+    "name": "7201 Wisconsin Ave",
+    "caseNumbers": [
+      "E20260060"
+    ],
+    "address": "7201 Wisconsin Ave",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-10-15",
+        "note": "Planning Board approved the expedited plan"
+      }
+    ],
+    "dates": {
+      "approved": "2026-10-15"
+    },
+    "program": {
+      "residentialUnits": 450,
+      "parkingSpaces": 366
+    },
+    "heightFt": 262,
+    "stories": 26,
+    "masses": [
+      {
+        "name": "Base",
+        "footprint": {
+          "$trace": [
+            [
+              -77.092498,
+              38.981459
+            ],
+            [
+              -77.092303,
+              38.981516
+            ],
+            [
+              -77.092286,
+              38.981521
+            ],
+            [
+              -77.09223,
+              38.981538
+            ],
+            [
+              -77.092154,
+              38.981559
+            ],
+            [
+              -77.092183,
+              38.981604
+            ],
+            [
+              -77.09225,
+              38.981707
+            ],
+            [
+              -77.092436,
+              38.981996
+            ],
+            [
+              -77.092449,
+              38.982015
+            ],
+            [
+              -77.092509,
+              38.982108
+            ],
+            [
+              -77.09249,
+              38.982114
+            ],
+            [
+              -77.092459,
+              38.982124
+            ],
+            [
+              -77.092455,
+              38.982126
+            ],
+            [
+              -77.092472,
+              38.982157
+            ],
+            [
+              -77.092478,
+              38.982155
+            ],
+            [
+              -77.092494,
+              38.982151
+            ],
+            [
+              -77.092569,
+              38.982268
+            ],
+            [
+              -77.092575,
+              38.982267
+            ],
+            [
+              -77.092684,
+              38.982249
+            ],
+            [
+              -77.092788,
+              38.982233
+            ],
+            [
+              -77.092909,
+              38.982214
+            ],
+            [
+              -77.092982,
+              38.982202
+            ],
+            [
+              -77.092895,
+              38.981998
+            ],
+            [
+              -77.092702,
+              38.98163
+            ],
+            [
+              -77.092654,
+              38.981638
+            ],
+            [
+              -77.092649,
+              38.981634
+            ],
+            [
+              -77.09264,
+              38.981626
+            ],
+            [
+              -77.092634,
+              38.981623
+            ],
+            [
+              -77.092628,
+              38.98162
+            ],
+            [
+              -77.092622,
+              38.981618
+            ],
+            [
+              -77.092619,
+              38.981616
+            ],
+            [
+              -77.092609,
+              38.981614
+            ],
+            [
+              -77.092595,
+              38.981612
+            ],
+            [
+              -77.092588,
+              38.981611
+            ],
+            [
+              -77.092575,
+              38.981612
+            ],
+            [
+              -77.092542,
+              38.981547
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.76,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.092499,
+              38.981472
+            ],
+            [
+              -77.092316,
+              38.981525
+            ],
+            [
+              -77.092675,
+              38.982048
+            ],
+            [
+              -77.092879,
+              38.981989
+            ]
+          ]
+        },
+        "baseM": 16.76,
+        "topM": 79.86,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "South wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.092316,
+              38.981525
+            ],
+            [
+              -77.092168,
+              38.981568
+            ],
+            [
+              -77.092289,
+              38.981755
+            ],
+            [
+              -77.092443,
+              38.98171
+            ]
+          ]
+        },
+        "baseM": 16.76,
+        "topM": 70.1,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "North wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.092548,
+              38.981862
+            ],
+            [
+              -77.092389,
+              38.981908
+            ],
+            [
+              -77.09251,
+              38.982095
+            ],
+            [
+              -77.092675,
+              38.982048
+            ]
+          ]
+        },
+        "baseM": 16.76,
+        "topM": 57.91,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, expedited approval plan E20260060",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/09/7201-Wisconsin-Expedited-Approval-Plan-FCP-Staff-Report.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution MCPB No. 26-102",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/10/7201-Wisconsin-EAP-E20260060-MCPB-No.-26-102.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf: A first look at the 26-story tower planned for downtown Bethesda",
+        "url": "https://dc.urbanturf.com/articles/blog/a_first_look_at_the_26-story_tower_planned_for_middle_of_downtown_bethesda/24822",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "The Pinkard Group",
+      "architect": "SK+I Architecture"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "program.parkingSpaces (up to)",
+        "masses (wing heights estimated from story counts)"
+      ]
+    },
+    "notes": "Replaces a seven-story office building, keeping the below-grade garage."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "7126-wisconsin-ave",
+    "name": "7126 Wisconsin Ave",
+    "caseNumbers": [
+      "820230020",
+      "120230020"
+    ],
+    "address": "7126 Wisconsin Ave",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2024-03-07",
+        "note": "Planning Board approved the preliminary and site plans"
+      }
+    ],
+    "dates": {
+      "approved": "2024-03-07"
+    },
+    "program": {
+      "residentialUnits": 330,
+      "retailSqFt": 11487
+    },
+    "heightFt": 225,
+    "stories": 24,
+    "masses": [
+      {
+        "name": "Wisconsin Ave tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09305,
+              38.98062888697555
+            ],
+            [
+              -77.09263773993858,
+              38.98066550544569
+            ],
+            [
+              -77.09279551930194,
+              38.980970060559656
+            ],
+            [
+              -77.09305,
+              38.980960977601434
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 68.58,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "West side",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09352082437225,
+              38.98094417287661
+            ],
+            [
+              -77.09349211456936,
+              38.98061209854914
+            ],
+            [
+              -77.09318649264176,
+              38.980632439810755
+            ],
+            [
+              -77.09307800273717,
+              38.98062639966841
+            ],
+            [
+              -77.09305,
+              38.98062888697555
+            ],
+            [
+              -77.09305,
+              38.980960977601434
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 60.96,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, site plan 820230020",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/02/7126-Wisconsin-Ave-Staff-Report-FINAL-2-26-2024-AB.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Montgomery County development pipeline",
+        "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Foulger-Pratt"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (one engineering firm page)",
+        "status (no construction start found)"
+      ]
+    },
+    "notes": "200 ft on the western side, up to 225 ft along Wisconsin Ave. No construction start found."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "7749-old-georgetown-road",
+    "name": "7749 Old Georgetown Road",
+    "caseNumbers": [
+      "820240090",
+      "120240070"
+    ],
+    "address": "7749 Old Georgetown Rd",
+    "neighborhood": "Woodmont Triangle",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-01-16",
+        "note": "Planning Board approved the preliminary and site plans"
+      }
+    ],
+    "dates": {
+      "approved": "2025-01-16"
+    },
+    "program": {
+      "residentialUnits": 270,
+      "retailSqFt": 6000,
+      "parkingSpaces": 150
+    },
+    "heightFt": 175,
+    "stories": 17,
+    "masses": [
+      {
+        "name": "Six-story base",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09856629110945,
+              38.98750924370597
+            ],
+            [
+              -77.0983462675769,
+              38.98738112911557
+            ],
+            [
+              -77.09810721803262,
+              38.98762607910321
+            ],
+            [
+              -77.09807697464413,
+              38.987621028388794
+            ],
+            [
+              -77.09788315927644,
+              38.987826450237755
+            ],
+            [
+              -77.09812563193792,
+              38.987965222629434
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 21.34,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09855810515619,
+              38.98751022740015
+            ],
+            [
+              -77.09842017352291,
+              38.987431207613405
+            ],
+            [
+              -77.09816516857823,
+              38.98766210666339
+            ],
+            [
+              -77.0981475671479,
+              38.98766636234917
+            ],
+            [
+              -77.0980777444066,
+              38.98762781611641
+            ],
+            [
+              -77.09789123891431,
+              38.987825490355796
+            ],
+            [
+              -77.09812444790717,
+              38.98795896094415
+            ]
+          ]
+        },
+        "baseM": 21.34,
+        "topM": 53.34,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, site plan 820240090",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/01/7749-OG-Prelim_Site_SR-final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf pipeline: 7749 Old Georgetown Road",
+        "url": "https://dc.urbanturf.com/pipeline/1159/7749_Old_Georgetown_Road",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Stonebridge",
+      "architect": "SK+I Architecture"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "program.parkingSpaces (up to)"
+      ]
+    },
+    "notes": "Construction is expected to start in early 2027."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "7025-strathmore-street",
+    "name": "7025 Strathmore Street",
+    "caseNumbers": [
+      "820250080",
+      "120250120"
+    ],
+    "address": "7025-7039 Strathmore St",
+    "neighborhood": "South Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-11-13",
+        "note": "Planning Board hearing on the preliminary and site plans"
+      }
+    ],
+    "dates": {
+      "approved": "2025-11-13"
+    },
+    "program": {
+      "residentialUnits": 172
+    },
+    "heightFt": 70,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09312249999999,
+              38.979697585
+            ],
+            [
+              -77.093067,
+              38.979764104
+            ],
+            [
+              -77.092947,
+              38.979792112
+            ],
+            [
+              -77.0928825,
+              38.9797501
+            ],
+            [
+              -77.092557,
+              38.97908957799999
+            ],
+            [
+              -77.092758,
+              38.979028893999995
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 21.34,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, site plan 820250080",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/10/7025-Strathmore-Street-staff-report-final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "Bethesda Magazine: Plans for 172-unit apartment project move forward",
+        "url": "https://bethesdamagazine.com/2025/11/13/strathmore-street-project-moves-forward/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Kossow Management, The Gelman Cos."
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (press)"
+      ]
+    },
+    "notes": "Replaces a 32-unit garden apartment building."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "4861-battery-lane",
+    "name": "4861 Battery Lane",
+    "caseNumbers": [
+      "820260110",
+      "120260110"
+    ],
+    "address": "4861 Battery Lane",
+    "neighborhood": "Woodmont Triangle",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-10-08",
+        "note": "Planning Board hearing on the preliminary and site plans"
+      }
+    ],
+    "dates": {
+      "approved": "2026-10-08"
+    },
+    "program": {
+      "residentialUnits": 446
+    },
+    "heightFt": 120,
+    "stories": 12,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09872083333333,
+              38.993563715
+            ],
+            [
+              -77.09810666666665,
+              38.993563715
+            ],
+            [
+              -77.09810666666665,
+              38.99341395
+            ],
+            [
+              -77.09844583333333,
+              38.99341395
+            ],
+            [
+              -77.09844583333333,
+              38.99302884
+            ],
+            [
+              -77.0980975,
+              38.99302884
+            ],
+            [
+              -77.0980975,
+              38.99282202166666
+            ],
+            [
+              -77.09872083333333,
+              38.99282202166666
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 36.58,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, site plan 820260110",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/09/4861-Battery-Lane-SR-FINAL.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution MCPB No. 26-94 (preliminary plan)",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/11/4861-Battery-Preliminary-Plan-120260110-MCPB-No.-26-94.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf: 446-unit building could replace a 1960s apartment complex",
+        "url": "https://dc.urbanturf.com/articles/blog/446-unit_building_could_replace_a_1960s_apartment_complex_in_bethesda/24543",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Kossow Management, The Gelman Cos.",
+      "architect": "The Architects Collaborative"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (press)",
+        "credits.developer (press)"
+      ]
+    },
+    "notes": "Replaces an 84-unit apartment complex."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "bethesda-lot-25",
+    "name": "Bethesda Lot 25",
+    "caseNumbers": [
+      "820250030",
+      "120250040",
+      "MR2025005"
+    ],
+    "address": "Highland Ave & Maple Ave (county parking lot 25)",
+    "neighborhood": "Woodmont Triangle",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-03-27",
+        "note": "Planning Board approved the preliminary and site plans"
+      }
+    ],
+    "dates": {
+      "approved": "2025-03-27"
+    },
+    "program": {
+      "residentialUnits": 235,
+      "parkingSpaces": 145
+    },
+    "heightFt": 83,
+    "stories": 8,
+    "masses": [
+      {
+        "name": "Maple Ave step-down",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09510416666666,
+              38.99182821333333
+            ],
+            [
+              -77.0943525,
+              38.99182821333333
+            ],
+            [
+              -77.0943525,
+              38.99174263333333
+            ],
+            [
+              -77.09510416666666,
+              38.99174263333333
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 10.67,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Highland Ave side",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09510416666666,
+              38.991585736666664
+            ],
+            [
+              -77.0943525,
+              38.991585736666664
+            ],
+            [
+              -77.0943525,
+              38.99140744499999
+            ],
+            [
+              -77.09510416666666,
+              38.99140744499999
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 25.3,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "West wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09510416666666,
+              38.99174263333333
+            ],
+            [
+              -77.094985,
+              38.99174263333333
+            ],
+            [
+              -77.094985,
+              38.991585736666664
+            ],
+            [
+              -77.09510416666666,
+              38.991585736666664
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 25.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09461833333333,
+              38.99174263333333
+            ],
+            [
+              -77.0943525,
+              38.99174263333333
+            ],
+            [
+              -77.0943525,
+              38.991585736666664
+            ],
+            [
+              -77.09461833333333,
+              38.991585736666664
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 25.3,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, PLD Lot 25 redevelopment",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/03/PLD-lot-25-staff-report-final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution MCPB No. 25-043",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/05/PLD-Lot-25-Redevelopment-Site-Plan-No.-820250030-MCPB-No.-25-043.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf: 235-unit development with public park gets green light",
+        "url": "https://dc.urbanturf.com/articles/blog/235-unit_development_with_public_park_pitched_for_downtown_bethesda_gets_gr/23343",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Monument Realty, Mosaic Realty Partners",
+      "architect": "Torti Gallas + Partners"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (press)",
+        "program.parkingSpaces (public spaces only, up to)"
+      ]
+    },
+    "notes": "Includes up to 145 public parking spaces and a new section of the Eastern Greenway park."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "8001-wisconsin-ave",
+    "name": "8001 Wisconsin Ave",
+    "caseNumbers": [
+      "120210140",
+      "320210050"
+    ],
+    "address": "8001 Wisconsin Ave",
+    "neighborhood": "Woodmont Triangle",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2023-01-26",
+        "note": "Planning Board approved the sketch and preliminary plans"
+      }
+    ],
+    "dates": {
+      "approved": "2023-01-26"
+    },
+    "program": {
+      "residentialUnits": 350,
+      "retailSqFt": 15000
+    },
+    "heightFt": 90,
+    "stories": 9,
+    "masses": [
+      {
+        "name": "Wisconsin Ave wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09533,
+              38.9907
+            ],
+            [
+              -77.0948,
+              38.99072
+            ],
+            [
+              -77.0948,
+              38.99117
+            ],
+            [
+              -77.09544,
+              38.99115
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 27.43,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "North wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.0948,
+              38.99093
+            ],
+            [
+              -77.0943,
+              38.99095
+            ],
+            [
+              -77.0943,
+              38.99118
+            ],
+            [
+              -77.0948,
+              38.99117
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 21.34,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Middle wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.0948,
+              38.99072
+            ],
+            [
+              -77.09466,
+              38.990725
+            ],
+            [
+              -77.09466,
+              38.99094
+            ],
+            [
+              -77.0948,
+              38.99093
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 21.34,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.0945,
+              38.99073
+            ],
+            [
+              -77.0943,
+              38.99074
+            ],
+            [
+              -77.0943,
+              38.99095
+            ],
+            [
+              -77.0945,
+              38.99094
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 21.34,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, sketch plan 320210050 and preliminary plan 120210140",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/01/8001-Wisconsin-Sketch-Prelimin-staff-report-final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf: B.F. Saul pumps the brakes on 350-unit Bethesda development",
+        "url": "https://dc.urbanturf.com/articles/blog/bf_saul_pumps_the_brakes_on_350-unit_bethesda_development/24443",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf pipeline: 8001 Wisconsin Avenue",
+        "url": "https://dc.urbanturf.com/pipeline/871/8001_Wisconsin_Avenue",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "B.F. Saul",
+      "architect": "Torti Gallas + Partners"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (press)",
+        "status (stalled)"
+      ]
+    },
+    "notes": "On hold: in March 2026 the developer asked to extend the approvals to 2031-32."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 11,
+    "draft": true,
+    "id": "8676-georgia-ave",
+    "name": "8676 Georgia Ave",
+    "caseNumbers": [
+      "820250050",
+      "12023015A"
+    ],
+    "address": "8676 Georgia Ave",
+    "neighborhood": "Downtown Silver Spring",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-06-26",
+        "note": "Planning Board approved the site plan"
+      }
+    ],
+    "dates": {
+      "approved": "2025-06-26"
+    },
+    "program": {
+      "residentialUnits": 493,
+      "retailSqFt": 20000,
+      "parkingSpaces": 304
+    },
+    "heightFt": 312,
+    "stories": 29,
+    "masses": [
+      {
+        "name": "Tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.029803,
+              38.997307645
+            ],
+            [
+              -77.029662,
+              38.997169938999996
+            ],
+            [
+              -77.029818,
+              38.996944708
+            ],
+            [
+              -77.029998,
+              38.997035734
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 95.1,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "South step-down",
+        "footprint": {
+          "$trace": [
+            [
+              -77.029998,
+              38.997035734
+            ],
+            [
+              -77.029818,
+              38.996944708
+            ],
+            [
+              -77.02996200000001,
+              38.99672998
+            ],
+            [
+              -77.03025000000001,
+              38.99682334
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 60.96,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Base and Tastee Diner",
+        "footprint": {
+          "$trace": [
+            [
+              -77.03025000000001,
+              38.99682334
+            ],
+            [
+              -77.02996200000001,
+              38.99672998
+            ],
+            [
+              -77.03016600000001,
+              38.996420725
+            ],
+            [
+              -77.03050200000001,
+              38.996549095
+            ],
+            [
+              -77.030511,
+              38.996587606
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 9.14,
+        "use": "retail",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution MCPB No. 25-078",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/07/8676-Georgia-Avenue-Site-Plan-No.-820250050-MCPB-No.-25-078.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Bonstra | Haresign: 8676 Georgia Avenue",
+        "url": "https://www.bonstra.com/8676-georgia-avenue/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "8676 Georgia Ave LLC",
+      "architect": "Bonstra | Haresign Architects"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (approximate shape)",
+        "stories (architect page)",
+        "program.parkingSpaces (architect page)",
+        "masses (step-down heights estimated)",
+        "status (no construction start found)"
+      ]
+    },
+    "notes": "Keeps and reuses the historic Tastee Diner. No construction start found."
+  }
+]

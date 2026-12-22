@@ -1,0 +1,324 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 14,
+  "draft": true,
+  "id": "831-university-blvd-e",
+  "name": "831 University Blvd E",
+  "caseNumbers": [
+    "620260090",
+    "E20260010",
+    "320250010"
+  ],
+  "address": "831 University Blvd E",
+  "neighborhood": "Long Branch",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-07-23",
+      "note": "Planning Board approval under the expedited process"
+    }
+  ],
+  "dates": {
+    "approved": "2026-07-23"
+  },
+  "program": {
+    "residentialUnits": 148,
+    "parkingSpaces": 113
+  },
+  "heightFt": 60,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Wing A",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993295,
+              38.994465
+            ],
+            [
+              -76.993098,
+              38.994484
+            ],
+            [
+              -76.993019,
+              38.994419
+            ],
+            [
+              -76.992945,
+              38.994272
+            ],
+            [
+              -76.992903,
+              38.994098
+            ],
+            [
+              -76.992891,
+              38.993945
+            ],
+            [
+              -76.992905,
+              38.993769
+            ],
+            [
+              -76.992932,
+              38.993749
+            ],
+            [
+              -76.993038,
+              38.993756
+            ],
+            [
+              -76.99337,
+              38.993782
+            ],
+            [
+              -76.99336,
+              38.993945
+            ],
+            [
+              -76.993127,
+              38.993941
+            ],
+            [
+              -76.993146,
+              38.994116
+            ],
+            [
+              -76.993192,
+              38.994269
+            ],
+            [
+              -76.993251,
+              38.994378
+            ],
+            [
+              -76.993351,
+              38.994462
+            ],
+            [
+              -76.993295,
+              38.994465
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Wing B",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993646,
+              38.994566
+            ],
+            [
+              -76.993151,
+              38.994647
+            ],
+            [
+              -76.993098,
+              38.994484
+            ],
+            [
+              -76.993295,
+              38.994465
+            ],
+            [
+              -76.993611,
+              38.994414
+            ],
+            [
+              -76.993646,
+              38.994566
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.993744,
+            38.994327
+          ],
+          [
+            -76.993796,
+            38.994521
+          ],
+          [
+            -76.993798,
+            38.994527
+          ],
+          [
+            -76.993799,
+            38.994542
+          ],
+          [
+            -76.993795,
+            38.994557
+          ],
+          [
+            -76.993785,
+            38.99457
+          ],
+          [
+            -76.993771,
+            38.99458
+          ],
+          [
+            -76.993754,
+            38.994587
+          ],
+          [
+            -76.993537,
+            38.994622
+          ],
+          [
+            -76.993313,
+            38.994658
+          ],
+          [
+            -76.993162,
+            38.994682
+          ],
+          [
+            -76.99315,
+            38.994686
+          ],
+          [
+            -76.993131,
+            38.994688
+          ],
+          [
+            -76.993112,
+            38.994686
+          ],
+          [
+            -76.993095,
+            38.99468
+          ],
+          [
+            -76.993081,
+            38.99467
+          ],
+          [
+            -76.993071,
+            38.994658
+          ],
+          [
+            -76.99306,
+            38.99463
+          ],
+          [
+            -76.992989,
+            38.994449
+          ],
+          [
+            -76.992987,
+            38.994443
+          ],
+          [
+            -76.992935,
+            38.99445
+          ],
+          [
+            -76.992942,
+            38.994432
+          ],
+          [
+            -76.992949,
+            38.994374
+          ],
+          [
+            -76.992891,
+            38.994264
+          ],
+          [
+            -76.992841,
+            38.99415
+          ],
+          [
+            -76.992868,
+            38.994143
+          ],
+          [
+            -76.992855,
+            38.994113
+          ],
+          [
+            -76.992828,
+            38.994121
+          ],
+          [
+            -76.992786,
+            38.994033
+          ],
+          [
+            -76.992761,
+            38.993966
+          ],
+          [
+            -76.992856,
+            38.993587
+          ],
+          [
+            -76.993551,
+            38.993687
+          ],
+          [
+            -76.993744,
+            38.994327
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, expedited approval plan E20260010",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/07/SoninaApts_StaffReport-FINAL.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Bethesda Today: Plans to redevelop Silver Spring office into 148-unit apartment building advance",
+      "url": "https://bethesdamagazine.com/2026/07/29/redevelopment-plans-silver-spring-office-to-apartments/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Sonina Properties",
+    "architect": "Eric Colbert & Associates"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "program.parkingSpaces (staff report vehicle spaces)",
+      "status (no construction start found)"
+    ]
+  },
+  "notes": "Replaces a vacant medical office building.",
+  "groundElevationM": 38.2
+}

@@ -1,0 +1,964 @@
+[
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "elms-dunn-loring",
+  "name": "Elms Dunn Loring",
+  "caseNumbers": [
+   "003300-SP-006-2"
+  ],
+  "address": "2722 Merrilee Dr",
+  "neighborhood": "Merrifield (Dunn Loring)",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-07",
+    "note": "Site plan approved"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-12",
+    "note": "Developer broke ground at the end of 2025"
+   }
+  ],
+  "dates": {
+   "approved": "2025-07",
+   "constructionStart": "2025-12",
+   "expectedCompletion": "2027"
+  },
+  "program": {
+   "residentialUnits": 239,
+   "retailSqFt": 3875
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$planned": 133570
+    },
+    "baseM": 0,
+    "topM": 25.91,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=133570&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Apartments under construction on former Merrifield office site",
+    "url": "https://www.ffxnow.com/2026/03/02/apartments-under-construction-on-former-merrifield-office-site/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Elm Street Development"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses (no courtyard or step-backs)"
+   ]
+  },
+  "notes": "Replaces the vacant Dunn Loring Center office building. Due in fall 2027."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "elms-mount-vernon",
+  "name": "Elms Mount Vernon",
+  "caseNumbers": [
+   "8972-SP-003"
+  ],
+  "address": "3505 Buckman Rd",
+  "neighborhood": "Woodlawn (Richmond Highway)",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-04",
+    "note": "Board of Supervisors approved the project"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025",
+    "note": "Construction began in fall 2025"
+   }
+  ],
+  "dates": {
+   "approved": "2022-04",
+   "constructionStart": "2025",
+   "expectedCompletion": "2027"
+  },
+  "program": {
+   "residentialUnits": 280
+  },
+  "heightFt": 61.5,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$planned": 131094
+    },
+    "baseM": 0,
+    "topM": 18.76,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=131094&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Apartments under construction on former Merrifield office site",
+    "url": "https://www.ffxnow.com/2026/03/02/apartments-under-construction-on-former-merrifield-office-site/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Elm Street Development"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses (no courtyard)"
+   ]
+  },
+  "notes": "First phase of the larger Mount Vernon Gateway plan. Due in spring or summer 2027."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "eastgate-annandale",
+  "name": "East Gate apartments",
+  "caseNumbers": [
+   "RGP-2025-00006"
+  ],
+  "address": "John Marr Dr, East Gate Shopping Center",
+  "neighborhood": "Annandale",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023",
+    "note": "Board of Supervisors approved up to 280 units"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-12",
+    "note": "Demolition of part of the shopping center began"
+   }
+  ],
+  "dates": {
+   "approved": "2023",
+   "constructionStart": "2025-12"
+  },
+  "program": {
+   "residentialUnits": 268
+  },
+  "heightFt": 68,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$planned": 134377
+    },
+    "baseM": 0,
+    "topM": 20.73,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=134377&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Partial demolition coming for Annandale shopping center to make way for housing",
+    "url": "https://www.ffxnow.com/2025/12/02/partial-demolition-coming-for-annandale-shopping-center-to-make-way-for-housing/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Insight Property Group"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status (demolition reported; no later news)",
+    "address"
+   ]
+  },
+  "notes": "Includes up to 11,220 sq ft of ground-floor retail. The rest of the shopping center stays."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "flats-at-tysons",
+  "name": "Flats at Tysons",
+  "caseNumbers": [
+   "SP-2022-00039",
+   "RZ-2021-PR-012"
+  ],
+  "address": "1953 Gallows Rd",
+  "neighborhood": "Tysons",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-12-06",
+    "note": "Board of Supervisors approved the rezoning"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-10",
+    "note": "Site work under way"
+   }
+  ],
+  "dates": {
+   "approved": "2022-12-06",
+   "constructionStart": "2025-10",
+   "expectedCompletion": "2027"
+  },
+  "program": {
+   "residentialUnits": 86
+  },
+  "heightFt": 55.6,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Building A1",
+    "footprint": {
+     "$planned": 132762
+    },
+    "baseM": 0,
+    "topM": 16.95,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building B1",
+    "footprint": {
+     "$planned": 132761
+    },
+    "baseM": 0,
+    "topM": 16.95,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=132761,132762&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Construction underway on Flats at Tysons condos",
+    "url": "https://www.ffxnow.com/2025/10/07/construction-underway-on-flats-at-tysons-condos-behind-patsys-american/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Tysons nearly doubles population since 2010",
+    "url": "https://www.ffxnow.com/2026/09/23/tysons-nearly-doubles-population-since-2010-as-more-housing-comes-online/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "PulteGroup"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "dates.expectedCompletion"
+   ]
+  },
+  "notes": "Condominiums on a former office parking lot."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "scotts-run-johnson-building-d",
+  "name": "Scotts Run, Johnson Block Building D",
+  "caseNumbers": [
+   "8293-SP-003"
+  ],
+  "address": "1750 Chain Bridge Rd",
+  "neighborhood": "Tysons (McLean Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-09-08",
+    "note": "Site plan approved for the 447-unit design"
+   }
+  ],
+  "dates": {
+   "approved": "2021-09-08"
+  },
+  "program": {
+   "residentialUnits": 447,
+   "retailSqFt": 14713
+  },
+  "heightFt": 288,
+  "stories": 26,
+  "masses": [
+   {
+    "name": "Tower",
+    "footprint": {
+     "$planned": 96655
+    },
+    "baseM": 0,
+    "topM": 87.87,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: Buildings Planned and Buildings Use GFA",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?objectIds=96655&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: New plan for Scotts Run apartment building proposes fewer but larger units",
+    "url": "https://www.ffxnow.com/2026/05/13/new-plan-for-scotts-run-apartment-building-in-tysons-proposes-fewer-but-larger-units/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Rushmark Properties"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "stories",
+    "program.residentialUnits (a revised design is under review)",
+    "masses (approved outline; no podium)"
+   ]
+  },
+  "notes": "Not started. Rushmark filed in May 2026 to change the design to about 370 units, 30 stories and 326 ft. These figures are the approved ones until that is decided."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "nell-at-555",
+  "name": "Nell at 555",
+  "caseNumbers": [],
+  "address": "555 Herndon Pkwy",
+  "neighborhood": "Herndon (Herndon Metro)",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022",
+    "note": "Herndon Town Council approved the final development plan"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-05",
+    "note": "Reported under construction"
+   }
+  ],
+  "dates": {
+   "approved": "2022",
+   "constructionStart": "2026-05",
+   "expectedCompletion": "2027"
+  },
+  "program": {
+   "residentialUnits": 399,
+   "retailSqFt": 5000
+  },
+  "heightFt": 85,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.382725,
+       38.954401
+      ],
+      [
+       -77.38159,
+       38.954393
+      ],
+      [
+       -77.38159,
+       38.953559
+      ],
+      [
+       -77.382725,
+       38.953571
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 25.91,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: New apartment building takes shape near the Herndon Metro station",
+    "url": "https://www.ffxnow.com/2026/05/26/new-apartment-building-takes-shape-near-the-herndon-metro-station/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Sumitomo Forestry: joint development release (8 floors, 400 units)",
+    "url": "https://sfc.jp/english/news/pdf/20231127_03.pdf",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Fairfield Residential"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from 8 stories)",
+    "stories",
+    "masses (traced from the excavation)",
+    "dates.constructionStart"
+   ]
+  },
+  "notes": "In the Town of Herndon. Replaces an office building. First move-ins expected early 2027."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "cavalier-club-addition",
+  "name": "Cavalier Club, new apartment building",
+  "caseNumbers": [
+   "RZ-2024-MA-00013",
+   "FDP-2024-MA-00013"
+  ],
+  "address": "6200 Wilson Blvd",
+  "neighborhood": "Seven Corners",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-07-14",
+    "note": "Board of Supervisors approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-07-14"
+  },
+  "program": {
+   "residentialUnits": 238,
+   "retailSqFt": 5000
+  },
+  "heightFt": 110,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "New building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.148615,
+       38.873803
+      ],
+      [
+       -77.148257,
+       38.873803
+      ],
+      [
+       -77.148032,
+       38.873855
+      ],
+      [
+       -77.147696,
+       38.873855
+      ],
+      [
+       -77.147388,
+       38.873607
+      ],
+      [
+       -77.147388,
+       38.873484
+      ],
+      [
+       -77.148615,
+       38.873484
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 33.53,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2024-MA-00013",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2024-MA-00013%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Planning commission backs expanding Seven Corners apartment complex",
+    "url": "https://www.ffxnow.com/2026/06/30/planning-commission-won-over-by-creative-solution-to-expanding-seven-corners-apartment-complex/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Annandale Today: Board of Supervisors approves a new building at the Cavalier Club",
+    "url": "https://annandaletoday.com/board-of-supervisors-approves-a-new-building-at-the-cavalier-club/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Additional housing, retail proposed at Seven Corners apartments",
+    "url": "https://www.ffxnow.com/2024/06/12/additional-housing-retail-proposed-at-seven-corners-apartments/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Southern Management, EYA"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (from the 2024 application, for 250 units)",
+    "program.retailSqFt",
+    "masses (placed by hand on the south parking lot)"
+   ]
+  },
+  "notes": "The existing 12-story building stays. A new parking garage and townhomes on the Arlington side are not modeled."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "1950-old-gallows-road",
+  "name": "1950 Old Gallows Road apartments",
+  "caseNumbers": [
+   "RZ-2025-PR-00014",
+   "FDP-2025-PR-00014"
+  ],
+  "address": "1950 Old Gallows Rd",
+  "neighborhood": "Tysons",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-05-19",
+    "note": "Board of Supervisors approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-05-19"
+  },
+  "program": {
+   "residentialUnits": 304
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.223442,
+       38.911747
+      ],
+      [
+       -77.222982,
+       38.911551
+      ],
+      [
+       -77.223055,
+       38.911398
+      ],
+      [
+       -77.222645,
+       38.911223
+      ],
+      [
+       -77.222982,
+       38.910525
+      ],
+      [
+       -77.223935,
+       38.910765
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 21.34,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2025-PR-00014",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-PR-00014%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: County board approves apartments to replace offices at gateway to Tysons",
+    "url": "https://www.ffxnow.com/2026/05/20/county-board-approves-apartments-to-replace-offices-at-gateway-to-tysons/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Insight Property Group, Southern Management"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (capped at 95 ft; estimated)",
+    "stories (up to six levels)",
+    "masses (placed by hand within the site)"
+   ]
+  },
+  "notes": "Replaces an eight-story office building and a house used as a dentist office. The existing garage is kept."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "corso-tysons",
+  "name": "Corso Tysons",
+  "caseNumbers": [
+   "PCA-2011-PR-011-005",
+   "FDPA-2011-PR-011-03-002"
+  ],
+  "address": "7581 Colshire Dr",
+  "neighborhood": "Tysons (McLean Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-11-17",
+    "note": "Board of Supervisors approved the plan amendments"
+   }
+  ],
+  "dates": {
+   "approved": "2026-11-17"
+  },
+  "program": {
+   "residentialUnits": 427
+  },
+  "heightFt": 190,
+  "stories": 17,
+  "structures": [
+   {
+    "name": "Middle tower",
+    "heightFt": 190,
+    "stories": 17
+   },
+   {
+    "name": "West and east towers",
+    "heightFt": 157,
+    "stories": 14
+   }
+  ],
+  "masses": [
+   {
+    "name": "West tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.208501,
+       38.922915
+      ],
+      [
+       -77.20808,
+       38.923045
+      ],
+      [
+       -77.20794,
+       38.922718
+      ],
+      [
+       -77.208361,
+       38.922587
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 47.85,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Middle tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.207912,
+       38.923133
+      ],
+      [
+       -77.207351,
+       38.923285
+      ],
+      [
+       -77.207211,
+       38.92298
+      ],
+      [
+       -77.207772,
+       38.922827
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 57.91,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "East tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.207155,
+       38.92332
+      ],
+      [
+       -77.206678,
+       38.923285
+      ],
+      [
+       -77.20637,
+       38.923002
+      ],
+      [
+       -77.207015,
+       38.922915
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 47.85,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application PCA-2011-PR-011-005",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2011-PR-011-005%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: County board OKs senior living project at Shipgarten site",
+    "url": "https://www.ffxnow.com/2026/11/19/county-board-oks-senior-living-project-at-current-site-of-shipgarten-in-tysons/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Planned senior living complex praised for architecture",
+    "url": "https://www.ffxnow.com/2026/10/26/planned-senior-living-complex-on-site-of-shipgarten-in-tysons-praised-for-striking-architecture/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Galerie Living"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from story counts)",
+    "masses (tower shapes and positions are placeholders within the site)",
+    "structures"
+   ]
+  },
+  "notes": "Senior living (independent, assisted and memory care), built in two phases. Replaces the Shipgarten pop-up venue."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "2550-huntington-ave",
+  "name": "2550 Huntington Avenue",
+  "caseNumbers": [
+   "PCA-2011-MV-031",
+   "CDPA-2011-MV-031",
+   "FDPA-2011-MV-031"
+  ],
+  "address": "2550 Huntington Ave",
+  "neighborhood": "Huntington Metro",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-09-24",
+    "note": "Board of Supervisors approved the change to residential"
+   }
+  ],
+  "dates": {
+   "approved": "2024-09-24"
+  },
+  "program": {
+   "residentialUnits": 200,
+   "retailSqFt": 9000
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.075834,
+       38.797392
+      ],
+      [
+       -77.075151,
+       38.797074
+      ],
+      [
+       -77.075453,
+       38.796637
+      ],
+      [
+       -77.076153,
+       38.796973
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 25.91,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application PCA-2011-MV-031",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2011-MV-031%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Fairfax County green lights 200-unit development near Huntington Metro",
+    "url": "https://www.ffxnow.com/2024/10/09/fairfax-county-green-lights-200-unit-development-near-huntington-metro/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Capital Investment Advisors"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses (placed by hand on the parcel)",
+    "status (no construction news found)"
+   ]
+  },
+  "notes": "Next to The Parker, on land now used as an interim park."
+ }
+]

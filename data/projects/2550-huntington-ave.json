@@ -1,0 +1,252 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "2550-huntington-ave",
+  "name": "2550 Huntington Avenue",
+  "caseNumbers": [
+    "PCA-2011-MV-031",
+    "CDPA-2011-MV-031",
+    "FDPA-2011-MV-031"
+  ],
+  "address": "2550 Huntington Ave",
+  "neighborhood": "Huntington Metro",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-09-24",
+      "note": "Board of Supervisors approved the change to residential"
+    }
+  ],
+  "dates": {
+    "approved": "2024-09-24"
+  },
+  "program": {
+    "residentialUnits": 200,
+    "retailSqFt": 9000
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.075834,
+              38.797392
+            ],
+            [
+              -77.075151,
+              38.797074
+            ],
+            [
+              -77.075453,
+              38.796637
+            ],
+            [
+              -77.076153,
+              38.796973
+            ],
+            [
+              -77.075834,
+              38.797392
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.91,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.075844,
+            38.797397
+          ],
+          [
+            -77.076163,
+            38.796978
+          ],
+          [
+            -77.076164,
+            38.796976
+          ],
+          [
+            -77.076164,
+            38.796974
+          ],
+          [
+            -77.076165,
+            38.796973
+          ],
+          [
+            -77.076164,
+            38.796971
+          ],
+          [
+            -77.076163,
+            38.796969
+          ],
+          [
+            -77.076162,
+            38.796968
+          ],
+          [
+            -77.076161,
+            38.796966
+          ],
+          [
+            -77.076159,
+            38.796965
+          ],
+          [
+            -77.075459,
+            38.796629
+          ],
+          [
+            -77.075457,
+            38.796629
+          ],
+          [
+            -77.075455,
+            38.796628
+          ],
+          [
+            -77.075452,
+            38.796628
+          ],
+          [
+            -77.07545,
+            38.796628
+          ],
+          [
+            -77.075448,
+            38.796629
+          ],
+          [
+            -77.075446,
+            38.79663
+          ],
+          [
+            -77.075444,
+            38.796631
+          ],
+          [
+            -77.075443,
+            38.796633
+          ],
+          [
+            -77.075141,
+            38.79707
+          ],
+          [
+            -77.07514,
+            38.797071
+          ],
+          [
+            -77.07514,
+            38.797073
+          ],
+          [
+            -77.075139,
+            38.797075
+          ],
+          [
+            -77.07514,
+            38.797076
+          ],
+          [
+            -77.075141,
+            38.797078
+          ],
+          [
+            -77.075142,
+            38.797079
+          ],
+          [
+            -77.075143,
+            38.797081
+          ],
+          [
+            -77.075145,
+            38.797082
+          ],
+          [
+            -77.075828,
+            38.7974
+          ],
+          [
+            -77.07583,
+            38.7974
+          ],
+          [
+            -77.075832,
+            38.797401
+          ],
+          [
+            -77.075835,
+            38.797401
+          ],
+          [
+            -77.075837,
+            38.797401
+          ],
+          [
+            -77.075839,
+            38.7974
+          ],
+          [
+            -77.075841,
+            38.797399
+          ],
+          [
+            -77.075843,
+            38.797398
+          ],
+          [
+            -77.075844,
+            38.797397
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application PCA-2011-MV-031",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2011-MV-031%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Fairfax County green lights 200-unit development near Huntington Metro",
+      "url": "https://www.ffxnow.com/2024/10/09/fairfax-county-green-lights-200-unit-development-near-huntington-metro/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Capital Investment Advisors"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (placed by hand on the parcel)",
+      "status (no construction news found)"
+    ]
+  },
+  "notes": "Next to The Parker, on land now used as an interim park.",
+  "groundElevationM": -26.9
+}

@@ -1,0 +1,212 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 14,
+  "draft": true,
+  "id": "4702-chevy-chase-drive",
+  "name": "4702 Chevy Chase Drive",
+  "caseNumbers": [
+    "820230120",
+    "12021001A"
+  ],
+  "address": "4702 Chevy Chase Drive",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-02-29",
+      "note": "Planning Board approved the site plan for up to 49 units"
+    }
+  ],
+  "dates": {
+    "approved": "2024-02-29"
+  },
+  "program": {
+    "residentialUnits": 49,
+    "parkingSpaces": 54
+  },
+  "heightFt": 70,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven stories",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092264,
+              38.976826
+            ],
+            [
+              -77.091984,
+              38.976889
+            ],
+            [
+              -77.091927,
+              38.97651
+            ],
+            [
+              -77.092216,
+              38.976486
+            ],
+            [
+              -77.092264,
+              38.976826
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Step-down",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092216,
+              38.976486
+            ],
+            [
+              -77.091927,
+              38.97651
+            ],
+            [
+              -77.09192,
+              38.976458
+            ],
+            [
+              -77.092176,
+              38.976443
+            ],
+            [
+              -77.092209,
+              38.97644
+            ],
+            [
+              -77.092216,
+              38.976486
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Three stories by Nottingham Drive",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092176,
+              38.976443
+            ],
+            [
+              -77.09192,
+              38.976458
+            ],
+            [
+              -77.09191,
+              38.976407
+            ],
+            [
+              -77.09217,
+              38.976397
+            ],
+            [
+              -77.092176,
+              38.976443
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.091938,
+            38.976928
+          ],
+          [
+            -77.091863,
+            38.976388
+          ],
+          [
+            -77.092201,
+            38.97638
+          ],
+          [
+            -77.09227,
+            38.976847
+          ],
+          [
+            -77.092183,
+            38.976869
+          ],
+          [
+            -77.09207,
+            38.976902
+          ],
+          [
+            -77.091958,
+            38.976939
+          ],
+          [
+            -77.091941,
+            38.976945
+          ],
+          [
+            -77.091938,
+            38.976928
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, site plan 820230120",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/02/820230120-4702-CC-drive-final-SR.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Development review record for plan 820230120",
+      "url": "https://www.mcatlas.org/Development_Info/default.aspx?apno=820230120",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Winthrop Investment Group",
+    "architect": "Lessard Design"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape and step-down heights)",
+      "status (no construction start found)"
+    ]
+  },
+  "notes": "Earlier sketch and preliminary plans allowed 70 units; the site plan approved 49.",
+  "groundElevationM": 72.3
+}

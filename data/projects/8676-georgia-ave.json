@@ -1,0 +1,332 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "8676-georgia-ave",
+  "name": "8676 Georgia Ave",
+  "caseNumbers": [
+    "820250050",
+    "12023015A"
+  ],
+  "address": "8676 Georgia Ave",
+  "neighborhood": "Downtown Silver Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-06-26",
+      "note": "Planning Board approved the site plan"
+    }
+  ],
+  "dates": {
+    "approved": "2025-06-26"
+  },
+  "program": {
+    "residentialUnits": 493,
+    "retailSqFt": 20000,
+    "parkingSpaces": 304
+  },
+  "heightFt": 312,
+  "stories": 29,
+  "masses": [
+    {
+      "name": "Tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.029803,
+              38.997308
+            ],
+            [
+              -77.029662,
+              38.99717
+            ],
+            [
+              -77.029818,
+              38.996945
+            ],
+            [
+              -77.029998,
+              38.997036
+            ],
+            [
+              -77.029803,
+              38.997308
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 95.1,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "South step-down",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.029998,
+              38.997036
+            ],
+            [
+              -77.029818,
+              38.996945
+            ],
+            [
+              -77.029962,
+              38.99673
+            ],
+            [
+              -77.03025,
+              38.996823
+            ],
+            [
+              -77.029998,
+              38.997036
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 60.96,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Base and Tastee Diner",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.03025,
+              38.996823
+            ],
+            [
+              -77.029962,
+              38.99673
+            ],
+            [
+              -77.030166,
+              38.996421
+            ],
+            [
+              -77.030502,
+              38.996549
+            ],
+            [
+              -77.030511,
+              38.996588
+            ],
+            [
+              -77.03025,
+              38.996823
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.14,
+      "use": "retail",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.030512,
+            38.996533
+          ],
+          [
+            -77.030176,
+            38.996405
+          ],
+          [
+            -77.030172,
+            38.996404
+          ],
+          [
+            -77.030168,
+            38.996403
+          ],
+          [
+            -77.030163,
+            38.996403
+          ],
+          [
+            -77.030159,
+            38.996404
+          ],
+          [
+            -77.030155,
+            38.996405
+          ],
+          [
+            -77.030151,
+            38.996407
+          ],
+          [
+            -77.030148,
+            38.99641
+          ],
+          [
+            -77.030145,
+            38.996413
+          ],
+          [
+            -77.029641,
+            38.997162
+          ],
+          [
+            -77.02964,
+            38.997165
+          ],
+          [
+            -77.029639,
+            38.997168
+          ],
+          [
+            -77.029639,
+            38.997172
+          ],
+          [
+            -77.02964,
+            38.997175
+          ],
+          [
+            -77.029641,
+            38.997178
+          ],
+          [
+            -77.029644,
+            38.997181
+          ],
+          [
+            -77.029785,
+            38.997319
+          ],
+          [
+            -77.029788,
+            38.997322
+          ],
+          [
+            -77.029792,
+            38.997324
+          ],
+          [
+            -77.029796,
+            38.997325
+          ],
+          [
+            -77.029801,
+            38.997326
+          ],
+          [
+            -77.029806,
+            38.997326
+          ],
+          [
+            -77.02981,
+            38.997325
+          ],
+          [
+            -77.029814,
+            38.997324
+          ],
+          [
+            -77.029818,
+            38.997322
+          ],
+          [
+            -77.029821,
+            38.997319
+          ],
+          [
+            -77.030529,
+            38.996599
+          ],
+          [
+            -77.030532,
+            38.996596
+          ],
+          [
+            -77.030533,
+            38.996592
+          ],
+          [
+            -77.030534,
+            38.996589
+          ],
+          [
+            -77.030534,
+            38.996585
+          ],
+          [
+            -77.030525,
+            38.996546
+          ],
+          [
+            -77.030524,
+            38.996543
+          ],
+          [
+            -77.030522,
+            38.99654
+          ],
+          [
+            -77.030519,
+            38.996537
+          ],
+          [
+            -77.030516,
+            38.996535
+          ],
+          [
+            -77.030512,
+            38.996533
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning Board resolution MCPB No. 25-078",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/07/8676-Georgia-Avenue-Site-Plan-No.-820250050-MCPB-No.-25-078.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Bonstra | Haresign: 8676 Georgia Avenue",
+      "url": "https://www.bonstra.com/8676-georgia-avenue/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "8676 Georgia Ave LLC",
+    "architect": "Bonstra | Haresign Architects"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "stories (architect page)",
+      "program.parkingSpaces (architect page)",
+      "masses (step-down heights estimated)",
+      "status (no construction start found)"
+    ]
+  },
+  "notes": "Keeps and reuses the historic Tastee Diner. No construction start found.",
+  "groundElevationM": 73
+}

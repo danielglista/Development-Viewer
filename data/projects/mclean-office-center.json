@@ -1,0 +1,167 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 13,
+  "draft": true,
+  "id": "mclean-office-center",
+  "name": "McLean Office Center apartments",
+  "caseNumbers": [
+    "RZ-2025-DR-00016",
+    "FDP-2025-DR-00016"
+  ],
+  "address": "1368 Beverly Rd",
+  "neighborhood": "McLean (downtown)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-03-17",
+      "note": "Board of Supervisors approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2026-03-17"
+  },
+  "program": {
+    "residentialUnits": 56,
+    "retailSqFt": 2120
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.179657,
+              38.935991
+            ],
+            [
+              -77.179389,
+              38.936231
+            ],
+            [
+              -77.178947,
+              38.935931
+            ],
+            [
+              -77.179114,
+              38.935789
+            ],
+            [
+              -77.179302,
+              38.935764
+            ],
+            [
+              -77.179455,
+              38.935852
+            ],
+            [
+              -77.179657,
+              38.935991
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.38,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.178906,
+            38.93593
+          ],
+          [
+            -77.179153,
+            38.935729
+          ],
+          [
+            -77.179163,
+            38.935716
+          ],
+          [
+            -77.179192,
+            38.935697
+          ],
+          [
+            -77.17922,
+            38.935689
+          ],
+          [
+            -77.179238,
+            38.935686
+          ],
+          [
+            -77.179255,
+            38.935686
+          ],
+          [
+            -77.179276,
+            38.935698
+          ],
+          [
+            -77.179304,
+            38.935714
+          ],
+          [
+            -77.179703,
+            38.935988
+          ],
+          [
+            -77.1797,
+            38.935991
+          ],
+          [
+            -77.1797,
+            38.935993
+          ],
+          [
+            -77.179389,
+            38.936259
+          ],
+          [
+            -77.178906,
+            38.93593
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2025-DR-00016",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-DR-00016%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: More housing approved for McLean from office redevelopment, new subdivision",
+      "url": "https://www.ffxnow.com/2026/03/25/more-housing-approved-for-mclean-from-office-redevelopment-new-subdivision/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Cypress Real Estate Company"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from 7 stories)",
+      "masses (placeholder shape, with the plaza left open at Beverly Road and Elm Street)"
+    ]
+  },
+  "notes": "Replaces two small office buildings, including the 1934 Corner House at 6830 Elm Street.",
+  "groundElevationM": 59.5
+}

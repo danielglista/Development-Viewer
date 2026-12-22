@@ -1,0 +1,257 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 12,
+  "draft": true,
+  "id": "nell-at-555",
+  "name": "Nell at 555",
+  "caseNumbers": [],
+  "address": "555 Herndon Pkwy",
+  "neighborhood": "Herndon (Herndon Metro)",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022",
+      "note": "Herndon Town Council approved the final development plan"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-05",
+      "note": "Reported under construction"
+    }
+  ],
+  "dates": {
+    "approved": "2022",
+    "constructionStart": "2026-05",
+    "expectedCompletion": "2027"
+  },
+  "program": {
+    "residentialUnits": 399,
+    "retailSqFt": 5000
+  },
+  "heightFt": 85,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.382725,
+              38.954401
+            ],
+            [
+              -77.38159,
+              38.954393
+            ],
+            [
+              -77.38159,
+              38.953559
+            ],
+            [
+              -77.382725,
+              38.953571
+            ],
+            [
+              -77.382725,
+              38.954401
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.91,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.382737,
+            38.954401
+          ],
+          [
+            -77.382737,
+            38.953571
+          ],
+          [
+            -77.382736,
+            38.953569
+          ],
+          [
+            -77.382736,
+            38.953568
+          ],
+          [
+            -77.382735,
+            38.953566
+          ],
+          [
+            -77.382733,
+            38.953565
+          ],
+          [
+            -77.382732,
+            38.953564
+          ],
+          [
+            -77.38273,
+            38.953563
+          ],
+          [
+            -77.382727,
+            38.953562
+          ],
+          [
+            -77.382725,
+            38.953562
+          ],
+          [
+            -77.38159,
+            38.95355
+          ],
+          [
+            -77.381588,
+            38.95355
+          ],
+          [
+            -77.381586,
+            38.953551
+          ],
+          [
+            -77.381584,
+            38.953551
+          ],
+          [
+            -77.381582,
+            38.953553
+          ],
+          [
+            -77.38158,
+            38.953554
+          ],
+          [
+            -77.381579,
+            38.953556
+          ],
+          [
+            -77.381579,
+            38.953557
+          ],
+          [
+            -77.381578,
+            38.953559
+          ],
+          [
+            -77.381578,
+            38.954393
+          ],
+          [
+            -77.381579,
+            38.954395
+          ],
+          [
+            -77.381579,
+            38.954396
+          ],
+          [
+            -77.38158,
+            38.954398
+          ],
+          [
+            -77.381582,
+            38.954399
+          ],
+          [
+            -77.381584,
+            38.9544
+          ],
+          [
+            -77.381586,
+            38.954401
+          ],
+          [
+            -77.381588,
+            38.954402
+          ],
+          [
+            -77.38159,
+            38.954402
+          ],
+          [
+            -77.382725,
+            38.95441
+          ],
+          [
+            -77.382727,
+            38.95441
+          ],
+          [
+            -77.382729,
+            38.954409
+          ],
+          [
+            -77.382731,
+            38.954409
+          ],
+          [
+            -77.382733,
+            38.954407
+          ],
+          [
+            -77.382735,
+            38.954406
+          ],
+          [
+            -77.382736,
+            38.954404
+          ],
+          [
+            -77.382736,
+            38.954403
+          ],
+          [
+            -77.382737,
+            38.954401
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: New apartment building takes shape near the Herndon Metro station",
+      "url": "https://www.ffxnow.com/2026/05/26/new-apartment-building-takes-shape-near-the-herndon-metro-station/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Sumitomo Forestry: joint development release (8 floors, 400 units)",
+      "url": "https://sfc.jp/english/news/pdf/20231127_03.pdf",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Fairfield Residential"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from 8 stories)",
+      "stories",
+      "masses (traced from the excavation)",
+      "dates.constructionStart"
+    ]
+  },
+  "notes": "In the Town of Herndon. Replaces an office building. First move-ins expected early 2027.",
+  "groundElevationM": 80.8
+}

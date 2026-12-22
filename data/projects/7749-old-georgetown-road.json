@@ -1,0 +1,315 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 11,
+  "draft": true,
+  "id": "7749-old-georgetown-road",
+  "name": "7749 Old Georgetown Road",
+  "caseNumbers": [
+    "820240090",
+    "120240070"
+  ],
+  "address": "7749 Old Georgetown Rd",
+  "neighborhood": "Woodmont Triangle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-01-16",
+      "note": "Planning Board approved the preliminary and site plans"
+    }
+  ],
+  "dates": {
+    "approved": "2025-01-16"
+  },
+  "program": {
+    "residentialUnits": 270,
+    "retailSqFt": 6000,
+    "parkingSpaces": 150
+  },
+  "heightFt": 175,
+  "stories": 17,
+  "masses": [
+    {
+      "name": "Six-story base",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098566,
+              38.987509
+            ],
+            [
+              -77.098346,
+              38.987381
+            ],
+            [
+              -77.098107,
+              38.987626
+            ],
+            [
+              -77.098077,
+              38.987621
+            ],
+            [
+              -77.097883,
+              38.987826
+            ],
+            [
+              -77.098126,
+              38.987965
+            ],
+            [
+              -77.098566,
+              38.987509
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.098558,
+              38.98751
+            ],
+            [
+              -77.09842,
+              38.987431
+            ],
+            [
+              -77.098165,
+              38.987662
+            ],
+            [
+              -77.098148,
+              38.987666
+            ],
+            [
+              -77.098078,
+              38.987628
+            ],
+            [
+              -77.097891,
+              38.987825
+            ],
+            [
+              -77.098124,
+              38.987959
+            ],
+            [
+              -77.098558,
+              38.98751
+            ]
+          ]
+        ]
+      },
+      "baseM": 21.34,
+      "topM": 53.34,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.098329,
+            38.987369
+          ],
+          [
+            -77.09806,
+            38.987609
+          ],
+          [
+            -77.098058,
+            38.98761
+          ],
+          [
+            -77.097864,
+            38.987815
+          ],
+          [
+            -77.097862,
+            38.987818
+          ],
+          [
+            -77.097861,
+            38.987822
+          ],
+          [
+            -77.09786,
+            38.987825
+          ],
+          [
+            -77.09786,
+            38.987829
+          ],
+          [
+            -77.097861,
+            38.987832
+          ],
+          [
+            -77.097863,
+            38.987835
+          ],
+          [
+            -77.097866,
+            38.987838
+          ],
+          [
+            -77.097869,
+            38.98784
+          ],
+          [
+            -77.098112,
+            38.987979
+          ],
+          [
+            -77.098116,
+            38.987981
+          ],
+          [
+            -77.09812,
+            38.987982
+          ],
+          [
+            -77.098125,
+            38.987983
+          ],
+          [
+            -77.098129,
+            38.987983
+          ],
+          [
+            -77.098134,
+            38.987982
+          ],
+          [
+            -77.098138,
+            38.98798
+          ],
+          [
+            -77.098141,
+            38.987978
+          ],
+          [
+            -77.098145,
+            38.987976
+          ],
+          [
+            -77.098585,
+            38.98752
+          ],
+          [
+            -77.098587,
+            38.987517
+          ],
+          [
+            -77.098588,
+            38.987513
+          ],
+          [
+            -77.098589,
+            38.98751
+          ],
+          [
+            -77.098589,
+            38.987506
+          ],
+          [
+            -77.098588,
+            38.987503
+          ],
+          [
+            -77.098586,
+            38.9875
+          ],
+          [
+            -77.098583,
+            38.987497
+          ],
+          [
+            -77.09858,
+            38.987495
+          ],
+          [
+            -77.09836,
+            38.987367
+          ],
+          [
+            -77.098356,
+            38.987365
+          ],
+          [
+            -77.098352,
+            38.987364
+          ],
+          [
+            -77.098348,
+            38.987363
+          ],
+          [
+            -77.098344,
+            38.987363
+          ],
+          [
+            -77.098339,
+            38.987364
+          ],
+          [
+            -77.098335,
+            38.987365
+          ],
+          [
+            -77.098332,
+            38.987367
+          ],
+          [
+            -77.098329,
+            38.987369
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, site plan 820240090",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/01/7749-OG-Prelim_Site_SR-final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 7749 Old Georgetown Road",
+      "url": "https://dc.urbanturf.com/pipeline/1159/7749_Old_Georgetown_Road",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Stonebridge",
+    "architect": "SK+I Architecture"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (approximate shape)",
+      "program.parkingSpaces (up to)"
+    ]
+  },
+  "notes": "Construction is expected to start in early 2027.",
+  "groundElevationM": 73.6
+}
