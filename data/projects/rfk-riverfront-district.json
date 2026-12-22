@@ -1,0 +1,841 @@
+{
+  "id": "rfk-riverfront-district",
+  "jurisdiction": "dc",
+  "batch": 21,
+  "draft": true,
+  "name": "RFK Campus: Riverfront District",
+  "caseNumbers": [
+    "PR26-0810"
+  ],
+  "address": "Independence Ave SE at the Anacostia River",
+  "neighborhood": "RFK Campus",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-06-30",
+      "note": "Master plan released in draft; no zoning or building designs yet"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 3100,
+    "hotelRooms": 500,
+    "retailSqFt": 92000
+  },
+  "heightFt": 130,
+  "stories": 11,
+  "structures": [
+    {
+      "name": "Bridge corner block",
+      "heightFt": 130
+    },
+    {
+      "name": "River edge block, north",
+      "heightFt": 130
+    },
+    {
+      "name": "River edge block, middle",
+      "heightFt": 130
+    },
+    {
+      "name": "River Street block, east",
+      "heightFt": 130
+    },
+    {
+      "name": "River edge block, south",
+      "heightFt": 130
+    },
+    {
+      "name": "Block west of garage G1",
+      "heightFt": 130
+    },
+    {
+      "name": "Independence Ave block",
+      "heightFt": 130
+    },
+    {
+      "name": "River Street block, west",
+      "heightFt": 130
+    },
+    {
+      "name": "South block",
+      "heightFt": 130
+    }
+  ],
+  "masses": [
+    {
+      "name": "Bridge corner block",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.969911,
+              38.889042
+            ],
+            [
+              -76.969311,
+              38.889361
+            ],
+            [
+              -76.968876,
+              38.888787
+            ],
+            [
+              -76.969074,
+              38.888398
+            ],
+            [
+              -76.969911,
+              38.889042
+            ]
+          ],
+          [
+            [
+              -76.96956,
+              38.889026
+            ],
+            [
+              -76.96923,
+              38.889209
+            ],
+            [
+              -76.969029,
+              38.888972
+            ],
+            [
+              -76.969149,
+              38.888693
+            ],
+            [
+              -76.96956,
+              38.889026
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "River edge block, north",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.969761,
+              38.887937
+            ],
+            [
+              -76.969299,
+              38.888316
+            ],
+            [
+              -76.969164,
+              38.888213
+            ],
+            [
+              -76.969425,
+              38.887679
+            ],
+            [
+              -76.969761,
+              38.887937
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "River edge block, middle",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.970361,
+              38.887468
+            ],
+            [
+              -76.969854,
+              38.887867
+            ],
+            [
+              -76.969464,
+              38.88759
+            ],
+            [
+              -76.969755,
+              38.887016
+            ],
+            [
+              -76.970361,
+              38.887468
+            ]
+          ],
+          [
+            [
+              -76.970046,
+              38.887457
+            ],
+            [
+              -76.969911,
+              38.887562
+            ],
+            [
+              -76.969725,
+              38.88741
+            ],
+            [
+              -76.96983,
+              38.887316
+            ],
+            [
+              -76.970046,
+              38.887457
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "River Street block, east",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.971075,
+              38.887112
+            ],
+            [
+              -76.970439,
+              38.887405
+            ],
+            [
+              -76.970085,
+              38.887124
+            ],
+            [
+              -76.970841,
+              38.886766
+            ],
+            [
+              -76.971075,
+              38.887112
+            ]
+          ],
+          [
+            [
+              -76.970889,
+              38.887176
+            ],
+            [
+              -76.970631,
+              38.887297
+            ],
+            [
+              -76.970451,
+              38.88714
+            ],
+            [
+              -76.970775,
+              38.887007
+            ],
+            [
+              -76.970889,
+              38.887176
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "River edge block, south",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.970769,
+              38.886684
+            ],
+            [
+              -76.969986,
+              38.887042
+            ],
+            [
+              -76.969815,
+              38.886906
+            ],
+            [
+              -76.970019,
+              38.886468
+            ],
+            [
+              -76.970469,
+              38.886281
+            ],
+            [
+              -76.970769,
+              38.886684
+            ]
+          ],
+          [
+            [
+              -76.970454,
+              38.886625
+            ],
+            [
+              -76.97004,
+              38.886801
+            ],
+            [
+              -76.969896,
+              38.886742
+            ],
+            [
+              -76.970025,
+              38.886473
+            ],
+            [
+              -76.970295,
+              38.886375
+            ],
+            [
+              -76.970454,
+              38.886625
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Block west of garage G1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.971621,
+              38.887803
+            ],
+            [
+              -76.971261,
+              38.888024
+            ],
+            [
+              -76.97067,
+              38.887569
+            ],
+            [
+              -76.971255,
+              38.887304
+            ],
+            [
+              -76.971621,
+              38.887803
+            ]
+          ],
+          [
+            [
+              -76.97145,
+              38.887621
+            ],
+            [
+              -76.971255,
+              38.88778
+            ],
+            [
+              -76.971,
+              38.887555
+            ],
+            [
+              -76.971315,
+              38.887422
+            ],
+            [
+              -76.97145,
+              38.887621
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Independence Ave block",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97263,
+              38.887492
+            ],
+            [
+              -76.971952,
+              38.887663
+            ],
+            [
+              -76.97154,
+              38.887187
+            ],
+            [
+              -76.972156,
+              38.886876
+            ],
+            [
+              -76.97263,
+              38.887492
+            ]
+          ],
+          [
+            [
+              -76.972282,
+              38.887363
+            ],
+            [
+              -76.972012,
+              38.887438
+            ],
+            [
+              -76.971861,
+              38.887199
+            ],
+            [
+              -76.972096,
+              38.88711
+            ],
+            [
+              -76.972282,
+              38.887363
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "River Street block, west",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.972012,
+              38.886684
+            ],
+            [
+              -76.971405,
+              38.886948
+            ],
+            [
+              -76.970904,
+              38.886267
+            ],
+            [
+              -76.971729,
+              38.886267
+            ],
+            [
+              -76.972012,
+              38.886684
+            ]
+          ],
+          [
+            [
+              -76.971699,
+              38.886625
+            ],
+            [
+              -76.97154,
+              38.886684
+            ],
+            [
+              -76.97133,
+              38.886438
+            ],
+            [
+              -76.97154,
+              38.886438
+            ],
+            [
+              -76.971699,
+              38.886625
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "South block",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97154,
+              38.886056
+            ],
+            [
+              -76.970724,
+              38.886063
+            ],
+            [
+              -76.970484,
+              38.885723
+            ],
+            [
+              -76.971015,
+              38.88536
+            ],
+            [
+              -76.97154,
+              38.886056
+            ]
+          ],
+          [
+            [
+              -76.971174,
+              38.885876
+            ],
+            [
+              -76.970925,
+              38.885876
+            ],
+            [
+              -76.970775,
+              38.885712
+            ],
+            [
+              -76.970955,
+              38.885583
+            ],
+            [
+              -76.971174,
+              38.885876
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.969911,
+            38.889042
+          ],
+          [
+            -76.969311,
+            38.889361
+          ],
+          [
+            -76.968876,
+            38.888787
+          ],
+          [
+            -76.969074,
+            38.888398
+          ],
+          [
+            -76.969911,
+            38.889042
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.969761,
+            38.887937
+          ],
+          [
+            -76.969299,
+            38.888316
+          ],
+          [
+            -76.969164,
+            38.888213
+          ],
+          [
+            -76.969425,
+            38.887679
+          ],
+          [
+            -76.969761,
+            38.887937
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.970361,
+            38.887468
+          ],
+          [
+            -76.969854,
+            38.887867
+          ],
+          [
+            -76.969464,
+            38.88759
+          ],
+          [
+            -76.969755,
+            38.887016
+          ],
+          [
+            -76.970361,
+            38.887468
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.971075,
+            38.887112
+          ],
+          [
+            -76.970439,
+            38.887405
+          ],
+          [
+            -76.970085,
+            38.887124
+          ],
+          [
+            -76.970841,
+            38.886766
+          ],
+          [
+            -76.971075,
+            38.887112
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.970769,
+            38.886684
+          ],
+          [
+            -76.969986,
+            38.887042
+          ],
+          [
+            -76.969815,
+            38.886906
+          ],
+          [
+            -76.970019,
+            38.886468
+          ],
+          [
+            -76.970469,
+            38.886281
+          ],
+          [
+            -76.970769,
+            38.886684
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.971621,
+            38.887803
+          ],
+          [
+            -76.971261,
+            38.888024
+          ],
+          [
+            -76.97067,
+            38.887569
+          ],
+          [
+            -76.971255,
+            38.887304
+          ],
+          [
+            -76.971621,
+            38.887803
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.97263,
+            38.887492
+          ],
+          [
+            -76.971952,
+            38.887663
+          ],
+          [
+            -76.97154,
+            38.887187
+          ],
+          [
+            -76.972156,
+            38.886876
+          ],
+          [
+            -76.97263,
+            38.887492
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.972012,
+            38.886684
+          ],
+          [
+            -76.971405,
+            38.886948
+          ],
+          [
+            -76.970904,
+            38.886267
+          ],
+          [
+            -76.971729,
+            38.886267
+          ],
+          [
+            -76.972012,
+            38.886684
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.97154,
+            38.886056
+          ],
+          [
+            -76.970724,
+            38.886063
+          ],
+          [
+            -76.970484,
+            38.885723
+          ],
+          [
+            -76.971015,
+            38.88536
+          ],
+          [
+            -76.97154,
+            38.886056
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -26.7,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "RFK Campus Master Plan, DC Office of Planning (Figures 2.37 and 2.44)",
+      "url": "https://dcgov.app.box.com/file/2483635681656?s=pu6kjd93amfpaw2uk1post9he0sys0zp",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DC Office of Planning: RFK Campus Master Plan page",
+      "url": "https://planning.dc.gov/page/rfk-campus-master-plan-0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: where RFK and Hill East development stands (2026-12-08)",
+      "url": "https://dc.urbanturf.com/articles/blog/plans_approved_shovels_pending_where_rfk_and_hill_east_development_stands/25250",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "heightFt",
+      "stories",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Master plan concept, not a building proposal. Footprints follow the illustrative plan and each block is drawn at the maximum height the plan allows, so real buildings will likely be smaller and more varied. Unit, hotel and retail figures are approximate district targets. The story count is estimated from the height."
+}

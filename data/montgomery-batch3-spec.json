@@ -1,0 +1,1066 @@
+[
+  {
+    "jurisdiction": "montgomery",
+    "batch": 15,
+    "draft": true,
+    "id": "8000-wisconsin-ave",
+    "name": "8000 Wisconsin Ave (Artena Bethesda)",
+    "caseNumbers": [
+      "120190060",
+      "820190040"
+    ],
+    "address": "8000 Wisconsin Ave",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "proposed",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2019-07-18",
+        "note": "Planning Board approved the first plan"
+      },
+      {
+        "status": "proposed",
+        "date": "2026-08-27",
+        "note": "Updated design submitted for review; the applicant says it must reapply for the site plan"
+      }
+    ],
+    "dates": {},
+    "program": {
+      "residentialUnits": 441,
+      "retailSqFt": 20000
+    },
+    "heightFt": 199,
+    "stories": 20,
+    "masses": [
+      {
+        "name": "Base",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09577,
+              38.990628
+            ],
+            [
+              -77.095742,
+              38.990497
+            ],
+            [
+              -77.095717,
+              38.990459
+            ],
+            [
+              -77.09567,
+              38.990207
+            ],
+            [
+              -77.096328,
+              38.990123
+            ],
+            [
+              -77.096432,
+              38.990615
+            ],
+            [
+              -77.096093,
+              38.990658
+            ],
+            [
+              -77.096079,
+              38.990589
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 10.67,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.095772,
+              38.990626
+            ],
+            [
+              -77.09575,
+              38.990522
+            ],
+            [
+              -77.095721,
+              38.990462
+            ],
+            [
+              -77.095736,
+              38.990456
+            ],
+            [
+              -77.095686,
+              38.990231
+            ],
+            [
+              -77.095719,
+              38.990227
+            ],
+            [
+              -77.095714,
+              38.9902
+            ],
+            [
+              -77.095889,
+              38.990178
+            ],
+            [
+              -77.095895,
+              38.990207
+            ],
+            [
+              -77.095946,
+              38.9902
+            ],
+            [
+              -77.095975,
+              38.990339
+            ],
+            [
+              -77.095955,
+              38.990342
+            ],
+            [
+              -77.095961,
+              38.990372
+            ],
+            [
+              -77.096109,
+              38.990353
+            ],
+            [
+              -77.096098,
+              38.990299
+            ],
+            [
+              -77.096208,
+              38.990285
+            ],
+            [
+              -77.096191,
+              38.990205
+            ],
+            [
+              -77.096305,
+              38.990191
+            ],
+            [
+              -77.09635,
+              38.990321
+            ],
+            [
+              -77.096375,
+              38.990318
+            ],
+            [
+              -77.096396,
+              38.990419
+            ],
+            [
+              -77.096378,
+              38.990425
+            ],
+            [
+              -77.096418,
+              38.990615
+            ],
+            [
+              -77.096174,
+              38.990647
+            ],
+            [
+              -77.096155,
+              38.990558
+            ],
+            [
+              -77.096177,
+              38.990555
+            ],
+            [
+              -77.09617,
+              38.990523
+            ],
+            [
+              -77.095981,
+              38.990547
+            ],
+            [
+              -77.095989,
+              38.990598
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 60.66,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.096424,
+              38.99046
+            ],
+            [
+              -77.096457,
+              38.990605
+            ],
+            [
+              -77.096099,
+              38.99065
+            ],
+            [
+              -77.096083,
+              38.990572
+            ],
+            [
+              -77.095729,
+              38.990613
+            ],
+            [
+              -77.09565,
+              38.990235
+            ],
+            [
+              -77.096354,
+              38.990144
+            ],
+            [
+              -77.096424,
+              38.99046
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "other",
+        "title": "Design Advisory Panel submission, 8000 Wisconsin Avenue (August 2026)",
+        "url": "https://montgomeryplanning.org/wp-content/uploads/2026/09/260903-8000-Wisc-DAP-Submission-Package.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Aksoylu Properties (Artena Bethesda 8000, LLC)",
+      "architect": "Davis Carter Scott"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "status (approval lapsed or lapsing; new filing expected)",
+        "stories",
+        "program.retailSqFt (stated maximum)",
+        "masses (base height estimated)"
+      ]
+    },
+    "notes": "The 2019 approval was never built. The August 2026 submission keeps 441 apartments at 199 ft. Footprints are traced from its floor plans."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 15,
+    "draft": true,
+    "id": "8008-wisconsin-ave",
+    "name": "8008 Wisconsin Ave",
+    "caseNumbers": [
+      "120160050",
+      "12016005B",
+      "820160130"
+    ],
+    "address": "8008 Wisconsin Ave",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2016-09-16",
+        "note": "Planning Board approved the site plan"
+      },
+      {
+        "status": "approved",
+        "date": "2026-03-05",
+        "note": "Plan validity extended"
+      }
+    ],
+    "dates": {
+      "approved": "2016-09-16"
+    },
+    "program": {
+      "residentialUnits": 106,
+      "retailSqFt": 5793
+    },
+    "heightFt": 143,
+    "stories": 14,
+    "masses": [
+      {
+        "name": "Condominium tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.095809,
+              38.990848
+            ],
+            [
+              -77.095784,
+              38.990627
+            ],
+            [
+              -77.09599,
+              38.990601
+            ],
+            [
+              -77.096016,
+              38.990713
+            ],
+            [
+              -77.096182,
+              38.990692
+            ],
+            [
+              -77.096174,
+              38.990647
+            ],
+            [
+              -77.096391,
+              38.990619
+            ],
+            [
+              -77.096421,
+              38.990774
+            ],
+            [
+              -77.096178,
+              38.990813
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 43.59,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.096139,
+              38.990844
+            ],
+            [
+              -77.095786,
+              38.990888
+            ],
+            [
+              -77.095729,
+              38.990613
+            ],
+            [
+              -77.096083,
+              38.990572
+            ],
+            [
+              -77.096099,
+              38.99065
+            ],
+            [
+              -77.096457,
+              38.990605
+            ],
+            [
+              -77.096488,
+              38.990744
+            ],
+            [
+              -77.096431,
+              38.990807
+            ],
+            [
+              -77.096139,
+              38.990844
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution extending Preliminary Plan 12016005B",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/03/8008-Wisconsin-Avenue-Preliminary-Plan-Amendment-No.-12016005B-MCPB-No.-26-13.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, Preliminary Plan Amendment 12016005A",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/07/8008-Wisconsin-12016005A-Final_EHM.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "High-rise condo on Wisconsin clears Planning Board (143 ft)",
+        "url": "https://bethesdamagazine.com/2016/09/09/high-rise-condo-on-wisconsin-clears-planning-board/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Toll Brothers"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "heightFt (from 2016 press)",
+        "masses (outline taken from the neighbouring project's site drawing, one height)",
+        "status (preliminary plan validity runs to 2026-12-31)"
+      ]
+    },
+    "notes": "The extended preliminary plan expires on 31 December 2026 unless a plat is recorded or it is extended again. Check early in 2027."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 15,
+    "draft": true,
+    "id": "washington-episcopal-senior-apartments",
+    "name": "Washington Episcopal School senior apartments",
+    "caseNumbers": [
+      "120150160",
+      "12015016B",
+      "820150080"
+    ],
+    "address": "5600 Little Falls Pkwy",
+    "neighborhood": "Westbard",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2016-09-29",
+        "note": "Planning Board approved the preliminary and site plans"
+      },
+      {
+        "status": "approved",
+        "date": "2026-07-23",
+        "note": "Preliminary plan amendment approved after the earlier one expired"
+      }
+    ],
+    "dates": {
+      "approved": "2026-07-23"
+    },
+    "program": {
+      "residentialUnits": 121
+    },
+    "heightFt": 97,
+    "stories": 8,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -77.102357,
+              38.964917
+            ],
+            [
+              -77.102802,
+              38.96537
+            ],
+            [
+              -77.102693,
+              38.965439
+            ],
+            [
+              -77.102676,
+              38.965411
+            ],
+            [
+              -77.102616,
+              38.965448
+            ],
+            [
+              -77.10257,
+              38.965411
+            ],
+            [
+              -77.102514,
+              38.965395
+            ],
+            [
+              -77.102452,
+              38.965387
+            ],
+            [
+              -77.102385,
+              38.965391
+            ],
+            [
+              -77.102327,
+              38.965403
+            ],
+            [
+              -77.102297,
+              38.96542
+            ],
+            [
+              -77.102251,
+              38.965368
+            ],
+            [
+              -77.102414,
+              38.965279
+            ],
+            [
+              -77.102313,
+              38.965174
+            ],
+            [
+              -77.102212,
+              38.965235
+            ],
+            [
+              -77.102173,
+              38.965258
+            ],
+            [
+              -77.102088,
+              38.965311
+            ],
+            [
+              -77.102001,
+              38.965222
+            ],
+            [
+              -77.102018,
+              38.965209
+            ],
+            [
+              -77.101999,
+              38.96519
+            ],
+            [
+              -77.101981,
+              38.965199
+            ],
+            [
+              -77.101945,
+              38.96516
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 29.57,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, Washington Episcopal Day School (2016)",
+        "url": "https://www.montgomeryplanningboard.org/agenda/2016/documents/160916_WashingtonEpiscopalReport_Final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution, preliminary plan amendment (2026)",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/08/Washington-Episcopal-Day-School-Prelim-Plan-26-66.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Sheridan Development"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (traced from a small site-plan figure, one height)",
+        "credits.developer (contract purchaser)",
+        "address"
+      ]
+    },
+    "notes": "Age-restricted apartments on a new lot of the school campus. Design is from the 2016 site plan."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 15,
+    "draft": true,
+    "id": "4725-cheltenham-drive",
+    "name": "4725 Cheltenham Drive (The Dax)",
+    "caseNumbers": [
+      "820220060",
+      "32020006A"
+    ],
+    "address": "4725 Cheltenham Drive",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2022-02-17",
+        "note": "Planning Board approved the site plan"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-06-01",
+        "note": "Reported well advanced"
+      }
+    ],
+    "dates": {
+      "approved": "2022-02-17"
+    },
+    "program": {
+      "residentialUnits": 110,
+      "parkingSpaces": 0
+    },
+    "heightFt": 90,
+    "stories": 9,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -77.094621,
+              38.98869
+            ],
+            [
+              -77.094479,
+              38.988707
+            ],
+            [
+              -77.094472,
+              38.98867
+            ],
+            [
+              -77.094279,
+              38.988694
+            ],
+            [
+              -77.094225,
+              38.988441
+            ],
+            [
+              -77.094558,
+              38.988406
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 27.43,
+        "use": "mixed",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094211,
+              38.98844
+            ],
+            [
+              -77.094561,
+              38.988406
+            ],
+            [
+              -77.094621,
+              38.988689
+            ],
+            [
+              -77.094274,
+              38.988734
+            ],
+            [
+              -77.094211,
+              38.98844
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, 4725 Cheltenham Drive",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2022/02/32020006A-820220060-4725-Cheltenham-Drive-staff-report.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf pipeline: The Dax",
+        "url": "https://dc.urbanturf.com/pipeline/1122/The_Dax",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Community Three",
+      "architect": "Eric Colbert & Associates"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "status (may be finished by now)",
+        "statusHistory (construction date is the listing's update month)",
+        "stories",
+        "masses (one block to the full height)"
+      ]
+    },
+    "notes": "A marketing listing said delivery in December 2026, so it may be finished soon."
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 15,
+    "draft": true,
+    "id": "blairs-f2-g",
+    "name": "The Blairs, Blocks F2/G (Pearl 2)",
+    "caseNumbers": [
+      "820140170"
+    ],
+    "address": "Blair Mill Road & High Park Lane",
+    "neighborhood": "Downtown Silver Spring",
+    "kind": "new",
+    "status": "proposed",
+    "statusHistory": [
+      {
+        "status": "proposed",
+        "date": "2026-07-23",
+        "note": "Revised design reviewed by the Design Advisory Panel"
+      }
+    ],
+    "dates": {},
+    "program": {
+      "residentialUnits": 350
+    },
+    "heightFt": 79,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -77.033938,
+              38.990596
+            ],
+            [
+              -77.033841,
+              38.990675
+            ],
+            [
+              -77.033763,
+              38.990702
+            ],
+            [
+              -77.033692,
+              38.990773
+            ],
+            [
+              -77.033676,
+              38.990774
+            ],
+            [
+              -77.033627,
+              38.990823
+            ],
+            [
+              -77.033568,
+              38.99087
+            ],
+            [
+              -77.033567,
+              38.990912
+            ],
+            [
+              -77.033417,
+              38.990897
+            ],
+            [
+              -77.033293,
+              38.990887
+            ],
+            [
+              -77.033127,
+              38.990871
+            ],
+            [
+              -77.033021,
+              38.990853
+            ],
+            [
+              -77.033025,
+              38.990766
+            ],
+            [
+              -77.03307,
+              38.990768
+            ],
+            [
+              -77.03306,
+              38.990705
+            ],
+            [
+              -77.032934,
+              38.990717
+            ],
+            [
+              -77.032937,
+              38.990734
+            ],
+            [
+              -77.032297,
+              38.990795
+            ],
+            [
+              -77.032287,
+              38.990734
+            ],
+            [
+              -77.032335,
+              38.990723
+            ],
+            [
+              -77.032323,
+              38.990648
+            ],
+            [
+              -77.032301,
+              38.990637
+            ],
+            [
+              -77.032272,
+              38.990449
+            ],
+            [
+              -77.032214,
+              38.990454
+            ],
+            [
+              -77.032215,
+              38.990461
+            ],
+            [
+              -77.031962,
+              38.990485
+            ],
+            [
+              -77.031946,
+              38.990382
+            ],
+            [
+              -77.031924,
+              38.99038
+            ],
+            [
+              -77.031912,
+              38.990305
+            ],
+            [
+              -77.03235,
+              38.990256
+            ],
+            [
+              -77.032352,
+              38.990269
+            ],
+            [
+              -77.032374,
+              38.990267
+            ],
+            [
+              -77.032369,
+              38.990232
+            ],
+            [
+              -77.032975,
+              38.990174
+            ],
+            [
+              -77.03298,
+              38.990209
+            ],
+            [
+              -77.033247,
+              38.990177
+            ],
+            [
+              -77.033423,
+              38.990205
+            ],
+            [
+              -77.033431,
+              38.990253
+            ],
+            [
+              -77.033455,
+              38.990253
+            ],
+            [
+              -77.033467,
+              38.990328
+            ],
+            [
+              -77.033456,
+              38.990342
+            ],
+            [
+              -77.033142,
+              38.990372
+            ],
+            [
+              -77.033187,
+              38.990661
+            ],
+            [
+              -77.033178,
+              38.990675
+            ],
+            [
+              -77.033377,
+              38.990694
+            ],
+            [
+              -77.033486,
+              38.990709
+            ],
+            [
+              -77.033577,
+              38.990611
+            ],
+            [
+              -77.033659,
+              38.990559
+            ],
+            [
+              -77.033686,
+              38.990524
+            ],
+            [
+              -77.033766,
+              38.990459
+            ],
+            [
+              -77.033847,
+              38.990509
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 24.08,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Garage",
+        "footprint": {
+          "$trace": [
+            [
+              -77.033043,
+              38.990609
+            ],
+            [
+              -77.03244,
+              38.990666
+            ],
+            [
+              -77.032388,
+              38.990334
+            ],
+            [
+              -77.032991,
+              38.990277
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.46,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Fitness pavilion",
+        "footprint": {
+          "$trace": [
+            [
+              -77.033682,
+              38.990448
+            ],
+            [
+              -77.033605,
+              38.990496
+            ],
+            [
+              -77.033461,
+              38.990374
+            ],
+            [
+              -77.033539,
+              38.990325
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 4.27,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "other",
+        "title": "Design Advisory Panel submission, Blairs F2/G (July 2026)",
+        "url": "https://montgomeryplanning.org/wp-content/uploads/2026/07/ITEM1B1.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Design Advisory Panel meeting notes",
+        "url": "https://montgomeryplanning.org/wp-content/uploads/2026/08/DAP-Mtg-notes-item-1-1.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "The Tower Companies",
+      "architect": "Design Collective"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "program.residentialUnits (approximate)",
+        "caseNumbers (earlier approval being amended)",
+        "masses (one height for wings that step from 5 to 7 stories)",
+        "footprint placement (fitted to street edges)"
+      ]
+    },
+    "notes": "A pre-application: one 5 to 7 story building replacing two approved high-rises. Amendment applications had not been filed."
+  }
+]

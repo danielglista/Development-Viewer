@@ -72,7 +72,8 @@ There is no backend server. The deployed site is static files plus API calls fro
   /shared                zod schema
 /pipeline
   build.ts               validate + merge → public/projects.json (+ GLBs in Phase 3)
-  tiles.ts               building footprints → public/tiles, public/site-buildings.json
+  tiles.ts               building footprints → public/tiles, public/site-buildings.json; skipped when nothing changed
+  elevation.ts           ground elevation for the draft scripts; answers saved in data/cache/elevation.json
 /data
   /pdfs                  local staff reports (gitignored)
   /projects              reviewed source-of-truth JSON, one file per project

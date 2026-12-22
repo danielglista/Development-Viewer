@@ -1,0 +1,1453 @@
+[
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "8250-greensboro-drive",
+  "name": "8250 Greensboro Drive apartments",
+  "caseNumbers": [
+   "RZ-2025-PR-00004",
+   "FDP-2025-PR-00004"
+  ],
+  "address": "8250 Greensboro Dr",
+  "neighborhood": "Tysons (Greensboro Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-11-17",
+    "note": "Board of Supervisors approved the rezoning, 9-0"
+   }
+  ],
+  "dates": {
+   "approved": "2026-11-17"
+  },
+  "program": {
+   "residentialUnits": 652
+  },
+  "heightFt": 260,
+  "stories": 24,
+  "masses": [
+   {
+    "name": "Phase 1 tower (Greensboro Drive)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.230474,
+       38.923274
+      ],
+      [
+       -77.230104,
+       38.923497
+      ],
+      [
+       -77.229913,
+       38.923179
+      ],
+      [
+       -77.230283,
+       38.922957
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 79.25,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Phase 2 tower (Summit Street)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.22985,
+       38.923655
+      ],
+      [
+       -77.229479,
+       38.923877
+      ],
+      [
+       -77.229289,
+       38.92356
+      ],
+      [
+       -77.229659,
+       38.923338
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 79.25,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.2291436642777,
+      38.9232863879309
+     ],
+     [
+      -77.2291471788387,
+      38.9232864259392
+     ],
+     [
+      -77.2301455661011,
+      38.922687613552
+     ],
+     [
+      -77.2301562069316,
+      38.9226822366063
+     ],
+     [
+      -77.230222302434,
+      38.9227213943352
+     ],
+     [
+      -77.2302848348606,
+      38.9227632594925
+     ],
+     [
+      -77.2303438042123,
+      38.9228078320839
+     ],
+     [
+      -77.2304027747903,
+      38.9228524046576
+     ],
+     [
+      -77.230406240723,
+      38.9228551880685
+     ],
+     [
+      -77.230409706656,
+      38.9228579714793
+     ],
+     [
+      -77.2304131725893,
+      38.92286075489
+     ],
+     [
+      -77.2304201044565,
+      38.9228663217111
+     ],
+     [
+      -77.2304409000649,
+      38.9228830221719
+     ],
+     [
+      -77.2304478319366,
+      38.9228885889914
+     ],
+     [
+      -77.230465112999,
+      38.9229052523791
+     ],
+     [
+      -77.2304720448746,
+      38.922910819197
+     ],
+     [
+      -77.2304858600245,
+      38.922924698272
+     ],
+     [
+      -77.2305134903404,
+      38.9229524564168
+     ],
+     [
+      -77.2305273541094,
+      38.9229635900465
+     ],
+     [
+      -77.2305377033363,
+      38.9229746857078
+     ],
+     [
+      -77.2305481011687,
+      38.9229830359281
+     ],
+     [
+      -77.2306826900439,
+      38.9231245339877
+     ],
+     [
+      -77.230586727873,
+      38.9231839086479
+     ],
+     [
+      -77.2305674054297,
+      38.9232825546616
+     ],
+     [
+      -77.230148164577,
+      38.9235334007489
+     ],
+     [
+      -77.2302034254378,
+      38.9235889171817
+     ],
+     [
+      -77.2301654112523,
+      38.9237505183429
+     ],
+     [
+      -77.2297745759766,
+      38.9239851942621
+     ],
+     [
+      -77.2293258019613,
+      38.923521765489
+     ],
+     [
+      -77.2293435694191,
+      38.923510973745
+     ],
+     [
+      -77.2293124734202,
+      38.9234804318866
+     ],
+     [
+      -77.2293337554397,
+      38.9234696781473
+     ],
+     [
+      -77.2293234063277,
+      38.9234585823814
+     ],
+     [
+      -77.2293340959832,
+      38.9234504600719
+     ],
+     [
+      -77.2292719527237,
+      38.9233866309012
+     ],
+     [
+      -77.2291995091733,
+      38.9233089595793
+     ],
+     [
+      -77.2291782260282,
+      38.9233197132823
+     ],
+     [
+      -77.2291436642777,
+      38.9232863879309
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2025-PR-00004",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-PR-00004%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "staff_report",
+    "title": "Fairfax County Board of Supervisors summary, November 17, 2026 (item 37)",
+    "url": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/Assets/11-17-26%20FINAL%20Summary.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Patch: 652 apartments, skybridge proposed for Tysons as supervisors weigh rezoning",
+    "url": "https://patch.com/virginia/mclean/652-apartments-skybridge-proposed-tysons-fairfax-supervisors-weigh-rezoning",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Onelife Fitness building in Tysons could be redeveloped with high-rise housing",
+    "url": "https://www.ffxnow.com/2025/03/05/onelife-fitness-building-in-tysons-could-be-redeveloped-with-high-rise-housing/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Paradigm Companies"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from 24 stories)",
+    "stories (24 reported in November 2026; the 2025 filing had 23 and 22)",
+    "masses (tower shapes and positions are placeholders)"
+   ]
+  },
+  "notes": "Two residential towers with up to 652 apartments on the Onelife Fitness site, built in two phases over a shared garage, with a rooftop skybridge and park space between. The county zoning layer still showed the case at Planning Commission action; the Board summary records the approval. No construction date found."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "kingstowne-office-conversion",
+  "name": "Kingstowne Towne Center office conversion",
+  "caseNumbers": [
+   "PCA-84-L-020-29",
+   "CDPA-84-L-020-10"
+  ],
+  "address": "5971 Kingstowne Village Pkwy",
+  "neighborhood": "Kingstowne",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-09-15",
+    "note": "Board of Supervisors unanimously approved the change"
+   }
+  ],
+  "dates": {
+   "approved": "2026-09-15"
+  },
+  "program": {
+   "residentialUnits": 280
+  },
+  "heightFt": 105,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Office building as converted (existing outline, height estimated)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.141342,
+       38.771204
+      ],
+      [
+       -77.141175,
+       38.771083
+      ],
+      [
+       -77.141213,
+       38.771062
+      ],
+      [
+       -77.141071,
+       38.770906
+      ],
+      [
+       -77.141441,
+       38.7707
+      ],
+      [
+       -77.141854,
+       38.771154
+      ],
+      [
+       -77.141484,
+       38.77136
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 32,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Five-story addition on the garage",
+    "footprint": {
+     "$trace": [
+      [
+       -77.142078,
+       38.770907
+      ],
+      [
+       -77.141809,
+       38.771046
+      ],
+      [
+       -77.14151,
+       38.770687
+      ],
+      [
+       -77.142048,
+       38.770359
+      ],
+      [
+       -77.142168,
+       38.770488
+      ]
+     ]
+    },
+    "baseM": 13.6,
+    "topM": 28.8,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.141342,
+      38.771204
+     ],
+     [
+      -77.141175,
+      38.771083
+     ],
+     [
+      -77.141213,
+      38.771062
+     ],
+     [
+      -77.141071,
+      38.770906
+     ],
+     [
+      -77.141441,
+      38.7707
+     ],
+     [
+      -77.141854,
+      38.771154
+     ],
+     [
+      -77.141484,
+      38.77136
+     ],
+     [
+      -77.141342,
+      38.771204
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application PCA-84-L-020-29",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-84-L-020-29%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Second plan to add housing at Kingstowne Towne Center gets green light",
+    "url": "https://www.ffxnow.com/2026/09/17/second-plan-to-add-housing-at-kingstowne-towne-center-gets-green-light/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Public hearing planned on replacement of Kingstowne office building with housing",
+    "url": "https://www.ffxnow.com/2026/09/01/public-hearing-planned-on-replacement-of-kingstowne-office-building-with-housing/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "BXP"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from nine stories)",
+    "masses (addition outline is inset from the county garage footprint; its height is estimated)",
+    "status date (the county layer shows December 2, 2026)"
+   ]
+  },
+  "notes": "The nine-story office building becomes 120 apartments (phase 1), then a five-story addition on the existing three-story garage adds 160 (phase 2). The 2025 filing had 286 units. The garage stays. No construction date found."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "metrowest-building-18",
+  "name": "MetroWest Building 18",
+  "caseNumbers": [
+   "PCA-2003-PR-022-04"
+  ],
+  "address": "Sprague Ave and Royal Victoria Dr",
+  "neighborhood": "MetroWest (Vienna Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-10-13",
+    "note": "Board of Supervisors unanimously approved the revised plan"
+   }
+  ],
+  "dates": {
+   "approved": "2026-10-13"
+  },
+  "program": {
+   "residentialUnits": 269
+  },
+  "heightFt": 114,
+  "stories": 10,
+  "masses": [
+   {
+    "name": "Apartment building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.272454,
+       38.875045
+      ],
+      [
+       -77.271573,
+       38.875163
+      ],
+      [
+       -77.271642,
+       38.874936
+      ],
+      [
+       -77.27188,
+       38.874382
+      ],
+      [
+       -77.272117,
+       38.874411
+      ],
+      [
+       -77.272444,
+       38.874382
+      ],
+      [
+       -77.272622,
+       38.874629
+      ],
+      [
+       -77.272325,
+       38.874718
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 34.75,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.2715337068767,
+      38.8750730732891
+     ],
+     [
+      -77.2715337538784,
+      38.8750703277983
+     ],
+     [
+      -77.2715373601033,
+      38.8750648735579
+     ],
+     [
+      -77.2715374071049,
+      38.8750621280671
+     ],
+     [
+      -77.2715409663276,
+      38.8750594193174
+     ],
+     [
+      -77.2715445725514,
+      38.8750539650767
+     ],
+     [
+      -77.2715481317734,
+      38.8750512563267
+     ],
+     [
+      -77.2715516439941,
+      38.8750512930674
+     ],
+     [
+      -77.2715587154363,
+      38.8750486210576
+     ],
+     [
+      -77.2715622276568,
+      38.8750486577979
+     ],
+     [
+      -77.2715657398774,
+      38.8750486945381
+     ],
+     [
+      -77.2715692520979,
+      38.8750487312782
+     ],
+     [
+      -77.2715728113187,
+      38.8750460225275
+     ],
+     [
+      -77.2715763705393,
+      38.8750433137766
+     ],
+     [
+      -77.2715764175395,
+      38.8750405682858
+     ],
+     [
+      -77.2718161306762,
+      38.8743758009178
+     ],
+     [
+      -77.2717990866404,
+      38.8743454168485
+     ],
+     [
+      -77.2718026928087,
+      38.874339962599
+     ],
+     [
+      -77.2718062989764,
+      38.8743345083493
+     ],
+     [
+      -77.2718134173291,
+      38.8743290908324
+     ],
+     [
+      -77.2718205356807,
+      38.874323673315
+     ],
+     [
+      -77.2718276070411,
+      38.8743210012885
+     ],
+     [
+      -77.271834678401,
+      38.8743183292616
+     ],
+     [
+      -77.2718417497604,
+      38.8743156572343
+     ],
+     [
+      -77.2718522863149,
+      38.8743157674296
+     ],
+     [
+      -77.2718627758807,
+      38.8743186231153
+     ],
+     [
+      -77.2718698002507,
+      38.8743186965776
+     ],
+     [
+      -77.2718801018654,
+      38.8743325342273
+     ],
+     [
+      -77.271876401727,
+      38.8743434794619
+     ],
+     [
+      -77.2719533879126,
+      38.8743607604643
+     ],
+     [
+      -77.2719641124134,
+      38.8743498886839
+     ],
+     [
+      -77.2719641593982,
+      38.8743471431925
+     ],
+     [
+      -77.2719676715846,
+      38.8743471799207
+     ],
+     [
+      -77.2719712307556,
+      38.8743444711574
+     ],
+     [
+      -77.2719747429419,
+      38.8743445078854
+     ],
+     [
+      -77.2719782551282,
+      38.8743445446133
+     ],
+     [
+      -77.2719817673145,
+      38.874344581341
+     ],
+     [
+      -77.2719852795008,
+      38.8743446180687
+     ],
+     [
+      -77.2719852325168,
+      38.8743473635601
+     ],
+     [
+      -77.2719887447032,
+      38.8743474002877
+     ],
+     [
+      -77.2719922099059,
+      38.8743501825066
+     ],
+     [
+      -77.2719920219708,
+      38.8743611644722
+     ],
+     [
+      -77.2720584716393,
+      38.8743783352228
+     ],
+     [
+      -77.2721284346807,
+      38.8743955426712
+     ],
+     [
+      -77.2721320878049,
+      38.8743873429201
+     ],
+     [
+      -77.27213569395,
+      38.8743818886605
+     ],
+     [
+      -77.2721393000945,
+      38.8743764344006
+     ],
+     [
+      -77.2721463714484,
+      38.874373762355
+     ],
+     [
+      -77.2721534897792,
+      38.8743683448175
+     ],
+     [
+      -77.2721605611317,
+      38.874365672771
+     ],
+     [
+      -77.2721676324836,
+      38.8743630007241
+     ],
+     [
+      -77.2721781690455,
+      38.8743631108901
+     ],
+     [
+      -77.2721851934201,
+      38.8743631843336
+     ],
+     [
+      -77.2721922647709,
+      38.8743605122852
+     ],
+     [
+      -77.2721992421694,
+      38.8743633312193
+     ],
+     [
+      -77.272209731756,
+      38.874366186874
+     ],
+     [
+      -77.2722375004352,
+      38.8743856990784
+     ],
+     [
+      -77.2722902302347,
+      38.8743835043763
+     ],
+     [
+      -77.2723465661597,
+      38.8743758553843
+     ],
+     [
+      -77.2723994368533,
+      38.8743654241585
+     ],
+     [
+      -77.2724523544976,
+      38.8743522474173
+     ],
+     [
+      -77.2724668259359,
+      38.8743276848466
+     ],
+     [
+      -77.272477362493,
+      38.8743277949858
+     ],
+     [
+      -77.2724844338294,
+      38.8743251229198
+     ],
+     [
+      -77.2724914582006,
+      38.8743251963449
+     ],
+     [
+      -77.2725019477933,
+      38.8743280519735
+     ],
+     [
+      -77.2725089252008,
+      38.8743308708893
+     ],
+     [
+      -77.2725159026089,
+      38.8743336898047
+     ],
+     [
+      -77.2725228800175,
+      38.8743365087196
+     ],
+     [
+      -77.2725298104636,
+      38.8743420731257
+     ],
+     [
+      -77.2725332287239,
+      38.8743476008203
+     ],
+     [
+      -77.2728474303556,
+      38.8748726221216
+     ],
+     [
+      -77.2728508486657,
+      38.8748781498061
+     ],
+     [
+      -77.2728542200251,
+      38.874886422982
+     ],
+     [
+      -77.2728541261228,
+      38.8748919139647
+     ],
+     [
+      -77.2728504730555,
+      38.8749001137372
+     ],
+     [
+      -77.2728468669387,
+      38.8749055680181
+     ],
+     [
+      -77.2728432138697,
+      38.8749137677903
+     ],
+     [
+      -77.2728396077517,
+      38.874919222071
+     ],
+     [
+      -77.27283253637,
+      38.8749218941581
+     ],
+     [
+      -77.2728254180355,
+      38.874927311736
+     ],
+     [
+      -77.2727229064079,
+      38.8749646841976
+     ],
+     [
+      -77.2727123228002,
+      38.8749673195718
+     ],
+     [
+      -77.2727017391917,
+      38.874969954945
+     ],
+     [
+      -77.2726912025399,
+      38.8749698448259
+     ],
+     [
+      -77.2726771525185,
+      38.874969697987
+     ],
+     [
+      -77.2726666628252,
+      38.8749668423745
+     ],
+     [
+      -77.2726596853496,
+      38.8749640234685
+     ],
+     [
+      -77.2726492426168,
+      38.8749584223632
+     ],
+     [
+      -77.272642312102,
+      38.874952857965
+     ],
+     [
+      -77.2726354285478,
+      38.8749445480751
+     ],
+     [
+      -77.2726284980355,
+      38.874938983676
+     ],
+     [
+      -77.2725012129074,
+      38.8749870809477
+     ],
+     [
+      -77.2725045842317,
+      38.8749953541334
+     ],
+     [
+      -77.2725079555567,
+      38.8750036273189
+     ],
+     [
+      -77.2725078146633,
+      38.8750118637924
+     ],
+     [
+      -77.2725076737699,
+      38.8750201002659
+     ],
+     [
+      -77.2725040206563,
+      38.8750283000273
+     ],
+     [
+      -77.272500367542,
+      38.8750364997886
+     ],
+     [
+      -77.2724932022059,
+      38.8750446628374
+     ],
+     [
+      -77.2724860838337,
+      38.8750500803945
+     ],
+     [
+      -77.2724754532389,
+      38.8750554612384
+     ],
+     [
+      -77.2724648696087,
+      38.8750580965902
+     ],
+     [
+      -77.2724153697321,
+      38.8750768010317
+     ],
+     [
+      -77.2723624045766,
+      38.8750927232449
+     ],
+     [
+      -77.272305974146,
+      38.8751058632251
+     ],
+     [
+      -77.2722495906691,
+      38.8751162576872
+     ],
+     [
+      -77.2722495436947,
+      38.8751190031782
+     ],
+     [
+      -77.2722460314704,
+      38.8751189664585
+     ],
+     [
+      -77.272242519246,
+      38.8751189297386
+     ],
+     [
+      -77.2722425662207,
+      38.8751161842476
+     ],
+     [
+      -77.2722390539965,
+      38.8751161475276
+     ],
+     [
+      -77.2722391009713,
+      38.8751134020366
+     ],
+     [
+      -77.2722288461505,
+      38.8750968189302
+     ],
+     [
+      -77.2719752601602,
+      38.8751353571451
+     ],
+     [
+      -77.2717182098024,
+      38.8751711134987
+     ],
+     [
+      -77.2717179278336,
+      38.8751875864431
+     ],
+     [
+      -77.2717144156062,
+      38.8751875497074
+     ],
+     [
+      -77.2717143686112,
+      38.8751902951982
+     ],
+     [
+      -77.2717143216163,
+      38.8751930406889
+     ],
+     [
+      -77.2717108093886,
+      38.8751930039531
+     ],
+     [
+      -77.2717072501657,
+      38.8751957127079
+     ],
+     [
+      -77.2717037379379,
+      38.8751956759719
+     ],
+     [
+      -77.2715382402193,
+      38.875218658678
+     ],
+     [
+      -77.2715312157616,
+      38.8752185851958
+     ],
+     [
+      -77.2715241901516,
+      38.8752185117012
+     ],
+     [
+      -77.2715137004677,
+      38.8752156559859
+     ],
+     [
+      -77.2715067230132,
+      38.8752128370116
+     ],
+     [
+      -77.2714997455593,
+      38.8752100180369
+     ],
+     [
+      -77.2714928151094,
+      38.8752044535712
+     ],
+     [
+      -77.2714893968884,
+      38.8751989258476
+     ],
+     [
+      -77.2714824664403,
+      38.8751933613812
+     ],
+     [
+      -77.2714825604479,
+      38.8751878704
+     ],
+     [
+      -77.2714791422285,
+      38.875182342676
+     ],
+     [
+      -77.2714792832403,
+      38.8751741062041
+     ],
+     [
+      -77.2714830304859,
+      38.8751604154935
+     ],
+     [
+      -77.2714867307265,
+      38.8751494702735
+     ],
+     [
+      -77.2714939902096,
+      38.8751358154043
+     ],
+     [
+      -77.2715012026714,
+      38.8751249069259
+     ],
+     [
+      -77.2715337068767,
+      38.8750730732891
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application PCA-2003-PR-022-04",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2003-PR-022-04%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Approved revisions to planned apartment building could bring more retail to MetroWest",
+    "url": "https://www.ffxnow.com/2026/10/16/approved-revisions-to-planned-apartment-building-could-bring-more-retail-to-metrowest/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: New MetroWest developer seeks revisions to apartment plan",
+    "url": "https://www.ffxnow.com/2025/12/22/with-condos-under-construction-new-metrowest-developer-seeks-revisions-to-apartment-plan/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Peterson Companies"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "stories (10 comes from the December 2025 filing)",
+    "masses (outline is a placeholder filling the block)"
+   ]
+  },
+  "notes": "269 rental apartments, 27 of them affordable, with ground-floor retail and a child care center over a below-grade garage. Replaces a 2022 approval for 244 units and 105 feet. No construction date found."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "columbia-crossroads",
+  "name": "Columbia Crossroads",
+  "caseNumbers": [],
+  "address": "5831 Columbia Pike",
+  "neighborhood": "Bailey's Crossroads",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-12-08",
+    "note": "Board of Supervisors approved the plan amendments, 10-0"
+   }
+  ],
+  "dates": {
+   "approved": "2026-12-08"
+  },
+  "program": {
+   "residentialUnits": 160,
+   "parkingSpaces": 182
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartments",
+    "footprint": {
+     "$trace": [
+      [
+       -77.1324,
+       38.848863
+      ],
+      [
+       -77.131675,
+       38.84915
+      ],
+      [
+       -77.1312,
+       38.8484
+      ],
+      [
+       -77.1315,
+       38.848263
+      ],
+      [
+       -77.1318,
+       38.848775
+      ],
+      [
+       -77.132225,
+       38.8486
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 22.86,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.131601,
+      38.849243
+     ],
+     [
+      -77.131021,
+      38.84841
+     ],
+     [
+      -77.130918,
+      38.848262
+     ],
+     [
+      -77.131442,
+      38.848026
+     ],
+     [
+      -77.131789,
+      38.847873
+     ],
+     [
+      -77.131881,
+      38.847996
+     ],
+     [
+      -77.13254,
+      38.848879
+     ],
+     [
+      -77.132386,
+      38.849023
+     ],
+     [
+      -77.131989,
+      38.849197
+     ],
+     [
+      -77.131614,
+      38.849261
+     ],
+     [
+      -77.131601,
+      38.849243
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: County board approves Bailey’s Crossroads affordable housing project, grants tax break",
+    "url": "https://www.ffxnow.com/2026/12/15/county-board-approves-baileys-crossroads-affordable-housing-project-grants-tax-break/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Annandale Today: Supervisors approve Columbia Crossroads",
+    "url": "https://annandaletoday.com/supervisors-approve-columbia-crossroads/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "NHP Foundation"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from seven stories)",
+    "masses (shape and position on the parcel are placeholders)",
+    "caseNumbers (not found)"
+   ]
+  },
+  "notes": "All 160 apartments are for households at or below 60% of area median income, with 6,000 square feet of community space and 182 structured parking spaces, on county housing authority land leased for 99 years. Construction is expected to start in early 2028."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "astoria-of-mclean",
+  "name": "Astoria of McLean",
+  "caseNumbers": [
+   "RZ-2022-DR-00028"
+  ],
+  "address": "6858 Old Dominion Dr",
+  "neighborhood": "McLean",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-10-24",
+    "note": "Board of Supervisors unanimously approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2023-10-24"
+  },
+  "program": {
+   "residentialUnits": 130,
+   "retailSqFt": 3109,
+   "officeSqFt": 1692
+  },
+  "heightFt": 92,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Seven-story section",
+    "footprint": {
+     "$trace": [
+      [
+       -77.182348,
+       38.935978
+      ],
+      [
+       -77.181947,
+       38.936316
+      ],
+      [
+       -77.18161,
+       38.936052
+      ],
+      [
+       -77.181779,
+       38.935883
+      ],
+      [
+       -77.181947,
+       38.93601
+      ],
+      [
+       -77.182158,
+       38.93583
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 28.04,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Six-story section (Elm Street)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.181652,
+       38.936632
+      ],
+      [
+       -77.181378,
+       38.936875
+      ],
+      [
+       -77.181135,
+       38.936695
+      ],
+      [
+       -77.181483,
+       38.9364
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 24,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.1813883419363,
+      38.9359354745206
+     ],
+     [
+      -77.1817813199914,
+      38.9355966347149
+     ],
+     [
+      -77.181938138493,
+      38.9356725348002
+     ],
+     [
+      -77.1822378168129,
+      38.9358186858744
+     ],
+     [
+      -77.1825444773566,
+      38.9359676613069
+     ],
+     [
+      -77.1820513600893,
+      38.9363987439481
+     ],
+     [
+      -77.1814116900621,
+      38.936959987345
+     ],
+     [
+      -77.1810125416884,
+      38.9366781643037
+     ],
+     [
+      -77.1816626075225,
+      38.9361252775644
+     ],
+     [
+      -77.1815237668796,
+      38.9360276109911
+     ],
+     [
+      -77.1814647160318,
+      38.9359885048862
+     ],
+     [
+      -77.1813883419363,
+      38.9359354745206
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2022-DR-00028",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2022-DR-00028%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Mixed-use development that will break up McLean superblock advances",
+    "url": "https://www.ffxnow.com/2023/10/23/mixed-use-development-that-will-break-up-mclean-superblock-advances/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: County board approves first projects under McLean downtown revitalization plan",
+    "url": "https://www.ffxnow.com/2023/10/30/county-board-approves-first-projects-under-mclean-downtown-revitalization-plan/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "JAG Partners"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status (no construction news found after the 2023 approval)",
+    "masses (shapes and positions are placeholders)"
+   ]
+  },
+  "notes": "130 homes (rental or condo not decided at approval) with ground-floor retail and office, replacing two office buildings and the Moby Dick restaurant."
+ }
+]

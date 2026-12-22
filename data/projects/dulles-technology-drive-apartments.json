@@ -1,0 +1,364 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "dulles-technology-drive-apartments",
+  "name": "13595 Dulles Technology Drive apartments",
+  "caseNumbers": [
+    "RZ-2022-DR-00029"
+  ],
+  "address": "13595 Dulles Technology Dr",
+  "neighborhood": "McNair (Innovation Center Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-09-25",
+      "note": "Board of Supervisors approved the rezoning (county record date)"
+    }
+  ],
+  "dates": {
+    "approved": "2023-09-25"
+  },
+  "program": {
+    "residentialUnits": 348
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Apartment building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.41709,
+              38.95298
+            ],
+            [
+              -77.41662,
+              38.95339
+            ],
+            [
+              -77.41586,
+              38.95313
+            ],
+            [
+              -77.41657,
+              38.95247
+            ],
+            [
+              -77.41709,
+              38.95298
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.415457,
+            38.952945
+          ],
+          [
+            -77.415507,
+            38.952912
+          ],
+          [
+            -77.416842,
+            38.952049
+          ],
+          [
+            -77.417176,
+            38.951835
+          ],
+          [
+            -77.417783,
+            38.952389
+          ],
+          [
+            -77.417787,
+            38.952395
+          ],
+          [
+            -77.41779,
+            38.952398
+          ],
+          [
+            -77.417828,
+            38.952431
+          ],
+          [
+            -77.417785,
+            38.952488
+          ],
+          [
+            -77.417732,
+            38.952543
+          ],
+          [
+            -77.417646,
+            38.952627
+          ],
+          [
+            -77.417439,
+            38.952823
+          ],
+          [
+            -77.417386,
+            38.952872
+          ],
+          [
+            -77.416897,
+            38.953337
+          ],
+          [
+            -77.416886,
+            38.953345
+          ],
+          [
+            -77.416811,
+            38.953413
+          ],
+          [
+            -77.41679,
+            38.953435
+          ],
+          [
+            -77.416768,
+            38.953454
+          ],
+          [
+            -77.416744,
+            38.953473
+          ],
+          [
+            -77.416719,
+            38.953492
+          ],
+          [
+            -77.416697,
+            38.953511
+          ],
+          [
+            -77.416672,
+            38.95353
+          ],
+          [
+            -77.416647,
+            38.953546
+          ],
+          [
+            -77.416619,
+            38.953565
+          ],
+          [
+            -77.416594,
+            38.953581
+          ],
+          [
+            -77.416569,
+            38.9536
+          ],
+          [
+            -77.416541,
+            38.953616
+          ],
+          [
+            -77.416516,
+            38.953633
+          ],
+          [
+            -77.416488,
+            38.953649
+          ],
+          [
+            -77.416459,
+            38.953665
+          ],
+          [
+            -77.416431,
+            38.953679
+          ],
+          [
+            -77.416403,
+            38.953695
+          ],
+          [
+            -77.416374,
+            38.953708
+          ],
+          [
+            -77.416367,
+            38.953714
+          ],
+          [
+            -77.41636,
+            38.953716
+          ],
+          [
+            -77.416349,
+            38.953722
+          ],
+          [
+            -77.416342,
+            38.953724
+          ],
+          [
+            -77.416332,
+            38.953727
+          ],
+          [
+            -77.416321,
+            38.953727
+          ],
+          [
+            -77.416314,
+            38.95373
+          ],
+          [
+            -77.416304,
+            38.95373
+          ],
+          [
+            -77.416293,
+            38.953729
+          ],
+          [
+            -77.416282,
+            38.953729
+          ],
+          [
+            -77.416272,
+            38.953727
+          ],
+          [
+            -77.416265,
+            38.953724
+          ],
+          [
+            -77.416254,
+            38.953721
+          ],
+          [
+            -77.416247,
+            38.953718
+          ],
+          [
+            -77.416237,
+            38.953715
+          ],
+          [
+            -77.41623,
+            38.95371
+          ],
+          [
+            -77.416223,
+            38.953704
+          ],
+          [
+            -77.416216,
+            38.953701
+          ],
+          [
+            -77.416199,
+            38.953676
+          ],
+          [
+            -77.416178,
+            38.953654
+          ],
+          [
+            -77.416161,
+            38.953629
+          ],
+          [
+            -77.416144,
+            38.953607
+          ],
+          [
+            -77.416123,
+            38.953585
+          ],
+          [
+            -77.416106,
+            38.95356
+          ],
+          [
+            -77.416085,
+            38.953538
+          ],
+          [
+            -77.416064,
+            38.953516
+          ],
+          [
+            -77.416043,
+            38.953494
+          ],
+          [
+            -77.416023,
+            38.953474
+          ],
+          [
+            -77.416002,
+            38.953452
+          ],
+          [
+            -77.415981,
+            38.95343
+          ],
+          [
+            -77.415457,
+            38.952945
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2022-DR-00029",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2022-DR-00029%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: New apartments at Dulles Technology Drive on track for approval, despite some resident objections",
+      "url": "https://www.ffxnow.com/2023/09/19/new-apartments-at-dulles-technology-drive-on-track-for-approval-despite-some-resident-objections/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Tech company relocates within Herndon area to state-of-the-art headquarters",
+      "url": "https://www.ffxnow.com/2026/11/12/tech-company-relocates-within-herndon-area-to-state-of-the-art-headquarters/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Aventon (H/F Techpointe)"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from up to six stories)",
+      "masses (position and shape are placeholders)",
+      "dates.approved (county record date)"
+    ]
+  },
+  "notes": "A 348-unit apartment building, up to six stories, with a parking garage replaces the former ePlus headquarters. ePlus moved out in late 2026. No construction date found.",
+  "groundElevationM": 68.4
+}

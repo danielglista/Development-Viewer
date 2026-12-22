@@ -1,0 +1,139 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 15,
+  "draft": true,
+  "id": "4725-cheltenham-drive",
+  "name": "4725 Cheltenham Drive (The Dax)",
+  "caseNumbers": [
+    "820220060",
+    "32020006A"
+  ],
+  "address": "4725 Cheltenham Drive",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-02-17",
+      "note": "Planning Board approved the site plan"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-06-01",
+      "note": "Reported well advanced"
+    }
+  ],
+  "dates": {
+    "approved": "2022-02-17"
+  },
+  "program": {
+    "residentialUnits": 110,
+    "parkingSpaces": 0
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094621,
+              38.98869
+            ],
+            [
+              -77.094479,
+              38.988707
+            ],
+            [
+              -77.094472,
+              38.98867
+            ],
+            [
+              -77.094279,
+              38.988694
+            ],
+            [
+              -77.094225,
+              38.988441
+            ],
+            [
+              -77.094558,
+              38.988406
+            ],
+            [
+              -77.094621,
+              38.98869
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.094211,
+            38.98844
+          ],
+          [
+            -77.094561,
+            38.988406
+          ],
+          [
+            -77.094621,
+            38.988689
+          ],
+          [
+            -77.094274,
+            38.988734
+          ],
+          [
+            -77.094211,
+            38.98844
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, 4725 Cheltenham Drive",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2022/02/32020006A-820220060-4725-Cheltenham-Drive-staff-report.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: The Dax",
+      "url": "https://dc.urbanturf.com/pipeline/1122/The_Dax",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Community Three",
+    "architect": "Eric Colbert & Associates"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status (may be finished by now)",
+      "statusHistory (construction date is the listing's update month)",
+      "stories",
+      "masses (one block to the full height)"
+    ]
+  },
+  "notes": "A marketing listing said delivery in December 2026, so it may be finished soon.",
+  "groundElevationM": 74
+}

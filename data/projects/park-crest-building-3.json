@@ -1,0 +1,242 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "park-crest-building-3",
+  "name": "Park Crest Building 3",
+  "caseNumbers": [],
+  "address": "Westpark Dr and Park Run Dr",
+  "neighborhood": "Tysons (Park Crest)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2003-01",
+      "note": "Board of Supervisors approved the Park Crest plan; a site plan for this building was under review in August 2025"
+    }
+  ],
+  "dates": {
+    "approved": "2003-01"
+  },
+  "program": {
+    "residentialUnits": 206
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartment building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.22833,
+              38.9293
+            ],
+            [
+              -77.22762,
+              38.9293
+            ],
+            [
+              -77.22762,
+              38.92894
+            ],
+            [
+              -77.22833,
+              38.92894
+            ],
+            [
+              -77.22833,
+              38.9293
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.4,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.228388,
+            38.9293
+          ],
+          [
+            -77.228388,
+            38.92894
+          ],
+          [
+            -77.228387,
+            38.928931
+          ],
+          [
+            -77.228383,
+            38.928923
+          ],
+          [
+            -77.228378,
+            38.928915
+          ],
+          [
+            -77.228371,
+            38.928908
+          ],
+          [
+            -77.228362,
+            38.928903
+          ],
+          [
+            -77.228352,
+            38.928898
+          ],
+          [
+            -77.228341,
+            38.928896
+          ],
+          [
+            -77.22833,
+            38.928895
+          ],
+          [
+            -77.22762,
+            38.928895
+          ],
+          [
+            -77.227609,
+            38.928896
+          ],
+          [
+            -77.227598,
+            38.928898
+          ],
+          [
+            -77.227588,
+            38.928903
+          ],
+          [
+            -77.227579,
+            38.928908
+          ],
+          [
+            -77.227572,
+            38.928915
+          ],
+          [
+            -77.227567,
+            38.928923
+          ],
+          [
+            -77.227563,
+            38.928931
+          ],
+          [
+            -77.227562,
+            38.92894
+          ],
+          [
+            -77.227562,
+            38.9293
+          ],
+          [
+            -77.227563,
+            38.929309
+          ],
+          [
+            -77.227567,
+            38.929317
+          ],
+          [
+            -77.227572,
+            38.929325
+          ],
+          [
+            -77.227579,
+            38.929332
+          ],
+          [
+            -77.227588,
+            38.929337
+          ],
+          [
+            -77.227598,
+            38.929342
+          ],
+          [
+            -77.227609,
+            38.929344
+          ],
+          [
+            -77.22762,
+            38.929345
+          ],
+          [
+            -77.22833,
+            38.929345
+          ],
+          [
+            -77.228341,
+            38.929344
+          ],
+          [
+            -77.228352,
+            38.929342
+          ],
+          [
+            -77.228362,
+            38.929337
+          ],
+          [
+            -77.228371,
+            38.929332
+          ],
+          [
+            -77.228378,
+            38.929325
+          ],
+          [
+            -77.228383,
+            38.929317
+          ],
+          [
+            -77.228387,
+            38.929309
+          ],
+          [
+            -77.228388,
+            38.9293
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: Plan for final building in Tysons Park Crest neighborhood is under review",
+      "url": "https://www.ffxnow.com/2025/08/13/plan-for-final-building-in-tysons-park-crest-neighborhood-is-under-review/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Renaissance Centro"
+  },
+  "notes": "A seven-story, 206-unit building on vacant land. The developer expected to start in spring 2026; no start found.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from seven stories)",
+      "masses (position and shape are placeholders)",
+      "status (site plan approval not found)"
+    ]
+  },
+  "groundElevationM": 95.5
+}

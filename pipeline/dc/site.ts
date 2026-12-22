@@ -5,6 +5,7 @@
 // (USGS elevation at a few points just outside the site, median, plus the NOAA GEOID18 height; see ADDING_A_PROJECT.md).
 import { writeFileSync } from 'node:fs';
 import * as turf from '@turf/turf';
+import { siteElevation } from '../elevation.ts';
 
 const PARCELS = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35/query'; // record lots; lots are renumbered, so look up by point
 const args = process.argv.slice(2);
@@ -45,24 +46,7 @@ for (const f of features) {
 if (out) writeFileSync(out, JSON.stringify(turf.featureCollection(features)));
 
 if (elevation && features.length) {
-  const [lon, lat] = turf.centroid(turf.featureCollection(features)).geometry.coordinates;
-  const box = turf.bbox(turf.featureCollection(features));
   // Points a little outside the site on each side, standing in for the street.
-  const pad = 0.0004;
-  const points: [number, number][] = [
-    [lon, box[1] - pad],
-    [lon, box[3] + pad],
-    [box[0] - pad, lat],
-    [box[2] + pad, lat],
-  ];
-  const values: number[] = [];
-  for (const [x, y] of points) {
-    const r = await fetch(`https://epqs.nationalmap.gov/v1/json?x=${x}&y=${y}&units=Meters&wkid=4326&includeDate=false`);
-    values.push(Number((await r.json()).value));
-  }
-  values.sort((a, b) => a - b);
-  const median = (values[1] + values[2]) / 2;
-  const g = await fetch(`https://geodesy.noaa.gov/api/geoid/ght?lat=${lat}&lon=${lon}`);
-  const geoid = Number((await g.json()).geoidHeight);
-  console.log(`elevation NAVD88 ${values.map((v) => v.toFixed(1)).join(', ')} -> median ${median.toFixed(1)} m; geoid ${geoid} m; groundElevationM ${(median + geoid).toFixed(1)}`);
+  const { values, median, geoid, ground } = await siteElevation(turf.featureCollection(features), 0.0004);
+  console.log(`elevation NAVD88 ${values.map((v) => v.toFixed(1)).join(', ')} -> median ${median.toFixed(1)} m; geoid ${geoid} m; groundElevationM ${ground}`);
 }

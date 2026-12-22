@@ -1,0 +1,788 @@
+{
+  "id": "rfk-kingman-commons",
+  "jurisdiction": "dc",
+  "batch": 21,
+  "draft": true,
+  "name": "RFK Campus: Kingman Commons",
+  "caseNumbers": [
+    "PR26-0810"
+  ],
+  "address": "Oklahoma Ave NE, C St to Benning Rd",
+  "neighborhood": "RFK Campus",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-06-30",
+      "note": "Master plan released in draft; no zoning or building designs yet"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 1200,
+    "retailSqFt": 20000
+  },
+  "heightFt": 110,
+  "stories": 10,
+  "structures": [
+    {
+      "name": "Oklahoma Ave block, north",
+      "heightFt": 90
+    },
+    {
+      "name": "Middle block, north",
+      "heightFt": 110
+    },
+    {
+      "name": "Middle block, south",
+      "heightFt": 110
+    },
+    {
+      "name": "C St block",
+      "heightFt": 90
+    },
+    {
+      "name": "Townhouses 1",
+      "heightFt": 45
+    },
+    {
+      "name": "Townhouses 2",
+      "heightFt": 45
+    },
+    {
+      "name": "Townhouses 3",
+      "heightFt": 45
+    },
+    {
+      "name": "Townhouses 4",
+      "heightFt": 45
+    },
+    {
+      "name": "Sportsplex",
+      "heightFt": 50
+    }
+  ],
+  "masses": [
+    {
+      "name": "Oklahoma Ave block, north",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97283,
+              38.895129
+            ],
+            [
+              -76.972074,
+              38.89533
+            ],
+            [
+              -76.971777,
+              38.895107
+            ],
+            [
+              -76.972494,
+              38.894532
+            ],
+            [
+              -76.972914,
+              38.894849
+            ],
+            [
+              -76.97283,
+              38.895129
+            ]
+          ],
+          [
+            [
+              -76.972626,
+              38.894998
+            ],
+            [
+              -76.972102,
+              38.895116
+            ],
+            [
+              -76.972486,
+              38.894784
+            ],
+            [
+              -76.972654,
+              38.894908
+            ],
+            [
+              -76.972626,
+              38.894998
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Middle block, north",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.973583,
+              38.894405
+            ],
+            [
+              -76.97332,
+              38.894615
+            ],
+            [
+              -76.972662,
+              38.894397
+            ],
+            [
+              -76.97311,
+              38.894036
+            ],
+            [
+              -76.973424,
+              38.894285
+            ],
+            [
+              -76.973583,
+              38.894405
+            ]
+          ],
+          [
+            [
+              -76.973264,
+              38.894405
+            ],
+            [
+              -76.97306,
+              38.894329
+            ],
+            [
+              -76.973275,
+              38.894171
+            ],
+            [
+              -76.973424,
+              38.894292
+            ],
+            [
+              -76.973264,
+              38.894405
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Middle block, south",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.973964,
+              38.894123
+            ],
+            [
+              -76.97367,
+              38.894346
+            ],
+            [
+              -76.973194,
+              38.893981
+            ],
+            [
+              -76.97348,
+              38.893745
+            ],
+            [
+              -76.973788,
+              38.893996
+            ],
+            [
+              -76.973964,
+              38.894123
+            ]
+          ],
+          [
+            [
+              -76.973631,
+              38.894123
+            ],
+            [
+              -76.973527,
+              38.894226
+            ],
+            [
+              -76.973345,
+              38.894095
+            ],
+            [
+              -76.97348,
+              38.893992
+            ],
+            [
+              -76.973631,
+              38.894123
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "C St block",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.974314,
+              38.893992
+            ],
+            [
+              -76.974096,
+              38.893942
+            ],
+            [
+              -76.97367,
+              38.893585
+            ],
+            [
+              -76.973922,
+              38.893205
+            ],
+            [
+              -76.974564,
+              38.893336
+            ],
+            [
+              -76.974314,
+              38.893992
+            ]
+          ],
+          [
+            [
+              -76.97418,
+              38.893739
+            ],
+            [
+              -76.97397,
+              38.89357
+            ],
+            [
+              -76.974062,
+              38.893428
+            ],
+            [
+              -76.974286,
+              38.893472
+            ],
+            [
+              -76.97418,
+              38.893739
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.974404,
+              38.894364
+            ],
+            [
+              -76.974118,
+              38.89462
+            ],
+            [
+              -76.974012,
+              38.894547
+            ],
+            [
+              -76.974298,
+              38.894292
+            ],
+            [
+              -76.974404,
+              38.894364
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.974754,
+              38.894001
+            ],
+            [
+              -76.97451,
+              38.894274
+            ],
+            [
+              -76.974384,
+              38.894204
+            ],
+            [
+              -76.974634,
+              38.893931
+            ],
+            [
+              -76.974754,
+              38.894001
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 3",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.974866,
+              38.893723
+            ],
+            [
+              -76.974782,
+              38.893927
+            ],
+            [
+              -76.97465,
+              38.893898
+            ],
+            [
+              -76.974726,
+              38.893679
+            ],
+            [
+              -76.974866,
+              38.893723
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 4",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97497,
+              38.893439
+            ],
+            [
+              -76.97495,
+              38.893559
+            ],
+            [
+              -76.974667,
+              38.89352
+            ],
+            [
+              -76.974698,
+              38.8934
+            ],
+            [
+              -76.97497,
+              38.893439
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Sportsplex",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.969413,
+              38.897363
+            ],
+            [
+              -76.968103,
+              38.89726
+            ],
+            [
+              -76.968153,
+              38.896893
+            ],
+            [
+              -76.969313,
+              38.89596
+            ],
+            [
+              -76.96996,
+              38.896452
+            ],
+            [
+              -76.969475,
+              38.897002
+            ],
+            [
+              -76.969413,
+              38.897363
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "civic",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.97283,
+            38.895129
+          ],
+          [
+            -76.972074,
+            38.89533
+          ],
+          [
+            -76.971777,
+            38.895107
+          ],
+          [
+            -76.972494,
+            38.894532
+          ],
+          [
+            -76.972914,
+            38.894849
+          ],
+          [
+            -76.97283,
+            38.895129
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.973583,
+            38.894405
+          ],
+          [
+            -76.97332,
+            38.894615
+          ],
+          [
+            -76.972662,
+            38.894397
+          ],
+          [
+            -76.97311,
+            38.894036
+          ],
+          [
+            -76.973424,
+            38.894285
+          ],
+          [
+            -76.973583,
+            38.894405
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.973964,
+            38.894123
+          ],
+          [
+            -76.97367,
+            38.894346
+          ],
+          [
+            -76.973194,
+            38.893981
+          ],
+          [
+            -76.97348,
+            38.893745
+          ],
+          [
+            -76.973788,
+            38.893996
+          ],
+          [
+            -76.973964,
+            38.894123
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.974314,
+            38.893992
+          ],
+          [
+            -76.974096,
+            38.893942
+          ],
+          [
+            -76.97367,
+            38.893585
+          ],
+          [
+            -76.973922,
+            38.893205
+          ],
+          [
+            -76.974564,
+            38.893336
+          ],
+          [
+            -76.974314,
+            38.893992
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.974404,
+            38.894364
+          ],
+          [
+            -76.974118,
+            38.89462
+          ],
+          [
+            -76.974012,
+            38.894547
+          ],
+          [
+            -76.974298,
+            38.894292
+          ],
+          [
+            -76.974404,
+            38.894364
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.974754,
+            38.894001
+          ],
+          [
+            -76.97451,
+            38.894274
+          ],
+          [
+            -76.974384,
+            38.894204
+          ],
+          [
+            -76.974634,
+            38.893931
+          ],
+          [
+            -76.974754,
+            38.894001
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.974866,
+            38.893723
+          ],
+          [
+            -76.974782,
+            38.893927
+          ],
+          [
+            -76.97465,
+            38.893898
+          ],
+          [
+            -76.974726,
+            38.893679
+          ],
+          [
+            -76.974866,
+            38.893723
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.97497,
+            38.893439
+          ],
+          [
+            -76.97495,
+            38.893559
+          ],
+          [
+            -76.974667,
+            38.89352
+          ],
+          [
+            -76.974698,
+            38.8934
+          ],
+          [
+            -76.97497,
+            38.893439
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.969413,
+            38.897363
+          ],
+          [
+            -76.968103,
+            38.89726
+          ],
+          [
+            -76.968153,
+            38.896893
+          ],
+          [
+            -76.969313,
+            38.89596
+          ],
+          [
+            -76.96996,
+            38.896452
+          ],
+          [
+            -76.969475,
+            38.897002
+          ],
+          [
+            -76.969413,
+            38.897363
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -26.7,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "RFK Campus Master Plan, DC Office of Planning (Figures 2.37 and 2.44)",
+      "url": "https://dcgov.app.box.com/file/2483635681656?s=pu6kjd93amfpaw2uk1post9he0sys0zp",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DC Office of Planning: RFK Campus Master Plan page",
+      "url": "https://planning.dc.gov/page/rfk-campus-master-plan-0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: where RFK and Hill East development stands (2026-12-08)",
+      "url": "https://dc.urbanturf.com/articles/blog/plans_approved_shovels_pending_where_rfk_and_hill_east_development_stands/25250",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "heightFt",
+      "stories",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Master plan concept, not a building proposal. Footprints follow the illustrative plan and each block is drawn at the maximum height the plan allows, so real buildings will likely be smaller and more varied. Unit, hotel and retail figures are approximate district targets. The story count is estimated from the height. The 1,200 homes are a maximum. Townhouse and Sportsplex heights are assumed. The north garage is under RFK Stadium."
+}

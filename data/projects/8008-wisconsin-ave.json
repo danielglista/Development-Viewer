@@ -1,0 +1,172 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 15,
+  "draft": true,
+  "id": "8008-wisconsin-ave",
+  "name": "8008 Wisconsin Ave",
+  "caseNumbers": [
+    "120160050",
+    "12016005B",
+    "820160130"
+  ],
+  "address": "8008 Wisconsin Ave",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2016-09-16",
+      "note": "Planning Board approved the site plan"
+    },
+    {
+      "status": "approved",
+      "date": "2026-03-05",
+      "note": "Plan validity extended"
+    }
+  ],
+  "dates": {
+    "approved": "2016-09-16"
+  },
+  "program": {
+    "residentialUnits": 106,
+    "retailSqFt": 5793
+  },
+  "heightFt": 143,
+  "stories": 14,
+  "masses": [
+    {
+      "name": "Condominium tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.095809,
+              38.990848
+            ],
+            [
+              -77.095784,
+              38.990627
+            ],
+            [
+              -77.09599,
+              38.990601
+            ],
+            [
+              -77.096016,
+              38.990713
+            ],
+            [
+              -77.096182,
+              38.990692
+            ],
+            [
+              -77.096174,
+              38.990647
+            ],
+            [
+              -77.096391,
+              38.990619
+            ],
+            [
+              -77.096421,
+              38.990774
+            ],
+            [
+              -77.096178,
+              38.990813
+            ],
+            [
+              -77.095809,
+              38.990848
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 43.59,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.096139,
+            38.990844
+          ],
+          [
+            -77.095786,
+            38.990888
+          ],
+          [
+            -77.095729,
+            38.990613
+          ],
+          [
+            -77.096083,
+            38.990572
+          ],
+          [
+            -77.096099,
+            38.99065
+          ],
+          [
+            -77.096457,
+            38.990605
+          ],
+          [
+            -77.096488,
+            38.990744
+          ],
+          [
+            -77.096431,
+            38.990807
+          ],
+          [
+            -77.096139,
+            38.990844
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning Board resolution extending Preliminary Plan 12016005B",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/03/8008-Wisconsin-Avenue-Preliminary-Plan-Amendment-No.-12016005B-MCPB-No.-26-13.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, Preliminary Plan Amendment 12016005A",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/07/8008-Wisconsin-12016005A-Final_EHM.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "High-rise condo on Wisconsin clears Planning Board (143 ft)",
+      "url": "https://bethesdamagazine.com/2016/09/09/high-rise-condo-on-wisconsin-clears-planning-board/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Toll Brothers"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (from 2016 press)",
+      "masses (outline taken from the neighbouring project's site drawing, one height)",
+      "status (preliminary plan validity runs to 2026-12-31)"
+    ]
+  },
+  "notes": "The extended preliminary plan expires on 31 December 2026 unless a plat is recorded or it is extended again. Check early in 2027.",
+  "groundElevationM": 74.8
+}

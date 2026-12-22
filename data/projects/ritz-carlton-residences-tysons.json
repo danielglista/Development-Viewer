@@ -1,0 +1,243 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "ritz-carlton-residences-tysons",
+  "name": "Ritz-Carlton Residences, Tysons",
+  "caseNumbers": [],
+  "address": "7925 Westpark Dr",
+  "neighborhood": "Tysons (Arbor Row)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024",
+      "note": "Board of Supervisors approved a change from office to condos at Arbor Row"
+    }
+  ],
+  "dates": {
+    "approved": "2024"
+  },
+  "program": {
+    "residentialUnits": 102
+  },
+  "heightFt": 235,
+  "stories": 20,
+  "masses": [
+    {
+      "name": "Condo tower (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.22075,
+              38.92548
+            ],
+            [
+              -77.22045,
+              38.92564
+            ],
+            [
+              -77.22022,
+              38.92538
+            ],
+            [
+              -77.22052,
+              38.92522
+            ],
+            [
+              -77.22075,
+              38.92548
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 71.6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.220807,
+            38.925449
+          ],
+          [
+            -77.220577,
+            38.925189
+          ],
+          [
+            -77.220568,
+            38.925181
+          ],
+          [
+            -77.220558,
+            38.925175
+          ],
+          [
+            -77.220546,
+            38.92517
+          ],
+          [
+            -77.220533,
+            38.925167
+          ],
+          [
+            -77.220519,
+            38.925166
+          ],
+          [
+            -77.220506,
+            38.925167
+          ],
+          [
+            -77.220493,
+            38.92517
+          ],
+          [
+            -77.220481,
+            38.925175
+          ],
+          [
+            -77.220181,
+            38.925335
+          ],
+          [
+            -77.22017,
+            38.925342
+          ],
+          [
+            -77.220162,
+            38.925351
+          ],
+          [
+            -77.220156,
+            38.92536
+          ],
+          [
+            -77.220152,
+            38.92537
+          ],
+          [
+            -77.220151,
+            38.925381
+          ],
+          [
+            -77.220152,
+            38.925391
+          ],
+          [
+            -77.220156,
+            38.925401
+          ],
+          [
+            -77.220163,
+            38.925411
+          ],
+          [
+            -77.220393,
+            38.925671
+          ],
+          [
+            -77.220402,
+            38.925679
+          ],
+          [
+            -77.220412,
+            38.925685
+          ],
+          [
+            -77.220424,
+            38.92569
+          ],
+          [
+            -77.220437,
+            38.925693
+          ],
+          [
+            -77.220451,
+            38.925694
+          ],
+          [
+            -77.220464,
+            38.925693
+          ],
+          [
+            -77.220477,
+            38.92569
+          ],
+          [
+            -77.220489,
+            38.925685
+          ],
+          [
+            -77.220789,
+            38.925525
+          ],
+          [
+            -77.2208,
+            38.925518
+          ],
+          [
+            -77.220808,
+            38.925509
+          ],
+          [
+            -77.220814,
+            38.9255
+          ],
+          [
+            -77.220818,
+            38.92549
+          ],
+          [
+            -77.220819,
+            38.925479
+          ],
+          [
+            -77.220818,
+            38.925469
+          ],
+          [
+            -77.220814,
+            38.925459
+          ],
+          [
+            -77.220807,
+            38.925449
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: Developer to expand community with new Ritz-Carlton condos in Tysons",
+      "url": "https://www.ffxnow.com/2025/10/09/developer-to-expand-community-with-new-ritz-carlton-condos-in-tysons/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Renaissance Centro"
+  },
+  "notes": "A 20-story, 102-unit condo tower. Residents expected late 2028.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from 20 stories)",
+      "masses (position and shape are placeholders)",
+      "status (construction was expected in 2026; no start confirmed)",
+      "dates.approved (year only)"
+    ]
+  },
+  "groundElevationM": 85.6
+}

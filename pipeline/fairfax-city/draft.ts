@@ -8,6 +8,7 @@
 // Ground elevation is taken at the first demolition outline: USGS points just outside it, median, plus NOAA GEOID18.
 import { readFileSync, writeFileSync } from 'node:fs';
 import * as turf from '@turf/turf';
+import { siteElevation } from '../elevation.ts';
 
 type XY = [number, number];
 
@@ -35,40 +36,17 @@ function fit(control: [XY, XY][]) {
   return { apply, worst, metresPerUnit: Math.hypot(a, b) };
 }
 
-async function getJson(url: string): Promise<any> {
-  for (let attempt = 0; attempt < 4; attempt++) {
-    try {
-      const response = await fetch(url);
-      if (response.ok) return await response.json();
-    } catch {
-      /* retry */
-    }
-    await new Promise((r) => setTimeout(r, 1500 * (attempt + 1)));
-  }
-  throw new Error(`request failed: ${url}`);
-}
-
 async function groundElevation(outline: GeoJSON.Polygon): Promise<number> {
-  const shape = turf.feature(outline);
-  const [lon, lat] = turf.centroid(shape).geometry.coordinates;
-  const box = turf.bbox(shape);
-  const pad = 0.0003;
-  const points: XY[] = [[lon, box[1] - pad], [lon, box[3] + pad], [box[0] - pad, lat], [box[2] + pad, lat]];
-  const values: number[] = [];
-  for (const [x, y] of points) {
-    const r = await getJson(`https://epqs.nationalmap.gov/v1/json?x=${x}&y=${y}&units=Meters&wkid=4326&includeDate=false`);
-    values.push(Number(r.value));
-  }
-  values.sort((a, b) => a - b);
-  const geoid = Number((await getJson(`https://geodesy.noaa.gov/api/geoid/ght?lat=${lat}&lon=${lon}`)).geoidHeight);
-  return Number(((values[1] + values[2]) / 2 + geoid).toFixed(1));
+  return (await siteElevation(turf.featureCollection([turf.feature(outline)]), 0.0003)).ground;
 }
 
 const args = process.argv.slice(2);
 const specFile = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--out') ?? 'data/fairfax-city-spec.json';
 const outDir = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'data/projects';
 
-for (const spec of JSON.parse(readFileSync(specFile, 'utf8'))) {
+const specs = JSON.parse(readFileSync(specFile, 'utf8'));
+const drafts: { spec: any; report: string[] }[] = [];
+for (const spec of specs) {
   const [lon0, lat0]: XY = spec.origin;
   const views = spec.views;
   delete spec.origin;
@@ -93,7 +71,13 @@ for (const spec of JSON.parse(readFileSync(specFile, 'utf8'))) {
   };
   for (const mass of spec.masses) mass.footprint = trace(mass.footprint.$trace);
   spec.demolition = spec.demolition.map((d: any) => trace(d.$trace));
-  spec.groundElevationM ??= await groundElevation(spec.demolition[0]);
+  drafts.push({ spec, report });
+}
+
+// Look up the elevations for all the projects together, in one request.
+await Promise.all(specs.map(async (spec: any) => (spec.groundElevationM ??= await groundElevation(spec.demolition[0]))));
+
+for (const { spec, report } of drafts) {
   writeFileSync(`${outDir}/${spec.id}.json`, JSON.stringify(spec, null, 2) + '\n');
   const areas = spec.masses.map((m: any) => `${m.name}: ${Math.round(turf.area(turf.feature(m.footprint)))} m2`);
   console.log(`${spec.id}  ground ${spec.groundElevationM} m\n  ${[...report, ...areas].join('\n  ')}`);

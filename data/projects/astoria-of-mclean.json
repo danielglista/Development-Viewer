@@ -1,0 +1,199 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "astoria-of-mclean",
+  "name": "Astoria of McLean",
+  "caseNumbers": [
+    "RZ-2022-DR-00028"
+  ],
+  "address": "6858 Old Dominion Dr",
+  "neighborhood": "McLean",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-10-24",
+      "note": "Board of Supervisors unanimously approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2023-10-24"
+  },
+  "program": {
+    "residentialUnits": 130,
+    "retailSqFt": 3109,
+    "officeSqFt": 1692
+  },
+  "heightFt": 92,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story section",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.182348,
+              38.935978
+            ],
+            [
+              -77.181947,
+              38.936316
+            ],
+            [
+              -77.18161,
+              38.936052
+            ],
+            [
+              -77.181779,
+              38.935883
+            ],
+            [
+              -77.181947,
+              38.93601
+            ],
+            [
+              -77.182158,
+              38.93583
+            ],
+            [
+              -77.182348,
+              38.935978
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 28.04,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Six-story section (Elm Street)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.181652,
+              38.936632
+            ],
+            [
+              -77.181378,
+              38.936875
+            ],
+            [
+              -77.181135,
+              38.936695
+            ],
+            [
+              -77.181483,
+              38.9364
+            ],
+            [
+              -77.181652,
+              38.936632
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.181388,
+            38.935935
+          ],
+          [
+            -77.181781,
+            38.935597
+          ],
+          [
+            -77.181938,
+            38.935673
+          ],
+          [
+            -77.182238,
+            38.935819
+          ],
+          [
+            -77.182544,
+            38.935968
+          ],
+          [
+            -77.182051,
+            38.936399
+          ],
+          [
+            -77.181412,
+            38.93696
+          ],
+          [
+            -77.181013,
+            38.936678
+          ],
+          [
+            -77.181663,
+            38.936125
+          ],
+          [
+            -77.181524,
+            38.936028
+          ],
+          [
+            -77.181465,
+            38.935989
+          ],
+          [
+            -77.181388,
+            38.935935
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2022-DR-00028",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2022-DR-00028%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Mixed-use development that will break up McLean superblock advances",
+      "url": "https://www.ffxnow.com/2023/10/23/mixed-use-development-that-will-break-up-mclean-superblock-advances/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: County board approves first projects under McLean downtown revitalization plan",
+      "url": "https://www.ffxnow.com/2023/10/30/county-board-approves-first-projects-under-mclean-downtown-revitalization-plan/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "JAG Partners"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status (no construction news found after the 2023 approval)",
+      "masses (shapes and positions are placeholders)"
+    ]
+  },
+  "notes": "130 homes (rental or condo not decided at approval) with ground-floor retail and office, replacing two office buildings and the Moby Dick restaurant.",
+  "groundElevationM": 54.5
+}

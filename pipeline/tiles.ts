@@ -1,7 +1,8 @@
 // Turns the building footprints (public/buildings-<area>.json) into what the simplified map loads:
 //   public/tiles/               a 3D Tiles set: one grid cell per ~1 km, large buildings first, small ones up close
 //   public/site-buildings.json  the buildings on project sites, kept apart so the viewer can hide and show them
-// Runs as part of `npm run data`. Tile names contain a hash of their contents, so only changed tiles are rebuilt.
+// Runs as part of `npm run data`. Tile names contain a hash of their contents, so only changed tiles are rebuilt, and
+// the whole step is skipped when the footprints, project sites and this code are the same as last time.
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { basename, join } from 'node:path';
@@ -12,6 +13,8 @@ import { AREAS } from '../src/shared/areas.ts';
 import type { Project } from '../src/shared/schema.ts';
 
 const OUT = 'public/tiles';
+const SITES = 'public/site-buildings.json';
+const STAMP = 'data/cache/tiles.json'; // what the current tiles were built from; delete to force a rebuild
 const VERSION = 1; // raise when the tile contents change for the same footprints (colours, format)
 const CELL_LON = 0.0115; // about 1 km
 const CELL_LAT = 0.009;
@@ -237,11 +240,46 @@ interface Tile {
   children?: Tile[];
 }
 
+const sha1 = (...parts: (string | Uint8Array)[]) => {
+  const hash = createHash('sha1');
+  for (const part of parts) hash.update(part).update('\0');
+  return hash.digest('hex');
+};
+
+/** Everything the tiles depend on: this code, its libraries, the footprints and the project sites. */
+function inputsHash(projects: Project[]) {
+  return sha1(
+    readFileSync(new URL(import.meta.url)),
+    readFileSync(new URL('../package-lock.json', import.meta.url)),
+    JSON.stringify(projects.map((p) => [p.id, p.demolition])),
+    ...Object.keys(AREAS).flatMap((area) => [area, readFileSync(`public/buildings-${area}.json`)]),
+  );
+}
+
+/** True when the files on disk are the ones built from these inputs, all present and unchanged. */
+function upToDate(inputs: string) {
+  try {
+    const stamp = JSON.parse(readFileSync(STAMP, 'utf8'));
+    const tileset = readFileSync(join(OUT, 'tileset.json'), 'utf8');
+    if (stamp.inputs !== inputs || stamp.outputs !== sha1(tileset, readFileSync(SITES, 'utf8'))) return false;
+    const files = new Set(readdirSync(OUT));
+    return [...tileset.matchAll(/"uri":"([^"]+)"/g)].every(([, uri]) => files.has(uri));
+  } catch {
+    return false; // something is missing: build
+  }
+}
+
 export async function buildTiles() {
-  await MeshoptEncoder.ready;
   const projects: Project[] = JSON.parse(readFileSync('public/projects.json', 'utf8'));
+  const inputs = inputsHash(projects);
+  if (upToDate(inputs)) {
+    console.log(`${OUT} is up to date`);
+    return;
+  }
+  await MeshoptEncoder.ready;
   const { onSite, rest } = splitSites(Object.keys(AREAS).flatMap(readBuildings), projects);
-  writeFileSync('public/site-buildings.json', JSON.stringify(onSite));
+  const sites = JSON.stringify(onSite);
+  writeFileSync(SITES, sites);
 
   const cells = new Map<string, Building[]>();
   for (const b of rest) {
@@ -289,13 +327,15 @@ export async function buildTiles() {
     children.push(tile!);
   }
 
-  const tileset = {
+  const tileset = JSON.stringify({
     asset: { version: '1.1' },
     geometricError: LEVELS[0].error,
     root: { boundingVolume: { region: regionOf(rest) }, geometricError: LEVELS[0].error, refine: 'ADD', children },
-  };
-  writeFileSync(join(OUT, 'tileset.json'), JSON.stringify(tileset));
+  });
+  writeFileSync(join(OUT, 'tileset.json'), tileset);
   for (const file of readdirSync(OUT)) if (file.endsWith('.glb') && !used.has(file)) rmSync(join(OUT, file));
+  mkdirSync('data/cache', { recursive: true });
+  writeFileSync(STAMP, JSON.stringify({ inputs, outputs: sha1(tileset, sites) }) + '\n');
   console.log(`Wrote ${OUT} (${rest.length} buildings, ${used.size - 1} tiles, ${written} rebuilt)`);
 }
 

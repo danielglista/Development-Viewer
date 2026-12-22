@@ -1,0 +1,2734 @@
+[
+  {
+    "jurisdiction": "montgomery",
+    "batch": 18,
+    "draft": true,
+    "id": "4719-hampden-lane",
+    "name": "4719 Hampden Lane",
+    "caseNumbers": [
+      "E20260050",
+      "620260170"
+    ],
+    "address": "4719 Hampden Lane",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "proposed",
+        "date": "2026-05-27",
+        "note": "Expedited approval plan filed"
+      },
+      {
+        "status": "approved",
+        "date": "2026-09-10",
+        "note": "Planning Board approved the expedited approval plan"
+      }
+    ],
+    "dates": {
+      "filed": "2026-05-27",
+      "approved": "2026-09-10"
+    },
+    "program": {
+      "residentialUnits": 250,
+      "parkingSpaces": 68
+    },
+    "heightFt": 262,
+    "stories": 26,
+    "masses": [
+      {
+        "name": "Base",
+        "footprint": {
+          "$trace": [
+            [
+              -77.094898,
+              38.983074
+            ],
+            [
+              -77.094882,
+              38.982807
+            ],
+            [
+              -77.094653,
+              38.982811
+            ],
+            [
+              -77.094668,
+              38.983082
+            ],
+            [
+              -77.094631,
+              38.983083
+            ],
+            [
+              -77.094609,
+              38.983084
+            ],
+            [
+              -77.094626,
+              38.983371
+            ],
+            [
+              -77.094627,
+              38.983385
+            ],
+            [
+              -77.094852,
+              38.983377
+            ],
+            [
+              -77.094869,
+              38.983374
+            ],
+            [
+              -77.094886,
+              38.983368
+            ],
+            [
+              -77.094894,
+              38.983362
+            ],
+            [
+              -77.094901,
+              38.983356
+            ],
+            [
+              -77.094906,
+              38.983349
+            ],
+            [
+              -77.094912,
+              38.983334
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 57.91,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Upper floors",
+        "footprint": {
+          "$trace": [
+            [
+              -77.094898,
+              38.983074
+            ],
+            [
+              -77.094882,
+              38.982834
+            ],
+            [
+              -77.094653,
+              38.982838
+            ],
+            [
+              -77.094668,
+              38.983082
+            ],
+            [
+              -77.094631,
+              38.983083
+            ],
+            [
+              -77.094609,
+              38.983084
+            ],
+            [
+              -77.094626,
+              38.983371
+            ],
+            [
+              -77.094627,
+              38.983385
+            ],
+            [
+              -77.094852,
+              38.983377
+            ],
+            [
+              -77.094869,
+              38.983374
+            ],
+            [
+              -77.094886,
+              38.983368
+            ],
+            [
+              -77.094894,
+              38.983362
+            ],
+            [
+              -77.094901,
+              38.983356
+            ],
+            [
+              -77.094906,
+              38.983349
+            ],
+            [
+              -77.094912,
+              38.983334
+            ]
+          ]
+        },
+        "baseM": 57.91,
+        "topM": 79.86,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094898,
+              38.983074
+            ],
+            [
+              -77.094882,
+              38.982807
+            ],
+            [
+              -77.094653,
+              38.982811
+            ],
+            [
+              -77.094668,
+              38.983082
+            ],
+            [
+              -77.094631,
+              38.983083
+            ],
+            [
+              -77.094609,
+              38.983084
+            ],
+            [
+              -77.094626,
+              38.983371
+            ],
+            [
+              -77.094627,
+              38.983385
+            ],
+            [
+              -77.094852,
+              38.983377
+            ],
+            [
+              -77.094869,
+              38.983374
+            ],
+            [
+              -77.094886,
+              38.983368
+            ],
+            [
+              -77.094894,
+              38.983362
+            ],
+            [
+              -77.094901,
+              38.983356
+            ],
+            [
+              -77.094906,
+              38.983349
+            ],
+            [
+              -77.094912,
+              38.983334
+            ],
+            [
+              -77.094898,
+              38.983074
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution MCPB No. 26-85, Expedited Approval Plan E20260050",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/10/4719HampdenLane_Expedited-Approval-Plan-No-E20260050_MCPB-No.-26-85.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Hampden Lane Project, LLC"
+    },
+    "notes": "Replaces two vacant office buildings (4719 Hampden Lane and 4720 Montgomery Lane). 68 spaces are on site; more are leased in a nearby garage.",
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "stories (not in the resolution; taken from a news headline)",
+        "masses (plan boundary filled; no drawings read)",
+        "step-back height"
+      ]
+    }
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 18,
+    "draft": true,
+    "id": "montgomery-pearl",
+    "name": "Montgomery Pearl",
+    "caseNumbers": [
+      "320260020"
+    ],
+    "address": "Pearl Street & Montgomery Avenue",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "proposed",
+    "statusHistory": [
+      {
+        "status": "proposed",
+        "date": "2026-01-22",
+        "note": "Sketch plan filed"
+      },
+      {
+        "status": "proposed",
+        "date": "2026-04-30",
+        "note": "Planning Board approved the sketch plan; a site plan is still needed"
+      }
+    ],
+    "dates": {
+      "filed": "2026-01-22"
+    },
+    "program": {
+      "residentialUnits": 590,
+      "retailSqFt": 2000
+    },
+    "heightFt": 145,
+    "stories": 14,
+    "structures": [
+      {
+        "name": "West Building",
+        "heightFt": 52
+      },
+      {
+        "name": "Central Building",
+        "heightFt": 145
+      },
+      {
+        "name": "East Building",
+        "heightFt": 120
+      }
+    ],
+    "masses": [
+      {
+        "name": "West Building",
+        "footprint": {
+          "$trace": [
+            [
+              -77.091025,
+              38.983925
+            ],
+            [
+              -77.09088,
+              38.983946
+            ],
+            [
+              -77.090757,
+              38.983417
+            ],
+            [
+              -77.090783,
+              38.983384
+            ],
+            [
+              -77.090851,
+              38.983351
+            ],
+            [
+              -77.091271,
+              38.983292
+            ],
+            [
+              -77.091315,
+              38.98348
+            ],
+            [
+              -77.090934,
+              38.983534
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 15.85,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Central podium",
+        "footprint": {
+          "$trace": [
+            [
+              -77.090707,
+              38.983973
+            ],
+            [
+              -77.089798,
+              38.984102
+            ],
+            [
+              -77.089689,
+              38.983635
+            ],
+            [
+              -77.089978,
+              38.983555
+            ],
+            [
+              -77.090436,
+              38.983491
+            ],
+            [
+              -77.090625,
+              38.983635
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 10.67,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Central tower, west",
+        "footprint": {
+          "$trace": [
+            [
+              -77.090707,
+              38.983973
+            ],
+            [
+              -77.09019,
+              38.984046
+            ],
+            [
+              -77.090136,
+              38.983814
+            ],
+            [
+              -77.090653,
+              38.98374
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 44.2,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Central tower, east",
+        "footprint": {
+          "$trace": [
+            [
+              -77.09019,
+              38.984046
+            ],
+            [
+              -77.089798,
+              38.984102
+            ],
+            [
+              -77.089744,
+              38.983869
+            ],
+            [
+              -77.090136,
+              38.983814
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 36.58,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Central west terraces",
+        "footprint": {
+          "$trace": [
+            [
+              -77.090653,
+              38.98374
+            ],
+            [
+              -77.090431,
+              38.983772
+            ],
+            [
+              -77.090399,
+              38.983634
+            ],
+            [
+              -77.090628,
+              38.983635
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 25.91,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Central east terraces",
+        "footprint": {
+          "$trace": [
+            [
+              -77.089959,
+              38.983839
+            ],
+            [
+              -77.089744,
+              38.983869
+            ],
+            [
+              -77.089714,
+              38.983743
+            ],
+            [
+              -77.089929,
+              38.983712
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 22.86,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East podium",
+        "footprint": {
+          "$trace": [
+            [
+              -77.089639,
+              38.98406
+            ],
+            [
+              -77.089421,
+              38.984148
+            ],
+            [
+              -77.088866,
+              38.984226
+            ],
+            [
+              -77.088841,
+              38.984116
+            ],
+            [
+              -77.08874,
+              38.98413
+            ],
+            [
+              -77.088689,
+              38.983912
+            ],
+            [
+              -77.088925,
+              38.98385
+            ],
+            [
+              -77.089556,
+              38.983706
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 10.67,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East bar",
+        "footprint": {
+          "$trace": [
+            [
+              -77.089639,
+              38.98406
+            ],
+            [
+              -77.089421,
+              38.984148
+            ],
+            [
+              -77.088866,
+              38.984226
+            ],
+            [
+              -77.088824,
+              38.984047
+            ],
+            [
+              -77.08961,
+              38.983936
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 36.58,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East west wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.08961,
+              38.983936
+            ],
+            [
+              -77.0894,
+              38.983965
+            ],
+            [
+              -77.089352,
+              38.983758
+            ],
+            [
+              -77.089556,
+              38.983706
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 24.38,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East east wing",
+        "footprint": {
+          "$trace": [
+            [
+              -77.088975,
+              38.984026
+            ],
+            [
+              -77.088724,
+              38.984061
+            ],
+            [
+              -77.088689,
+              38.983912
+            ],
+            [
+              -77.088934,
+              38.983848
+            ]
+          ]
+        },
+        "baseM": 10.67,
+        "topM": 24.38,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090625,
+              38.983624
+            ],
+            [
+              -77.090574,
+              38.983407
+            ],
+            [
+              -77.088971,
+              38.983813
+            ],
+            [
+              -77.088812,
+              38.983853
+            ],
+            [
+              -77.088755,
+              38.983867
+            ],
+            [
+              -77.088649,
+              38.983897
+            ],
+            [
+              -77.088762,
+              38.984331
+            ],
+            [
+              -77.088803,
+              38.984324
+            ],
+            [
+              -77.08884,
+              38.984319
+            ],
+            [
+              -77.088934,
+              38.9843
+            ],
+            [
+              -77.089084,
+              38.984271
+            ],
+            [
+              -77.089075,
+              38.984232
+            ],
+            [
+              -77.090179,
+              38.984072
+            ],
+            [
+              -77.090186,
+              38.9841
+            ],
+            [
+              -77.090228,
+              38.984095
+            ],
+            [
+              -77.090361,
+              38.984077
+            ],
+            [
+              -77.090382,
+              38.984074
+            ],
+            [
+              -77.090568,
+              38.984048
+            ],
+            [
+              -77.09072,
+              38.984028
+            ],
+            [
+              -77.090625,
+              38.983624
+            ]
+          ]
+        ]
+      },
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090958,
+              38.983562
+            ],
+            [
+              -77.091338,
+              38.983507
+            ],
+            [
+              -77.09126,
+              38.983179
+            ],
+            [
+              -77.090938,
+              38.983266
+            ],
+            [
+              -77.090756,
+              38.983315
+            ],
+            [
+              -77.090765,
+              38.983353
+            ],
+            [
+              -77.090776,
+              38.983349
+            ],
+            [
+              -77.090783,
+              38.983397
+            ],
+            [
+              -77.090752,
+              38.983404
+            ],
+            [
+              -77.090797,
+              38.983585
+            ],
+            [
+              -77.090801,
+              38.983599
+            ],
+            [
+              -77.0909,
+              38.983997
+            ],
+            [
+              -77.090992,
+              38.983984
+            ],
+            [
+              -77.091052,
+              38.983975
+            ],
+            [
+              -77.091045,
+              38.983926
+            ],
+            [
+              -77.090958,
+              38.983562
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, Montgomery Pearl Sketch Plan 320260020",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/04/StaffReport_MontgomeryPearl_320260020.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "staff_report",
+        "title": "Planning Board resolution MCPB No. 26-30, Sketch Plan 320260020",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/06/Montgomery-Pearl-Sketch-Plan-320260020-Final.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Promark Development",
+      "architect": "BKV Group"
+    },
+    "notes": "Three buildings with about 110, 210 and 270 apartments, and a new health club in the Central Building.",
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (concept plan; terrace heights estimated)",
+        "stories",
+        "program (maximums)"
+      ]
+    }
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 18,
+    "draft": true,
+    "id": "4702-west-virginia-ave",
+    "name": "4702 West Virginia Ave (Parking Lot 44)",
+    "caseNumbers": [
+      "820240140",
+      "120240110",
+      "32019006B"
+    ],
+    "address": "4702 West Virginia Ave",
+    "neighborhood": "Downtown Bethesda",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2024-09-12",
+        "note": "Planning Board approved the sketch, preliminary and site plans"
+      }
+    ],
+    "dates": {
+      "approved": "2024-09-12"
+    },
+    "program": {
+      "residentialUnits": 59,
+      "retailSqFt": 5469
+    },
+    "heightFt": 114,
+    "stories": 11,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -77.094757,
+              38.990527
+            ],
+            [
+              -77.094617,
+              38.990531
+            ],
+            [
+              -77.094616,
+              38.990523
+            ],
+            [
+              -77.094521,
+              38.990526
+            ],
+            [
+              -77.094518,
+              38.990463
+            ],
+            [
+              -77.094479,
+              38.990464
+            ],
+            [
+              -77.094475,
+              38.990392
+            ],
+            [
+              -77.094523,
+              38.99039
+            ],
+            [
+              -77.094518,
+              38.990303
+            ],
+            [
+              -77.09447,
+              38.990305
+            ],
+            [
+              -77.094466,
+              38.990232
+            ],
+            [
+              -77.094505,
+              38.990231
+            ],
+            [
+              -77.094501,
+              38.990159
+            ],
+            [
+              -77.09459,
+              38.990156
+            ],
+            [
+              -77.094591,
+              38.990175
+            ],
+            [
+              -77.094656,
+              38.990172
+            ],
+            [
+              -77.094655,
+              38.990154
+            ],
+            [
+              -77.094772,
+              38.99015
+            ],
+            [
+              -77.094774,
+              38.990178
+            ],
+            [
+              -77.094811,
+              38.990176
+            ],
+            [
+              -77.094813,
+              38.990222
+            ],
+            [
+              -77.094816,
+              38.990221
+            ],
+            [
+              -77.09482,
+              38.990291
+            ],
+            [
+              -77.094791,
+              38.990292
+            ],
+            [
+              -77.094796,
+              38.990384
+            ],
+            [
+              -77.094825,
+              38.990383
+            ],
+            [
+              -77.094829,
+              38.990452
+            ],
+            [
+              -77.094753,
+              38.990455
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 34.75,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Townhouse live/work units",
+        "footprint": {
+          "$trace": [
+            [
+              -77.094482,
+              38.990527
+            ],
+            [
+              -77.094368,
+              38.990531
+            ],
+            [
+              -77.094348,
+              38.990165
+            ],
+            [
+              -77.094462,
+              38.990161
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 13.26,
+        "use": "mixed",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094622,
+              38.990531
+            ],
+            [
+              -77.094833,
+              38.990524
+            ],
+            [
+              -77.094806,
+              38.99011
+            ],
+            [
+              -77.094599,
+              38.990118
+            ],
+            [
+              -77.094395,
+              38.990127
+            ],
+            [
+              -77.094373,
+              38.990128
+            ],
+            [
+              -77.094281,
+              38.990131
+            ],
+            [
+              -77.094182,
+              38.990135
+            ],
+            [
+              -77.094215,
+              38.990545
+            ],
+            [
+              -77.094313,
+              38.990541
+            ],
+            [
+              -77.094412,
+              38.990538
+            ],
+            [
+              -77.094428,
+              38.990538
+            ],
+            [
+              -77.094622,
+              38.990531
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, PLD Lot 44 & 4702 West Virginia Avenue",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/08/PLD-Lot-44-4702-West-Virginia-Ave-SR-final.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "rendering",
+        "title": "Design Advisory Panel submission, Lot 44 (May 2024)",
+        "url": "https://montgomeryplanning.org/wp-content/uploads/2024/05/Item-1-Lot-44-Compressed.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "BB 4702 Holding LLC (with Montgomery County)",
+      "architect": "Torti Gallas + Partners"
+    },
+    "notes": "Replaces a county surface parking lot and a house. 53 apartments plus 6 live/work units; the east part of the site becomes a public greenway.",
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (upper setbacks not modelled)"
+      ]
+    }
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 18,
+    "draft": true,
+    "id": "7070-arlington-road",
+    "name": "7070 Arlington Road (Bethesda Row)",
+    "caseNumbers": [
+      "320210100",
+      "32021010A",
+      "11998051B"
+    ],
+    "address": "7070 Arlington Road",
+    "neighborhood": "Bethesda Row",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2021-11-04",
+        "note": "Planning Board approved the sketch plan and preliminary plan amendment; a site plan is still needed"
+      }
+    ],
+    "dates": {
+      "approved": "2021-11-04"
+    },
+    "program": {
+      "residentialUnits": 250,
+      "retailSqFt": 14000
+    },
+    "heightFt": 100,
+    "stories": 10,
+    "masses": [
+      {
+        "name": "Arlington Road step",
+        "footprint": {
+          "$trace": [
+            [
+              -77.098245,
+              38.980707
+            ],
+            [
+              -77.098159,
+              38.980708
+            ],
+            [
+              -77.098157,
+              38.98048
+            ],
+            [
+              -77.098243,
+              38.98048
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 14.63,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Bethesda Avenue step",
+        "footprint": {
+          "$trace": [
+            [
+              -77.098159,
+              38.980758
+            ],
+            [
+              -77.097834,
+              38.980759
+            ],
+            [
+              -77.097834,
+              38.98071
+            ],
+            [
+              -77.098159,
+              38.980708
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 19.51,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Corner",
+        "footprint": {
+          "$trace": [
+            [
+              -77.098159,
+              38.980708
+            ],
+            [
+              -77.097834,
+              38.98071
+            ],
+            [
+              -77.097831,
+              38.980389
+            ],
+            [
+              -77.098242,
+              38.980387
+            ],
+            [
+              -77.098243,
+              38.98048
+            ],
+            [
+              -77.098157,
+              38.98048
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 30.48,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "South bar",
+        "footprint": {
+          "$trace": [
+            [
+              -77.098242,
+              38.980387
+            ],
+            [
+              -77.096975,
+              38.980394
+            ],
+            [
+              -77.096864,
+              38.980368
+            ],
+            [
+              -77.096863,
+              38.980295
+            ],
+            [
+              -77.097265,
+              38.980214
+            ],
+            [
+              -77.09824,
+              38.980181
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 30.48,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 1,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, 7070 Arlington Road",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2021/10/Staff-Report-7070-Arlington-Road-320210100-11998051A.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Staff report attachments, including Design Advisory Panel minutes",
+        "url": "https://montgomeryplanningboard.org/wp-content/uploads/2021/10/Attachments-7070-Arlington-Rd-320210100-11998051A.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Federal Realty Investment Trust"
+    },
+    "notes": "The one-story shops along Bethesda Avenue east of the corner stay. Check early in 2027 whether the approval was extended.",
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses (concept massing)",
+        "stories",
+        "status (no site plan found; county lists validity to January 2027)"
+      ]
+    }
+  },
+  {
+    "jurisdiction": "montgomery",
+    "batch": 18,
+    "draft": true,
+    "id": "ellsworth-place",
+    "name": "Ellsworth Place residential tower",
+    "caseNumbers": [
+      "320240060"
+    ],
+    "address": "8661 Colesville Road",
+    "neighborhood": "Downtown Silver Spring",
+    "kind": "conversion",
+    "status": "proposed",
+    "statusHistory": [
+      {
+        "status": "proposed",
+        "date": "2024-05-16",
+        "note": "Planning Board approved the sketch plan; a site plan is still needed"
+      }
+    ],
+    "dates": {
+      "filed": "2024-02-21"
+    },
+    "program": {
+      "residentialUnits": 450
+    },
+    "heightFt": 293,
+    "stories": 25,
+    "masses": [
+      {
+        "name": "Existing mall",
+        "footprint": {
+          "$trace": [
+            [
+              -77.027069,
+              38.996299
+            ],
+            [
+              -77.02705,
+              38.996289
+            ],
+            [
+              -77.026983,
+              38.996305
+            ],
+            [
+              -77.026945,
+              38.996359
+            ],
+            [
+              -77.026998,
+              38.996385
+            ],
+            [
+              -77.026961,
+              38.996432
+            ],
+            [
+              -77.026915,
+              38.996412
+            ],
+            [
+              -77.026745,
+              38.996636
+            ],
+            [
+              -77.02732,
+              38.996925
+            ],
+            [
+              -77.027356,
+              38.996881
+            ],
+            [
+              -77.027482,
+              38.996726
+            ],
+            [
+              -77.027513,
+              38.996688
+            ],
+            [
+              -77.027514,
+              38.996687
+            ],
+            [
+              -77.027481,
+              38.996666
+            ],
+            [
+              -77.027501,
+              38.996643
+            ],
+            [
+              -77.027518,
+              38.996651
+            ],
+            [
+              -77.027546,
+              38.996614
+            ],
+            [
+              -77.027581,
+              38.996629
+            ],
+            [
+              -77.027636,
+              38.996552
+            ],
+            [
+              -77.027603,
+              38.996536
+            ],
+            [
+              -77.027758,
+              38.996307
+            ],
+            [
+              -77.027781,
+              38.996298
+            ],
+            [
+              -77.027793,
+              38.99629
+            ],
+            [
+              -77.027801,
+              38.996279
+            ],
+            [
+              -77.027801,
+              38.996265
+            ],
+            [
+              -77.027796,
+              38.996251
+            ],
+            [
+              -77.027778,
+              38.996241
+            ],
+            [
+              -77.027756,
+              38.996234
+            ],
+            [
+              -77.027323,
+              38.996188
+            ],
+            [
+              -77.027283,
+              38.996073
+            ],
+            [
+              -77.027279,
+              38.996061
+            ],
+            [
+              -77.027186,
+              38.995788
+            ],
+            [
+              -77.027443,
+              38.995682
+            ],
+            [
+              -77.027457,
+              38.995672
+            ],
+            [
+              -77.027464,
+              38.995664
+            ],
+            [
+              -77.02747,
+              38.995653
+            ],
+            [
+              -77.027466,
+              38.995641
+            ],
+            [
+              -77.02746,
+              38.995632
+            ],
+            [
+              -77.027446,
+              38.995622
+            ],
+            [
+              -77.027436,
+              38.995619
+            ],
+            [
+              -77.027422,
+              38.995618
+            ],
+            [
+              -77.02722,
+              38.995441
+            ],
+            [
+              -77.02721,
+              38.995434
+            ],
+            [
+              -77.027198,
+              38.995431
+            ],
+            [
+              -77.027187,
+              38.995432
+            ],
+            [
+              -77.027175,
+              38.995438
+            ],
+            [
+              -77.026898,
+              38.995673
+            ],
+            [
+              -77.026807,
+              38.99575
+            ],
+            [
+              -77.026836,
+              38.995838
+            ],
+            [
+              -77.026853,
+              38.995892
+            ],
+            [
+              -77.026898,
+              38.996033
+            ],
+            [
+              -77.026947,
+              38.996026
+            ],
+            [
+              -77.026964,
+              38.996075
+            ],
+            [
+              -77.026559,
+              38.996162
+            ],
+            [
+              -77.026425,
+              38.996191
+            ],
+            [
+              -77.026369,
+              38.996155
+            ],
+            [
+              -77.026316,
+              38.996202
+            ],
+            [
+              -77.026153,
+              38.996343
+            ],
+            [
+              -77.026062,
+              38.996423
+            ],
+            [
+              -77.025663,
+              38.996771
+            ],
+            [
+              -77.02563,
+              38.9968
+            ],
+            [
+              -77.025627,
+              38.996802
+            ],
+            [
+              -77.025625,
+              38.996804
+            ],
+            [
+              -77.025622,
+              38.996807
+            ],
+            [
+              -77.02562,
+              38.99681
+            ],
+            [
+              -77.025618,
+              38.996813
+            ],
+            [
+              -77.025616,
+              38.996816
+            ],
+            [
+              -77.025615,
+              38.996819
+            ],
+            [
+              -77.025614,
+              38.996823
+            ],
+            [
+              -77.025613,
+              38.996826
+            ],
+            [
+              -77.025612,
+              38.996829
+            ],
+            [
+              -77.025612,
+              38.996833
+            ],
+            [
+              -77.025612,
+              38.996836
+            ],
+            [
+              -77.025612,
+              38.996839
+            ],
+            [
+              -77.025613,
+              38.996843
+            ],
+            [
+              -77.025613,
+              38.996846
+            ],
+            [
+              -77.025614,
+              38.996849
+            ],
+            [
+              -77.025616,
+              38.996852
+            ],
+            [
+              -77.025617,
+              38.996855
+            ],
+            [
+              -77.025619,
+              38.996859
+            ],
+            [
+              -77.025621,
+              38.996861
+            ],
+            [
+              -77.025624,
+              38.996864
+            ],
+            [
+              -77.025626,
+              38.996867
+            ],
+            [
+              -77.025629,
+              38.99687
+            ],
+            [
+              -77.025632,
+              38.996872
+            ],
+            [
+              -77.025635,
+              38.996874
+            ],
+            [
+              -77.025644,
+              38.996879
+            ],
+            [
+              -77.025744,
+              38.996931
+            ],
+            [
+              -77.025746,
+              38.996932
+            ],
+            [
+              -77.025715,
+              38.996968
+            ],
+            [
+              -77.025631,
+              38.997068
+            ],
+            [
+              -77.025627,
+              38.997072
+            ],
+            [
+              -77.025627,
+              38.997072
+            ],
+            [
+              -77.025579,
+              38.99713
+            ],
+            [
+              -77.025416,
+              38.99706
+            ],
+            [
+              -77.025149,
+              38.997447
+            ],
+            [
+              -77.024885,
+              38.997828
+            ],
+            [
+              -77.024718,
+              38.99807
+            ],
+            [
+              -77.025285,
+              38.998306
+            ],
+            [
+              -77.025625,
+              38.997811
+            ],
+            [
+              -77.025977,
+              38.997299
+            ],
+            [
+              -77.025673,
+              38.997177
+            ],
+            [
+              -77.025716,
+              38.997127
+            ],
+            [
+              -77.025808,
+              38.997019
+            ],
+            [
+              -77.025841,
+              38.996981
+            ],
+            [
+              -77.025842,
+              38.996982
+            ],
+            [
+              -77.02585,
+              38.996986
+            ],
+            [
+              -77.026021,
+              38.997074
+            ],
+            [
+              -77.026046,
+              38.997055
+            ],
+            [
+              -77.026056,
+              38.99706
+            ],
+            [
+              -77.026786,
+              38.997418
+            ],
+            [
+              -77.02684,
+              38.997353
+            ],
+            [
+              -77.026845,
+              38.997351
+            ],
+            [
+              -77.026916,
+              38.997331
+            ],
+            [
+              -77.026927,
+              38.997328
+            ],
+            [
+              -77.027022,
+              38.997372
+            ],
+            [
+              -77.027274,
+              38.997002
+            ],
+            [
+              -77.026585,
+              38.996673
+            ],
+            [
+              -77.026551,
+              38.996692
+            ],
+            [
+              -77.026527,
+              38.996671
+            ],
+            [
+              -77.026279,
+              38.996453
+            ],
+            [
+              -77.026438,
+              38.996348
+            ],
+            [
+              -77.026523,
+              38.996435
+            ],
+            [
+              -77.026809,
+              38.996377
+            ],
+            [
+              -77.026888,
+              38.996361
+            ],
+            [
+              -77.026944,
+              38.996275
+            ],
+            [
+              -77.027178,
+              38.99623
+            ],
+            [
+              -77.027203,
+              38.996242
+            ],
+            [
+              -77.027483,
+              38.996381
+            ],
+            [
+              -77.027459,
+              38.996408
+            ],
+            [
+              -77.027212,
+              38.996292
+            ],
+            [
+              -77.027209,
+              38.99629
+            ],
+            [
+              -77.027203,
+              38.996288
+            ],
+            [
+              -77.027198,
+              38.996287
+            ],
+            [
+              -77.027192,
+              38.996285
+            ],
+            [
+              -77.027186,
+              38.996284
+            ],
+            [
+              -77.02718,
+              38.996282
+            ],
+            [
+              -77.027174,
+              38.996281
+            ],
+            [
+              -77.027168,
+              38.996281
+            ],
+            [
+              -77.027162,
+              38.99628
+            ],
+            [
+              -77.027156,
+              38.99628
+            ],
+            [
+              -77.02715,
+              38.996279
+            ],
+            [
+              -77.027143,
+              38.996279
+            ],
+            [
+              -77.027137,
+              38.99628
+            ],
+            [
+              -77.027131,
+              38.99628
+            ],
+            [
+              -77.027125,
+              38.996281
+            ],
+            [
+              -77.027119,
+              38.996282
+            ],
+            [
+              -77.027113,
+              38.996283
+            ],
+            [
+              -77.027107,
+              38.996284
+            ],
+            [
+              -77.027101,
+              38.996286
+            ],
+            [
+              -77.027095,
+              38.996288
+            ],
+            [
+              -77.02709,
+              38.99629
+            ],
+            [
+              -77.027084,
+              38.996292
+            ],
+            [
+              -77.027079,
+              38.996294
+            ],
+            [
+              -77.027074,
+              38.996297
+            ]
+          ]
+        },
+        "baseM": 0.0,
+        "topM": 19.51,
+        "use": "retail",
+        "roof": "flat"
+      },
+      {
+        "name": "Tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.026964,
+              38.99741
+            ],
+            [
+              -77.026735,
+              38.997304
+            ],
+            [
+              -77.026884,
+              38.997096
+            ],
+            [
+              -77.02665,
+              38.996971
+            ],
+            [
+              -77.026475,
+              38.996881
+            ],
+            [
+              -77.026607,
+              38.996722
+            ],
+            [
+              -77.026782,
+              38.996812
+            ],
+            [
+              -77.026816,
+              38.996784
+            ],
+            [
+              -77.026897,
+              38.996828
+            ],
+            [
+              -77.026874,
+              38.996858
+            ],
+            [
+              -77.02731,
+              38.997043
+            ],
+            [
+              -77.027267,
+              38.997095
+            ],
+            [
+              -77.027158,
+              38.997158
+            ]
+          ]
+        },
+        "baseM": 19.51,
+        "topM": 84.12,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Amenity floor",
+        "footprint": {
+          "$trace": [
+            [
+              -77.026964,
+              38.99741
+            ],
+            [
+              -77.026735,
+              38.997304
+            ],
+            [
+              -77.026884,
+              38.997096
+            ],
+            [
+              -77.02665,
+              38.996971
+            ],
+            [
+              -77.026782,
+              38.996812
+            ],
+            [
+              -77.026816,
+              38.996784
+            ],
+            [
+              -77.026897,
+              38.996828
+            ],
+            [
+              -77.026874,
+              38.996858
+            ],
+            [
+              -77.027159,
+              38.996983
+            ],
+            [
+              -77.027158,
+              38.997158
+            ]
+          ]
+        },
+        "baseM": 84.12,
+        "topM": 89.31,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027069,
+              38.996299
+            ],
+            [
+              -77.02705,
+              38.996289
+            ],
+            [
+              -77.026983,
+              38.996305
+            ],
+            [
+              -77.026945,
+              38.996359
+            ],
+            [
+              -77.026998,
+              38.996385
+            ],
+            [
+              -77.026961,
+              38.996432
+            ],
+            [
+              -77.026915,
+              38.996412
+            ],
+            [
+              -77.026745,
+              38.996636
+            ],
+            [
+              -77.02732,
+              38.996925
+            ],
+            [
+              -77.027356,
+              38.996881
+            ],
+            [
+              -77.027482,
+              38.996726
+            ],
+            [
+              -77.027513,
+              38.996688
+            ],
+            [
+              -77.027514,
+              38.996687
+            ],
+            [
+              -77.027481,
+              38.996666
+            ],
+            [
+              -77.027501,
+              38.996643
+            ],
+            [
+              -77.027518,
+              38.996651
+            ],
+            [
+              -77.027546,
+              38.996614
+            ],
+            [
+              -77.027581,
+              38.996629
+            ],
+            [
+              -77.027636,
+              38.996552
+            ],
+            [
+              -77.027603,
+              38.996536
+            ],
+            [
+              -77.027758,
+              38.996307
+            ],
+            [
+              -77.027781,
+              38.996298
+            ],
+            [
+              -77.027793,
+              38.99629
+            ],
+            [
+              -77.027801,
+              38.996279
+            ],
+            [
+              -77.027801,
+              38.996265
+            ],
+            [
+              -77.027796,
+              38.996251
+            ],
+            [
+              -77.027778,
+              38.996241
+            ],
+            [
+              -77.027756,
+              38.996234
+            ],
+            [
+              -77.027323,
+              38.996188
+            ],
+            [
+              -77.027283,
+              38.996073
+            ],
+            [
+              -77.027279,
+              38.996061
+            ],
+            [
+              -77.027186,
+              38.995788
+            ],
+            [
+              -77.027443,
+              38.995682
+            ],
+            [
+              -77.027457,
+              38.995672
+            ],
+            [
+              -77.027464,
+              38.995664
+            ],
+            [
+              -77.02747,
+              38.995653
+            ],
+            [
+              -77.027466,
+              38.995641
+            ],
+            [
+              -77.02746,
+              38.995632
+            ],
+            [
+              -77.027446,
+              38.995622
+            ],
+            [
+              -77.027436,
+              38.995619
+            ],
+            [
+              -77.027422,
+              38.995618
+            ],
+            [
+              -77.02722,
+              38.995441
+            ],
+            [
+              -77.02721,
+              38.995434
+            ],
+            [
+              -77.027198,
+              38.995431
+            ],
+            [
+              -77.027187,
+              38.995432
+            ],
+            [
+              -77.027175,
+              38.995438
+            ],
+            [
+              -77.026898,
+              38.995673
+            ],
+            [
+              -77.026807,
+              38.99575
+            ],
+            [
+              -77.026836,
+              38.995838
+            ],
+            [
+              -77.026853,
+              38.995892
+            ],
+            [
+              -77.026898,
+              38.996033
+            ],
+            [
+              -77.026947,
+              38.996026
+            ],
+            [
+              -77.026964,
+              38.996075
+            ],
+            [
+              -77.026559,
+              38.996162
+            ],
+            [
+              -77.026425,
+              38.996191
+            ],
+            [
+              -77.026369,
+              38.996155
+            ],
+            [
+              -77.026316,
+              38.996202
+            ],
+            [
+              -77.026153,
+              38.996343
+            ],
+            [
+              -77.026062,
+              38.996423
+            ],
+            [
+              -77.025663,
+              38.996771
+            ],
+            [
+              -77.02563,
+              38.9968
+            ],
+            [
+              -77.025627,
+              38.996802
+            ],
+            [
+              -77.025625,
+              38.996804
+            ],
+            [
+              -77.025622,
+              38.996807
+            ],
+            [
+              -77.02562,
+              38.99681
+            ],
+            [
+              -77.025618,
+              38.996813
+            ],
+            [
+              -77.025616,
+              38.996816
+            ],
+            [
+              -77.025615,
+              38.996819
+            ],
+            [
+              -77.025614,
+              38.996823
+            ],
+            [
+              -77.025613,
+              38.996826
+            ],
+            [
+              -77.025612,
+              38.996829
+            ],
+            [
+              -77.025612,
+              38.996833
+            ],
+            [
+              -77.025612,
+              38.996836
+            ],
+            [
+              -77.025612,
+              38.996839
+            ],
+            [
+              -77.025613,
+              38.996843
+            ],
+            [
+              -77.025613,
+              38.996846
+            ],
+            [
+              -77.025614,
+              38.996849
+            ],
+            [
+              -77.025616,
+              38.996852
+            ],
+            [
+              -77.025617,
+              38.996855
+            ],
+            [
+              -77.025619,
+              38.996859
+            ],
+            [
+              -77.025621,
+              38.996861
+            ],
+            [
+              -77.025624,
+              38.996864
+            ],
+            [
+              -77.025626,
+              38.996867
+            ],
+            [
+              -77.025629,
+              38.99687
+            ],
+            [
+              -77.025632,
+              38.996872
+            ],
+            [
+              -77.025635,
+              38.996874
+            ],
+            [
+              -77.025644,
+              38.996879
+            ],
+            [
+              -77.025744,
+              38.996931
+            ],
+            [
+              -77.025746,
+              38.996932
+            ],
+            [
+              -77.025715,
+              38.996968
+            ],
+            [
+              -77.025631,
+              38.997068
+            ],
+            [
+              -77.025627,
+              38.997072
+            ],
+            [
+              -77.025627,
+              38.997072
+            ],
+            [
+              -77.025579,
+              38.99713
+            ],
+            [
+              -77.025416,
+              38.99706
+            ],
+            [
+              -77.025149,
+              38.997447
+            ],
+            [
+              -77.024885,
+              38.997828
+            ],
+            [
+              -77.024718,
+              38.99807
+            ],
+            [
+              -77.025285,
+              38.998306
+            ],
+            [
+              -77.025625,
+              38.997811
+            ],
+            [
+              -77.025977,
+              38.997299
+            ],
+            [
+              -77.025673,
+              38.997177
+            ],
+            [
+              -77.025716,
+              38.997127
+            ],
+            [
+              -77.025808,
+              38.997019
+            ],
+            [
+              -77.025841,
+              38.996981
+            ],
+            [
+              -77.025842,
+              38.996982
+            ],
+            [
+              -77.02585,
+              38.996986
+            ],
+            [
+              -77.026021,
+              38.997074
+            ],
+            [
+              -77.026046,
+              38.997055
+            ],
+            [
+              -77.026056,
+              38.99706
+            ],
+            [
+              -77.026786,
+              38.997418
+            ],
+            [
+              -77.02684,
+              38.997353
+            ],
+            [
+              -77.026845,
+              38.997351
+            ],
+            [
+              -77.026916,
+              38.997331
+            ],
+            [
+              -77.026927,
+              38.997328
+            ],
+            [
+              -77.027022,
+              38.997372
+            ],
+            [
+              -77.027274,
+              38.997002
+            ],
+            [
+              -77.026585,
+              38.996673
+            ],
+            [
+              -77.026551,
+              38.996692
+            ],
+            [
+              -77.026527,
+              38.996671
+            ],
+            [
+              -77.026279,
+              38.996453
+            ],
+            [
+              -77.026438,
+              38.996348
+            ],
+            [
+              -77.026523,
+              38.996435
+            ],
+            [
+              -77.026809,
+              38.996377
+            ],
+            [
+              -77.026888,
+              38.996361
+            ],
+            [
+              -77.026944,
+              38.996275
+            ],
+            [
+              -77.027178,
+              38.99623
+            ],
+            [
+              -77.027203,
+              38.996242
+            ],
+            [
+              -77.027483,
+              38.996381
+            ],
+            [
+              -77.027459,
+              38.996408
+            ],
+            [
+              -77.027212,
+              38.996292
+            ],
+            [
+              -77.027209,
+              38.99629
+            ],
+            [
+              -77.027203,
+              38.996288
+            ],
+            [
+              -77.027198,
+              38.996287
+            ],
+            [
+              -77.027192,
+              38.996285
+            ],
+            [
+              -77.027186,
+              38.996284
+            ],
+            [
+              -77.02718,
+              38.996282
+            ],
+            [
+              -77.027174,
+              38.996281
+            ],
+            [
+              -77.027168,
+              38.996281
+            ],
+            [
+              -77.027162,
+              38.99628
+            ],
+            [
+              -77.027156,
+              38.99628
+            ],
+            [
+              -77.02715,
+              38.996279
+            ],
+            [
+              -77.027143,
+              38.996279
+            ],
+            [
+              -77.027137,
+              38.99628
+            ],
+            [
+              -77.027131,
+              38.99628
+            ],
+            [
+              -77.027125,
+              38.996281
+            ],
+            [
+              -77.027119,
+              38.996282
+            ],
+            [
+              -77.027113,
+              38.996283
+            ],
+            [
+              -77.027107,
+              38.996284
+            ],
+            [
+              -77.027101,
+              38.996286
+            ],
+            [
+              -77.027095,
+              38.996288
+            ],
+            [
+              -77.02709,
+              38.99629
+            ],
+            [
+              -77.027084,
+              38.996292
+            ],
+            [
+              -77.027079,
+              38.996294
+            ],
+            [
+              -77.027074,
+              38.996297
+            ],
+            [
+              -77.027069,
+              38.996299
+            ]
+          ]
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "Planning staff report, Ellsworth Place Sketch Plan 320240060",
+        "url": "https://montgomeryplanningboard.org/agenda-item/may-16-2024/ellsworth-place-staff-report-320240060",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "rendering",
+        "title": "Design Advisory Panel submission, Ellsworth Place (November 2023)",
+        "url": "https://montgomeryplanning.org/wp-content/uploads/2023/11/2023-1106-Ellsworth-Place_DAP-updated.reduced.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf: Downtown Silver Spring development pipeline",
+        "url": "https://dc.urbanturf.com/articles/blog/a_diner_a_mall__1340_units_a_look_at_downtown_silver_springs_development_pi/25070",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "GBT Realty",
+      "architect": "Gresham Smith"
+    },
+    "notes": "A tower on top of the existing mall, which stays. UrbanTurf reports the mall loan has been in special servicing since October 2025.",
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "program.residentialUnits (from press)",
+        "heights (read from a section marked not to scale)",
+        "stories",
+        "status (the mall loan is reported in special servicing)"
+      ]
+    }
+  }
+]

@@ -1,0 +1,1416 @@
+[
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "dulles-technology-drive-apartments",
+  "name": "13595 Dulles Technology Drive apartments",
+  "caseNumbers": [
+   "RZ-2022-DR-00029"
+  ],
+  "address": "13595 Dulles Technology Dr",
+  "neighborhood": "McNair (Innovation Center Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-09-25",
+    "note": "Board of Supervisors approved the rezoning (county record date)"
+   }
+  ],
+  "dates": {
+   "approved": "2023-09-25"
+  },
+  "program": {
+   "residentialUnits": 348
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Apartment building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.41709,
+       38.95298
+      ],
+      [
+       -77.41662,
+       38.95339
+      ],
+      [
+       -77.41586,
+       38.95313
+      ],
+      [
+       -77.41657,
+       38.95247
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 21.3,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.4154573910208,
+      38.9529446807873
+     ],
+     [
+      -77.415507114977,
+      38.9529121890157
+     ],
+     [
+      -77.4168424086829,
+      38.9520485640146
+     ],
+     [
+      -77.4171761951045,
+      38.951834714923
+     ],
+     [
+      -77.417783215394,
+      38.9523894796426
+     ],
+     [
+      -77.4177866485725,
+      38.9523950029896
+     ],
+     [
+      -77.4177901232023,
+      38.9523977808462
+     ],
+     [
+      -77.4178283026987,
+      38.9524310827528
+     ],
+     [
+      -77.4177852392367,
+      38.9524883496549
+     ],
+     [
+      -77.4177316688948,
+      38.9525427739463
+     ],
+     [
+      -77.4176459976352,
+      38.95262710727
+     ],
+     [
+      -77.4174390788504,
+      38.952822905759
+     ],
+     [
+      -77.417385590929,
+      38.9528718389083
+     ],
+     [
+      -77.4168967895622,
+      38.9533368816338
+     ],
+     [
+      -77.4168861167246,
+      38.9533450209214
+     ],
+     [
+      -77.4168112408381,
+      38.9534129778636
+     ],
+     [
+      -77.416789812139,
+      38.9534347474001
+     ],
+     [
+      -77.4167684249174,
+      38.9534537714436
+     ],
+     [
+      -77.4167435215514,
+      38.9534727630854
+     ],
+     [
+      -77.4167186181722,
+      38.9534917547218
+     ],
+     [
+      -77.4166972297612,
+      38.9535107787414
+     ],
+     [
+      -77.4166723263564,
+      38.9535297703678
+     ],
+     [
+      -77.4166474644339,
+      38.9535460165
+     ],
+     [
+      -77.4166190448662,
+      38.9535649757143
+     ],
+     [
+      -77.4165941829194,
+      38.953581221835
+     ],
+     [
+      -77.4165692794493,
+      38.95360021434
+     ],
+     [
+      -77.4165409013389,
+      38.9536164280463
+     ],
+     [
+      -77.4165160393565,
+      38.9536326741503
+     ],
+     [
+      -77.4164876612212,
+      38.9536488878436
+     ],
+     [
+      -77.416459283073,
+      38.95366510153
+     ],
+     [
+      -77.4164309464158,
+      38.9536785697207
+     ],
+     [
+      -77.4164025682431,
+      38.9536947833933
+     ],
+     [
+      -77.4163742315633,
+      38.9537082515703
+     ],
+     [
+      -77.4163671162622,
+      38.95371367773
+     ],
+     [
+      -77.4163600424663,
+      38.9537163584005
+     ],
+     [
+      -77.4163494110181,
+      38.95372175215
+     ],
+     [
+      -77.4163423372208,
+      38.9537244328194
+     ],
+     [
+      -77.4163317472776,
+      38.9537270810785
+     ],
+     [
+      -77.4163211988415,
+      38.953726983848
+     ],
+     [
+      -77.4163141250426,
+      38.9537296645157
+     ],
+     [
+      -77.4163035766062,
+      38.9537295672836
+     ],
+     [
+      -77.4162930281697,
+      38.9537294700505
+     ],
+     [
+      -77.4162824797333,
+      38.9537293728165
+     ],
+     [
+      -77.4162719728068,
+      38.9537265300929
+     ],
+     [
+      -77.4162649820262,
+      38.9537237197804
+     ],
+     [
+      -77.4162544751011,
+      38.9537208770552
+     ],
+     [
+      -77.4162474843218,
+      38.9537180667417
+     ],
+     [
+      -77.4162369773982,
+      38.9537152240149
+     ],
+     [
+      -77.4162300281315,
+      38.9537096682117
+     ],
+     [
+      -77.4162230788659,
+      38.953704112408
+     ],
+     [
+      -77.4162160880894,
+      38.9537013020926
+     ],
+     [
+      -77.4161988809823,
+      38.9536764306259
+     ],
+     [
+      -77.4161781162322,
+      38.9536542722307
+     ],
+     [
+      -77.4161609091495,
+      38.9536294007581
+     ],
+     [
+      -77.4161436605642,
+      38.9536072747716
+     ],
+     [
+      -77.4161228947112,
+      38.9535851154548
+     ],
+     [
+      -77.4161056876643,
+      38.9535602439737
+     ],
+     [
+      -77.4160849229766,
+      38.9535380855613
+     ],
+     [
+      -77.4160641583018,
+      38.9535159271451
+     ],
+     [
+      -77.4160433936398,
+      38.9534937687251
+     ],
+     [
+      -77.4160225874715,
+      38.95347435579
+     ],
+     [
+      -77.4160018228344,
+      38.9534521973625
+     ],
+     [
+      -77.4159810582102,
+      38.953430038931
+     ],
+     [
+      -77.4154573910208,
+      38.9529446807873
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2022-DR-00029",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2022-DR-00029%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: New apartments at Dulles Technology Drive on track for approval, despite some resident objections",
+    "url": "https://www.ffxnow.com/2023/09/19/new-apartments-at-dulles-technology-drive-on-track-for-approval-despite-some-resident-objections/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Tech company relocates within Herndon area to state-of-the-art headquarters",
+    "url": "https://www.ffxnow.com/2026/11/12/tech-company-relocates-within-herndon-area-to-state-of-the-art-headquarters/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Aventon (H/F Techpointe)"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from up to six stories)",
+    "masses (position and shape are placeholders)",
+    "dates.approved (county record date)"
+   ]
+  },
+  "notes": "A 348-unit apartment building, up to six stories, with a parking garage replaces the former ePlus headquarters. ePlus moved out in late 2026. No construction date found."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "park-east-at-westfields",
+  "name": "Park East at Westfields",
+  "caseNumbers": [
+   "RZ-2023-SU-00017",
+   "SP-2025-00004"
+  ],
+  "address": "Newbrook Dr and Poplar Tree Rd",
+  "neighborhood": "Westfields (Chantilly)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-12-19",
+    "note": "Rezoning shows as approved (county record date)"
+   }
+  ],
+  "dates": {
+   "approved": "2024-12-19"
+  },
+  "program": {
+   "residentialUnits": 313
+  },
+  "heightFt": 55,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Multifamily building 1",
+    "footprint": {
+     "$planned": 136040
+    },
+    "baseM": 0,
+    "topM": 14.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 2",
+    "footprint": {
+     "$planned": 136041
+    },
+    "baseM": 0,
+    "topM": 14.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 3",
+    "footprint": {
+     "$planned": 136042
+    },
+    "baseM": 0,
+    "topM": 14.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 4",
+    "footprint": {
+     "$planned": 136043
+    },
+    "baseM": 0,
+    "topM": 14.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 5",
+    "footprint": {
+     "$planned": 136045
+    },
+    "baseM": 0,
+    "topM": 16.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 6",
+    "footprint": {
+     "$planned": 136047
+    },
+    "baseM": 0,
+    "topM": 16.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 7",
+    "footprint": {
+     "$planned": 136048
+    },
+    "baseM": 0,
+    "topM": 16.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 8",
+    "footprint": {
+     "$planned": 136049
+    },
+    "baseM": 0,
+    "topM": 16.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 9",
+    "footprint": {
+     "$planned": 136050
+    },
+    "baseM": 0,
+    "topM": 16.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Multifamily building 10",
+    "footprint": {
+     "$planned": 136051
+    },
+    "baseM": 0,
+    "topM": 16.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Garage",
+    "footprint": {
+     "$planned": 136044
+    },
+    "baseM": 0,
+    "topM": 10.7,
+    "use": "parking",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.4336960900211,
+      38.8724616728279
+     ],
+     [
+      -77.4336610091041,
+      38.8724586083556
+     ],
+     [
+      -77.4336258873913,
+      38.8724582894259
+     ],
+     [
+      -77.4335907656787,
+      38.8724579704856
+     ],
+     [
+      -77.433555684768,
+      38.8724549059818
+     ],
+     [
+      -77.4335205630574,
+      38.8724545870206
+     ],
+     [
+      -77.4334854809991,
+      38.8724515224853
+     ],
+     [
+      -77.4334504000961,
+      38.8724484579501
+     ],
+     [
+      -77.433415319196,
+      38.8724453934043
+     ],
+     [
+      -77.4333837504694,
+      38.8724423607489
+     ],
+     [
+      -77.4333486695752,
+      38.8724392961832
+     ],
+     [
+      -77.4333136294948,
+      38.8724334860541
+     ],
+     [
+      -77.4332785486079,
+      38.8724304214674
+     ],
+     [
+      -77.433243467724,
+      38.8724273568703
+     ],
+     [
+      -77.4332084276579,
+      38.8724215467097
+     ],
+     [
+      -77.4331733875975,
+      38.8724157365387
+     ],
+     [
+      -77.4331418597114,
+      38.8724099582652
+     ],
+     [
+      -77.4331068196621,
+      38.8724041480743
+     ],
+     [
+      -77.4330717796184,
+      38.8723983378729
+     ],
+     [
+      -77.4330367395804,
+      38.8723925276611
+     ],
+     [
+      -77.4330052117155,
+      38.8723867493509
+     ],
+     [
+      -77.4329702125125,
+      38.8723781935662
+     ],
+     [
+      -77.4329351724925,
+      38.872372383324
+     ],
+     [
+      -77.4329036843188,
+      38.8723638594231
+     ],
+     [
+      -77.432868685139,
+      38.8723553036081
+     ],
+     [
+      -77.4325220017567,
+      38.8722835045745
+     ],
+     [
+      -77.4314224922078,
+      38.8720510837932
+     ],
+     [
+      -77.4313384459169,
+      38.8720338434218
+     ],
+     [
+      -77.4313221526588,
+      38.8719485714793
+     ],
+     [
+      -77.4312728642456,
+      38.8717202102547
+     ],
+     [
+      -77.431226761135,
+      38.871513846286
+     ],
+     [
+      -77.4311842510342,
+      38.8713020231386
+     ],
+     [
+      -77.4311349226106,
+      38.8710764073726
+     ],
+     [
+      -77.4310922915077,
+      38.8708728208393
+     ],
+     [
+      -77.4310464348532,
+      38.8706499825347
+     ],
+     [
+      -77.4309939224141,
+      38.870402371174
+     ],
+     [
+      -77.4309839588017,
+      38.8703638366054
+     ],
+     [
+      -77.4308822017784,
+      38.8698851181526
+     ],
+     [
+      -77.4308165831464,
+      38.869574231018
+     ],
+     [
+      -77.4308037621863,
+      38.8694917364831
+     ],
+     [
+      -77.4308285508945,
+      38.8694782316544
+     ],
+     [
+      -77.4308498275565,
+      38.8694646957446
+     ],
+     [
+      -77.4308781691585,
+      38.8694484782283
+     ],
+     [
+      -77.4309065107477,
+      38.8694322607052
+     ],
+     [
+      -77.430934811424,
+      38.8694187887294
+     ],
+     [
+      -77.4309631529886,
+      38.8694025711924
+     ],
+     [
+      -77.4309914536426,
+      38.8693890992028
+     ],
+     [
+      -77.4310197542859,
+      38.8693756272064
+     ],
+     [
+      -77.4310480549186,
+      38.8693621552031
+     ],
+     [
+      -77.4310798675587,
+      38.8693487151626
+     ],
+     [
+      -77.4311081681695,
+      38.8693352431448
+     ],
+     [
+      -77.4311399398941,
+      38.8693245486423
+     ],
+     [
+      -77.4311717116093,
+      38.8693138541313
+     ],
+     [
+      -77.4312000121892,
+      38.8693003820912
+     ],
+     [
+      -77.4312317838847,
+      38.8692896875638
+     ],
+     [
+      -77.4312635567231,
+      38.8692789930383
+     ],
+     [
+      -77.4312952875135,
+      38.8692710440481
+     ],
+     [
+      -77.4313270591819,
+      38.869260349495
+     ],
+     [
+      -77.431358789957,
+      38.8692524004876
+     ],
+     [
+      -77.4313905207251,
+      38.8692444514717
+     ],
+     [
+      -77.4314222514862,
+      38.8692365024472
+     ],
+     [
+      -77.4314574942525,
+      38.8692285853724
+     ],
+     [
+      -77.4314892249991,
+      38.8692206363298
+     ],
+     [
+      -77.4315209557387,
+      38.8692126872786
+     ],
+     [
+      -77.4315561576063,
+      38.8692075157289
+     ],
+     [
+      -77.4315878474577,
+      38.8692023122141
+     ],
+     [
+      -77.4316230493154,
+      38.8691971406444
+     ],
+     [
+      -77.4316547391574,
+      38.8691919371116
+     ],
+     [
+      -77.4316899410051,
+      38.8691867655217
+     ],
+     [
+      -77.431725101978,
+      38.869184339476
+     ],
+     [
+      -77.4317567918069,
+      38.8691791359157
+     ],
+     [
+      -77.4317919527739,
+      38.8691767098499
+     ],
+     [
+      -77.4318271148907,
+      38.8691742837841
+     ],
+     [
+      -77.4318587638432,
+      38.869171825751
+     ],
+     [
+      -77.4318938839399,
+      38.8691721452095
+     ],
+     [
+      -77.4319290448988,
+      38.8691697191027
+     ],
+     [
+      -77.4336088908276,
+      38.869110846501
+     ],
+     [
+      -77.4339216634307,
+      38.8690999568763
+     ],
+     [
+      -77.4339287282302,
+      38.8690972750899
+     ],
+     [
+      -77.433935752244,
+      38.8690973388586
+     ],
+     [
+      -77.4339497594873,
+      38.8691002119504
+     ],
+     [
+      -77.4339638075156,
+      38.8691003394849
+     ],
+     [
+      -77.4339778147605,
+      38.8691032125732
+     ],
+     [
+      -77.4339918220065,
+      38.8691060856599
+     ],
+     [
+      -77.4340058292536,
+      38.8691089587449
+     ],
+     [
+      -77.4340162837122,
+      38.869114545502
+     ],
+     [
+      -77.4340302501805,
+      38.8691201641396
+     ],
+     [
+      -77.4340406638615,
+      38.8691284964501
+     ],
+     [
+      -77.4340511183256,
+      38.869134083204
+     ],
+     [
+      -77.4340615320111,
+      38.8691424155125
+     ],
+     [
+      -77.434071904919,
+      38.8691534933757
+     ],
+     [
+      -77.4340788065996,
+      38.8691617938024
+     ],
+     [
+      -77.4340857082817,
+      38.8691700942287
+     ],
+     [
+      -77.4340925691863,
+      38.8691811402101
+     ],
+     [
+      -77.4340959180813,
+      38.8691921543117
+     ],
+     [
+      -77.4340992669774,
+      38.8692031684131
+     ],
+     [
+      -77.4341026158746,
+      38.8692141825144
+     ],
+     [
+      -77.4341024527594,
+      38.8692251647364
+     ],
+     [
+      -77.4343392670912,
+      38.8724373061182
+     ],
+     [
+      -77.4338928532054,
+      38.872457967475
+     ],
+     [
+      -77.4338717393877,
+      38.8724605217133
+     ],
+     [
+      -77.433836617673,
+      38.8724602028466
+     ],
+     [
+      -77.4338014959586,
+      38.8724598839694
+     ],
+     [
+      -77.4337663742445,
+      38.8724595650817
+     ],
+     [
+      -77.4337312117359,
+      38.8724619917366
+     ],
+     [
+      -77.4336960900211,
+      38.8724616728279
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2023-SU-00017",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2023-SU-00017%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: planned buildings, site plan SP-2025-00004",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?where=PLAN_NUM%3D%27SP-2025-00004%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Chantilly housing development advances after facing questions about wildlife, traffic impacts",
+    "url": "https://www.ffxnow.com/2024/08/06/chantilly-housing-development-advances-after-facing-questions-about-wildlife-traffic-impacts/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Pulte Homes"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "dates.approved (county record date; no news of the Board vote found)",
+    "program.residentialUnits (2024 plan; a 2026 purchase report gives 183 units)",
+    "masses (which outlines hold the 96 apartment-style units is not known)"
+   ]
+  },
+  "notes": "313 homes replace an office park: 96 multifamily units, 132 stacked townhouses and 85 townhouses. The outlines drawn are those the county marks multifamily, plus the garage; other townhouses are not drawn."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "agape-house-chantilly",
+  "name": "Agape House Chantilly",
+  "caseNumbers": [
+   "RZ-2022-SU-00013",
+   "SE-2022-SU-00030"
+  ],
+  "address": "3870 Centerview Dr",
+  "neighborhood": "Chantilly",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-03-19",
+    "note": "Board of Supervisors approved the rezoning and special exception, 9-1"
+   }
+  ],
+  "dates": {
+   "approved": "2024-03-19"
+  },
+  "program": {
+   "residentialUnits": 101
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Senior apartments (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.43305,
+       38.89911
+      ],
+      [
+       -77.43233,
+       38.89911
+      ],
+      [
+       -77.43233,
+       38.8988
+      ],
+      [
+       -77.43273,
+       38.8988
+      ],
+      [
+       -77.43273,
+       38.89839
+      ],
+      [
+       -77.43305,
+       38.89839
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 18.3,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 12,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2022-SU-00013",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2022-SU-00013%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Connection Newspapers: County Supervisors OK Worthy Project in Bad Location",
+    "url": "https://m.connectionnewspapers.com/news/2024/mar/27/county-supervisors-ok-worthy-project-in-bad-location",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Fairfax County: Request for release of funds, Agape Chantilly House",
+    "url": "https://www.fairfaxcounty.gov/housing/node/1235",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Agape Property Management"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "program.residentialUnits (101 in a 2026 county notice; 228 at the 2024 hearing)",
+    "heightFt (estimated from five stories)",
+    "stories (2024 plan)",
+    "masses (position and shape are placeholders)"
+   ]
+  },
+  "notes": "Affordable senior apartments with an adult day care, on a vacant lot. The 2024 approval was reported at 228 units in five stories; a 2026 county funding notice gives 101 units."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "1477-chain-bridge-road",
+  "name": "1477 Chain Bridge Road condos",
+  "caseNumbers": [
+   "RZ-2023-DR-00011"
+  ],
+  "address": "1477 Chain Bridge Rd",
+  "neighborhood": "McLean",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-05",
+    "note": "Board of Supervisors approved the condo plan"
+   }
+  ],
+  "dates": {
+   "approved": "2024-05"
+  },
+  "program": {
+   "residentialUnits": 104
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Condo building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.18117,
+       38.93085
+      ],
+      [
+       -77.18076,
+       38.93093
+      ],
+      [
+       -77.1804,
+       38.93012
+      ],
+      [
+       -77.1808,
+       38.93003
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 18.3,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.1806148069415,
+      38.9309702923466
+     ],
+     [
+      -77.1804930182722,
+      38.9307108019638
+     ],
+     [
+      -77.1804761005999,
+      38.9306749142713
+     ],
+     [
+      -77.180371130564,
+      38.9304568031777
+     ],
+     [
+      -77.1802599904867,
+      38.9301919401034
+     ],
+     [
+      -77.1801450836867,
+      38.9299407645011
+     ],
+     [
+      -77.1800706375129,
+      38.9297834074633
+     ],
+     [
+      -77.1800233489905,
+      38.9296785290469
+     ],
+     [
+      -77.1799049795524,
+      38.9294245682839
+     ],
+     [
+      -77.1803396803224,
+      38.9293003891685
+     ],
+     [
+      -77.1804988581015,
+      38.9292472568244
+     ],
+     [
+      -77.180859341458,
+      38.9291442103499
+     ],
+     [
+      -77.1808840967356,
+      38.929136250269
+     ],
+     [
+      -77.1811865441842,
+      38.9298947904075
+     ],
+     [
+      -77.1815268867523,
+      38.9308871638994
+     ],
+     [
+      -77.1815403405586,
+      38.9309202674937
+     ],
+     [
+      -77.181504838067,
+      38.9309390910655
+     ],
+     [
+      -77.1814764663523,
+      38.9309525026669
+     ],
+     [
+      -77.1814445797154,
+      38.9309658748267
+     ],
+     [
+      -77.18141615749,
+      38.930982031827
+     ],
+     [
+      -77.1813877857417,
+      38.9309954434069
+     ],
+     [
+      -77.1813593634917,
+      38.9310116003934
+     ],
+     [
+      -77.1813274768067,
+      38.9310249725212
+     ],
+     [
+      -77.1812991050248,
+      38.9310383840795
+     ],
+     [
+      -77.1812706827379,
+      38.9310545410444
+     ],
+     [
+      -77.1812423109337,
+      38.9310679525889
+     ],
+     [
+      -77.1812139391188,
+      38.9310813641264
+     ],
+     [
+      -77.1811820018778,
+      38.931097481628
+     ],
+     [
+      -77.1811536288868,
+      38.931110893138
+     ],
+     [
+      -77.1811252570384,
+      38.931124304654
+     ],
+     [
+      -77.1810968346782,
+      38.9311404615765
+     ],
+     [
+      -77.1810649478869,
+      38.9311538336326
+     ],
+     [
+      -77.181036576005,
+      38.931167245127
+     ],
+     [
+      -77.1810082041124,
+      38.9311806566146
+     ],
+     [
+      -77.1809762667809,
+      38.9311967740598
+     ],
+     [
+      -77.1809478948653,
+      38.9312101855327
+     ],
+     [
+      -77.1809195229391,
+      38.9312235969987
+     ],
+     [
+      -77.1808911510024,
+      38.9312370084578
+     ],
+     [
+      -77.1808627285448,
+      38.9312531653232
+     ],
+     [
+      -77.1808343565856,
+      38.9312665767684
+     ],
+     [
+      -77.1808094995426,
+      38.9312800276606
+     ],
+     [
+      -77.1807810770495,
+      38.9312961845061
+     ],
+     [
+      -77.1806148069415,
+      38.9309702923466
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2023-DR-00011",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2023-DR-00011%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Sunrise Senior Living proposes McLean expansion in place of approved condos",
+    "url": "https://www.ffxnow.com/2026/09/22/sunrise-senior-living-proposes-mclean-expansion-in-place-of-approved-condos/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "T & M McLean Ventures"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from five stories)",
+    "masses (position and shape are placeholders)",
+    "dates.approved (news says May 2024; the county record shows February 2025)"
+   ]
+  },
+  "notes": "A five-story, 104-unit condo building replaces part of an office condo park. In September 2026 Sunrise Senior Living applied to build 145 independent living units here instead; that is not approved."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "silverstone-reston",
+  "name": "Silverstone senior living",
+  "caseNumbers": [
+   "RZ-2024-HM-00009"
+  ],
+  "address": "10819 Leesburg Pike",
+  "neighborhood": "Reston (Route 7)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-02-04",
+    "note": "Board of Supervisors approved the rezoning, 9-0"
+   }
+  ],
+  "dates": {
+   "approved": "2025-02-04"
+  },
+  "program": {
+   "residentialUnits": 130
+  },
+  "heightFt": 40,
+  "stories": 3,
+  "masses": [
+   {
+    "name": "Senior living building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.32298,
+       38.98333
+      ],
+      [
+       -77.32204,
+       38.98333
+      ],
+      [
+       -77.3216,
+       38.9826
+      ],
+      [
+       -77.32298,
+       38.9826
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 12.2,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 15,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2024-HM-00009",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2024-HM-00009%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Planned Reston senior-living facility wins approval of county board",
+    "url": "https://www.ffxnow.com/2025/02/06/planned-reston-senior-living-facility-wins-approval-of-county-board/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Silverstone Senior Living"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from three stories)",
+    "masses (position and shape are placeholders)"
+   ]
+  },
+  "notes": "Up to 130 independent and assisted living units in a three-story building on a mostly wooded, vacant parcel. No construction date found."
+ }
+]

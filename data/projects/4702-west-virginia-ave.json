@@ -1,0 +1,286 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 18,
+  "draft": true,
+  "id": "4702-west-virginia-ave",
+  "name": "4702 West Virginia Ave (Parking Lot 44)",
+  "caseNumbers": [
+    "820240140",
+    "120240110",
+    "32019006B"
+  ],
+  "address": "4702 West Virginia Ave",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-09-12",
+      "note": "Planning Board approved the sketch, preliminary and site plans"
+    }
+  ],
+  "dates": {
+    "approved": "2024-09-12"
+  },
+  "program": {
+    "residentialUnits": 59,
+    "retailSqFt": 5469
+  },
+  "heightFt": 114,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094757,
+              38.990527
+            ],
+            [
+              -77.094617,
+              38.990531
+            ],
+            [
+              -77.094616,
+              38.990523
+            ],
+            [
+              -77.094521,
+              38.990526
+            ],
+            [
+              -77.094518,
+              38.990463
+            ],
+            [
+              -77.094479,
+              38.990464
+            ],
+            [
+              -77.094475,
+              38.990392
+            ],
+            [
+              -77.094523,
+              38.99039
+            ],
+            [
+              -77.094518,
+              38.990303
+            ],
+            [
+              -77.09447,
+              38.990305
+            ],
+            [
+              -77.094466,
+              38.990232
+            ],
+            [
+              -77.094505,
+              38.990231
+            ],
+            [
+              -77.094501,
+              38.990159
+            ],
+            [
+              -77.09459,
+              38.990156
+            ],
+            [
+              -77.094591,
+              38.990175
+            ],
+            [
+              -77.094656,
+              38.990172
+            ],
+            [
+              -77.094655,
+              38.990154
+            ],
+            [
+              -77.094772,
+              38.99015
+            ],
+            [
+              -77.094774,
+              38.990178
+            ],
+            [
+              -77.094811,
+              38.990176
+            ],
+            [
+              -77.094813,
+              38.990222
+            ],
+            [
+              -77.094816,
+              38.990221
+            ],
+            [
+              -77.09482,
+              38.990291
+            ],
+            [
+              -77.094791,
+              38.990292
+            ],
+            [
+              -77.094796,
+              38.990384
+            ],
+            [
+              -77.094825,
+              38.990383
+            ],
+            [
+              -77.094829,
+              38.990452
+            ],
+            [
+              -77.094753,
+              38.990455
+            ],
+            [
+              -77.094757,
+              38.990527
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 34.75,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouse live/work units",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094482,
+              38.990527
+            ],
+            [
+              -77.094368,
+              38.990531
+            ],
+            [
+              -77.094348,
+              38.990165
+            ],
+            [
+              -77.094462,
+              38.990161
+            ],
+            [
+              -77.094482,
+              38.990527
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.26,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.094622,
+            38.990531
+          ],
+          [
+            -77.094833,
+            38.990524
+          ],
+          [
+            -77.094806,
+            38.99011
+          ],
+          [
+            -77.094599,
+            38.990118
+          ],
+          [
+            -77.094395,
+            38.990127
+          ],
+          [
+            -77.094373,
+            38.990128
+          ],
+          [
+            -77.094281,
+            38.990131
+          ],
+          [
+            -77.094182,
+            38.990135
+          ],
+          [
+            -77.094215,
+            38.990545
+          ],
+          [
+            -77.094313,
+            38.990541
+          ],
+          [
+            -77.094412,
+            38.990538
+          ],
+          [
+            -77.094428,
+            38.990538
+          ],
+          [
+            -77.094622,
+            38.990531
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, PLD Lot 44 & 4702 West Virginia Avenue",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/08/PLD-Lot-44-4702-West-Virginia-Ave-SR-final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "rendering",
+      "title": "Design Advisory Panel submission, Lot 44 (May 2024)",
+      "url": "https://montgomeryplanning.org/wp-content/uploads/2024/05/Item-1-Lot-44-Compressed.pdf",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "BB 4702 Holding LLC (with Montgomery County)",
+    "architect": "Torti Gallas + Partners"
+  },
+  "notes": "Replaces a county surface parking lot and a house. 53 apartments plus 6 live/work units; the east part of the site becomes a public greenway.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (upper setbacks not modelled)"
+    ]
+  },
+  "groundElevationM": 75.4
+}

@@ -1,0 +1,309 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "valley-drive-village",
+  "name": "Valley Drive Village",
+  "caseNumbers": [
+    "RZ-2024-DR-00019"
+  ],
+  "address": "13600 & 13650 Dulles Technology Dr",
+  "neighborhood": "McNair (Innovation Center Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-01-13",
+      "note": "Board of Supervisors unanimously approved the rezoning"
+    }
+  ],
+  "dates": {
+    "approved": "2026-01-13"
+  },
+  "program": {
+    "residentialUnits": 444
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Apartment building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.41516,
+              38.95596
+            ],
+            [
+              -77.41408,
+              38.95596
+            ],
+            [
+              -77.41408,
+              38.95545
+            ],
+            [
+              -77.41516,
+              38.95545
+            ],
+            [
+              -77.41516,
+              38.95596
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.413458,
+            38.955924
+          ],
+          [
+            -77.413362,
+            38.955919
+          ],
+          [
+            -77.413034,
+            38.955899
+          ],
+          [
+            -77.413035,
+            38.955893
+          ],
+          [
+            -77.412998,
+            38.955891
+          ],
+          [
+            -77.413001,
+            38.955865
+          ],
+          [
+            -77.412993,
+            38.955864
+          ],
+          [
+            -77.413013,
+            38.955654
+          ],
+          [
+            -77.413022,
+            38.955655
+          ],
+          [
+            -77.413025,
+            38.955632
+          ],
+          [
+            -77.41306,
+            38.955634
+          ],
+          [
+            -77.41306,
+            38.955626
+          ],
+          [
+            -77.413403,
+            38.955646
+          ],
+          [
+            -77.413462,
+            38.95565
+          ],
+          [
+            -77.413808,
+            38.95567
+          ],
+          [
+            -77.413808,
+            38.955676
+          ],
+          [
+            -77.413843,
+            38.955679
+          ],
+          [
+            -77.413841,
+            38.955702
+          ],
+          [
+            -77.413849,
+            38.955703
+          ],
+          [
+            -77.413828,
+            38.955915
+          ],
+          [
+            -77.413821,
+            38.955914
+          ],
+          [
+            -77.413819,
+            38.955938
+          ],
+          [
+            -77.413785,
+            38.955936
+          ],
+          [
+            -77.413784,
+            38.955944
+          ],
+          [
+            -77.413458,
+            38.955924
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.414416,
+            38.955292
+          ],
+          [
+            -77.414318,
+            38.955286
+          ],
+          [
+            -77.413994,
+            38.955267
+          ],
+          [
+            -77.413995,
+            38.955261
+          ],
+          [
+            -77.413958,
+            38.955259
+          ],
+          [
+            -77.413961,
+            38.955235
+          ],
+          [
+            -77.41395,
+            38.955235
+          ],
+          [
+            -77.413971,
+            38.955021
+          ],
+          [
+            -77.413981,
+            38.955022
+          ],
+          [
+            -77.413983,
+            38.955
+          ],
+          [
+            -77.414019,
+            38.955002
+          ],
+          [
+            -77.41402,
+            38.954995
+          ],
+          [
+            -77.414364,
+            38.955015
+          ],
+          [
+            -77.414423,
+            38.955018
+          ],
+          [
+            -77.414768,
+            38.955039
+          ],
+          [
+            -77.414768,
+            38.955045
+          ],
+          [
+            -77.414806,
+            38.955048
+          ],
+          [
+            -77.414803,
+            38.955071
+          ],
+          [
+            -77.41481,
+            38.955072
+          ],
+          [
+            -77.41479,
+            38.955283
+          ],
+          [
+            -77.414785,
+            38.955283
+          ],
+          [
+            -77.414783,
+            38.955305
+          ],
+          [
+            -77.414745,
+            38.955303
+          ],
+          [
+            -77.414744,
+            38.955311
+          ],
+          [
+            -77.414416,
+            38.955292
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2024-DR-00019",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2024-DR-00019%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Replacement of Dulles Technology Center office buildings with new housing approved",
+      "url": "https://www.ffxnow.com/2026/01/15/replacement-of-dulles-technology-center-office-buildings-with-new-housing-approved/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Mandrake Capital Partners"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from five stories)",
+      "masses (apartment building position and shape are placeholders)",
+      "status date (the county layer shows March 5, 2026)"
+    ]
+  },
+  "notes": "A five-story, 244-unit apartment building and 200 townhouses replace two office buildings and their parking. The townhouses are not drawn. No site plan approval or construction date found.",
+  "groundElevationM": 73.7
+}

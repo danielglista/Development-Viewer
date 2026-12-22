@@ -1,0 +1,153 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "columbia-crossroads",
+  "name": "Columbia Crossroads",
+  "caseNumbers": [],
+  "address": "5831 Columbia Pike",
+  "neighborhood": "Bailey's Crossroads",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-08",
+      "note": "Board of Supervisors approved the plan amendments, 10-0"
+    }
+  ],
+  "dates": {
+    "approved": "2026-12-08"
+  },
+  "program": {
+    "residentialUnits": 160,
+    "parkingSpaces": 182
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.1324,
+              38.848863
+            ],
+            [
+              -77.131675,
+              38.84915
+            ],
+            [
+              -77.1312,
+              38.8484
+            ],
+            [
+              -77.1315,
+              38.848263
+            ],
+            [
+              -77.1318,
+              38.848775
+            ],
+            [
+              -77.132225,
+              38.8486
+            ],
+            [
+              -77.1324,
+              38.848863
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.86,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.131601,
+            38.849243
+          ],
+          [
+            -77.131021,
+            38.84841
+          ],
+          [
+            -77.130918,
+            38.848262
+          ],
+          [
+            -77.131442,
+            38.848026
+          ],
+          [
+            -77.131789,
+            38.847873
+          ],
+          [
+            -77.131881,
+            38.847996
+          ],
+          [
+            -77.13254,
+            38.848879
+          ],
+          [
+            -77.132386,
+            38.849023
+          ],
+          [
+            -77.131989,
+            38.849197
+          ],
+          [
+            -77.131614,
+            38.849261
+          ],
+          [
+            -77.131601,
+            38.849243
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: County board approves Bailey’s Crossroads affordable housing project, grants tax break",
+      "url": "https://www.ffxnow.com/2026/12/15/county-board-approves-baileys-crossroads-affordable-housing-project-grants-tax-break/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Annandale Today: Supervisors approve Columbia Crossroads",
+      "url": "https://annandaletoday.com/supervisors-approve-columbia-crossroads/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "NHP Foundation"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from seven stories)",
+      "masses (shape and position on the parcel are placeholders)",
+      "caseNumbers (not found)"
+    ]
+  },
+  "notes": "All 160 apartments are for households at or below 60% of area median income, with 6,000 square feet of community space and 182 structured parking spaces, on county housing authority land leased for 99 years. Construction is expected to start in early 2028.",
+  "groundElevationM": 45.1
+}

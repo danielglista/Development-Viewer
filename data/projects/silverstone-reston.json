@@ -1,0 +1,249 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "silverstone-reston",
+  "name": "Silverstone senior living",
+  "caseNumbers": [
+    "RZ-2024-HM-00009"
+  ],
+  "address": "10819 Leesburg Pike",
+  "neighborhood": "Reston (Route 7)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-02-04",
+      "note": "Board of Supervisors approved the rezoning, 9-0"
+    }
+  ],
+  "dates": {
+    "approved": "2025-02-04"
+  },
+  "program": {
+    "residentialUnits": 130
+  },
+  "heightFt": 40,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Senior living building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.32298,
+              38.98333
+            ],
+            [
+              -77.32204,
+              38.98333
+            ],
+            [
+              -77.3216,
+              38.9826
+            ],
+            [
+              -77.32298,
+              38.9826
+            ],
+            [
+              -77.32298,
+              38.98333
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.2,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.321443,
+            38.982657
+          ],
+          [
+            -77.321883,
+            38.983387
+          ],
+          [
+            -77.321899,
+            38.983409
+          ],
+          [
+            -77.321921,
+            38.983428
+          ],
+          [
+            -77.321947,
+            38.983444
+          ],
+          [
+            -77.321976,
+            38.983455
+          ],
+          [
+            -77.322007,
+            38.983463
+          ],
+          [
+            -77.32204,
+            38.983465
+          ],
+          [
+            -77.32298,
+            38.983465
+          ],
+          [
+            -77.323014,
+            38.983462
+          ],
+          [
+            -77.323046,
+            38.983455
+          ],
+          [
+            -77.323076,
+            38.983442
+          ],
+          [
+            -77.323103,
+            38.983425
+          ],
+          [
+            -77.323124,
+            38.983405
+          ],
+          [
+            -77.32314,
+            38.983382
+          ],
+          [
+            -77.32315,
+            38.983356
+          ],
+          [
+            -77.323154,
+            38.98333
+          ],
+          [
+            -77.323154,
+            38.9826
+          ],
+          [
+            -77.32315,
+            38.982574
+          ],
+          [
+            -77.32314,
+            38.982548
+          ],
+          [
+            -77.323124,
+            38.982525
+          ],
+          [
+            -77.323103,
+            38.982505
+          ],
+          [
+            -77.323076,
+            38.982488
+          ],
+          [
+            -77.323046,
+            38.982475
+          ],
+          [
+            -77.323014,
+            38.982468
+          ],
+          [
+            -77.32298,
+            38.982465
+          ],
+          [
+            -77.3216,
+            38.982465
+          ],
+          [
+            -77.321565,
+            38.982468
+          ],
+          [
+            -77.321532,
+            38.982476
+          ],
+          [
+            -77.321502,
+            38.982489
+          ],
+          [
+            -77.321475,
+            38.982506
+          ],
+          [
+            -77.321454,
+            38.982528
+          ],
+          [
+            -77.321438,
+            38.982552
+          ],
+          [
+            -77.321429,
+            38.982578
+          ],
+          [
+            -77.321427,
+            38.982605
+          ],
+          [
+            -77.321431,
+            38.982632
+          ],
+          [
+            -77.321443,
+            38.982657
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2024-HM-00009",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2024-HM-00009%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Planned Reston senior-living facility wins approval of county board",
+      "url": "https://www.ffxnow.com/2025/02/06/planned-reston-senior-living-facility-wins-approval-of-county-board/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Silverstone Senior Living"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from three stories)",
+      "masses (position and shape are placeholders)"
+    ]
+  },
+  "notes": "Up to 130 independent and assisted living units in a three-story building on a mostly wooded, vacant parcel. No construction date found.",
+  "groundElevationM": 68.9
+}

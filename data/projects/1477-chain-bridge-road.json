@@ -1,0 +1,274 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "1477-chain-bridge-road",
+  "name": "1477 Chain Bridge Road condos",
+  "caseNumbers": [
+    "RZ-2023-DR-00011"
+  ],
+  "address": "1477 Chain Bridge Rd",
+  "neighborhood": "McLean",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-05",
+      "note": "Board of Supervisors approved the condo plan"
+    }
+  ],
+  "dates": {
+    "approved": "2024-05"
+  },
+  "program": {
+    "residentialUnits": 104
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Condo building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.18117,
+              38.93085
+            ],
+            [
+              -77.18076,
+              38.93093
+            ],
+            [
+              -77.1804,
+              38.93012
+            ],
+            [
+              -77.1808,
+              38.93003
+            ],
+            [
+              -77.18117,
+              38.93085
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.180615,
+            38.93097
+          ],
+          [
+            -77.180493,
+            38.930711
+          ],
+          [
+            -77.180476,
+            38.930675
+          ],
+          [
+            -77.180371,
+            38.930457
+          ],
+          [
+            -77.18026,
+            38.930192
+          ],
+          [
+            -77.180145,
+            38.929941
+          ],
+          [
+            -77.180071,
+            38.929783
+          ],
+          [
+            -77.180023,
+            38.929679
+          ],
+          [
+            -77.179905,
+            38.929425
+          ],
+          [
+            -77.18034,
+            38.9293
+          ],
+          [
+            -77.180499,
+            38.929247
+          ],
+          [
+            -77.180859,
+            38.929144
+          ],
+          [
+            -77.180884,
+            38.929136
+          ],
+          [
+            -77.181187,
+            38.929895
+          ],
+          [
+            -77.181527,
+            38.930887
+          ],
+          [
+            -77.18154,
+            38.93092
+          ],
+          [
+            -77.181505,
+            38.930939
+          ],
+          [
+            -77.181476,
+            38.930953
+          ],
+          [
+            -77.181445,
+            38.930966
+          ],
+          [
+            -77.181416,
+            38.930982
+          ],
+          [
+            -77.181388,
+            38.930995
+          ],
+          [
+            -77.181359,
+            38.931012
+          ],
+          [
+            -77.181327,
+            38.931025
+          ],
+          [
+            -77.181299,
+            38.931038
+          ],
+          [
+            -77.181271,
+            38.931055
+          ],
+          [
+            -77.181242,
+            38.931068
+          ],
+          [
+            -77.181214,
+            38.931081
+          ],
+          [
+            -77.181182,
+            38.931097
+          ],
+          [
+            -77.181154,
+            38.931111
+          ],
+          [
+            -77.181125,
+            38.931124
+          ],
+          [
+            -77.181097,
+            38.93114
+          ],
+          [
+            -77.181065,
+            38.931154
+          ],
+          [
+            -77.181037,
+            38.931167
+          ],
+          [
+            -77.181008,
+            38.931181
+          ],
+          [
+            -77.180976,
+            38.931197
+          ],
+          [
+            -77.180948,
+            38.93121
+          ],
+          [
+            -77.18092,
+            38.931224
+          ],
+          [
+            -77.180891,
+            38.931237
+          ],
+          [
+            -77.180863,
+            38.931253
+          ],
+          [
+            -77.180834,
+            38.931267
+          ],
+          [
+            -77.180809,
+            38.93128
+          ],
+          [
+            -77.180781,
+            38.931296
+          ],
+          [
+            -77.180615,
+            38.93097
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2023-DR-00011",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2023-DR-00011%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Sunrise Senior Living proposes McLean expansion in place of approved condos",
+      "url": "https://www.ffxnow.com/2026/09/22/sunrise-senior-living-proposes-mclean-expansion-in-place-of-approved-condos/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "T & M McLean Ventures"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from five stories)",
+      "masses (position and shape are placeholders)",
+      "dates.approved (news says May 2024; the county record shows February 2025)"
+    ]
+  },
+  "notes": "A five-story, 104-unit condo building replaces part of an office condo park. In September 2026 Sunrise Senior Living applied to build 145 independent living units here instead; that is not approved.",
+  "groundElevationM": 60.8
+}

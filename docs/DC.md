@@ -345,3 +345,12 @@ McMillan Parcel 1 follows one of three illustrative massing options in a pending
 at its street corner without a surveyed tie; and many penthouse and lower-part heights are assumed (each project's
 notes say which). Left as they were: Deanwood Station (the case has presentations only), Shalom House and the
 Watergate office conversion (existing buildings whose outlines already match).
+
+## RFK stadium (2026-12-22)
+
+`data/projects/rfk-stadium.json` comes from `node pipeline/dc/rfk.ts`: the stadium (`civic`) and garages G1 and G2
+(`parking`), from the NCPC final review drawings (file 8721). The find script keeps RFK on the watch list because it
+only looks at DC permits and zoning cases. Weakest parts: the roof is stacked slices read from the section and
+elevations, and the garages are concept plans due back at NCPC in early 2027. The campus
+districts are four `proposed` projects from `node pipeline/dc/rfk-districts.ts`: footprints traced from the RFK Campus
+Master Plan's illustrative plan, each drawn at the maximum height the plan allows.

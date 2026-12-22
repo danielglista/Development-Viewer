@@ -1,0 +1,132 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "8221-old-courthouse-road",
+  "name": "8221 Old Courthouse Road office conversion",
+  "caseNumbers": [
+    "RZ-2023-PR-00005"
+  ],
+  "address": "8221 Old Courthouse Rd",
+  "neighborhood": "Tysons",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-03-19",
+      "note": "Board of Supervisors approved the conversion"
+    }
+  ],
+  "dates": {
+    "approved": "2024-03-19"
+  },
+  "program": {
+    "residentialUnits": 55
+  },
+  "heightFt": 36,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Office building as converted (existing outline, height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.228936,
+              38.912274
+            ],
+            [
+              -77.229068,
+              38.912038
+            ],
+            [
+              -77.229603,
+              38.91222
+            ],
+            [
+              -77.229471,
+              38.912456
+            ],
+            [
+              -77.228936,
+              38.912274
+            ],
+            [
+              -77.228936,
+              38.912274
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 11,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.228936,
+            38.912274
+          ],
+          [
+            -77.229068,
+            38.912038
+          ],
+          [
+            -77.229603,
+            38.91222
+          ],
+          [
+            -77.229471,
+            38.912456
+          ],
+          [
+            -77.228936,
+            38.912274
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2023-PR-00005",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2023-PR-00005%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Tysons Reporter: County board OKs Tysons office-to-housing conversion",
+      "url": "https://www.tysonsreporter.com/2024/03/21/county-board-oks-tysons-office-to-housing-conversion-but-calls-for-more-ev-parking/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Walsh Colucci: Board of Supervisors approves Tysons office conversion",
+      "url": "https://www.thelandlawyers.com/fairfax-county-board-of-supervisors-approves-tysons-office-conversion/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Dittmar Company affiliate"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from three stories)",
+      "status (no construction or leasing news found)",
+      "status date (the county layer shows July 31, 2024)"
+    ]
+  },
+  "notes": "The three-story office building stays and becomes up to 55 apartments, six of them workforce units. Part of the surface parking becomes a public pocket park.",
+  "groundElevationM": 113.6
+}

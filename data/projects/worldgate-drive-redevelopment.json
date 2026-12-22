@@ -1,0 +1,400 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "worldgate-drive-redevelopment",
+  "name": "Worldgate Drive redevelopment",
+  "caseNumbers": [],
+  "address": "13100 & 13150 Worldgate Dr",
+  "neighborhood": "Town of Herndon",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-03-26",
+      "note": "Herndon Town Council unanimously approved the plan"
+    }
+  ],
+  "dates": {
+    "approved": "2024-03-26"
+  },
+  "program": {
+    "residentialUnits": 458
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Apartment building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.401151,
+              38.959274
+            ],
+            [
+              -77.400649,
+              38.959409
+            ],
+            [
+              -77.399989,
+              38.959091
+            ],
+            [
+              -77.399517,
+              38.958944
+            ],
+            [
+              -77.399297,
+              38.95843
+            ],
+            [
+              -77.399611,
+              38.95843
+            ],
+            [
+              -77.399831,
+              38.958724
+            ],
+            [
+              -77.400491,
+              38.95887
+            ],
+            [
+              -77.401151,
+              38.959274
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.4001,
+            38.959176
+          ],
+          [
+            -77.400014,
+            38.958965
+          ],
+          [
+            -77.400271,
+            38.958899
+          ],
+          [
+            -77.400423,
+            38.95886
+          ],
+          [
+            -77.400432,
+            38.958883
+          ],
+          [
+            -77.400438,
+            38.958897
+          ],
+          [
+            -77.400464,
+            38.958964
+          ],
+          [
+            -77.401183,
+            38.959255
+          ],
+          [
+            -77.400875,
+            38.959333
+          ],
+          [
+            -77.400738,
+            38.959368
+          ],
+          [
+            -77.400636,
+            38.959393
+          ],
+          [
+            -77.4001,
+            38.959176
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.399316,
+            38.958431
+          ],
+          [
+            -77.39928,
+            38.958343
+          ],
+          [
+            -77.399232,
+            38.958226
+          ],
+          [
+            -77.399735,
+            38.958429
+          ],
+          [
+            -77.399745,
+            38.958452
+          ],
+          [
+            -77.399856,
+            38.958695
+          ],
+          [
+            -77.399987,
+            38.958758
+          ],
+          [
+            -77.399975,
+            38.958776
+          ],
+          [
+            -77.399926,
+            38.958865
+          ],
+          [
+            -77.399789,
+            38.95907
+          ],
+          [
+            -77.399536,
+            38.958968
+          ],
+          [
+            -77.399325,
+            38.958452
+          ],
+          [
+            -77.399316,
+            38.958431
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.4001,
+            38.959176
+          ],
+          [
+            -77.400014,
+            38.958965
+          ],
+          [
+            -77.399992,
+            38.95897
+          ],
+          [
+            -77.39996,
+            38.958957
+          ],
+          [
+            -77.399926,
+            38.958865
+          ],
+          [
+            -77.399789,
+            38.95907
+          ],
+          [
+            -77.399536,
+            38.958968
+          ],
+          [
+            -77.399325,
+            38.958452
+          ],
+          [
+            -77.399316,
+            38.958431
+          ],
+          [
+            -77.39928,
+            38.958343
+          ],
+          [
+            -77.399232,
+            38.958226
+          ],
+          [
+            -77.399735,
+            38.958429
+          ],
+          [
+            -77.399745,
+            38.958452
+          ],
+          [
+            -77.399856,
+            38.958695
+          ],
+          [
+            -77.399987,
+            38.958758
+          ],
+          [
+            -77.399975,
+            38.958776
+          ],
+          [
+            -77.400271,
+            38.958899
+          ],
+          [
+            -77.400423,
+            38.95886
+          ],
+          [
+            -77.400432,
+            38.958883
+          ],
+          [
+            -77.400438,
+            38.958897
+          ],
+          [
+            -77.400464,
+            38.958964
+          ],
+          [
+            -77.401183,
+            38.959255
+          ],
+          [
+            -77.400875,
+            38.959333
+          ],
+          [
+            -77.400738,
+            38.959368
+          ],
+          [
+            -77.400636,
+            38.959393
+          ],
+          [
+            -77.4001,
+            38.959176
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.398772,
+            38.958452
+          ],
+          [
+            -77.398831,
+            38.958437
+          ],
+          [
+            -77.398868,
+            38.958452
+          ],
+          [
+            -77.399212,
+            38.958589
+          ],
+          [
+            -77.399304,
+            38.958809
+          ],
+          [
+            -77.399203,
+            38.958962
+          ],
+          [
+            -77.3996,
+            38.959121
+          ],
+          [
+            -77.3996,
+            38.959494
+          ],
+          [
+            -77.398071,
+            38.958883
+          ],
+          [
+            -77.398102,
+            38.958836
+          ],
+          [
+            -77.398138,
+            38.958781
+          ],
+          [
+            -77.398269,
+            38.958581
+          ],
+          [
+            -77.398772,
+            38.958452
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: Residential development approved to replace Worldgate Drive offices in Herndon",
+      "url": "https://www.ffxnow.com/2024/04/03/residential-development-approved-to-replace-worldgate-drive-offices-in-herndon/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Worldgate Drive residential project returns to Herndon architectural review board",
+      "url": "https://www.ffxnow.com/2026/03/04/worldgate-drive-residential-project-returns-to-herndon-architectural-review-board/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Reston Connection: From vacant office space to housing",
+      "url": "https://www.reston-connection.com/news/2026/aug/04/from-vacant-office-space-to-housing/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "BXP (apartments) and NVHomes"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from five stories)",
+      "masses (apartment building shape is a placeholder; which half of the garage stays is inferred)",
+      "status (demolition began in fall 2025; no start of new construction found)",
+      "program.residentialUnits (March 2026 parts add to 458; an August 2026 article says 461)"
+    ]
+  },
+  "notes": "A five-story, 359-unit apartment building wraps the half of the office garage that stays, with 52 stacked condos and 47 townhouses (not drawn). The offices were torn down in November 2025. Town design review was still under way in March 2026.",
+  "groundElevationM": 85.1
+}

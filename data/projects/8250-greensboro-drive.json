@@ -1,0 +1,301 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 16,
+  "draft": true,
+  "id": "8250-greensboro-drive",
+  "name": "8250 Greensboro Drive apartments",
+  "caseNumbers": [
+    "RZ-2025-PR-00004",
+    "FDP-2025-PR-00004"
+  ],
+  "address": "8250 Greensboro Dr",
+  "neighborhood": "Tysons (Greensboro Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-11-17",
+      "note": "Board of Supervisors approved the rezoning, 9-0"
+    }
+  ],
+  "dates": {
+    "approved": "2026-11-17"
+  },
+  "program": {
+    "residentialUnits": 652
+  },
+  "heightFt": 260,
+  "stories": 24,
+  "masses": [
+    {
+      "name": "Phase 1 tower (Greensboro Drive)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.230474,
+              38.923274
+            ],
+            [
+              -77.230104,
+              38.923497
+            ],
+            [
+              -77.229913,
+              38.923179
+            ],
+            [
+              -77.230283,
+              38.922957
+            ],
+            [
+              -77.230474,
+              38.923274
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 79.25,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Phase 2 tower (Summit Street)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.22985,
+              38.923655
+            ],
+            [
+              -77.229479,
+              38.923877
+            ],
+            [
+              -77.229289,
+              38.92356
+            ],
+            [
+              -77.229659,
+              38.923338
+            ],
+            [
+              -77.22985,
+              38.923655
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 79.25,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.229144,
+            38.923286
+          ],
+          [
+            -77.229147,
+            38.923286
+          ],
+          [
+            -77.230146,
+            38.922688
+          ],
+          [
+            -77.230156,
+            38.922682
+          ],
+          [
+            -77.230222,
+            38.922721
+          ],
+          [
+            -77.230285,
+            38.922763
+          ],
+          [
+            -77.230344,
+            38.922808
+          ],
+          [
+            -77.230403,
+            38.922852
+          ],
+          [
+            -77.230406,
+            38.922855
+          ],
+          [
+            -77.23041,
+            38.922858
+          ],
+          [
+            -77.230413,
+            38.922861
+          ],
+          [
+            -77.23042,
+            38.922866
+          ],
+          [
+            -77.230441,
+            38.922883
+          ],
+          [
+            -77.230448,
+            38.922889
+          ],
+          [
+            -77.230465,
+            38.922905
+          ],
+          [
+            -77.230472,
+            38.922911
+          ],
+          [
+            -77.230486,
+            38.922925
+          ],
+          [
+            -77.230513,
+            38.922952
+          ],
+          [
+            -77.230527,
+            38.922964
+          ],
+          [
+            -77.230538,
+            38.922975
+          ],
+          [
+            -77.230548,
+            38.922983
+          ],
+          [
+            -77.230683,
+            38.923125
+          ],
+          [
+            -77.230587,
+            38.923184
+          ],
+          [
+            -77.230567,
+            38.923283
+          ],
+          [
+            -77.230148,
+            38.923533
+          ],
+          [
+            -77.230203,
+            38.923589
+          ],
+          [
+            -77.230165,
+            38.923751
+          ],
+          [
+            -77.229775,
+            38.923985
+          ],
+          [
+            -77.229326,
+            38.923522
+          ],
+          [
+            -77.229344,
+            38.923511
+          ],
+          [
+            -77.229312,
+            38.92348
+          ],
+          [
+            -77.229334,
+            38.92347
+          ],
+          [
+            -77.229323,
+            38.923459
+          ],
+          [
+            -77.229334,
+            38.92345
+          ],
+          [
+            -77.229272,
+            38.923387
+          ],
+          [
+            -77.2292,
+            38.923309
+          ],
+          [
+            -77.229178,
+            38.92332
+          ],
+          [
+            -77.229144,
+            38.923286
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2025-PR-00004",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-PR-00004%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "Fairfax County Board of Supervisors summary, November 17, 2026 (item 37)",
+      "url": "https://www.fairfaxcounty.gov/boardofsupervisors/sites/boardofsupervisors/files/Assets/11-17-26%20FINAL%20Summary.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Patch: 652 apartments, skybridge proposed for Tysons as supervisors weigh rezoning",
+      "url": "https://patch.com/virginia/mclean/652-apartments-skybridge-proposed-tysons-fairfax-supervisors-weigh-rezoning",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Onelife Fitness building in Tysons could be redeveloped with high-rise housing",
+      "url": "https://www.ffxnow.com/2025/03/05/onelife-fitness-building-in-tysons-could-be-redeveloped-with-high-rise-housing/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Paradigm Companies"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from 24 stories)",
+      "stories (24 reported in November 2026; the 2025 filing had 23 and 22)",
+      "masses (tower shapes and positions are placeholders)"
+    ]
+  },
+  "notes": "Two residential towers with up to 652 apartments on the Onelife Fitness site, built in two phases over a shared garage, with a rooftop skybridge and park space between. The county zoning layer still showed the case at Planning Commission action; the Board summary records the approval. No construction date found.",
+  "groundElevationM": 118.8
+}

@@ -1,0 +1,270 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 20,
+  "draft": true,
+  "id": "agape-house-chantilly",
+  "name": "Agape House Chantilly",
+  "caseNumbers": [
+    "RZ-2022-SU-00013",
+    "SE-2022-SU-00030"
+  ],
+  "address": "3870 Centerview Dr",
+  "neighborhood": "Chantilly",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-03-19",
+      "note": "Board of Supervisors approved the rezoning and special exception, 9-1"
+    }
+  ],
+  "dates": {
+    "approved": "2024-03-19"
+  },
+  "program": {
+    "residentialUnits": 101
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Senior apartments (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.43305,
+              38.89911
+            ],
+            [
+              -77.43233,
+              38.89911
+            ],
+            [
+              -77.43233,
+              38.8988
+            ],
+            [
+              -77.43273,
+              38.8988
+            ],
+            [
+              -77.43273,
+              38.89839
+            ],
+            [
+              -77.43305,
+              38.89839
+            ],
+            [
+              -77.43305,
+              38.89911
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.43262,
+            38.898325
+          ],
+          [
+            -77.43222,
+            38.898735
+          ],
+          [
+            -77.432204,
+            38.898755
+          ],
+          [
+            -77.432195,
+            38.898777
+          ],
+          [
+            -77.432191,
+            38.8988
+          ],
+          [
+            -77.432191,
+            38.89911
+          ],
+          [
+            -77.432194,
+            38.899131
+          ],
+          [
+            -77.432202,
+            38.899151
+          ],
+          [
+            -77.432215,
+            38.89917
+          ],
+          [
+            -77.432232,
+            38.899186
+          ],
+          [
+            -77.432253,
+            38.8992
+          ],
+          [
+            -77.432277,
+            38.89921
+          ],
+          [
+            -77.432303,
+            38.899216
+          ],
+          [
+            -77.43233,
+            38.899218
+          ],
+          [
+            -77.43305,
+            38.899218
+          ],
+          [
+            -77.433077,
+            38.899216
+          ],
+          [
+            -77.433103,
+            38.89921
+          ],
+          [
+            -77.433127,
+            38.8992
+          ],
+          [
+            -77.433148,
+            38.899186
+          ],
+          [
+            -77.433165,
+            38.89917
+          ],
+          [
+            -77.433178,
+            38.899151
+          ],
+          [
+            -77.433186,
+            38.899131
+          ],
+          [
+            -77.433189,
+            38.89911
+          ],
+          [
+            -77.433189,
+            38.89839
+          ],
+          [
+            -77.433186,
+            38.898369
+          ],
+          [
+            -77.433178,
+            38.898349
+          ],
+          [
+            -77.433165,
+            38.89833
+          ],
+          [
+            -77.433148,
+            38.898314
+          ],
+          [
+            -77.433127,
+            38.8983
+          ],
+          [
+            -77.433103,
+            38.89829
+          ],
+          [
+            -77.433077,
+            38.898284
+          ],
+          [
+            -77.43305,
+            38.898282
+          ],
+          [
+            -77.43273,
+            38.898282
+          ],
+          [
+            -77.432705,
+            38.898284
+          ],
+          [
+            -77.43268,
+            38.898289
+          ],
+          [
+            -77.432657,
+            38.898298
+          ],
+          [
+            -77.432637,
+            38.89831
+          ],
+          [
+            -77.43262,
+            38.898325
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2022-SU-00013",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2022-SU-00013%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Connection Newspapers: County Supervisors OK Worthy Project in Bad Location",
+      "url": "https://m.connectionnewspapers.com/news/2024/mar/27/county-supervisors-ok-worthy-project-in-bad-location",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Fairfax County: Request for release of funds, Agape Chantilly House",
+      "url": "https://www.fairfaxcounty.gov/housing/node/1235",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Agape Property Management"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "program.residentialUnits (101 in a 2026 county notice; 228 at the 2024 hearing)",
+      "heightFt (estimated from five stories)",
+      "stories (2024 plan)",
+      "masses (position and shape are placeholders)"
+    ]
+  },
+  "notes": "Affordable senior apartments with an adult day care, on a vacant lot. The 2024 approval was reported at 228 units in five stories; a 2026 county funding notice gives 101 units.",
+  "groundElevationM": 64.6
+}

@@ -1,0 +1,285 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 15,
+  "draft": true,
+  "id": "8000-wisconsin-ave",
+  "name": "8000 Wisconsin Ave (Artena Bethesda)",
+  "caseNumbers": [
+    "120190060",
+    "820190040"
+  ],
+  "address": "8000 Wisconsin Ave",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2019-07-18",
+      "note": "Planning Board approved the first plan"
+    },
+    {
+      "status": "proposed",
+      "date": "2026-08-27",
+      "note": "Updated design submitted for review; the applicant says it must reapply for the site plan"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 441,
+    "retailSqFt": 20000
+  },
+  "heightFt": 199,
+  "stories": 20,
+  "masses": [
+    {
+      "name": "Base",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09577,
+              38.990628
+            ],
+            [
+              -77.095742,
+              38.990497
+            ],
+            [
+              -77.095717,
+              38.990459
+            ],
+            [
+              -77.09567,
+              38.990207
+            ],
+            [
+              -77.096328,
+              38.990123
+            ],
+            [
+              -77.096432,
+              38.990615
+            ],
+            [
+              -77.096093,
+              38.990658
+            ],
+            [
+              -77.096079,
+              38.990589
+            ],
+            [
+              -77.09577,
+              38.990628
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.095772,
+              38.990626
+            ],
+            [
+              -77.09575,
+              38.990522
+            ],
+            [
+              -77.095721,
+              38.990462
+            ],
+            [
+              -77.095736,
+              38.990456
+            ],
+            [
+              -77.095686,
+              38.990231
+            ],
+            [
+              -77.095719,
+              38.990227
+            ],
+            [
+              -77.095714,
+              38.9902
+            ],
+            [
+              -77.095889,
+              38.990178
+            ],
+            [
+              -77.095895,
+              38.990207
+            ],
+            [
+              -77.095946,
+              38.9902
+            ],
+            [
+              -77.095975,
+              38.990339
+            ],
+            [
+              -77.095955,
+              38.990342
+            ],
+            [
+              -77.095961,
+              38.990372
+            ],
+            [
+              -77.096109,
+              38.990353
+            ],
+            [
+              -77.096098,
+              38.990299
+            ],
+            [
+              -77.096208,
+              38.990285
+            ],
+            [
+              -77.096191,
+              38.990205
+            ],
+            [
+              -77.096305,
+              38.990191
+            ],
+            [
+              -77.09635,
+              38.990321
+            ],
+            [
+              -77.096375,
+              38.990318
+            ],
+            [
+              -77.096396,
+              38.990419
+            ],
+            [
+              -77.096378,
+              38.990425
+            ],
+            [
+              -77.096418,
+              38.990615
+            ],
+            [
+              -77.096174,
+              38.990647
+            ],
+            [
+              -77.096155,
+              38.990558
+            ],
+            [
+              -77.096177,
+              38.990555
+            ],
+            [
+              -77.09617,
+              38.990523
+            ],
+            [
+              -77.095981,
+              38.990547
+            ],
+            [
+              -77.095989,
+              38.990598
+            ],
+            [
+              -77.095772,
+              38.990626
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 60.66,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.096424,
+            38.99046
+          ],
+          [
+            -77.096457,
+            38.990605
+          ],
+          [
+            -77.096099,
+            38.99065
+          ],
+          [
+            -77.096083,
+            38.990572
+          ],
+          [
+            -77.095729,
+            38.990613
+          ],
+          [
+            -77.09565,
+            38.990235
+          ],
+          [
+            -77.096354,
+            38.990144
+          ],
+          [
+            -77.096424,
+            38.99046
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "Design Advisory Panel submission, 8000 Wisconsin Avenue (August 2026)",
+      "url": "https://montgomeryplanning.org/wp-content/uploads/2026/09/260903-8000-Wisc-DAP-Submission-Package.pdf",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Aksoylu Properties (Artena Bethesda 8000, LLC)",
+    "architect": "Davis Carter Scott"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status (approval lapsed or lapsing; new filing expected)",
+      "stories",
+      "program.retailSqFt (stated maximum)",
+      "masses (base height estimated)"
+    ]
+  },
+  "notes": "The 2019 approval was never built. The August 2026 submission keeps 441 apartments at 199 ft. Footprints are traced from its floor plans.",
+  "groundElevationM": 74.9
+}

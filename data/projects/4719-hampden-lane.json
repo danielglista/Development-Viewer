@@ -1,0 +1,290 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 18,
+  "draft": true,
+  "id": "4719-hampden-lane",
+  "name": "4719 Hampden Lane",
+  "caseNumbers": [
+    "E20260050",
+    "620260170"
+  ],
+  "address": "4719 Hampden Lane",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-05-27",
+      "note": "Expedited approval plan filed"
+    },
+    {
+      "status": "approved",
+      "date": "2026-09-10",
+      "note": "Planning Board approved the expedited approval plan"
+    }
+  ],
+  "dates": {
+    "filed": "2026-05-27",
+    "approved": "2026-09-10"
+  },
+  "program": {
+    "residentialUnits": 250,
+    "parkingSpaces": 68
+  },
+  "heightFt": 262,
+  "stories": 26,
+  "masses": [
+    {
+      "name": "Base",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094898,
+              38.983074
+            ],
+            [
+              -77.094882,
+              38.982807
+            ],
+            [
+              -77.094653,
+              38.982811
+            ],
+            [
+              -77.094668,
+              38.983082
+            ],
+            [
+              -77.094631,
+              38.983083
+            ],
+            [
+              -77.094609,
+              38.983084
+            ],
+            [
+              -77.094626,
+              38.983371
+            ],
+            [
+              -77.094627,
+              38.983385
+            ],
+            [
+              -77.094852,
+              38.983377
+            ],
+            [
+              -77.094869,
+              38.983374
+            ],
+            [
+              -77.094886,
+              38.983368
+            ],
+            [
+              -77.094894,
+              38.983362
+            ],
+            [
+              -77.094901,
+              38.983356
+            ],
+            [
+              -77.094906,
+              38.983349
+            ],
+            [
+              -77.094912,
+              38.983334
+            ],
+            [
+              -77.094898,
+              38.983074
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 57.91,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Upper floors",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094898,
+              38.983074
+            ],
+            [
+              -77.094882,
+              38.982834
+            ],
+            [
+              -77.094653,
+              38.982838
+            ],
+            [
+              -77.094668,
+              38.983082
+            ],
+            [
+              -77.094631,
+              38.983083
+            ],
+            [
+              -77.094609,
+              38.983084
+            ],
+            [
+              -77.094626,
+              38.983371
+            ],
+            [
+              -77.094627,
+              38.983385
+            ],
+            [
+              -77.094852,
+              38.983377
+            ],
+            [
+              -77.094869,
+              38.983374
+            ],
+            [
+              -77.094886,
+              38.983368
+            ],
+            [
+              -77.094894,
+              38.983362
+            ],
+            [
+              -77.094901,
+              38.983356
+            ],
+            [
+              -77.094906,
+              38.983349
+            ],
+            [
+              -77.094912,
+              38.983334
+            ],
+            [
+              -77.094898,
+              38.983074
+            ]
+          ]
+        ]
+      },
+      "baseM": 57.91,
+      "topM": 79.86,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.094898,
+            38.983074
+          ],
+          [
+            -77.094882,
+            38.982807
+          ],
+          [
+            -77.094653,
+            38.982811
+          ],
+          [
+            -77.094668,
+            38.983082
+          ],
+          [
+            -77.094631,
+            38.983083
+          ],
+          [
+            -77.094609,
+            38.983084
+          ],
+          [
+            -77.094626,
+            38.983371
+          ],
+          [
+            -77.094627,
+            38.983385
+          ],
+          [
+            -77.094852,
+            38.983377
+          ],
+          [
+            -77.094869,
+            38.983374
+          ],
+          [
+            -77.094886,
+            38.983368
+          ],
+          [
+            -77.094894,
+            38.983362
+          ],
+          [
+            -77.094901,
+            38.983356
+          ],
+          [
+            -77.094906,
+            38.983349
+          ],
+          [
+            -77.094912,
+            38.983334
+          ],
+          [
+            -77.094898,
+            38.983074
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning Board resolution MCPB No. 26-85, Expedited Approval Plan E20260050",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/10/4719HampdenLane_Expedited-Approval-Plan-No-E20260050_MCPB-No.-26-85.pdf",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Hampden Lane Project, LLC"
+  },
+  "notes": "Replaces two vacant office buildings (4719 Hampden Lane and 4720 Montgomery Lane). 68 spaces are on site; more are leased in a nearby garage.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "stories (not in the resolution; taken from a news headline)",
+      "masses (plan boundary filled; no drawings read)",
+      "step-back height"
+    ]
+  },
+  "groundElevationM": 71.7
+}

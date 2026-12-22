@@ -1,0 +1,244 @@
+{
+  "id": "rfk-stadium-district",
+  "jurisdiction": "dc",
+  "batch": 21,
+  "draft": true,
+  "name": "RFK Campus: Stadium District blocks",
+  "caseNumbers": [
+    "PR26-0810"
+  ],
+  "address": "22nd St SE at Independence Ave",
+  "neighborhood": "RFK Campus",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-06-30",
+      "note": "Master plan released in draft; no zoning or building designs yet"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "retailSqFt": 25000
+  },
+  "heightFt": 110,
+  "stories": 10,
+  "structures": [
+    {
+      "name": "Block beside the Armory",
+      "heightFt": 110
+    },
+    {
+      "name": "Block south of the stadium",
+      "heightFt": 110
+    }
+  ],
+  "masses": [
+    {
+      "name": "Block beside the Armory",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.973987,
+              38.888451
+            ],
+            [
+              -76.973746,
+              38.888451
+            ],
+            [
+              -76.973193,
+              38.887733
+            ],
+            [
+              -76.973985,
+              38.887728
+            ],
+            [
+              -76.973987,
+              38.888451
+            ]
+          ],
+          [
+            [
+              -76.973782,
+              38.88825
+            ],
+            [
+              -76.973504,
+              38.887881
+            ],
+            [
+              -76.973782,
+              38.887881
+            ],
+            [
+              -76.973782,
+              38.88825
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Block south of the stadium",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.973252,
+              38.888302
+            ],
+            [
+              -76.973004,
+              38.888405
+            ],
+            [
+              -76.972465,
+              38.888189
+            ],
+            [
+              -76.972286,
+              38.887974
+            ],
+            [
+              -76.972822,
+              38.887728
+            ],
+            [
+              -76.973252,
+              38.888302
+            ]
+          ],
+          [
+            [
+              -76.97299,
+              38.888205
+            ],
+            [
+              -76.97267,
+              38.888086
+            ],
+            [
+              -76.972517,
+              38.888002
+            ],
+            [
+              -76.972754,
+              38.887894
+            ],
+            [
+              -76.97299,
+              38.888205
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.973987,
+            38.888451
+          ],
+          [
+            -76.973746,
+            38.888451
+          ],
+          [
+            -76.973193,
+            38.887733
+          ],
+          [
+            -76.973985,
+            38.887728
+          ],
+          [
+            -76.973987,
+            38.888451
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.973252,
+            38.888302
+          ],
+          [
+            -76.973004,
+            38.888405
+          ],
+          [
+            -76.972465,
+            38.888189
+          ],
+          [
+            -76.972286,
+            38.887974
+          ],
+          [
+            -76.972822,
+            38.887728
+          ],
+          [
+            -76.973252,
+            38.888302
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -26.7,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "RFK Campus Master Plan, DC Office of Planning (Figures 2.37 and 2.44)",
+      "url": "https://dcgov.app.box.com/file/2483635681656?s=pu6kjd93amfpaw2uk1post9he0sys0zp",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DC Office of Planning: RFK Campus Master Plan page",
+      "url": "https://planning.dc.gov/page/rfk-campus-master-plan-0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: where RFK and Hill East development stands (2026-12-08)",
+      "url": "https://dc.urbanturf.com/articles/blog/plans_approved_shovels_pending_where_rfk_and_hill_east_development_stands/25250",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "heightFt",
+      "stories",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Master plan concept, not a building proposal. Footprints follow the illustrative plan and each block is drawn at the maximum height the plan allows, so real buildings will likely be smaller and more varied. Unit, hotel and retail figures are approximate district targets. The story count is estimated from the height."
+}

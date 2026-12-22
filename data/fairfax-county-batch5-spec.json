@@ -1,0 +1,2042 @@
+[
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "valley-drive-village",
+  "name": "Valley Drive Village",
+  "caseNumbers": [
+   "RZ-2024-DR-00019"
+  ],
+  "address": "13600 & 13650 Dulles Technology Dr",
+  "neighborhood": "McNair (Innovation Center Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-01-13",
+    "note": "Board of Supervisors unanimously approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-01-13"
+  },
+  "program": {
+   "residentialUnits": 444
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Apartment building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.41516,
+       38.95596
+      ],
+      [
+       -77.41408,
+       38.95596
+      ],
+      [
+       -77.41408,
+       38.95545
+      ],
+      [
+       -77.41516,
+       38.95545
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 18.3,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.413458,
+      38.955924
+     ],
+     [
+      -77.413362,
+      38.955919
+     ],
+     [
+      -77.413034,
+      38.955899
+     ],
+     [
+      -77.413035,
+      38.955893
+     ],
+     [
+      -77.412998,
+      38.955891
+     ],
+     [
+      -77.413001,
+      38.955865
+     ],
+     [
+      -77.412993,
+      38.955864
+     ],
+     [
+      -77.413013,
+      38.955654
+     ],
+     [
+      -77.413022,
+      38.955655
+     ],
+     [
+      -77.413025,
+      38.955632
+     ],
+     [
+      -77.41306,
+      38.955634
+     ],
+     [
+      -77.41306,
+      38.955626
+     ],
+     [
+      -77.413403,
+      38.955646
+     ],
+     [
+      -77.413462,
+      38.95565
+     ],
+     [
+      -77.413808,
+      38.95567
+     ],
+     [
+      -77.413808,
+      38.955676
+     ],
+     [
+      -77.413843,
+      38.955679
+     ],
+     [
+      -77.413841,
+      38.955702
+     ],
+     [
+      -77.413849,
+      38.955703
+     ],
+     [
+      -77.413828,
+      38.955915
+     ],
+     [
+      -77.413821,
+      38.955914
+     ],
+     [
+      -77.413819,
+      38.955938
+     ],
+     [
+      -77.413785,
+      38.955936
+     ],
+     [
+      -77.413784,
+      38.955944
+     ],
+     [
+      -77.413458,
+      38.955924
+     ]
+    ],
+    [
+     [
+      -77.414416,
+      38.955292
+     ],
+     [
+      -77.414318,
+      38.955286
+     ],
+     [
+      -77.413994,
+      38.955267
+     ],
+     [
+      -77.413995,
+      38.955261
+     ],
+     [
+      -77.413958,
+      38.955259
+     ],
+     [
+      -77.413961,
+      38.955235
+     ],
+     [
+      -77.41395,
+      38.955235
+     ],
+     [
+      -77.413971,
+      38.955021
+     ],
+     [
+      -77.413981,
+      38.955022
+     ],
+     [
+      -77.413983,
+      38.955
+     ],
+     [
+      -77.414019,
+      38.955002
+     ],
+     [
+      -77.41402,
+      38.954995
+     ],
+     [
+      -77.414364,
+      38.955015
+     ],
+     [
+      -77.414423,
+      38.955018
+     ],
+     [
+      -77.414768,
+      38.955039
+     ],
+     [
+      -77.414768,
+      38.955045
+     ],
+     [
+      -77.414806,
+      38.955048
+     ],
+     [
+      -77.414803,
+      38.955071
+     ],
+     [
+      -77.41481,
+      38.955072
+     ],
+     [
+      -77.41479,
+      38.955283
+     ],
+     [
+      -77.414785,
+      38.955283
+     ],
+     [
+      -77.414783,
+      38.955305
+     ],
+     [
+      -77.414745,
+      38.955303
+     ],
+     [
+      -77.414744,
+      38.955311
+     ],
+     [
+      -77.414416,
+      38.955292
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2024-DR-00019",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2024-DR-00019%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Replacement of Dulles Technology Center office buildings with new housing approved",
+    "url": "https://www.ffxnow.com/2026/01/15/replacement-of-dulles-technology-center-office-buildings-with-new-housing-approved/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Mandrake Capital Partners"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from five stories)",
+    "masses (apartment building position and shape are placeholders)",
+    "status date (the county layer shows March 5, 2026)"
+   ]
+  },
+  "notes": "A five-story, 244-unit apartment building and 200 townhouses replace two office buildings and their parking. The townhouses are not drawn. No site plan approval or construction date found."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "lake-fairfax-business-center",
+  "name": "Lake Fairfax Business Center redevelopment",
+  "caseNumbers": [
+   "RZ-2025-HM-00002",
+   "PCA-79-C-090-03",
+   "PCA-77-C-019-03"
+  ],
+  "address": "1780 Business Center Dr",
+  "neighborhood": "Reston (Wiehle-Reston East Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-11-17",
+    "note": "Board of Supervisors approved the rezoning, 10-0"
+   }
+  ],
+  "dates": {
+   "approved": "2026-11-17"
+  },
+  "program": {
+   "residentialUnits": 904,
+   "retailSqFt": 2000
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Apartment building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.32791,
+       38.95005
+      ],
+      [
+       -77.32633,
+       38.95005
+      ],
+      [
+       -77.32633,
+       38.94945
+      ],
+      [
+       -77.32791,
+       38.94945
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 16.8,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.325118,
+      38.947837
+     ],
+     [
+      -77.325257,
+      38.947731
+     ],
+     [
+      -77.325407,
+      38.947735
+     ],
+     [
+      -77.32554,
+      38.947847
+     ],
+     [
+      -77.325538,
+      38.947898
+     ],
+     [
+      -77.325537,
+      38.947959
+     ],
+     [
+      -77.325533,
+      38.948063
+     ],
+     [
+      -77.325732,
+      38.948233
+     ],
+     [
+      -77.325727,
+      38.948339
+     ],
+     [
+      -77.325583,
+      38.948446
+     ],
+     [
+      -77.325116,
+      38.948059
+     ],
+     [
+      -77.325118,
+      38.947837
+     ]
+    ],
+    [
+     [
+      -77.328145,
+      38.951747
+     ],
+     [
+      -77.32811,
+      38.951702
+     ],
+     [
+      -77.328106,
+      38.951697
+     ],
+     [
+      -77.328106,
+      38.951697
+     ],
+     [
+      -77.328072,
+      38.951654
+     ],
+     [
+      -77.328311,
+      38.951541
+     ],
+     [
+      -77.32837,
+      38.951513
+     ],
+     [
+      -77.328918,
+      38.951254
+     ],
+     [
+      -77.329137,
+      38.951536
+     ],
+     [
+      -77.329134,
+      38.951538
+     ],
+     [
+      -77.329128,
+      38.951541
+     ],
+     [
+      -77.329069,
+      38.951568
+     ],
+     [
+      -77.329062,
+      38.951571
+     ],
+     [
+      -77.329061,
+      38.951572
+     ],
+     [
+      -77.328311,
+      38.951927
+     ],
+     [
+      -77.328291,
+      38.951936
+     ],
+     [
+      -77.328147,
+      38.95175
+     ],
+     [
+      -77.328146,
+      38.951749
+     ],
+     [
+      -77.328145,
+      38.951747
+     ]
+    ],
+    [
+     [
+      -77.327423,
+      38.950681
+     ],
+     [
+      -77.327383,
+      38.950629
+     ],
+     [
+      -77.327379,
+      38.950623
+     ],
+     [
+      -77.327349,
+      38.950585
+     ],
+     [
+      -77.328044,
+      38.950254
+     ],
+     [
+      -77.328044,
+      38.950254
+     ],
+     [
+      -77.32805,
+      38.950252
+     ],
+     [
+      -77.328111,
+      38.950223
+     ],
+     [
+      -77.328114,
+      38.950221
+     ],
+     [
+      -77.328118,
+      38.95022
+     ],
+     [
+      -77.328338,
+      38.950503
+     ],
+     [
+      -77.32757,
+      38.950868
+     ],
+     [
+      -77.327428,
+      38.950686
+     ],
+     [
+      -77.327423,
+      38.950681
+     ]
+    ],
+    [
+     [
+      -77.324686,
+      38.948865
+     ],
+     [
+      -77.324693,
+      38.948857
+     ],
+     [
+      -77.324699,
+      38.94885
+     ],
+     [
+      -77.324707,
+      38.948843
+     ],
+     [
+      -77.324715,
+      38.948837
+     ],
+     [
+      -77.324723,
+      38.948831
+     ],
+     [
+      -77.32483,
+      38.948857
+     ],
+     [
+      -77.324835,
+      38.948842
+     ],
+     [
+      -77.324913,
+      38.948861
+     ],
+     [
+      -77.324921,
+      38.948841
+     ],
+     [
+      -77.32556,
+      38.948996
+     ],
+     [
+      -77.325478,
+      38.949203
+     ],
+     [
+      -77.324839,
+      38.949048
+     ],
+     [
+      -77.324846,
+      38.949029
+     ],
+     [
+      -77.32477,
+      38.94901
+     ],
+     [
+      -77.324776,
+      38.948994
+     ],
+     [
+      -77.324669,
+      38.948968
+     ],
+     [
+      -77.324666,
+      38.94896
+     ],
+     [
+      -77.324664,
+      38.948951
+     ],
+     [
+      -77.324663,
+      38.948942
+     ],
+     [
+      -77.324663,
+      38.948933
+     ],
+     [
+      -77.324663,
+      38.948924
+     ],
+     [
+      -77.324664,
+      38.948915
+     ],
+     [
+      -77.324666,
+      38.948906
+     ],
+     [
+      -77.324669,
+      38.948898
+     ],
+     [
+      -77.324672,
+      38.948889
+     ],
+     [
+      -77.324676,
+      38.948881
+     ],
+     [
+      -77.324681,
+      38.948873
+     ],
+     [
+      -77.324686,
+      38.948865
+     ]
+    ],
+    [
+     [
+      -77.326669,
+      38.95013
+     ],
+     [
+      -77.326592,
+      38.950025
+     ],
+     [
+      -77.326564,
+      38.949986
+     ],
+     [
+      -77.32661,
+      38.949965
+     ],
+     [
+      -77.326532,
+      38.949858
+     ],
+     [
+      -77.326576,
+      38.949839
+     ],
+     [
+      -77.326498,
+      38.949731
+     ],
+     [
+      -77.326543,
+      38.949711
+     ],
+     [
+      -77.326464,
+      38.949603
+     ],
+     [
+      -77.326652,
+      38.949519
+     ],
+     [
+      -77.326732,
+      38.949629
+     ],
+     [
+      -77.326775,
+      38.949609
+     ],
+     [
+      -77.326992,
+      38.949908
+     ],
+     [
+      -77.327049,
+      38.949987
+     ],
+     [
+      -77.327138,
+      38.950109
+     ],
+     [
+      -77.327095,
+      38.950128
+     ],
+     [
+      -77.327122,
+      38.950164
+     ],
+     [
+      -77.326936,
+      38.950247
+     ],
+     [
+      -77.326909,
+      38.950209
+     ],
+     [
+      -77.326865,
+      38.950229
+     ],
+     [
+      -77.32684,
+      38.950195
+     ],
+     [
+      -77.326793,
+      38.950215
+     ],
+     [
+      -77.326766,
+      38.950178
+     ],
+     [
+      -77.326718,
+      38.950199
+     ],
+     [
+      -77.326669,
+      38.95013
+     ]
+    ],
+    [
+     [
+      -77.327933,
+      38.951247
+     ],
+     [
+      -77.328212,
+      38.951117
+     ],
+     [
+      -77.328257,
+      38.951095
+     ],
+     [
+      -77.32828,
+      38.951125
+     ],
+     [
+      -77.328324,
+      38.951104
+     ],
+     [
+      -77.328352,
+      38.951141
+     ],
+     [
+      -77.328445,
+      38.951098
+     ],
+     [
+      -77.32845,
+      38.951104
+     ],
+     [
+      -77.328469,
+      38.951129
+     ],
+     [
+      -77.328515,
+      38.951188
+     ],
+     [
+      -77.328526,
+      38.951203
+     ],
+     [
+      -77.32854,
+      38.95122
+     ],
+     [
+      -77.328587,
+      38.951282
+     ],
+     [
+      -77.328295,
+      38.951419
+     ],
+     [
+      -77.328237,
+      38.951447
+     ],
+     [
+      -77.327854,
+      38.951626
+     ],
+     [
+      -77.327714,
+      38.951445
+     ],
+     [
+      -77.327806,
+      38.951402
+     ],
+     [
+      -77.327777,
+      38.951365
+     ],
+     [
+      -77.327867,
+      38.951323
+     ],
+     [
+      -77.327842,
+      38.95129
+     ],
+     [
+      -77.327933,
+      38.951247
+     ]
+    ],
+    [
+     [
+      -77.330825,
+      38.952311
+     ],
+     [
+      -77.330809,
+      38.952268
+     ],
+     [
+      -77.3308,
+      38.95227
+     ],
+     [
+      -77.330682,
+      38.951993
+     ],
+     [
+      -77.330928,
+      38.951923
+     ],
+     [
+      -77.330897,
+      38.951855
+     ],
+     [
+      -77.330945,
+      38.951835
+     ],
+     [
+      -77.330951,
+      38.951846
+     ],
+     [
+      -77.330956,
+      38.951844
+     ],
+     [
+      -77.330963,
+      38.951857
+     ],
+     [
+      -77.3316,
+      38.951628
+     ],
+     [
+      -77.331624,
+      38.951669
+     ],
+     [
+      -77.331661,
+      38.951732
+     ],
+     [
+      -77.331689,
+      38.95178
+     ],
+     [
+      -77.331735,
+      38.951857
+     ],
+     [
+      -77.33173,
+      38.951859
+     ],
+     [
+      -77.331739,
+      38.951875
+     ],
+     [
+      -77.331144,
+      38.952088
+     ],
+     [
+      -77.331165,
+      38.952124
+     ],
+     [
+      -77.331048,
+      38.952166
+     ],
+     [
+      -77.331051,
+      38.952174
+     ],
+     [
+      -77.331078,
+      38.95224
+     ],
+     [
+      -77.330825,
+      38.952311
+     ]
+    ],
+    [
+     [
+      -77.325729,
+      38.951216
+     ],
+     [
+      -77.32568,
+      38.951151
+     ],
+     [
+      -77.325622,
+      38.951073
+     ],
+     [
+      -77.325648,
+      38.950964
+     ],
+     [
+      -77.325894,
+      38.95085
+     ],
+     [
+      -77.325988,
+      38.950869
+     ],
+     [
+      -77.326044,
+      38.950943
+     ],
+     [
+      -77.326034,
+      38.950977
+     ],
+     [
+      -77.326088,
+      38.951048
+     ],
+     [
+      -77.326052,
+      38.951162
+     ],
+     [
+      -77.326268,
+      38.95145
+     ],
+     [
+      -77.326089,
+      38.951532
+     ],
+     [
+      -77.325944,
+      38.951503
+     ],
+     [
+      -77.325729,
+      38.951216
+     ]
+    ],
+    [
+     [
+      -77.325803,
+      38.951928
+     ],
+     [
+      -77.326031,
+      38.95182
+     ],
+     [
+      -77.326063,
+      38.951862
+     ],
+     [
+      -77.326064,
+      38.951863
+     ],
+     [
+      -77.32611,
+      38.951922
+     ],
+     [
+      -77.326111,
+      38.951923
+     ],
+     [
+      -77.326324,
+      38.952197
+     ],
+     [
+      -77.326377,
+      38.952265
+     ],
+     [
+      -77.326669,
+      38.95264
+     ],
+     [
+      -77.326671,
+      38.952643
+     ],
+     [
+      -77.326712,
+      38.952696
+     ],
+     [
+      -77.326718,
+      38.952703
+     ],
+     [
+      -77.326752,
+      38.952747
+     ],
+     [
+      -77.326519,
+      38.952858
+     ],
+     [
+      -77.326517,
+      38.952858
+     ],
+     [
+      -77.326452,
+      38.952889
+     ],
+     [
+      -77.326447,
+      38.952892
+     ],
+     [
+      -77.32639,
+      38.952919
+     ],
+     [
+      -77.325668,
+      38.951992
+     ],
+     [
+      -77.325717,
+      38.951968
+     ],
+     [
+      -77.32572,
+      38.951967
+     ],
+     [
+      -77.325797,
+      38.951931
+     ],
+     [
+      -77.325803,
+      38.951928
+     ]
+    ],
+    [
+     [
+      -77.327933,
+      38.951247
+     ],
+     [
+      -77.327921,
+      38.951232
+     ],
+     [
+      -77.327906,
+      38.951239
+     ],
+     [
+      -77.327898,
+      38.951228
+     ],
+     [
+      -77.327854,
+      38.951171
+     ],
+     [
+      -77.327848,
+      38.951163
+     ],
+     [
+      -77.327862,
+      38.951157
+     ],
+     [
+      -77.327854,
+      38.951146
+     ],
+     [
+      -77.327806,
+      38.951168
+     ],
+     [
+      -77.327778,
+      38.951132
+     ],
+     [
+      -77.327734,
+      38.951153
+     ],
+     [
+      -77.327593,
+      38.95097
+     ],
+     [
+      -77.328142,
+      38.950712
+     ],
+     [
+      -77.328169,
+      38.950747
+     ],
+     [
+      -77.328351,
+      38.950662
+     ],
+     [
+      -77.328492,
+      38.950844
+     ],
+     [
+      -77.328222,
+      38.950972
+     ],
+     [
+      -77.328249,
+      38.951007
+     ],
+     [
+      -77.328159,
+      38.951049
+     ],
+     [
+      -77.328209,
+      38.951113
+     ],
+     [
+      -77.328212,
+      38.951117
+     ],
+     [
+      -77.328257,
+      38.951095
+     ],
+     [
+      -77.32828,
+      38.951125
+     ],
+     [
+      -77.328324,
+      38.951104
+     ],
+     [
+      -77.328352,
+      38.951141
+     ],
+     [
+      -77.328445,
+      38.951098
+     ],
+     [
+      -77.32845,
+      38.951104
+     ],
+     [
+      -77.328469,
+      38.951129
+     ],
+     [
+      -77.328515,
+      38.951188
+     ],
+     [
+      -77.328526,
+      38.951203
+     ],
+     [
+      -77.32854,
+      38.95122
+     ],
+     [
+      -77.328587,
+      38.951282
+     ],
+     [
+      -77.328295,
+      38.951419
+     ],
+     [
+      -77.328237,
+      38.951447
+     ],
+     [
+      -77.327854,
+      38.951626
+     ],
+     [
+      -77.327714,
+      38.951445
+     ],
+     [
+      -77.327806,
+      38.951402
+     ],
+     [
+      -77.327777,
+      38.951365
+     ],
+     [
+      -77.327867,
+      38.951323
+     ],
+     [
+      -77.327842,
+      38.95129
+     ],
+     [
+      -77.327933,
+      38.951247
+     ]
+    ],
+    [
+     [
+      -77.326708,
+      38.952377
+     ],
+     [
+      -77.326657,
+      38.952367
+     ],
+     [
+      -77.3266,
+      38.952356
+     ],
+     [
+      -77.326271,
+      38.951934
+     ],
+     [
+      -77.326455,
+      38.951846
+     ],
+     [
+      -77.326601,
+      38.951875
+     ],
+     [
+      -77.326684,
+      38.951982
+     ],
+     [
+      -77.326752,
+      38.951995
+     ],
+     [
+      -77.326756,
+      38.951996
+     ],
+     [
+      -77.326809,
+      38.952064
+     ],
+     [
+      -77.326823,
+      38.952082
+     ],
+     [
+      -77.326837,
+      38.9521
+     ],
+     [
+      -77.326909,
+      38.952112
+     ],
+     [
+      -77.326962,
+      38.952184
+     ],
+     [
+      -77.327024,
+      38.952197
+     ],
+     [
+      -77.32711,
+      38.952308
+     ],
+     [
+      -77.326892,
+      38.952412
+     ],
+     [
+      -77.326708,
+      38.952377
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2025-HM-00002",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-HM-00002%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Mixed-use redevelopment approved for Reston’s Lake Fairfax Business Center",
+    "url": "https://www.ffxnow.com/2026/11/18/mixed-use-redevelopment-approved-for-restons-lake-fairfax-business-center/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "WTOP: Fairfax supervisors approve 900-home mixed-use project near Wiehle-Reston Metro",
+    "url": "https://wtop.com/virginia/2026/11/fairfax-supervisors-approve-900-home-mixed-use-project-near-wiehle-reston-metro/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "EYA and The RMR Group"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt and stories (no source gives them; five stories assumed)",
+    "masses (apartment building position and shape are placeholders)",
+    "program.residentialUnits (developer plan of 904; the rezoning allows up to 1,042)"
+   ]
+  },
+  "notes": "385 apartments, 299 townhouses and 220 stacked townhouses replace office buildings on about 49 acres. Only the apartment building is drawn. Demolition expected from spring 2027, construction from late 2027, completion in 2032."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "parkway-woods-fair-lakes",
+  "name": "Parkway Woods apartments (Fair Lakes)",
+  "caseNumbers": [
+   "PCA-82-P-069-26"
+  ],
+  "address": "12801 Fair Lakes Pkwy",
+  "neighborhood": "Fair Lakes",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-10-22",
+    "note": "Board of Supervisors approved the proffered condition amendment"
+   }
+  ],
+  "dates": {
+   "approved": "2024-10-22"
+  },
+  "program": {
+   "residentialUnits": 380
+  },
+  "heightFt": 100,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "West tower (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.38625,
+       38.86215
+      ],
+      [
+       -77.38575,
+       38.86222
+      ],
+      [
+       -77.38558,
+       38.86172
+      ],
+      [
+       -77.38608,
+       38.86165
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 30.5,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "East tower (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.3856,
+       38.86225
+      ],
+      [
+       -77.3849,
+       38.86225
+      ],
+      [
+       -77.3849,
+       38.8617
+      ],
+      [
+       -77.3856,
+       38.8617
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 24.0,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.38625,
+      38.86215
+     ],
+     [
+      -77.38575,
+      38.86222
+     ],
+     [
+      -77.38558,
+      38.86172
+     ],
+     [
+      -77.38608,
+      38.86165
+     ],
+     [
+      -77.38625,
+      38.86215
+     ]
+    ],
+    [
+     [
+      -77.3856,
+      38.86225
+     ],
+     [
+      -77.3849,
+      38.86225
+     ],
+     [
+      -77.3849,
+      38.8617
+     ],
+     [
+      -77.3856,
+      38.8617
+     ],
+     [
+      -77.3856,
+      38.86225
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application PCA-82-P-069-26",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-82-P-069-26%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: County board allows residential development on former Fair Lakes office site",
+    "url": "https://www.ffxnow.com/2024/09/16/county-endorses-residential-development-on-former-fair-lakes-office-site/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Peterson Companies: New apartments approved for former Fair Lakes office site",
+    "url": "https://www.petersoncos.com/blog/new-apartments-approved-for-former-fair-lakes-office-site/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Walsh Colucci: Fairfax approves Fair Lakes multifamily project",
+    "url": "https://www.thelandlawyers.com/fairfax-approves-fair-lakes-multifamily-project/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Peterson Companies"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt and stories (nine and seven stories come from the 2023 application, not the approval)",
+    "masses (tower shapes and positions are placeholders)",
+    "program.residentialUnits (the approval also allows a 278-unit single building instead)"
+   ]
+  },
+  "notes": "Up to 380 apartments in two connected towers on the former Parkway Woods office site, torn down in 2023. The approval also allows a 278-unit wood-frame building. No construction date found."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "worldgate-drive-redevelopment",
+  "name": "Worldgate Drive redevelopment",
+  "caseNumbers": [],
+  "address": "13100 & 13150 Worldgate Dr",
+  "neighborhood": "Town of Herndon",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-03-26",
+    "note": "Herndon Town Council unanimously approved the plan"
+   }
+  ],
+  "dates": {
+   "approved": "2024-03-26"
+  },
+  "program": {
+   "residentialUnits": 458
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Apartment building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.401151,
+       38.959274
+      ],
+      [
+       -77.400649,
+       38.959409
+      ],
+      [
+       -77.399989,
+       38.959091
+      ],
+      [
+       -77.399517,
+       38.958944
+      ],
+      [
+       -77.399297,
+       38.95843
+      ],
+      [
+       -77.399611,
+       38.95843
+      ],
+      [
+       -77.399831,
+       38.958724
+      ],
+      [
+       -77.400491,
+       38.95887
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 18.3,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.4001,
+      38.959176
+     ],
+     [
+      -77.400014,
+      38.958965
+     ],
+     [
+      -77.400271,
+      38.958899
+     ],
+     [
+      -77.400423,
+      38.95886
+     ],
+     [
+      -77.400432,
+      38.958883
+     ],
+     [
+      -77.400438,
+      38.958897
+     ],
+     [
+      -77.400464,
+      38.958964
+     ],
+     [
+      -77.401183,
+      38.959255
+     ],
+     [
+      -77.400875,
+      38.959333
+     ],
+     [
+      -77.400738,
+      38.959368
+     ],
+     [
+      -77.400636,
+      38.959393
+     ],
+     [
+      -77.4001,
+      38.959176
+     ]
+    ],
+    [
+     [
+      -77.399316,
+      38.958431
+     ],
+     [
+      -77.39928,
+      38.958343
+     ],
+     [
+      -77.399232,
+      38.958226
+     ],
+     [
+      -77.399735,
+      38.958429
+     ],
+     [
+      -77.399745,
+      38.958452
+     ],
+     [
+      -77.399856,
+      38.958695
+     ],
+     [
+      -77.399987,
+      38.958758
+     ],
+     [
+      -77.399975,
+      38.958776
+     ],
+     [
+      -77.399926,
+      38.958865
+     ],
+     [
+      -77.399789,
+      38.95907
+     ],
+     [
+      -77.399536,
+      38.958968
+     ],
+     [
+      -77.399325,
+      38.958452
+     ],
+     [
+      -77.399316,
+      38.958431
+     ]
+    ],
+    [
+     [
+      -77.4001,
+      38.959176
+     ],
+     [
+      -77.400014,
+      38.958965
+     ],
+     [
+      -77.399992,
+      38.95897
+     ],
+     [
+      -77.39996,
+      38.958957
+     ],
+     [
+      -77.399926,
+      38.958865
+     ],
+     [
+      -77.399789,
+      38.95907
+     ],
+     [
+      -77.399536,
+      38.958968
+     ],
+     [
+      -77.399325,
+      38.958452
+     ],
+     [
+      -77.399316,
+      38.958431
+     ],
+     [
+      -77.39928,
+      38.958343
+     ],
+     [
+      -77.399232,
+      38.958226
+     ],
+     [
+      -77.399735,
+      38.958429
+     ],
+     [
+      -77.399745,
+      38.958452
+     ],
+     [
+      -77.399856,
+      38.958695
+     ],
+     [
+      -77.399987,
+      38.958758
+     ],
+     [
+      -77.399975,
+      38.958776
+     ],
+     [
+      -77.400271,
+      38.958899
+     ],
+     [
+      -77.400423,
+      38.95886
+     ],
+     [
+      -77.400432,
+      38.958883
+     ],
+     [
+      -77.400438,
+      38.958897
+     ],
+     [
+      -77.400464,
+      38.958964
+     ],
+     [
+      -77.401183,
+      38.959255
+     ],
+     [
+      -77.400875,
+      38.959333
+     ],
+     [
+      -77.400738,
+      38.959368
+     ],
+     [
+      -77.400636,
+      38.959393
+     ],
+     [
+      -77.4001,
+      38.959176
+     ]
+    ],
+    [
+     [
+      -77.398772,
+      38.958452
+     ],
+     [
+      -77.398831,
+      38.958437
+     ],
+     [
+      -77.398868,
+      38.958452
+     ],
+     [
+      -77.399212,
+      38.958589
+     ],
+     [
+      -77.399304,
+      38.958809
+     ],
+     [
+      -77.399203,
+      38.958962
+     ],
+     [
+      -77.3996,
+      38.959121
+     ],
+     [
+      -77.3996,
+      38.959494
+     ],
+     [
+      -77.398071,
+      38.958883
+     ],
+     [
+      -77.398102,
+      38.958836
+     ],
+     [
+      -77.398138,
+      38.958781
+     ],
+     [
+      -77.398269,
+      38.958581
+     ],
+     [
+      -77.398772,
+      38.958452
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Residential development approved to replace Worldgate Drive offices in Herndon",
+    "url": "https://www.ffxnow.com/2024/04/03/residential-development-approved-to-replace-worldgate-drive-offices-in-herndon/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Worldgate Drive residential project returns to Herndon architectural review board",
+    "url": "https://www.ffxnow.com/2026/03/04/worldgate-drive-residential-project-returns-to-herndon-architectural-review-board/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Reston Connection: From vacant office space to housing",
+    "url": "https://www.reston-connection.com/news/2026/aug/04/from-vacant-office-space-to-housing/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "BXP (apartments) and NVHomes"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from five stories)",
+    "masses (apartment building shape is a placeholder; which half of the garage stays is inferred)",
+    "status (demolition began in fall 2025; no start of new construction found)",
+    "program.residentialUnits (March 2026 parts add to 458; an August 2026 article says 461)"
+   ]
+  },
+  "notes": "A five-story, 359-unit apartment building wraps the half of the office garage that stays, with 52 stacked condos and 47 townhouses (not drawn). The offices were torn down in November 2025. Town design review was still under way in March 2026."
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 19,
+  "draft": true,
+  "id": "8221-old-courthouse-road",
+  "name": "8221 Old Courthouse Road office conversion",
+  "caseNumbers": [
+   "RZ-2023-PR-00005"
+  ],
+  "address": "8221 Old Courthouse Rd",
+  "neighborhood": "Tysons",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-03-19",
+    "note": "Board of Supervisors approved the conversion"
+   }
+  ],
+  "dates": {
+   "approved": "2024-03-19"
+  },
+  "program": {
+   "residentialUnits": 55
+  },
+  "heightFt": 36,
+  "stories": 3,
+  "masses": [
+   {
+    "name": "Office building as converted (existing outline, height estimated)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.228936,
+       38.912274
+      ],
+      [
+       -77.229068,
+       38.912038
+      ],
+      [
+       -77.229603,
+       38.91222
+      ],
+      [
+       -77.229471,
+       38.912456
+      ],
+      [
+       -77.228936,
+       38.912274
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 11.0,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.228936,
+      38.912274
+     ],
+     [
+      -77.229068,
+      38.912038
+     ],
+     [
+      -77.229603,
+      38.91222
+     ],
+     [
+      -77.229471,
+      38.912456
+     ],
+     [
+      -77.228936,
+      38.912274
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2023-PR-00005",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2023-PR-00005%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Tysons Reporter: County board OKs Tysons office-to-housing conversion",
+    "url": "https://www.tysonsreporter.com/2024/03/21/county-board-oks-tysons-office-to-housing-conversion-but-calls-for-more-ev-parking/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Walsh Colucci: Board of Supervisors approves Tysons office conversion",
+    "url": "https://www.thelandlawyers.com/fairfax-county-board-of-supervisors-approves-tysons-office-conversion/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Dittmar Company affiliate"
+  },
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from three stories)",
+    "status (no construction or leasing news found)",
+    "status date (the county layer shows July 31, 2024)"
+   ]
+  },
+  "notes": "The three-story office building stays and becomes up to 55 apartments, six of them workforce units. Part of the surface parking becomes a public pocket park."
+ }
+]

@@ -1,0 +1,439 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "reston-midline-block-a",
+  "name": "Reston Midline, 1831 Wiehle Avenue",
+  "caseNumbers": [
+    "PCA-2016-HM-024"
+  ],
+  "address": "1831 Wiehle Ave",
+  "neighborhood": "Reston (Wiehle Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-11-06",
+      "note": "Amendment adding an age-restricted housing option shows as approved (county record date)"
+    }
+  ],
+  "dates": {
+    "approved": "2025-11-06"
+  },
+  "program": {
+    "residentialUnits": 452
+  },
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Senior living building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.33592,
+              38.94967
+            ],
+            [
+              -77.33498,
+              38.94942
+            ],
+            [
+              -77.33509,
+              38.9492
+            ],
+            [
+              -77.33601,
+              38.94945
+            ],
+            [
+              -77.33592,
+              38.94967
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Apartment building (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.3361,
+              38.94928
+            ],
+            [
+              -77.33513,
+              38.94899
+            ],
+            [
+              -77.33531,
+              38.94866
+            ],
+            [
+              -77.33624,
+              38.94896
+            ],
+            [
+              -77.3361,
+              38.94928
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.4,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.335975,
+            38.949684
+          ],
+          [
+            -77.336065,
+            38.949464
+          ],
+          [
+            -77.336067,
+            38.949455
+          ],
+          [
+            -77.336068,
+            38.949447
+          ],
+          [
+            -77.336066,
+            38.949438
+          ],
+          [
+            -77.336062,
+            38.94943
+          ],
+          [
+            -77.336056,
+            38.949423
+          ],
+          [
+            -77.336048,
+            38.949416
+          ],
+          [
+            -77.336039,
+            38.949411
+          ],
+          [
+            -77.336029,
+            38.949408
+          ],
+          [
+            -77.335109,
+            38.949158
+          ],
+          [
+            -77.335098,
+            38.949156
+          ],
+          [
+            -77.335087,
+            38.949155
+          ],
+          [
+            -77.335076,
+            38.949156
+          ],
+          [
+            -77.335066,
+            38.949159
+          ],
+          [
+            -77.335056,
+            38.949164
+          ],
+          [
+            -77.335048,
+            38.949169
+          ],
+          [
+            -77.335041,
+            38.949176
+          ],
+          [
+            -77.335036,
+            38.949184
+          ],
+          [
+            -77.334926,
+            38.949404
+          ],
+          [
+            -77.334923,
+            38.949412
+          ],
+          [
+            -77.334922,
+            38.949421
+          ],
+          [
+            -77.334924,
+            38.94943
+          ],
+          [
+            -77.334928,
+            38.949439
+          ],
+          [
+            -77.334934,
+            38.949447
+          ],
+          [
+            -77.334941,
+            38.949453
+          ],
+          [
+            -77.334951,
+            38.949459
+          ],
+          [
+            -77.334961,
+            38.949463
+          ],
+          [
+            -77.335901,
+            38.949713
+          ],
+          [
+            -77.335912,
+            38.949715
+          ],
+          [
+            -77.335924,
+            38.949715
+          ],
+          [
+            -77.335935,
+            38.949713
+          ],
+          [
+            -77.335946,
+            38.94971
+          ],
+          [
+            -77.335956,
+            38.949705
+          ],
+          [
+            -77.335964,
+            38.949699
+          ],
+          [
+            -77.335971,
+            38.949692
+          ],
+          [
+            -77.335975,
+            38.949684
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.336155,
+            38.949294
+          ],
+          [
+            -77.336295,
+            38.948974
+          ],
+          [
+            -77.336297,
+            38.948966
+          ],
+          [
+            -77.336298,
+            38.948958
+          ],
+          [
+            -77.336296,
+            38.948949
+          ],
+          [
+            -77.336293,
+            38.948941
+          ],
+          [
+            -77.336287,
+            38.948934
+          ],
+          [
+            -77.33628,
+            38.948928
+          ],
+          [
+            -77.336272,
+            38.948922
+          ],
+          [
+            -77.336262,
+            38.948918
+          ],
+          [
+            -77.335332,
+            38.948618
+          ],
+          [
+            -77.335321,
+            38.948616
+          ],
+          [
+            -77.33531,
+            38.948615
+          ],
+          [
+            -77.335299,
+            38.948616
+          ],
+          [
+            -77.335288,
+            38.948618
+          ],
+          [
+            -77.335278,
+            38.948622
+          ],
+          [
+            -77.335269,
+            38.948628
+          ],
+          [
+            -77.335262,
+            38.948635
+          ],
+          [
+            -77.335257,
+            38.948642
+          ],
+          [
+            -77.335077,
+            38.948972
+          ],
+          [
+            -77.335073,
+            38.948981
+          ],
+          [
+            -77.335072,
+            38.94899
+          ],
+          [
+            -77.335073,
+            38.948999
+          ],
+          [
+            -77.335077,
+            38.949008
+          ],
+          [
+            -77.335082,
+            38.949015
+          ],
+          [
+            -77.33509,
+            38.949022
+          ],
+          [
+            -77.335099,
+            38.949028
+          ],
+          [
+            -77.335109,
+            38.949032
+          ],
+          [
+            -77.336079,
+            38.949322
+          ],
+          [
+            -77.33609,
+            38.949324
+          ],
+          [
+            -77.336102,
+            38.949325
+          ],
+          [
+            -77.336114,
+            38.949324
+          ],
+          [
+            -77.336125,
+            38.949321
+          ],
+          [
+            -77.336134,
+            38.949316
+          ],
+          [
+            -77.336143,
+            38.94931
+          ],
+          [
+            -77.33615,
+            38.949303
+          ],
+          [
+            -77.336155,
+            38.949294
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application PCA-2016-HM-024",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2016-HM-024%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Key Reston Midline buildings in limbo",
+      "url": "https://www.ffxnow.com/2026/05/27/key-reston-midline-buildings-in-limbo-slowing-improvements-to-areas-walkability/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "JBG Smith"
+  },
+  "notes": "A 127-unit senior living building and a 325-unit apartment building. Stalled: the empty office building was still standing in May 2026 and control had reportedly gone back to JBG Smith.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from eight stories)",
+      "masses (position and shape are placeholders)",
+      "stories (apartment building height not stated)"
+    ]
+  },
+  "groundElevationM": 85.9
+}

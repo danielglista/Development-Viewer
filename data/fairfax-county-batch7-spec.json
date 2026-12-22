@@ -1,0 +1,1069 @@
+[
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "metrowest-square",
+  "name": "MetroWest Square condos",
+  "caseNumbers": [
+   "SP-2022-00018"
+  ],
+  "address": "Royal Victoria Dr and Bastille St",
+  "neighborhood": "MetroWest (Vienna Metro)",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-01",
+    "note": "Board of Supervisors approved up to 480 units on this part of MetroWest"
+   },
+   {
+    "status": "under_construction",
+    "date": "2024-07",
+    "note": "Construction had recently started"
+   }
+  ],
+  "dates": {
+   "approved": "2022-01",
+   "constructionStart": "2024-07"
+  },
+  "program": {
+   "residentialUnits": 236
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Building 14",
+    "footprint": {
+     "$planned": 132306
+    },
+    "baseM": 0,
+    "topM": 21.2,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 15",
+    "footprint": {
+     "$planned": 132305
+    },
+    "baseM": 0,
+    "topM": 21.1,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 16",
+    "footprint": {
+     "$planned": 132304
+    },
+    "baseM": 0,
+    "topM": 19.4,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 17",
+    "footprint": {
+     "$planned": 132303
+    },
+    "baseM": 0,
+    "topM": 19.6,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 8
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: planned buildings, MetroWest Section 4",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?where=NAME+LIKE+%27METROWEST%20SECTION%204%25%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Construction underway on new MetroWest condo buildings",
+    "url": "https://www.ffxnow.com/2024/07/15/construction-underway-on-new-metrowest-condo-buildings/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Pulte Group"
+  },
+  "notes": "Four six-story condo buildings over two levels of underground parking. A further building of about 200 units is planned west of Royal Victoria Drive and is not drawn.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": []
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "innovation-center-south",
+  "name": "Innovation Center South",
+  "caseNumbers": [
+   "6848-SP-014-2"
+  ],
+  "address": "Sunrise Valley Dr at Innovation Center Metro",
+  "neighborhood": "Innovation Center",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [],
+  "dates": {},
+  "program": {},
+  "heightFt": 168,
+  "stories": 14,
+  "masses": [
+   {
+    "name": "Building A1",
+    "footprint": {
+     "$planned": 40641
+    },
+    "baseM": 0,
+    "topM": 40.8,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building A2",
+    "footprint": {
+     "$planned": 40642
+    },
+    "baseM": 0,
+    "topM": 40.2,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building A3",
+    "footprint": {
+     "$planned": 40643
+    },
+    "baseM": 0,
+    "topM": 51.2,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building A4",
+    "footprint": {
+     "$planned": 40644
+    },
+    "baseM": 0,
+    "topM": 51.2,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building B1",
+    "footprint": {
+     "$planned": 40645
+    },
+    "baseM": 0,
+    "topM": 33.5,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building B2",
+    "footprint": {
+     "$planned": 40646
+    },
+    "baseM": 0,
+    "topM": 45.7,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 8
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: planned buildings, Innovation Center South",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?where=NAME+LIKE+%27INNOVATION%20CENTER%20SOUTH%25%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Connection Newspapers: Fairfax County Redevelopment and Housing Authority purchases land",
+    "url": "https://www.connectionnewspapers.com/news/2026/oct/21/fairfax-county-redevelopment-and-housing-authority-purchases-land-for-400-affordable-and-workforce-housing-units/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {},
+  "notes": "Six towers of 10 to 14 stories from the approved site plan. Building D1 is already built and is not included. The county housing authority bought two vacant parcels here in 2026, so the plan may change.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status (county site plan record; no recent news on the towers)",
+    "program (county lists 880 homes in A3, A4 and B2; other buildings blank)",
+    "masses (uses of A1, A2 and B1)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "woodleigh-chase-phase-3",
+  "name": "Woodleigh Chase, later phase",
+  "caseNumbers": [
+   "7367-SP-004-3"
+  ],
+  "address": "9805 Woodleigh Ln",
+  "neighborhood": "Braddock Road (George Mason)",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2019-07",
+    "note": "Board of Supervisors approved the campus plan (1,225 units in nine buildings)"
+   }
+  ],
+  "dates": {
+   "approved": "2019-07"
+  },
+  "program": {},
+  "heightFt": 65,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Building RB 2.1",
+    "footprint": {
+     "$planned": 102687
+    },
+    "baseM": 0,
+    "topM": 19.8,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building RB 2.2",
+    "footprint": {
+     "$planned": 102688
+    },
+    "baseM": 0,
+    "topM": 19.8,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building RB 2.3",
+    "footprint": {
+     "$planned": 102685
+    },
+    "baseM": 0,
+    "topM": 19.8,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building RB 2.4",
+    "footprint": {
+     "$planned": 102684
+    },
+    "baseM": 0,
+    "topM": 19.8,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building CB 2.0",
+    "footprint": {
+     "$planned": 102686
+    },
+    "baseM": 0,
+    "topM": 19.8,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 8
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: planned buildings, Woodleigh Chase",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/Buildings_Planned_and_Buildings_Use_GFA/FeatureServer/0/query?where=NAME+LIKE+%27WOODLEIGH%20CHASE%25%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Fairfax senior living community to expand with additional housing",
+    "url": "https://www.ffxnow.com/2025/03/06/fairfax-senior-living-community-to-expand-with-additional-housing/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Erickson Senior Living"
+  },
+  "notes": "Independent living buildings in the last phase of the senior campus. Earlier buildings are built or finishing and are not drawn here.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from five floors)",
+    "status (the campus is under construction; these buildings may not have started)",
+    "program (no unit count for this phase)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "city-house-tysons",
+  "name": "City House at Greensboro District",
+  "caseNumbers": [
+   "PCA-2010-PR-014E",
+   "FDP-2010-PR-014E"
+  ],
+  "address": "8401 Greensboro Dr",
+  "neighborhood": "Tysons (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-07-25",
+    "note": "Board of Supervisors approved the change from office to residential"
+   }
+  ],
+  "dates": {
+   "approved": "2023-07-25"
+  },
+  "program": {
+   "residentialUnits": 410
+  },
+  "heightFt": 270,
+  "stories": 25,
+  "masses": [
+   {
+    "name": "Residential tower (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.23808,
+       38.92864
+      ],
+      [
+       -77.23752,
+       38.92864
+      ],
+      [
+       -77.23752,
+       38.92834
+      ],
+      [
+       -77.23808,
+       38.92834
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 82.3,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application PCA-2010-PR-014E",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2010-PR-014E%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: High-rise apartment building approved for office complex near Spring Hill Metro",
+    "url": "https://www.ffxnow.com/2023/08/01/high-rise-apartment-building-approved-for-office-complex-near-spring-hill-metro/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "American Real Estate Partners"
+  },
+  "notes": "Replaces the office tower once planned as Building E3; the two existing office towers stay. No construction date found.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "stories (estimated from 270 ft)",
+    "masses (position and shape are placeholders)",
+    "program (up to 410 units)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "lofts-at-reston-station-2",
+  "name": "Lofts at Reston Station, phase 2",
+  "caseNumbers": [],
+  "address": "1810, 1825 and 1850 Samuel Morse Dr",
+  "neighborhood": "Reston (Wiehle Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-07-14",
+    "note": "Board of Supervisors approved the rezoning"
+   }
+  ],
+  "dates": {
+   "approved": "2026-07-14"
+  },
+  "program": {
+   "residentialUnits": 158
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Condo building A (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.33002,
+       38.948099
+      ],
+      [
+       -77.33031,
+       38.947896
+      ],
+      [
+       -77.330797,
+       38.94831
+      ],
+      [
+       -77.330641,
+       38.948418
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 21.3,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Condo building B (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.330694,
+       38.94753
+      ],
+      [
+       -77.330411,
+       38.947291
+      ],
+      [
+       -77.330555,
+       38.947192
+      ],
+      [
+       -77.331068,
+       38.947648
+      ],
+      [
+       -77.330924,
+       38.947747
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 21.3,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Condo building C (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.3318,
+       38.94829
+      ],
+      [
+       -77.33132,
+       38.94815
+      ],
+      [
+       -77.3314,
+       38.94797
+      ],
+      [
+       -77.33188,
+       38.94811
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 18.3,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 8
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: More housing approved for Lofts at Reston Station",
+    "url": "https://www.ffxnow.com/2026/07/28/more-housing-approved-for-lofts-at-reston-station-despite-parking-clean-up-concerns/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Lofts at Reston Station expansion heads to county board",
+    "url": "https://www.ffxnow.com/2026/06/17/lofts-at-reston-station-expansion-heads-to-county-board-with-mixed-reviews/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Pulte Group"
+  },
+  "notes": "112 condos in three buildings of five to six stories, plus 46 stacked townhouses (four stories) that are not drawn. Replaces three low office buildings.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from five to six stories)",
+    "masses (position and shape are placeholders on the three office sites)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "6400-beulah-street",
+  "name": "6400 Beulah Street conversion",
+  "caseNumbers": [
+   "RZ-2025-FR-00011",
+   "FDP-2025-FR-00011"
+  ],
+  "address": "6400 Beulah St",
+  "neighborhood": "Franconia",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-06-05",
+    "note": "Rezoning shows as approved (county record date)"
+   }
+  ],
+  "dates": {
+   "filed": "2025-05-20",
+   "approved": "2026-06-05"
+  },
+  "program": {
+   "residentialUnits": 30
+  },
+  "heightFt": 38,
+  "stories": 3,
+  "masses": [
+   {
+    "name": "Converted office building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.146653,
+       38.779949
+      ],
+      [
+       -77.14639,
+       38.779823
+      ],
+      [
+       -77.146543,
+       38.779631
+      ],
+      [
+       -77.147008,
+       38.779849
+      ],
+      [
+       -77.146861,
+       38.780044
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 11.6,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 2
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2025-FR-00011",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-FR-00011%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Townhouses dominate new plan for residential development in Franconia Triangle",
+    "url": "https://www.ffxnow.com/2025/05/30/townhouses-dominate-new-plan-for-residential-development-in-franconia-triangle/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "CIA-Beulah Street (Capital Investment Advisors)"
+  },
+  "notes": "The existing three-story office building becomes 30 apartments. The 63 townhouses around it are not drawn.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from three stories)",
+    "dates.approved (county record date)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "ritz-carlton-residences-tysons",
+  "name": "Ritz-Carlton Residences, Tysons",
+  "caseNumbers": [],
+  "address": "7925 Westpark Dr",
+  "neighborhood": "Tysons (Arbor Row)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024",
+    "note": "Board of Supervisors approved a change from office to condos at Arbor Row"
+   }
+  ],
+  "dates": {
+   "approved": "2024"
+  },
+  "program": {
+   "residentialUnits": 102
+  },
+  "heightFt": 235,
+  "stories": 20,
+  "masses": [
+   {
+    "name": "Condo tower (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.22075,
+       38.92548
+      ],
+      [
+       -77.22045,
+       38.92564
+      ],
+      [
+       -77.22022,
+       38.92538
+      ],
+      [
+       -77.22052,
+       38.92522
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 71.6,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 6
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Developer to expand community with new Ritz-Carlton condos in Tysons",
+    "url": "https://www.ffxnow.com/2025/10/09/developer-to-expand-community-with-new-ritz-carlton-condos-in-tysons/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Renaissance Centro"
+  },
+  "notes": "A 20-story, 102-unit condo tower. Residents expected late 2028.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from 20 stories)",
+    "masses (position and shape are placeholders)",
+    "status (construction was expected in 2026; no start confirmed)",
+    "dates.approved (year only)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "park-crest-building-3",
+  "name": "Park Crest Building 3",
+  "caseNumbers": [],
+  "address": "Westpark Dr and Park Run Dr",
+  "neighborhood": "Tysons (Park Crest)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2003-01",
+    "note": "Board of Supervisors approved the Park Crest plan; a site plan for this building was under review in August 2025"
+   }
+  ],
+  "dates": {
+   "approved": "2003-01"
+  },
+  "program": {
+   "residentialUnits": 206
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartment building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.22833,
+       38.9293
+      ],
+      [
+       -77.22762,
+       38.9293
+      ],
+      [
+       -77.22762,
+       38.92894
+      ],
+      [
+       -77.22833,
+       38.92894
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 24.4,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Plan for final building in Tysons Park Crest neighborhood is under review",
+    "url": "https://www.ffxnow.com/2025/08/13/plan-for-final-building-in-tysons-park-crest-neighborhood-is-under-review/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Renaissance Centro"
+  },
+  "notes": "A seven-story, 206-unit building on vacant land. The developer expected to start in spring 2026; no start found.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from seven stories)",
+    "masses (position and shape are placeholders)",
+    "status (site plan approval not found)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "westpark-plaza",
+  "name": "Westpark Plaza",
+  "caseNumbers": [
+   "RZ-2013-PR-009",
+   "PCA-2013-PR-009-002"
+  ],
+  "address": "8401 Westpark Dr",
+  "neighborhood": "Tysons (Greensboro Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2014-11",
+    "note": "Board of Supervisors approved two residential towers and a hotel"
+   }
+  ],
+  "dates": {
+   "approved": "2014-11"
+  },
+  "program": {
+   "residentialUnits": 1300,
+   "hotelRooms": 300
+  },
+  "heightFt": 330,
+  "stories": 32,
+  "masses": [
+   {
+    "name": "Residential tower 1 (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.23497,
+       38.92438
+      ],
+      [
+       -77.23452,
+       38.92407
+      ],
+      [
+       -77.23492,
+       38.92376
+      ],
+      [
+       -77.23537,
+       38.92407
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 100.6,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Residential tower 2 (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.2345,
+       38.92396
+      ],
+      [
+       -77.23405,
+       38.92365
+      ],
+      [
+       -77.23445,
+       38.92334
+      ],
+      [
+       -77.2349,
+       38.92365
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 100.6,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Hotel (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.23529,
+       38.9237
+      ],
+      [
+       -77.23492,
+       38.92344
+      ],
+      [
+       -77.23525,
+       38.92319
+      ],
+      [
+       -77.23562,
+       38.92345
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 48.8,
+    "use": "hotel",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application RZ-2013-PR-009",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2013-PR-009%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Westpark Plaza developer pitches redesign to revive stalled Tysons project",
+    "url": "https://www.ffxnow.com/2026/04/30/westpark-plaza-developer-seeks-more-flexibility-to-revive-stalled-tysons-project/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Dittmar Company"
+  },
+  "notes": "Stalled since approval. A revision filed April 2026 proposes three residential buildings of 32 to 33 stories with up to 1,681 units and a 19-story hotel; it was pending. The drawing follows the 2014 approval.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (towers up to 330 ft; hotel height estimated)",
+    "stories",
+    "masses (position and shape are placeholders)",
+    "program (unit and room counts are maximums from press reports)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "reston-midline-block-a",
+  "name": "Reston Midline, 1831 Wiehle Avenue",
+  "caseNumbers": [
+   "PCA-2016-HM-024"
+  ],
+  "address": "1831 Wiehle Ave",
+  "neighborhood": "Reston (Wiehle Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-11-06",
+    "note": "Amendment adding an age-restricted housing option shows as approved (county record date)"
+   }
+  ],
+  "dates": {
+   "approved": "2025-11-06"
+  },
+  "program": {
+   "residentialUnits": 452
+  },
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Senior living building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.33592,
+       38.94967
+      ],
+      [
+       -77.33498,
+       38.94942
+      ],
+      [
+       -77.33509,
+       38.9492
+      ],
+      [
+       -77.33601,
+       38.94945
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 27.4,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment building (placeholder)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.3361,
+       38.94928
+      ],
+      [
+       -77.33513,
+       38.94899
+      ],
+      [
+       -77.33531,
+       38.94866
+      ],
+      [
+       -77.33624,
+       38.94896
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 27.4,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5
+  },
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "Fairfax County GIS: zoning application PCA-2016-HM-024",
+    "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2016-HM-024%27&outFields=*&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Key Reston Midline buildings in limbo",
+    "url": "https://www.ffxnow.com/2026/05/27/key-reston-midline-buildings-in-limbo-slowing-improvements-to-areas-walkability/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "JBG Smith"
+  },
+  "notes": "A 127-unit senior living building and a 325-unit apartment building. Stalled: the empty office building was still standing in May 2026 and control had reportedly gone back to JBG Smith.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt (estimated from eight stories)",
+    "masses (position and shape are placeholders)",
+    "stories (apartment building height not stated)"
+   ]
+  }
+ }
+]

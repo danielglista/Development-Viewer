@@ -1,0 +1,263 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "6400-beulah-street",
+  "name": "6400 Beulah Street conversion",
+  "caseNumbers": [
+    "RZ-2025-FR-00011",
+    "FDP-2025-FR-00011"
+  ],
+  "address": "6400 Beulah St",
+  "neighborhood": "Franconia",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-05",
+      "note": "Rezoning shows as approved (county record date)"
+    }
+  ],
+  "dates": {
+    "filed": "2025-05-20",
+    "approved": "2026-06-05"
+  },
+  "program": {
+    "residentialUnits": 30
+  },
+  "heightFt": 38,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Converted office building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.146653,
+              38.779949
+            ],
+            [
+              -77.14639,
+              38.779823
+            ],
+            [
+              -77.146543,
+              38.779631
+            ],
+            [
+              -77.147008,
+              38.779849
+            ],
+            [
+              -77.146861,
+              38.780044
+            ],
+            [
+              -77.146653,
+              38.779949
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 11.6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.146641,
+            38.779965
+          ],
+          [
+            -77.146849,
+            38.78006
+          ],
+          [
+            -77.146853,
+            38.780061
+          ],
+          [
+            -77.146858,
+            38.780062
+          ],
+          [
+            -77.146862,
+            38.780062
+          ],
+          [
+            -77.146867,
+            38.780061
+          ],
+          [
+            -77.146871,
+            38.78006
+          ],
+          [
+            -77.146875,
+            38.780058
+          ],
+          [
+            -77.146878,
+            38.780056
+          ],
+          [
+            -77.146881,
+            38.780053
+          ],
+          [
+            -77.147028,
+            38.779858
+          ],
+          [
+            -77.14703,
+            38.779855
+          ],
+          [
+            -77.147031,
+            38.779852
+          ],
+          [
+            -77.147031,
+            38.779848
+          ],
+          [
+            -77.14703,
+            38.779845
+          ],
+          [
+            -77.147029,
+            38.779841
+          ],
+          [
+            -77.147027,
+            38.779838
+          ],
+          [
+            -77.147023,
+            38.779836
+          ],
+          [
+            -77.14702,
+            38.779834
+          ],
+          [
+            -77.146555,
+            38.779616
+          ],
+          [
+            -77.146551,
+            38.779614
+          ],
+          [
+            -77.146547,
+            38.779613
+          ],
+          [
+            -77.146542,
+            38.779613
+          ],
+          [
+            -77.146538,
+            38.779614
+          ],
+          [
+            -77.146533,
+            38.779615
+          ],
+          [
+            -77.146529,
+            38.779616
+          ],
+          [
+            -77.146526,
+            38.779619
+          ],
+          [
+            -77.146523,
+            38.779622
+          ],
+          [
+            -77.14637,
+            38.779814
+          ],
+          [
+            -77.146368,
+            38.779817
+          ],
+          [
+            -77.146367,
+            38.77982
+          ],
+          [
+            -77.146367,
+            38.779824
+          ],
+          [
+            -77.146368,
+            38.779827
+          ],
+          [
+            -77.146369,
+            38.77983
+          ],
+          [
+            -77.146371,
+            38.779834
+          ],
+          [
+            -77.146374,
+            38.779836
+          ],
+          [
+            -77.146378,
+            38.779838
+          ],
+          [
+            -77.146641,
+            38.779964
+          ],
+          [
+            -77.146641,
+            38.779965
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application RZ-2025-FR-00011",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27RZ-2025-FR-00011%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Townhouses dominate new plan for residential development in Franconia Triangle",
+      "url": "https://www.ffxnow.com/2025/05/30/townhouses-dominate-new-plan-for-residential-development-in-franconia-triangle/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "CIA-Beulah Street (Capital Investment Advisors)"
+  },
+  "notes": "The existing three-story office building becomes 30 apartments. The 63 townhouses around it are not drawn.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt (estimated from three stories)",
+      "dates.approved (county record date)"
+    ]
+  },
+  "groundElevationM": 42.9
+}

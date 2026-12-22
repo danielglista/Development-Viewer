@@ -1,0 +1,251 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 22,
+  "draft": true,
+  "id": "city-house-tysons",
+  "name": "City House at Greensboro District",
+  "caseNumbers": [
+    "PCA-2010-PR-014E",
+    "FDP-2010-PR-014E"
+  ],
+  "address": "8401 Greensboro Dr",
+  "neighborhood": "Tysons (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-07-25",
+      "note": "Board of Supervisors approved the change from office to residential"
+    }
+  ],
+  "dates": {
+    "approved": "2023-07-25"
+  },
+  "program": {
+    "residentialUnits": 410
+  },
+  "heightFt": 270,
+  "stories": 25,
+  "masses": [
+    {
+      "name": "Residential tower (placeholder)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.23808,
+              38.92864
+            ],
+            [
+              -77.23752,
+              38.92864
+            ],
+            [
+              -77.23752,
+              38.92834
+            ],
+            [
+              -77.23808,
+              38.92834
+            ],
+            [
+              -77.23808,
+              38.92864
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 82.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.238138,
+            38.92864
+          ],
+          [
+            -77.238138,
+            38.92834
+          ],
+          [
+            -77.238137,
+            38.928331
+          ],
+          [
+            -77.238133,
+            38.928323
+          ],
+          [
+            -77.238128,
+            38.928315
+          ],
+          [
+            -77.238121,
+            38.928308
+          ],
+          [
+            -77.238112,
+            38.928303
+          ],
+          [
+            -77.238102,
+            38.928298
+          ],
+          [
+            -77.238091,
+            38.928296
+          ],
+          [
+            -77.23808,
+            38.928295
+          ],
+          [
+            -77.23752,
+            38.928295
+          ],
+          [
+            -77.237509,
+            38.928296
+          ],
+          [
+            -77.237498,
+            38.928298
+          ],
+          [
+            -77.237488,
+            38.928303
+          ],
+          [
+            -77.237479,
+            38.928308
+          ],
+          [
+            -77.237472,
+            38.928315
+          ],
+          [
+            -77.237467,
+            38.928323
+          ],
+          [
+            -77.237463,
+            38.928331
+          ],
+          [
+            -77.237462,
+            38.92834
+          ],
+          [
+            -77.237462,
+            38.92864
+          ],
+          [
+            -77.237463,
+            38.928649
+          ],
+          [
+            -77.237467,
+            38.928657
+          ],
+          [
+            -77.237472,
+            38.928665
+          ],
+          [
+            -77.237479,
+            38.928672
+          ],
+          [
+            -77.237488,
+            38.928677
+          ],
+          [
+            -77.237498,
+            38.928682
+          ],
+          [
+            -77.237509,
+            38.928684
+          ],
+          [
+            -77.23752,
+            38.928685
+          ],
+          [
+            -77.23808,
+            38.928685
+          ],
+          [
+            -77.238091,
+            38.928684
+          ],
+          [
+            -77.238102,
+            38.928682
+          ],
+          [
+            -77.238112,
+            38.928677
+          ],
+          [
+            -77.238121,
+            38.928672
+          ],
+          [
+            -77.238128,
+            38.928665
+          ],
+          [
+            -77.238133,
+            38.928657
+          ],
+          [
+            -77.238137,
+            38.928649
+          ],
+          [
+            -77.238138,
+            38.92864
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "Fairfax County GIS: zoning application PCA-2010-PR-014E",
+      "url": "https://services1.arcgis.com/ioennV6PpG5Xodq0/ArcGIS/rest/services/PLUS_Zoning_Applications/FeatureServer/0/query?where=RECORDID%3D%27PCA-2010-PR-014E%27&outFields=*&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: High-rise apartment building approved for office complex near Spring Hill Metro",
+      "url": "https://www.ffxnow.com/2023/08/01/high-rise-apartment-building-approved-for-office-complex-near-spring-hill-metro/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "American Real Estate Partners"
+  },
+  "notes": "Replaces the office tower once planned as Building E3; the two existing office towers stay. No construction date found.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "stories (estimated from 270 ft)",
+      "masses (position and shape are placeholders)",
+      "program (up to 410 units)"
+    ]
+  },
+  "groundElevationM": 96.4
+}

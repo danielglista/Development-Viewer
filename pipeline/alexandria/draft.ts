@@ -14,6 +14,7 @@
 // Footprints are approximate: list them in extraction.lowConfidenceFields.
 import { readFileSync, writeFileSync } from 'node:fs';
 import * as turf from '@turf/turf';
+import { siteElevation } from '../elevation.ts';
 
 type Poly = GeoJSON.Feature<GeoJSON.Polygon | GeoJSON.MultiPolygon>;
 const PARCELS = 'https://maps.alexandriava.gov/arcgis/rest/services/alxParcelsWm/MapServer/0/query';
@@ -134,20 +135,7 @@ async function walk(node: any): Promise<any> {
 
 async function groundElevation(parcelIds: (number | { bldg: number })[]): Promise<number> {
   const shapes = await Promise.all(parcelIds.map((id: any) => (typeof id === "number" ? load(PARCELS, id) : load(BUILDINGS, id.bldg))));
-  const fc = turf.featureCollection(shapes);
-  const [lon, lat] = turf.centroid(fc).geometry.coordinates;
-  const box = turf.bbox(fc);
-  const pad = 0.0004;
-  const points: [number, number][] = [[lon, box[1] - pad], [lon, box[3] + pad], [box[0] - pad, lat], [box[2] + pad, lat]];
-  const values: number[] = [];
-  for (const [x, y] of points) {
-    const r = await getJson(`https://epqs.nationalmap.gov/v1/json?x=${x}&y=${y}&units=Meters&wkid=4326&includeDate=false`);
-    values.push(Number(r.value));
-  }
-  values.sort((a, b) => a - b);
-  const median = (values[1] + values[2]) / 2;
-  const geoid = Number((await getJson(`https://geodesy.noaa.gov/api/geoid/ght?lat=${lat}&lon=${lon}`)).geoidHeight);
-  return Number((median + geoid).toFixed(1));
+  return (await siteElevation(turf.featureCollection(shapes), 0.0004)).ground;
 }
 
 const args = process.argv.slice(2);
@@ -155,11 +143,22 @@ const specFile = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--o
 const outDir = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'data/projects';
 if (!specFile) throw new Error('usage: node pipeline/alexandria/draft.ts <spec.json> [--out dir]');
 
+const drafts: { project: any; groundFrom?: (number | { bldg: number })[] }[] = [];
 for (const spec of JSON.parse(readFileSync(specFile, 'utf8'))) {
   const groundFrom: (number | { bldg: number })[] | undefined = spec.groundFrom;
   delete spec.groundFrom;
   const project = await walk(spec);
-  if (project.groundElevationM === undefined && groundFrom) project.groundElevationM = await groundElevation(groundFrom);
+  drafts.push({ project, groundFrom });
+}
+
+// Look up the elevations for all the projects together, in one request.
+await Promise.all(
+  drafts.map(async ({ project, groundFrom }) => {
+    if (project.groundElevationM === undefined && groundFrom) project.groundElevationM = await groundElevation(groundFrom);
+  }),
+);
+
+for (const { project } of drafts) {
   writeFileSync(`${outDir}/${project.id}.json`, JSON.stringify(project, null, 2) + '\n');
   const areas = project.masses.map((m: any) => `${m.name}: ${Math.round(turf.area(m.footprint))} m2`);
   console.log(`${project.id}  ground ${project.groundElevationM} m\n  ${areas.join('\n  ')}`);

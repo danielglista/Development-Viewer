@@ -1,0 +1,624 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 18,
+  "draft": true,
+  "id": "montgomery-pearl",
+  "name": "Montgomery Pearl",
+  "caseNumbers": [
+    "320260020"
+  ],
+  "address": "Pearl Street & Montgomery Avenue",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-01-22",
+      "note": "Sketch plan filed"
+    },
+    {
+      "status": "proposed",
+      "date": "2026-04-30",
+      "note": "Planning Board approved the sketch plan; a site plan is still needed"
+    }
+  ],
+  "dates": {
+    "filed": "2026-01-22"
+  },
+  "program": {
+    "residentialUnits": 590,
+    "retailSqFt": 2000
+  },
+  "heightFt": 145,
+  "stories": 14,
+  "structures": [
+    {
+      "name": "West Building",
+      "heightFt": 52
+    },
+    {
+      "name": "Central Building",
+      "heightFt": 145
+    },
+    {
+      "name": "East Building",
+      "heightFt": 120
+    }
+  ],
+  "masses": [
+    {
+      "name": "West Building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.091025,
+              38.983925
+            ],
+            [
+              -77.09088,
+              38.983946
+            ],
+            [
+              -77.090757,
+              38.983417
+            ],
+            [
+              -77.090783,
+              38.983384
+            ],
+            [
+              -77.090851,
+              38.983351
+            ],
+            [
+              -77.091271,
+              38.983292
+            ],
+            [
+              -77.091315,
+              38.98348
+            ],
+            [
+              -77.090934,
+              38.983534
+            ],
+            [
+              -77.091025,
+              38.983925
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.85,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Central podium",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090707,
+              38.983973
+            ],
+            [
+              -77.089798,
+              38.984102
+            ],
+            [
+              -77.089689,
+              38.983635
+            ],
+            [
+              -77.089978,
+              38.983555
+            ],
+            [
+              -77.090436,
+              38.983491
+            ],
+            [
+              -77.090625,
+              38.983635
+            ],
+            [
+              -77.090707,
+              38.983973
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Central tower, west",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090707,
+              38.983973
+            ],
+            [
+              -77.09019,
+              38.984046
+            ],
+            [
+              -77.090136,
+              38.983814
+            ],
+            [
+              -77.090653,
+              38.98374
+            ],
+            [
+              -77.090707,
+              38.983973
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.67,
+      "topM": 44.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Central tower, east",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09019,
+              38.984046
+            ],
+            [
+              -77.089798,
+              38.984102
+            ],
+            [
+              -77.089744,
+              38.983869
+            ],
+            [
+              -77.090136,
+              38.983814
+            ],
+            [
+              -77.09019,
+              38.984046
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.67,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Central west terraces",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090653,
+              38.98374
+            ],
+            [
+              -77.090431,
+              38.983772
+            ],
+            [
+              -77.090399,
+              38.983634
+            ],
+            [
+              -77.090628,
+              38.983635
+            ],
+            [
+              -77.090653,
+              38.98374
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.67,
+      "topM": 25.91,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Central east terraces",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089959,
+              38.983839
+            ],
+            [
+              -77.089744,
+              38.983869
+            ],
+            [
+              -77.089714,
+              38.983743
+            ],
+            [
+              -77.089929,
+              38.983712
+            ],
+            [
+              -77.089959,
+              38.983839
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.67,
+      "topM": 22.86,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East podium",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089639,
+              38.98406
+            ],
+            [
+              -77.089421,
+              38.984148
+            ],
+            [
+              -77.088866,
+              38.984226
+            ],
+            [
+              -77.088841,
+              38.984116
+            ],
+            [
+              -77.08874,
+              38.98413
+            ],
+            [
+              -77.088689,
+              38.983912
+            ],
+            [
+              -77.088925,
+              38.98385
+            ],
+            [
+              -77.089556,
+              38.983706
+            ],
+            [
+              -77.089639,
+              38.98406
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East bar",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089639,
+              38.98406
+            ],
+            [
+              -77.089421,
+              38.984148
+            ],
+            [
+              -77.088866,
+              38.984226
+            ],
+            [
+              -77.088824,
+              38.984047
+            ],
+            [
+              -77.08961,
+              38.983936
+            ],
+            [
+              -77.089639,
+              38.98406
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.67,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East west wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.08961,
+              38.983936
+            ],
+            [
+              -77.0894,
+              38.983965
+            ],
+            [
+              -77.089352,
+              38.983758
+            ],
+            [
+              -77.089556,
+              38.983706
+            ],
+            [
+              -77.08961,
+              38.983936
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.67,
+      "topM": 24.38,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East east wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.088975,
+              38.984026
+            ],
+            [
+              -77.088724,
+              38.984061
+            ],
+            [
+              -77.088689,
+              38.983912
+            ],
+            [
+              -77.088934,
+              38.983848
+            ],
+            [
+              -77.088975,
+              38.984026
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.67,
+      "topM": 24.38,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.090625,
+            38.983624
+          ],
+          [
+            -77.090574,
+            38.983407
+          ],
+          [
+            -77.088971,
+            38.983813
+          ],
+          [
+            -77.088812,
+            38.983853
+          ],
+          [
+            -77.088755,
+            38.983867
+          ],
+          [
+            -77.088649,
+            38.983897
+          ],
+          [
+            -77.088762,
+            38.984331
+          ],
+          [
+            -77.088803,
+            38.984324
+          ],
+          [
+            -77.08884,
+            38.984319
+          ],
+          [
+            -77.088934,
+            38.9843
+          ],
+          [
+            -77.089084,
+            38.984271
+          ],
+          [
+            -77.089075,
+            38.984232
+          ],
+          [
+            -77.090179,
+            38.984072
+          ],
+          [
+            -77.090186,
+            38.9841
+          ],
+          [
+            -77.090228,
+            38.984095
+          ],
+          [
+            -77.090361,
+            38.984077
+          ],
+          [
+            -77.090382,
+            38.984074
+          ],
+          [
+            -77.090568,
+            38.984048
+          ],
+          [
+            -77.09072,
+            38.984028
+          ],
+          [
+            -77.090625,
+            38.983624
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.090958,
+            38.983562
+          ],
+          [
+            -77.091338,
+            38.983507
+          ],
+          [
+            -77.09126,
+            38.983179
+          ],
+          [
+            -77.090938,
+            38.983266
+          ],
+          [
+            -77.090756,
+            38.983315
+          ],
+          [
+            -77.090765,
+            38.983353
+          ],
+          [
+            -77.090776,
+            38.983349
+          ],
+          [
+            -77.090783,
+            38.983397
+          ],
+          [
+            -77.090752,
+            38.983404
+          ],
+          [
+            -77.090797,
+            38.983585
+          ],
+          [
+            -77.090801,
+            38.983599
+          ],
+          [
+            -77.0909,
+            38.983997
+          ],
+          [
+            -77.090992,
+            38.983984
+          ],
+          [
+            -77.091052,
+            38.983975
+          ],
+          [
+            -77.091045,
+            38.983926
+          ],
+          [
+            -77.090958,
+            38.983562
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning staff report, Montgomery Pearl Sketch Plan 320260020",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/04/StaffReport_MontgomeryPearl_320260020.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "Planning Board resolution MCPB No. 26-30, Sketch Plan 320260020",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/06/Montgomery-Pearl-Sketch-Plan-320260020-Final.pdf",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Promark Development",
+    "architect": "BKV Group"
+  },
+  "notes": "Three buildings with about 110, 210 and 270 apartments, and a new health club in the Central Building.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (concept plan; terrace heights estimated)",
+      "stories",
+      "program (maximums)"
+    ]
+  },
+  "groundElevationM": 69.6
+}

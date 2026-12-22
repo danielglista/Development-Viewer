@@ -1,6 +1,6 @@
 # Fairfax County
 
-**Status:** three batches drafted (25 projects, batches 10, 12 and 13), awaiting owner review · **Last updated:** 2026-12-22
+**Status:** seven batches drafted (50 projects, batches 10, 12, 13, 16, 19, 20 and 22), awaiting owner review · **Last updated:** 2026-12-22
 **Related:** [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md), [ALEXANDRIA.md](ALEXANDRIA.md#1-rules) (the rules carry over)
 
 ## Sources
@@ -17,7 +17,9 @@ All are under `services1.arcgis.com/ioennV6PpG5Xodq0`. The first pull is in `dat
 
 `node pipeline/fairfax-county/draft.ts` turns `data/fairfax-county-spec.json` into project files. Batch 2 is in
 `data/fairfax-county-batch2-spec.json`; pass it as the argument,
-as is batch 3 (`data/fairfax-county-batch3-spec.json`).
+as are batches 3 to 7 (`data/fairfax-county-batch3-spec.json`, `...-batch4-spec.json`,
+`...-batch5-spec.json`, `...-batch6-spec.json`,
+`...-batch7-spec.json`).
 
 ## Batch 1
 
@@ -37,13 +39,56 @@ Tysons Concourse (889 units), 575 Herndon Parkway (Town of Herndon, 525), High R
 Franconia Governmental Center (120), McLean Office Center at 1368 Beverly Road (56). All are approved and none has a
 county outline, so every shape is a placeholder. Heights are estimates.
 
+## Batch 4
+
+8250 Greensboro Drive (two towers, 652 units), Kingstowne Towne Center office conversion (280), MetroWest Building 18
+(269), Columbia Crossroads at Bailey's Crossroads (160) and Astoria of McLean (130). All are approved, none has a
+county outline, so shapes are placeholders (the Kingstowne office uses its existing outline).
+
+## Batch 5
+
+Valley Drive Village near Innovation Center Metro (444 homes), Lake Fairfax Business Center in Reston (904), Parkway
+Woods at Fair Lakes (up to 380), Worldgate Drive in the Town of Herndon (458) and the office conversion at 8221 Old
+Courthouse Road (55). All are approved. Only apartment buildings are drawn, not townhouses, and every new shape is a
+placeholder (the conversion uses its existing outline). Heights are estimates.
+
+To recheck: Parkway Woods' story count comes from its 2023 application; Lake Fairfax has no published story count;
+Worldgate's offices are torn down but no start of new construction was found.
+
+## Batch 6
+
+13595 Dulles Technology Drive (348 units), Park East at Westfields in Chantilly (313 homes), Agape House Chantilly
+(101 senior units), 1477 Chain Bridge Road in McLean (104 condos) and Silverstone senior living on Route 7 in Reston
+(130 units). All are approved and unbuilt in the latest county aerials. Park East uses the county's outlines; the other
+four shapes are placeholders.
+
+To recheck: Agape's unit count (101 in a 2026 county notice, 228 at approval) and whether its deadline to start was
+extended; which Park East buildings hold its 96 apartment-style units, and whether the plan changed (a 2026 report of
+Pulte's purchase gives 183 units); no news of the Board votes for Park East; 1477 Chain Bridge Road may switch to a
+145-unit senior living plan (applied September 2026).
+
+## Batch 7
+
+MetroWest Square condos (236 units, under construction), Innovation Center South (six towers), the last phase of
+Woodleigh Chase (under construction), City House in Tysons (410), Lofts at Reston Station phase 2 (158), the
+conversion at 6400 Beulah Street (30), the Ritz-Carlton condos in Tysons (102), Park Crest Building 3 (206), Westpark
+Plaza (1,300 approved) and Reston Midline at 1831 Wiehle Avenue (452). MetroWest, Innovation Center South and
+Woodleigh use the county's outlines and Beulah its existing outline; the other six shapes are placeholders.
+
+To recheck: whether Woodleigh's last buildings have started; no recent news on the Innovation Center South towers;
+City House's position and story count; no start found for the Ritz-Carlton or Park Crest; Westpark Plaza's pending
+redesign (up to 1,681 units); Reston Midline is stalled.
+
+## Other sites found
+
+Not yet drafted: Reston Station Block D condos (Elm Street, 82 units, site plan under review in December 2026).
+
 ## Remaining: screened as likely to fit
 
 Aerial photos (undated, winter) and searches on 2026-12-22. Nothing here has been fully checked.
 
 | Name | Size | What the check showed |
 |---|---|---|
-| Woodleigh Chase (later buildings) | senior living, 5 stories | Under construction; some buildings are already open. |
 | The Lodge at Autumn Willow | 150 units, 3 stories | Appears built or nearly so. |
 | Capital One East Park | 4 stories | Site under construction; may not be housing. |
 | Public Storage | 5 stories | Old buildings still standing. Self storage, not housing. |
@@ -54,9 +99,9 @@ Missing from the county screening, found while researching:
 | Name | Size | Note |
 |---|---|---|
 | Parkline at Woodland Park | up to 584 homes, one 4-story building of 230 units in one option | Approved 2026-10-27. The other option is townhouses only |
+| Fairfax Crossing, Fair Oaks Business Park | 420 apartments and 286 townhouses | Plan amendment approved late 2025; no rezoning approval found |
 | Prosperity Business Campus, Merrifield | about 1,700 to 1,900 homes | Plans approved September 2026. Building sizes not found; the first phase is townhouses |
 | Dulles Greene, near Innovation Center Metro | 437 affordable units, 4 to 7 stories | Plan amendment approved 2026-12-08; rezoning expected early 2027 |
-| Reston Station: next Comstock phase, Block D condos (82 units) | | In permitting or review |
 
 ## Remaining: dropped or probably finished
 
@@ -74,7 +119,6 @@ Also found while researching batch 2 (checked 2026-12-22):
 
 | Name | Size | Note |
 |---|---|---|
-| 8250 Greensboro Dr | up to 652 units, two 24-story towers | Approval reported by Patch in November 2026; not confirmed |
 | Riverside Apartments new buildings, Huntington | 767 units in five buildings | Unbuilt. Approved in 2017, before the 2019 cutoff |
 | Innovation Center South | several towers | Unbuilt. The county housing authority bought two vacant parcels nearby in August 2026; check whether the plan stands |
 | Herndon downtown (Blocks A and C) | 4 stories | Stalled: the town sued the developer to get the site back in 2025 |
@@ -91,13 +135,9 @@ towers are The Exchange at Spring Hill Station, in batch 1.
 | Name | Units | Stories | Screening note |
 |---|---|---|---|
 | SCOTTS RUN STATION SOUTH JOHNSON BUILDING C | 410 | 29 | Status is from before 2022; may already be built or lapsed |
-| INNOVATION CENTER SOUTH BLDG B2 | 345 | 13 | No status given |
-| INNOVATION CENTER SOUTH BLDG A3 | 321 | 14 | No status given |
 | RIVERSIDE 2000 HUNTINGTON AVENUE BLDG D | 298 | 7 | No status given |
 | MOUNT VERNON GATEWAY | 280 | 5 | No status given |
 | Redwood Propco LLC | 254 |  | Rezoning approved since 2019; check for a matching site plan above |
-| INNOVATION CENTER SOUTH BLDG A4 | 214 | 14 | No status given |
-| BRIGHTVIEW FAIR OAKS | 170 | 4 | Status is from before 2022; may already be built or lapsed |
 | RIVERSIDE 2000 HUNTINGTON AVENUE BLDG B | 169 | 8 | No status given |
 | WOODLEIGH CHASE PHASE 1B RB 1.1 | 159 | 5 | Status is from before 2022; may already be built or lapsed |
 | INNOVATION CENTER SOUTH BLDG D1 | 125 | 7 | Status is from before 2022; may already be built or lapsed |
@@ -115,10 +155,6 @@ towers are The Exchange at Spring Hill Station, in batch 1.
 | RIVERSIDE 2000 HUNTINGTON AVENUE BLDG A-2 | 82 | 5 | No status given |
 | THE KENSINGTON AT RESTON | 75 | 3 | Status is from before 2022; may already be built or lapsed |
 | Integrity Capital Management LLC | 74 |  | Rezoning approved since 2019; check for a matching site plan above |
-| METROWEST SECTION 4 BUILDING 14 | 60 | 6 | No status given |
-| METROWEST SECTION 4 BUILDING 15 | 60 | 6 | No status given |
-| METROWEST SECTION 4 BUILDING 17 | 60 | 6 | No status given |
-| METROWEST SECTION 4 BUILDING 16 | 56 | 6 | No status given |
 | METROWEST SEC 6 BLDG 3 | 48 | 6 | Status is from before 2022; may already be built or lapsed |
 | METROWEST SEC 6 BLDG 4 | 48 | 7 | Status is from before 2022; may already be built or lapsed |
 | ARROWBROOK CENTRE LANDBAY D1 | 40 |  | Status is from before 2022; may already be built or lapsed |
@@ -168,7 +204,6 @@ towers are The Exchange at Spring Hill Station, in batch 1.
 | CENTERPOINTE BLDG H |  | 4 | No status given |
 | CENTERPOINTE BLDG I |  | 4 | Status is from before 2022; may already be built or lapsed |
 | CFC WOODLAND PARK BUILDING #3 |  | 5 | Status is from before 2022; may already be built or lapsed |
-| CIA-Beulah Street LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | CM Vantage LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | CORESITE VA3 INFRASTRUCTURE BLDG |  | 4 | Status is from before 2022; may already be built or lapsed |
 | CPA Coppermine 3 Lender, LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
@@ -190,16 +225,12 @@ towers are The Exchange at Spring Hill Station, in batch 1.
 | FLATS AT TYSONS CORNER B1 |  | 4 | No status given |
 | Federal Realty OP LP formerly known as Federal Realty Investment Trust |  |  | Deferred indefinitely |
 | GACM 2019-FL1 REO (7600 Leesburg), LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
-| GCC 28 Owner, LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | H/F Techpointe, LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | HAMAKER COURT BUILDING B |  | 6 | No status given |
 | HANIMP JV Springfield VA, LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | HERNDON DOWNTOWN CENTER BLOCK C |  | 4 | No status given |
 | HILLTOP VILLAGE CENTER OFFICE |  | 4 | No status given |
 | Hanover R.S. Limited Partnership |  |  | Rezoning approved since 2019; check for a matching site plan above |
-| INNOVATION CENTER SOUTH BLDG A1 |  | 11 | No status given |
-| INNOVATION CENTER SOUTH BLDG A2 |  | 11 | No status given |
-| INNOVATION CENTER SOUTH BLDG B1 |  | 10 | No status given |
 | INOVA SCHAR CANCER INSTITUTE BLDG A |  | 4 | Status is from before 2022; may already be built or lapsed |
 | JACo-TMG Halley Rise, L.L.C. |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | JAG Partners LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
