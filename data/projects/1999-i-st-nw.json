@@ -3,8 +3,8 @@
   "draft": true,
   "dates": {},
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
-    "extractedAt": "2026-12-19",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
     "lowConfidenceFields": [
       "status",
       "heightFt",
@@ -15,7 +15,7 @@
   },
   "credits": {
     "developer": "Stonebridge and Bernstein Management Corporation",
-    "architect": "Design Collective (listed on its portfolio; confirm)"
+    "architect": "Design Collective"
   },
   "id": "1999-i-st-nw",
   "sourceIds": [
@@ -48,77 +48,124 @@
   "stories": 14,
   "masses": [
     {
-      "name": "Apartment building (14 stories plus habitable roof level; outline and height are guesses)",
+      "name": "Apartments, 14 floors",
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.04448,
-              38.901655
+              -77.044749,
+              38.901464
             ],
             [
-              -77.044481,
+              -77.044458,
+              38.901464
+            ],
+            [
+              -77.044458,
               38.90171
             ],
             [
-              -77.044476,
-              38.90172
+              -77.044408,
+              38.90171
             ],
             [
-              -77.044461,
-              38.901728
+              -77.04431,
+              38.901795
             ],
             [
-              -77.044418,
-              38.901728
+              -77.04431,
+              38.901834
             ],
             [
-              -77.044333,
-              38.901802
+              -77.044259,
+              38.901834
             ],
             [
-              -77.044333,
-              38.901837
+              -77.044259,
+              38.901936
             ],
             [
-              -77.044326,
-              38.901847
+              -77.044385,
+              38.901936
             ],
             [
-              -77.044314,
-              38.901852
+              -77.044385,
+              38.902134
             ],
             [
-              -77.04428,
-              38.901852
+              -77.044259,
+              38.902134
             ],
             [
-              -77.044281,
-              38.902309
+              -77.044259,
+              38.902326
             ],
             [
-              -77.044728,
-              38.902309
+              -77.04475,
+              38.902326
             ],
             [
-              -77.044728,
-              38.901481
+              -77.04475,
+              38.901954
             ],
             [
-              -77.04448,
-              38.901481
+              -77.044685,
+              38.901954
             ],
             [
-              -77.04448,
-              38.901655
+              -77.044685,
+              38.90181
+            ],
+            [
+              -77.04475,
+              38.90181
+            ],
+            [
+              -77.044749,
+              38.901464
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 39.62,
-      "use": "residential"
+      }
+    },
+    {
+      "name": "Habitable roof level, set back",
+      "baseM": 39.62,
+      "topM": 43.28,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.044673,
+              38.901514
+            ],
+            [
+              -77.044535,
+              38.901514
+            ],
+            [
+              -77.044535,
+              38.902241
+            ],
+            [
+              -77.044673,
+              38.902241
+            ],
+            [
+              -77.044673,
+              38.901514
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -214,6 +261,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft, no public plans found (by right). This is a ground-up replacement of the former office building, not a conversion. The permit describes 14 stories above grade, a habitable roof level, 2 levels of below-grade parking, 434 units (44 affordable, about 50 co-living), 517,106 sf. Height (130 ft) is an estimate from the story count, not a source figure. The footprint is the lot (38,176 sf) shrunk to about 3,000 m2. The same project appears in the city lists as 1999 Eye Street at 1990 K St NW; it is recorded once.",
+  "notes": "Unreviewed draft. This is a ground-up replacement of the former office building, not a conversion. The permit describes 14 stories above grade, a habitable roof level, 2 levels of below-grade parking, 434 units (44 affordable, about 50 co-living), 517,106 sf. No public plans were found (by right). The shape is an estimate: record lot 0086 0042 with a court on 20th Street and one at the rear, judged from the Design Collective rendering and the floor area; the 130 ft height and the roof level are estimates from the story count. The same project appears in the city lists as 1999 Eye Street at 1990 K St NW; it is recorded once.",
   "groundElevationM": -9.9
 }

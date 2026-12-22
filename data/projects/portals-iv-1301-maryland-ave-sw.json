@@ -37,70 +37,336 @@
   "stories": 13,
   "masses": [
     {
-      "name": "South wing along Maryland Ave",
+      "name": "Apartments, floors to the upper setback",
+      "baseM": 0,
+      "topM": 27.89,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.031465,
-              38.884599
+              -77.031476,
+              38.884811
             ],
             [
-              -77.030462,
-              38.884315
+              -77.031382,
+              38.884811
             ],
             [
-              -77.030382,
+              -77.031382,
+              38.884817
+            ],
+            [
+              -77.031212,
+              38.884817
+            ],
+            [
+              -77.031212,
+              38.884811
+            ],
+            [
+              -77.031046,
+              38.884811
+            ],
+            [
+              -77.030548,
+              38.884659
+            ],
+            [
+              -77.030548,
+              38.884848
+            ],
+            [
+              -77.030306,
+              38.884848
+            ],
+            [
+              -77.030305,
+              38.884637
+            ],
+            [
+              -77.030251,
+              38.884637
+            ],
+            [
+              -77.030251,
+              38.88465
+            ],
+            [
+              -77.030139,
+              38.88465
+            ],
+            [
+              -77.030139,
+              38.884502
+            ],
+            [
+              -77.030199,
+              38.884489
+            ],
+            [
+              -77.030258,
+              38.884471
+            ],
+            [
+              -77.030306,
+              38.884452
+            ],
+            [
+              -77.030347,
+              38.884428
+            ],
+            [
+              -77.030372,
+              38.884433
+            ],
+            [
+              -77.030377,
+              38.884425
+            ],
+            [
+              -77.031476,
+              38.884723
+            ],
+            [
+              -77.031476,
+              38.884811
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Set-back top floors",
+      "baseM": 27.89,
+      "topM": 34.17,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.031425,
+              38.884794
+            ],
+            [
+              -77.031383,
+              38.884794
+            ],
+            [
+              -77.031383,
+              38.884811
+            ],
+            [
+              -77.03121,
+              38.884811
+            ],
+            [
+              -77.03121,
+              38.884798
+            ],
+            [
+              -77.031048,
+              38.884798
+            ],
+            [
+              -77.030968,
+              38.884772
+            ],
+            [
+              -77.030546,
+              38.884659
+            ],
+            [
+              -77.030546,
+              38.884827
+            ],
+            [
+              -77.030508,
+              38.884827
+            ],
+            [
+              -77.030508,
+              38.884843
+            ],
+            [
+              -77.030346,
+              38.884843
+            ],
+            [
+              -77.030346,
+              38.884827
+            ],
+            [
+              -77.030307,
+              38.884827
+            ],
+            [
+              -77.030307,
+              38.884634
+            ],
+            [
+              -77.030251,
+              38.884634
+            ],
+            [
+              -77.030251,
+              38.884649
+            ],
+            [
+              -77.030138,
+              38.884649
+            ],
+            [
+              -77.030138,
+              38.884555
+            ],
+            [
+              -77.030151,
+              38.884553
+            ],
+            [
+              -77.030227,
+              38.884537
+            ],
+            [
+              -77.030292,
+              38.884513
+            ],
+            [
+              -77.030346,
+              38.884485
+            ],
+            [
+              -77.030419,
+              38.88445
+            ],
+            [
+              -77.030546,
               38.884487
             ],
             [
-              -77.031385,
-              38.884771
+              -77.031425,
+              38.884725
             ],
             [
-              -77.031465,
-              38.884599
+              -77.031425,
+              38.884794
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 34.17,
-      "use": "residential"
+      }
     },
     {
-      "name": "North wing along D St",
+      "name": "Penthouse, lower part",
+      "baseM": 34.17,
+      "topM": 37.83,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.031065,
-              38.884738
+              -77.031213,
+              38.884765
             ],
             [
-              -77.030563,
-              38.884596
+              -77.031054,
+              38.884765
             ],
             [
-              -77.030482,
-              38.884768
+              -77.030502,
+              38.884611
             ],
             [
-              -77.030984,
-              38.88491
+              -77.030502,
+              38.884788
             ],
             [
-              -77.031065,
-              38.884738
+              -77.030349,
+              38.884788
+            ],
+            [
+              -77.030349,
+              38.884603
+            ],
+            [
+              -77.030215,
+              38.884602
+            ],
+            [
+              -77.030215,
+              38.884579
+            ],
+            [
+              -77.030304,
+              38.884551
+            ],
+            [
+              -77.030419,
+              38.884495
+            ],
+            [
+              -77.031225,
+              38.884711
+            ],
+            [
+              -77.031213,
+              38.884765
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 34.17,
-      "use": "residential"
+      }
+    },
+    {
+      "name": "Penthouse, upper part",
+      "baseM": 37.83,
+      "topM": 40.26,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.031064,
+              38.884743
+            ],
+            [
+              -77.030474,
+              38.88458
+            ],
+            [
+              -77.030474,
+              38.884775
+            ],
+            [
+              -77.030377,
+              38.884775
+            ],
+            [
+              -77.030377,
+              38.884541
+            ],
+            [
+              -77.03043,
+              38.884513
+            ],
+            [
+              -77.031084,
+              38.884695
+            ],
+            [
+              -77.031064,
+              38.884743
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -227,19 +493,16 @@
   ],
   "credits": {
     "developer": "Republic Properties Corporation",
-    "architect": "WDG Architecture (sheet mark; confirm)"
+    "architect": "WDG Architecture"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
-    "extractedAt": "2026-12-19",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
     "lowConfidenceFields": [
-      "masses.footprint",
       "dates",
-      "masses.topM",
-      "groundElevationM",
-      "credits.architect"
+      "groundElevationM"
     ]
   },
-  "notes": "Unreviewed draft. 13 stories and about 358 apartments (the 2021 BZA case says 353), delivery listed as Q2 2029 in the city inventory. Height is main roof 158.375 ft minus the Maryland Ave measuring point 46.25 ft = 112.1 ft; the penthouse reaches 178.375 ft and is not modeled. The plan shows a bent building along Maryland Ave and D St over an existing podium; the two rectangles are read from the roof plan (A-11.0) by eye (wing depths about 67 ft) and are placed from the northwest corner of the lot, so position and shape are approximate.",
+  "notes": "Unreviewed draft. 13 stories and about 358 apartments (the 2021 BZA case says 353; CoStar in 2026 says 356), delivery listed as Q2 2029 in the city inventory. Height is main roof 158.375 ft minus the Maryland Ave measuring point 46.25 ft = 112.1 ft, with the penthouse to 132.1 ft. Massing is traced from the BZA 20427 plans (Ex. 29A, typical floor A-6.0 and roof plan A-11.0), placed on the lot's property lines. The height of the upper setback (about 91.5 ft) is read from the south elevation. The low existing structure along D Street and the levels below Maryland Ave are not modeled.",
   "groundElevationM": -24.2
 }

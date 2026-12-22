@@ -354,3 +354,23 @@ only looks at DC permits and zoning cases. Weakest parts: the roof is stacked sl
 elevations, and the garages are concept plans due back at NCPC in early 2027. The campus
 districts are four `proposed` projects from `node pipeline/dc/rfk-districts.ts`: footprints traced from the RFK Campus
 Master Plan's illustrative plan, each drawn at the maximum height the plan allows.
+
+## Block drafts remodeled (2026-12-22)
+
+Seven drafts that were single blocks now have shape, through `data/dc-massing-spec.json` and `pipeline/dc/retrace.ts`.
+
+| Project | Basis | Weakest part |
+|---|---|---|
+| Portals IV | BZA 20427 plans (Ex. 29A) | Height of the upper setback is read from an elevation |
+| Capitol Crossing Center Block | ZC 08-34L drawings (Ex. 22A) | Design work was paused, so it may change |
+| Capitol Crossing South Block, 200 F St | ZC 08-34A and 08-34F drawings (Ex. 1D) | Drawings date from 2016 |
+| 1100 South Capitol | ZC 22-28 plans (Ex. 13A) | 2022 set, before modification 22-28A; 22-28B is pending |
+| 725 12th St | City outline of the old building and the renderings in BZA 21395 | Shape judged by eye; there is no site plan |
+| 1999 I St | Record lot and the architect's rendering | Estimate: court sizes and roof level are assumed |
+| The Hazel | Record lot and the developer's rendering | Estimate: which side the court opens to is assumed |
+
+725 12th's old outline covered the whole lot, including the hotel that stays (demolition permit D2500238).
+Howard/Quadrangle stays a block: no plans, renderings or zoning case were found.
+
+The 2016 and 2021 Capitol Crossing floor plan pages are stretched (about 6% between the two axes), so trace from
+the dimensioned site plan where possible.

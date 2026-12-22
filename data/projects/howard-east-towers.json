@@ -36,45 +36,130 @@
   "stories": 10,
   "masses": [
     {
-      "name": "Apartment building with ground-floor retail (outline is a placeholder)",
+      "name": "Retail base",
+      "baseM": 0,
+      "topM": 5.2,
+      "use": "retail",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.023756,
-              38.919983
+              -77.023812,
+              38.919279
             ],
             [
-              -77.023704,
-              38.919617
+              -77.023073,
+              38.919189
             ],
             [
-              -77.023704,
-              38.919294
+              -77.023073,
+              38.920097
             ],
             [
-              -77.023161,
-              38.919227
+              -77.023847,
+              38.92003
             ],
             [
-              -77.023161,
-              38.91982
+              -77.023812,
+              38.91963
             ],
             [
-              -77.023196,
-              38.920039
-            ],
-            [
-              -77.023756,
-              38.919983
+              -77.023812,
+              38.919279
             ]
           ]
         ]
-      },
-      "baseM": 0,
+      }
+    },
+    {
+      "name": "Apartments around the court",
+      "baseM": 5.2,
       "topM": 34.14,
-      "use": "mixed"
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.023812,
+              38.919279
+            ],
+            [
+              -77.023529,
+              38.919245
+            ],
+            [
+              -77.023529,
+              38.919792
+            ],
+            [
+              -77.023356,
+              38.919792
+            ],
+            [
+              -77.023356,
+              38.919223
+            ],
+            [
+              -77.023073,
+              38.919189
+            ],
+            [
+              -77.023073,
+              38.920097
+            ],
+            [
+              -77.023847,
+              38.92003
+            ],
+            [
+              -77.023812,
+              38.91963
+            ],
+            [
+              -77.023812,
+              38.919279
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Bridge across the court opening",
+      "baseM": 30.5,
+      "topM": 34.14,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.023529,
+              38.919245
+            ],
+            [
+              -77.023356,
+              38.919223
+            ],
+            [
+              -77.023356,
+              38.919304
+            ],
+            [
+              -77.023529,
+              38.919325
+            ],
+            [
+              -77.023529,
+              38.919245
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -162,6 +247,12 @@
       "title": "UrbanTurf pipeline: Howard East Development",
       "url": "https://dc.urbanturf.com/pipeline/1105/Howard_East_Development",
       "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Lowe: Lowe breaks ground on The Hazel (with rendering)",
+      "url": "https://lowe-re.com/lowe-breaks-ground-on-the-hazel-a-525000-square-foot-transformative-mixed-use-building-in-d-c-s-shaw-district/",
+      "retrieved": "2026-12-22"
     }
   ],
   "credits": {
@@ -169,8 +260,8 @@
     "architect": "HKS"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files and DC building permit data",
-    "extractedAt": "2026-12-19",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
     "lowConfidenceFields": [
       "dates",
       "heightFt",
@@ -180,6 +271,6 @@
       "groundElevationM"
     ]
   },
-  "notes": "Unreviewed draft, no public plans found (a by-right project). The permit describes a 10-story plus penthouse mixed-use building, 504 units (42 affordable), two levels of below-grade garage, courtyard roofs and a rooftop pool, 502,065 gross sf. Height is estimated at 112 ft (10 stories with a tall ground floor), and the footprint is the lot shrunk to about 4,000 m2, which only matches the floor area roughly. The lot may hold more than the building. The developer calls it an 11-story building (525,000 sf, 504 homes, 40 affordable, 246 below-grade parking spaces) and expects completion in Q4 2028; the permit says 10 stories plus penthouse, which is what is modeled. Status moved to under construction on the developer's statement of site work and foundations.",
+  "notes": "Unreviewed draft, no public plans found (a by-right project). The permit describes a 10-story plus penthouse mixed-use building, 504 units (42 affordable), two levels of below-grade garage, courtyard roofs and a rooftop pool, 502,065 gross sf; the developer calls it an 11-story building and expects completion in Q4 2028. The shape is an estimate from the developer's rendering: a building around a court that opens to the public plaza on W Street, joined across the top, placed by eye on record lot 2873 1115. The side the opening faces, the court's size and the 112 ft height are assumed. Status is under construction on the developer's statement of site work and foundations.",
   "groundElevationM": -1
 }

@@ -27,41 +27,329 @@
   },
   "program": {},
   "heightFt": 130,
-  "stories": 10,
+  "stories": 12,
   "masses": [
     {
-      "name": "Office building",
+      "name": "Office building, 12 floors",
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "office",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.014518,
-              38.896304
+              -77.013827,
+              38.897208
             ],
             [
-              -77.01384,
-              38.896304
+              -77.013826,
+              38.896591
             ],
             [
-              -77.01384,
-              38.897227
+              -77.013871,
+              38.896591
             ],
             [
-              -77.014518,
-              38.897227
+              -77.013871,
+              38.896507
             ],
             [
-              -77.014518,
-              38.896304
+              -77.013826,
+              38.896507
+            ],
+            [
+              -77.013826,
+              38.896272
+            ],
+            [
+              -77.014057,
+              38.896272
+            ],
+            [
+              -77.014057,
+              38.89632
+            ],
+            [
+              -77.014181,
+              38.89632
+            ],
+            [
+              -77.014181,
+              38.896272
+            ],
+            [
+              -77.014506,
+              38.896272
+            ],
+            [
+              -77.014506,
+              38.896979
+            ],
+            [
+              -77.014507,
+              38.897208
+            ],
+            [
+              -77.014181,
+              38.897208
+            ],
+            [
+              -77.014181,
+              38.897156
+            ],
+            [
+              -77.014057,
+              38.897156
+            ],
+            [
+              -77.014057,
+              38.897208
+            ],
+            [
+              -77.013827,
+              38.897208
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "Seven-story wing on F Street",
       "baseM": 0,
-      "topM": 39.62,
+      "topM": 23.09,
       "use": "office",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.014507,
+              38.897208
+            ],
+            [
+              -77.014506,
+              38.896979
+            ],
+            [
+              -77.014653,
+              38.896979
+            ],
+            [
+              -77.014653,
+              38.897208
+            ],
+            [
+              -77.014507,
+              38.897208
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, east",
+      "baseM": 39.62,
+      "topM": 45.26,
+      "use": "office",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013894,
+              38.897124
+            ],
+            [
+              -77.013894,
+              38.896836
+            ],
+            [
+              -77.013941,
+              38.896836
+            ],
+            [
+              -77.013941,
+              38.896561
+            ],
+            [
+              -77.014008,
+              38.896561
+            ],
+            [
+              -77.014008,
+              38.897124
+            ],
+            [
+              -77.013894,
+              38.897124
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, south",
+      "baseM": 39.62,
+      "topM": 42.92,
+      "use": "office",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013941,
+              38.896561
+            ],
+            [
+              -77.013941,
+              38.896362
+            ],
+            [
+              -77.014438,
+              38.896362
+            ],
+            [
+              -77.014438,
+              38.896526
+            ],
+            [
+              -77.014222,
+              38.896526
+            ],
+            [
+              -77.014222,
+              38.896561
+            ],
+            [
+              -77.013941,
+              38.896561
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, west mechanical",
+      "baseM": 39.62,
+      "topM": 45.26,
+      "use": "office",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.014227,
+              38.896924
+            ],
+            [
+              -77.014227,
+              38.896565
+            ],
+            [
+              -77.014375,
+              38.896565
+            ],
+            [
+              -77.014375,
+              38.896527
+            ],
+            [
+              -77.014438,
+              38.896527
+            ],
+            [
+              -77.014438,
+              38.896863
+            ],
+            [
+              -77.014396,
+              38.896863
+            ],
+            [
+              -77.014396,
+              38.896924
+            ],
+            [
+              -77.014227,
+              38.896924
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, north stair",
+      "baseM": 39.62,
+      "topM": 42.92,
+      "use": "office",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.014227,
+              38.897075
+            ],
+            [
+              -77.014227,
+              38.896995
+            ],
+            [
+              -77.014334,
+              38.896995
+            ],
+            [
+              -77.014334,
+              38.897075
+            ],
+            [
+              -77.014227,
+              38.897075
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, north generators",
+      "baseM": 39.62,
+      "topM": 42.92,
+      "use": "office",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.014349,
+              38.897129
+            ],
+            [
+              -77.014349,
+              38.896967
+            ],
+            [
+              -77.014414,
+              38.896967
+            ],
+            [
+              -77.014414,
+              38.897129
+            ],
+            [
+              -77.014349,
+              38.897129
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -129,20 +417,25 @@
       "title": "DC Office of Zoning case 08-34N: time extension",
       "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-34N",
       "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC case 08-34F: 2016 modification drawings for the South Block",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-34F",
+      "retrieved": "2026-12-22"
     }
   ],
-  "credits": {},
+  "credits": {
+    "architect": "Kohn Pedersen Fox Associates"
+  },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
-    "extractedAt": "2026-12-21",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
     "lowConfidenceFields": [
-      "groundElevationM",
-      "masses.footprint",
-      "masses.topM",
-      "stories"
+      "groundElevationM"
     ]
   },
-  "notes": "Unreviewed draft. Vacant platform over the highway. Stories and footprint are estimates.",
+  "notes": "Unreviewed draft. Office building on the vacant platform over the highway. Massing is traced from the second-stage PUD drawings as modified in 2016 (ZC 08-34A and 08-34F, Ex. 1D: site plan 1.4, penthouse plan 5.6, north elevation 3.2), placed on the lot's property lines: 12 floors to 130 ft above the 40.5 ft measuring point, a seven-story wing on F Street and rooftop penthouses to 148.5 ft. The recessed ground floor, solar shades and trellis are not modeled. The drawings date from 2016 and may change before construction.",
   "batch": 6,
   "groundElevationM": -21.7
 }

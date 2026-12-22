@@ -34,38 +34,486 @@
   "stories": 13,
   "masses": [
     {
-      "name": "Apartment building",
+      "name": "Apartments, floors 1 to 11",
+      "baseM": 0,
+      "topM": 32.82,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.008255,
-              38.876896
+              -77.008781,
+              38.877417
             ],
             [
-              -77.008255,
-              38.877408
+              -77.008243,
+              38.877417
             ],
             [
-              -77.008823,
-              38.877408
+              -77.008243,
+              38.877241
             ],
             [
-              -77.008823,
-              38.876896
+              -77.008369,
+              38.877241
             ],
             [
-              -77.008255,
-              38.876896
+              -77.00837,
+              38.877066
+            ],
+            [
+              -77.008243,
+              38.877065
+            ],
+            [
+              -77.008243,
+              38.876887
+            ],
+            [
+              -77.008781,
+              38.876887
+            ],
+            [
+              -77.008781,
+              38.877066
+            ],
+            [
+              -77.008649,
+              38.877066
+            ],
+            [
+              -77.008649,
+              38.877056
+            ],
+            [
+              -77.008605,
+              38.877056
+            ],
+            [
+              -77.008605,
+              38.877249
+            ],
+            [
+              -77.008648,
+              38.877249
+            ],
+            [
+              -77.008649,
+              38.877241
+            ],
+            [
+              -77.008781,
+              38.877241
+            ],
+            [
+              -77.008781,
+              38.877417
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "West courtyard base",
       "baseM": 0,
+      "topM": 3.96,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008781,
+              38.877241
+            ],
+            [
+              -77.008649,
+              38.877241
+            ],
+            [
+              -77.008648,
+              38.877249
+            ],
+            [
+              -77.008605,
+              38.877249
+            ],
+            [
+              -77.008605,
+              38.877056
+            ],
+            [
+              -77.008649,
+              38.877056
+            ],
+            [
+              -77.008649,
+              38.877066
+            ],
+            [
+              -77.008781,
+              38.877066
+            ],
+            [
+              -77.008781,
+              38.877241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East courtyard base",
+      "baseM": 0,
+      "topM": 6.81,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008369,
+              38.877241
+            ],
+            [
+              -77.008243,
+              38.877241
+            ],
+            [
+              -77.008243,
+              38.877065
+            ],
+            [
+              -77.00837,
+              38.877066
+            ],
+            [
+              -77.008369,
+              38.877241
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Floor 12, set back from South Capitol Street",
+      "baseM": 32.82,
+      "topM": 36.07,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008745,
+              38.877417
+            ],
+            [
+              -77.008243,
+              38.877417
+            ],
+            [
+              -77.008243,
+              38.877241
+            ],
+            [
+              -77.008369,
+              38.877241
+            ],
+            [
+              -77.00837,
+              38.877066
+            ],
+            [
+              -77.008243,
+              38.877065
+            ],
+            [
+              -77.008243,
+              38.876887
+            ],
+            [
+              -77.008745,
+              38.876887
+            ],
+            [
+              -77.008745,
+              38.877066
+            ],
+            [
+              -77.008649,
+              38.877066
+            ],
+            [
+              -77.008649,
+              38.877056
+            ],
+            [
+              -77.008605,
+              38.877056
+            ],
+            [
+              -77.008605,
+              38.877249
+            ],
+            [
+              -77.008648,
+              38.877249
+            ],
+            [
+              -77.008649,
+              38.877241
+            ],
+            [
+              -77.008745,
+              38.877241
+            ],
+            [
+              -77.008745,
+              38.877417
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Floor 13, set back again",
+      "baseM": 36.07,
       "topM": 39.62,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008703,
+              38.877417
+            ],
+            [
+              -77.008243,
+              38.877417
+            ],
+            [
+              -77.008243,
+              38.877241
+            ],
+            [
+              -77.008369,
+              38.877241
+            ],
+            [
+              -77.00837,
+              38.877066
+            ],
+            [
+              -77.008243,
+              38.877065
+            ],
+            [
+              -77.008243,
+              38.876887
+            ],
+            [
+              -77.008703,
+              38.876887
+            ],
+            [
+              -77.008703,
+              38.877066
+            ],
+            [
+              -77.008649,
+              38.877066
+            ],
+            [
+              -77.008649,
+              38.877056
+            ],
+            [
+              -77.008605,
+              38.877056
+            ],
+            [
+              -77.008605,
+              38.877249
+            ],
+            [
+              -77.008648,
+              38.877249
+            ],
+            [
+              -77.008649,
+              38.877241
+            ],
+            [
+              -77.008703,
+              38.877241
+            ],
+            [
+              -77.008703,
+              38.877417
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, lower part",
+      "baseM": 39.62,
+      "topM": 43.28,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00866,
+              38.877379
+            ],
+            [
+              -77.008427,
+              38.877379
+            ],
+            [
+              -77.008427,
+              38.877274
+            ],
+            [
+              -77.00866,
+              38.877274
+            ],
+            [
+              -77.00866,
+              38.877379
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse, upper part",
+      "baseM": 43.28,
+      "topM": 45.11,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008638,
+              38.877364
+            ],
+            [
+              -77.008427,
+              38.877364
+            ],
+            [
+              -77.008427,
+              38.87729
+            ],
+            [
+              -77.008469,
+              38.87729
+            ],
+            [
+              -77.008469,
+              38.877245
+            ],
+            [
+              -77.008542,
+              38.877245
+            ],
+            [
+              -77.008542,
+              38.87729
+            ],
+            [
+              -77.008638,
+              38.87729
+            ],
+            [
+              -77.008638,
+              38.877364
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Penthouse amenity bar",
+      "baseM": 39.62,
+      "topM": 45.11,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008542,
+              38.877245
+            ],
+            [
+              -77.008434,
+              38.877245
+            ],
+            [
+              -77.008434,
+              38.876995
+            ],
+            [
+              -77.008542,
+              38.876995
+            ],
+            [
+              -77.008542,
+              38.877245
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Cooling tower enclosure",
+      "baseM": 39.62,
+      "topM": 45.11,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008393,
+              38.877362
+            ],
+            [
+              -77.00831,
+              38.877362
+            ],
+            [
+              -77.00831,
+              38.877291
+            ],
+            [
+              -77.008393,
+              38.877292
+            ],
+            [
+              -77.008393,
+              38.877362
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -147,15 +595,13 @@
   ],
   "credits": {},
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
-    "extractedAt": "2026-12-21",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
     "lowConfidenceFields": [
-      "groundElevationM",
-      "masses.footprint",
-      "masses.topM"
+      "groundElevationM"
     ]
   },
-  "notes": "Unreviewed draft. A 2024 shoring permit expired and the site is still a parking lot. A further filing (22-28B) was pending. The upper floors set back at 110 ft; drawn as one block.",
+  "notes": "Unreviewed draft. A 2024 shoring permit expired and the site is still a parking lot. A further filing (22-28B) is pending. Massing is traced from the design review plans (ZC 22-28, Ex. 13A: floor plans A11 to A13, roof plan A14, section A20), placed on the lot's property lines: two courtyards, the South Capitol Street setbacks at floors 12 and 13, 130 ft to the roof and penthouses to 148 ft. Window bays and terraces are not modeled, and the drawings are the 2022 set, before the 2024 modification (22-28A).",
   "batch": 6,
   "groundElevationM": -24
 }
