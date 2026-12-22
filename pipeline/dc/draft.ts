@@ -3,6 +3,7 @@
 //
 // A spec is a list of project records in which every Polygon (a mass footprint or a demolition outline) may be
 // replaced by a directive: {"$geom": {"parcels": [OBJECTID, ...] | "bldg": [OBJECTID, ...] | "rect": {...}, "steps": [...]}}.
+// or {"pud": [OBJECTID, ...]} (a planned unit development outline from the zoning map).
 // The directive picks a source shape and applies steps in order:
 //   {"band": {"axis": "lat"|"lon", "from": 0-1, "to": 0-1}}  keep that share of the shape's bounding box (south to north, west to east)
 //   {"inset": metres}                                         shrink
@@ -10,7 +11,7 @@
 //   {"buffer": metres}                                        grow
 // "rect": {"at": [lon, lat] | {"bldg": id}, "dx", "dy", "w", "d", "angle"} makes a w x d metre rectangle (angle in degrees
 // clockwise from north) centred dx metres east and dy metres north of the anchor.
-// Ground elevation is computed from a project's "groundFrom" (a list of parcel OBJECTIDs, or {"bldg": id} for a building) when it has no "groundElevationM".
+// Ground elevation is computed from a project's "groundFrom" (a list of parcel OBJECTIDs, or {"bldg": id} or {"pud": id}) when it has no "groundElevationM".
 // Footprints are approximate: list them in extraction.lowConfidenceFields.
 import { readFileSync, writeFileSync } from 'node:fs';
 import * as turf from '@turf/turf';
@@ -18,6 +19,7 @@ import * as turf from '@turf/turf';
 type Poly = GeoJSON.Feature<GeoJSON.Polygon | GeoJSON.MultiPolygon>;
 const PARCELS = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35/query'; // record lots
 const BUILDINGS = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Facility_and_Structure_WebMercator/MapServer/1/query'; // building footprints
+const PUDS = 'https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/63/query'; // planned unit development outlines
 
 async function getJson(url: string): Promise<any> {
   for (let attempt = 0; attempt < 4; attempt++) {
@@ -72,11 +74,12 @@ async function resolve(g: any): Promise<GeoJSON.Polygon> {
   let shape: Poly;
   if (g.parcels) shape = union(await Promise.all(g.parcels.map((id: number) => load(PARCELS, id))));
   else if (g.bldg) shape = union(await Promise.all(g.bldg.map((id: number) => load(BUILDINGS, id))));
+  else if (g.pud) shape = union(await Promise.all(g.pud.map((id: number) => load(PUDS, id))));
   else if (g.rect) {
     const r = g.rect;
     const [lon, lat] = Array.isArray(r.at) ? r.at : turf.centroid(await load(BUILDINGS, r.at.bldg)).geometry.coordinates;
     shape = rectangle(lon, lat, r.dx ?? 0, r.dy ?? 0, r.w, r.d, r.angle ?? 0);
-  } else throw new Error('directive needs parcels, bldg or rect');
+  } else throw new Error('directive needs parcels, bldg, pud or rect');
 
   for (const step of g.steps ?? []) {
     if (step.band) {
@@ -124,8 +127,8 @@ async function walk(node: any): Promise<any> {
   return node;
 }
 
-async function groundElevation(parcelIds: (number | { bldg: number })[]): Promise<number> {
-  const shapes = await Promise.all(parcelIds.map((id: any) => (typeof id === "number" ? load(PARCELS, id) : load(BUILDINGS, id.bldg))));
+async function groundElevation(parcelIds: (number | { bldg?: number; pud?: number })[]): Promise<number> {
+  const shapes = await Promise.all(parcelIds.map((id: any) => (typeof id === "number" ? load(PARCELS, id) : id.pud ? load(PUDS, id.pud) : load(BUILDINGS, id.bldg))));
   const fc = turf.featureCollection(shapes);
   const [lon, lat] = turf.centroid(fc).geometry.coordinates;
   const box = turf.bbox(fc);
@@ -148,7 +151,7 @@ const outDir = args.includes('--out') ? args[args.indexOf('--out') + 1] : 'data/
 if (!specFile) throw new Error('usage: node pipeline/dc/draft.ts <spec.json> [--out dir]');
 
 for (const spec of JSON.parse(readFileSync(specFile, 'utf8'))) {
-  const groundFrom: (number | { bldg: number })[] | undefined = spec.groundFrom;
+  const groundFrom: (number | { bldg?: number; pud?: number })[] | undefined = spec.groundFrom;
   delete spec.groundFrom;
   const project = await walk(spec);
   if (project.groundElevationM === undefined && groundFrom) project.groundElevationM = await groundElevation(groundFrom);

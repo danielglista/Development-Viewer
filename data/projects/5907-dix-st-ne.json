@@ -1,0 +1,152 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-01-23",
+    "constructionStart": "2026-03-16"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "5907-dix-st-ne",
+  "sourceIds": [
+    "B2408062"
+  ],
+  "name": "5907 Dix St NE (30 apartments)",
+  "caseNumbers": [
+    "B2408062"
+  ],
+  "address": "5907 Dix St NE",
+  "neighborhood": "Capitol View",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-01-23",
+      "note": "Building permit B2408062 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-03-16",
+      "note": "Sheeting-and-shoring permit SH2500035 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 30
+  },
+  "heightFt": 68,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.91599,
+              38.89409
+            ],
+            [
+              -76.915842,
+              38.89409
+            ],
+            [
+              -76.915841,
+              38.894338
+            ],
+            [
+              -76.916051,
+              38.894338
+            ],
+            [
+              -76.916051,
+              38.89409
+            ],
+            [
+              -76.91599,
+              38.89409
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 20.73,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.91599,
+            38.89406
+          ],
+          [
+            -76.915814,
+            38.894059
+          ],
+          [
+            -76.915804,
+            38.894065
+          ],
+          [
+            -76.915803,
+            38.894359
+          ],
+          [
+            -76.915808,
+            38.894366
+          ],
+          [
+            -76.916078,
+            38.894368
+          ],
+          [
+            -76.916088,
+            38.894362
+          ],
+          [
+            -76.916089,
+            38.894067
+          ],
+          [
+            -76.916086,
+            38.894062
+          ],
+          [
+            -76.916078,
+            38.89406
+          ],
+          [
+            -76.91599,
+            38.89406
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408062: new multifamily building, two-floor podium with four wood floors, 30 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408062%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Height is an estimate for six floors. The footprint is the lot shrunk to about 500 m2. The aerial photo predates the raze and shoring.",
+  "batch": 4,
+  "groundElevationM": -6.5
+}

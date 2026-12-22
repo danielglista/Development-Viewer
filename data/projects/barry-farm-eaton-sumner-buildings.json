@@ -1,0 +1,862 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-05-29",
+    "constructionStart": "2026-06-01"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "barry-farm-eaton-sumner-buildings",
+  "sourceIds": [
+    "B2408010",
+    "B2408012",
+    "B2408008",
+    "B2408013",
+    "B2408009",
+    "B2407772",
+    "B2408014",
+    "B2408006",
+    "B2408011"
+  ],
+  "name": "Barry Farm: Hillsdale Flats Phase I, nine four-story buildings on Eaton and Sumner Roads SE (90 apartments)",
+  "caseNumbers": [
+    "B2408010",
+    "B2408012",
+    "B2408008",
+    "B2408013",
+    "B2408009",
+    "B2407772",
+    "B2408014",
+    "B2408006",
+    "B2408011"
+  ],
+  "address": "1200 Eaton Rd SE",
+  "neighborhood": "Barry Farm",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-05-29",
+      "note": "Building permits issued 2025-12 to 2026-05"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-06-01",
+      "note": "Groundbreaking reported in mid-2026 (day approximate)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 90
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "1121 Sumner Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998776,
+              38.860862
+            ],
+            [
+              -76.998576,
+              38.860741
+            ],
+            [
+              -76.998462,
+              38.860854
+            ],
+            [
+              -76.998662,
+              38.860975
+            ],
+            [
+              -76.998776,
+              38.860862
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1149 Sumner Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998415,
+              38.860651
+            ],
+            [
+              -76.998215,
+              38.86053
+            ],
+            [
+              -76.998101,
+              38.860643
+            ],
+            [
+              -76.998301,
+              38.860764
+            ],
+            [
+              -76.998415,
+              38.860651
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1200 Eaton Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998791,
+              38.860311
+            ],
+            [
+              -76.998591,
+              38.86019
+            ],
+            [
+              -76.998477,
+              38.860303
+            ],
+            [
+              -76.998677,
+              38.860424
+            ],
+            [
+              -76.998791,
+              38.860311
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1201 Sumner Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997716,
+              38.860552
+            ],
+            [
+              -76.997516,
+              38.860431
+            ],
+            [
+              -76.997402,
+              38.860544
+            ],
+            [
+              -76.997602,
+              38.860665
+            ],
+            [
+              -76.997716,
+              38.860552
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1224 Eaton Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998489,
+              38.859761
+            ],
+            [
+              -76.998289,
+              38.85964
+            ],
+            [
+              -76.998175,
+              38.859753
+            ],
+            [
+              -76.998375,
+              38.859874
+            ],
+            [
+              -76.998489,
+              38.859761
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1138 Eaton Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.999123,
+              38.860535
+            ],
+            [
+              -76.998923,
+              38.860414
+            ],
+            [
+              -76.998809,
+              38.860527
+            ],
+            [
+              -76.999009,
+              38.860648
+            ],
+            [
+              -76.999123,
+              38.860535
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1231 Sumner Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.996974,
+              38.86006
+            ],
+            [
+              -76.996774,
+              38.859939
+            ],
+            [
+              -76.99666,
+              38.860052
+            ],
+            [
+              -76.99686,
+              38.860173
+            ],
+            [
+              -76.996974,
+              38.86006
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1150 Eaton Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.999349,
+              38.860316
+            ],
+            [
+              -76.999149,
+              38.860195
+            ],
+            [
+              -76.999035,
+              38.860308
+            ],
+            [
+              -76.999235,
+              38.860429
+            ],
+            [
+              -76.999349,
+              38.860316
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1133 Sumner Rd SE (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998557,
+              38.86108
+            ],
+            [
+              -76.998357,
+              38.860959
+            ],
+            [
+              -76.998243,
+              38.861072
+            ],
+            [
+              -76.998443,
+              38.861193
+            ],
+            [
+              -76.998557,
+              38.86108
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.998785,
+            38.860868
+          ],
+          [
+            -76.998787,
+            38.860861
+          ],
+          [
+            -76.998783,
+            38.860855
+          ],
+          [
+            -76.998577,
+            38.860732
+          ],
+          [
+            -76.998567,
+            38.860735
+          ],
+          [
+            -76.998451,
+            38.860853
+          ],
+          [
+            -76.998455,
+            38.860861
+          ],
+          [
+            -76.998661,
+            38.860984
+          ],
+          [
+            -76.998671,
+            38.860981
+          ],
+          [
+            -76.998785,
+            38.860868
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.998424,
+            38.860657
+          ],
+          [
+            -76.998426,
+            38.86065
+          ],
+          [
+            -76.998422,
+            38.860644
+          ],
+          [
+            -76.998216,
+            38.860521
+          ],
+          [
+            -76.998206,
+            38.860524
+          ],
+          [
+            -76.99809,
+            38.860642
+          ],
+          [
+            -76.998094,
+            38.86065
+          ],
+          [
+            -76.9983,
+            38.860773
+          ],
+          [
+            -76.99831,
+            38.86077
+          ],
+          [
+            -76.998424,
+            38.860657
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.9988,
+            38.860317
+          ],
+          [
+            -76.998802,
+            38.86031
+          ],
+          [
+            -76.998798,
+            38.860304
+          ],
+          [
+            -76.998592,
+            38.860181
+          ],
+          [
+            -76.998582,
+            38.860184
+          ],
+          [
+            -76.998466,
+            38.860302
+          ],
+          [
+            -76.99847,
+            38.86031
+          ],
+          [
+            -76.998676,
+            38.860433
+          ],
+          [
+            -76.998686,
+            38.86043
+          ],
+          [
+            -76.9988,
+            38.860317
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.997725,
+            38.860558
+          ],
+          [
+            -76.997727,
+            38.860551
+          ],
+          [
+            -76.997723,
+            38.860545
+          ],
+          [
+            -76.997517,
+            38.860422
+          ],
+          [
+            -76.997507,
+            38.860425
+          ],
+          [
+            -76.997391,
+            38.860543
+          ],
+          [
+            -76.997395,
+            38.860551
+          ],
+          [
+            -76.997601,
+            38.860674
+          ],
+          [
+            -76.997611,
+            38.860671
+          ],
+          [
+            -76.997725,
+            38.860558
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.998498,
+            38.859767
+          ],
+          [
+            -76.9985,
+            38.85976
+          ],
+          [
+            -76.998496,
+            38.859754
+          ],
+          [
+            -76.99829,
+            38.859631
+          ],
+          [
+            -76.99828,
+            38.859634
+          ],
+          [
+            -76.998164,
+            38.859752
+          ],
+          [
+            -76.998168,
+            38.85976
+          ],
+          [
+            -76.998374,
+            38.859883
+          ],
+          [
+            -76.998384,
+            38.85988
+          ],
+          [
+            -76.998498,
+            38.859767
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.999132,
+            38.860541
+          ],
+          [
+            -76.999134,
+            38.860534
+          ],
+          [
+            -76.99913,
+            38.860528
+          ],
+          [
+            -76.998924,
+            38.860405
+          ],
+          [
+            -76.998914,
+            38.860408
+          ],
+          [
+            -76.998798,
+            38.860526
+          ],
+          [
+            -76.998802,
+            38.860534
+          ],
+          [
+            -76.999008,
+            38.860657
+          ],
+          [
+            -76.999018,
+            38.860654
+          ],
+          [
+            -76.999132,
+            38.860541
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.996983,
+            38.860066
+          ],
+          [
+            -76.996985,
+            38.860059
+          ],
+          [
+            -76.996981,
+            38.860053
+          ],
+          [
+            -76.996775,
+            38.85993
+          ],
+          [
+            -76.996765,
+            38.859933
+          ],
+          [
+            -76.996649,
+            38.860051
+          ],
+          [
+            -76.996653,
+            38.860059
+          ],
+          [
+            -76.996859,
+            38.860182
+          ],
+          [
+            -76.996869,
+            38.860179
+          ],
+          [
+            -76.996983,
+            38.860066
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.999358,
+            38.860322
+          ],
+          [
+            -76.99936,
+            38.860315
+          ],
+          [
+            -76.999356,
+            38.860309
+          ],
+          [
+            -76.99915,
+            38.860186
+          ],
+          [
+            -76.99914,
+            38.860189
+          ],
+          [
+            -76.999024,
+            38.860307
+          ],
+          [
+            -76.999028,
+            38.860315
+          ],
+          [
+            -76.999234,
+            38.860438
+          ],
+          [
+            -76.999244,
+            38.860435
+          ],
+          [
+            -76.999358,
+            38.860322
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.998548,
+            38.861085
+          ],
+          [
+            -76.99855,
+            38.861078
+          ],
+          [
+            -76.998546,
+            38.861072
+          ],
+          [
+            -76.99834,
+            38.860949
+          ],
+          [
+            -76.99833,
+            38.860952
+          ],
+          [
+            -76.998214,
+            38.86107
+          ],
+          [
+            -76.998218,
+            38.861078
+          ],
+          [
+            -76.998424,
+            38.861201
+          ],
+          [
+            -76.998434,
+            38.861198
+          ],
+          [
+            -76.998548,
+            38.861085
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408012: new 10-unit, four-story building at 1149 Sumner Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408012%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408010: 1121 Sumner Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408010%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408008: 1200 Eaton Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408008%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408013: 1201 Sumner Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408013%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408009: 1224 Eaton Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408009%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2407772: 1138 Eaton Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2407772%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408014: 1231 Sumner Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408014%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408006: 1150 Eaton Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408006%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408011: 1133 Sumner Rd SE (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2408011%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "news",
+      "title": "POAH: DMPED, DCHA and POAH break ground on 90 units of affordable housing in Ward 8",
+      "url": "https://poah.org/news/dmped-dcha-poah-break-ground-90-units-affordable-housing-ward-8",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. One project of nine permits. Each footprint is a 22 by 16 m box at the permit point; unit counts come from the permit descriptions. Permits describe four-story buildings; press coverage says three.",
+  "batch": 5,
+  "groundElevationM": -21.1
+}

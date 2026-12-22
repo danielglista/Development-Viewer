@@ -1,0 +1,173 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-05-22"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2001-rhode-island-ave-ne",
+  "sourceIds": [
+    "21067"
+  ],
+  "name": "2001 Rhode Island Ave NE (Woodridge, apartments over retail)",
+  "caseNumbers": [
+    "BZA 21067"
+  ],
+  "address": "2001 Rhode Island Ave NE",
+  "neighborhood": "Woodridge",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-05-22",
+      "note": "BZA 21067 decision"
+    }
+  ],
+  "program": {
+    "residentialUnits": 50
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.975655,
+              38.928726
+            ],
+            [
+              -76.975655,
+              38.928788
+            ],
+            [
+              -76.975651,
+              38.928801
+            ],
+            [
+              -76.975635,
+              38.928817
+            ],
+            [
+              -76.975606,
+              38.928822
+            ],
+            [
+              -76.975749,
+              38.929032
+            ],
+            [
+              -76.976015,
+              38.928903
+            ],
+            [
+              -76.976015,
+              38.928726
+            ],
+            [
+              -76.975655,
+              38.928726
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.975619,
+            38.928683
+          ],
+          [
+            -76.975606,
+            38.928684
+          ],
+          [
+            -76.975599,
+            38.92869
+          ],
+          [
+            -76.975599,
+            38.928779
+          ],
+          [
+            -76.975531,
+            38.928779
+          ],
+          [
+            -76.975523,
+            38.928783
+          ],
+          [
+            -76.975522,
+            38.928791
+          ],
+          [
+            -76.975725,
+            38.929087
+          ],
+          [
+            -76.975739,
+            38.929088
+          ],
+          [
+            -76.976069,
+            38.928926
+          ],
+          [
+            -76.97607,
+            38.928692
+          ],
+          [
+            -76.976065,
+            38.928685
+          ],
+          [
+            -76.975619,
+            38.928683
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21067: summary order (four-story, 50-unit mixed-use building)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21067",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning cases since 2020 (layer 46): BZA 21067",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/46",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No permit found. Footprint is the lot shrunk. A BZA order lasts two years unless extended, and no extension was found, so the approval may have lapsed.",
+  "batch": 3,
+  "groundElevationM": 16.7
+}

@@ -1,0 +1,158 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-09-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "1207-h-st-ne",
+  "sourceIds": [
+    "BZA 20943"
+  ],
+  "name": "1207 H St NE (H Street, apartments over retail)",
+  "caseNumbers": [
+    "BZA 20943",
+    "BZA 20943A",
+    "ZC 22-03"
+  ],
+  "address": "1207 H St NE",
+  "neighborhood": "H Street Corridor",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-09-27",
+      "note": "BZA 20943 summary order, decision 2023-09-27 (six-story building with below-grade parking and penthouse, 210 dwelling units); extended (20943A). No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 210
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story apartment building (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.988779,
+              38.899857
+            ],
+            [
+              -76.988779,
+              38.90005
+            ],
+            [
+              -76.990016,
+              38.90005
+            ],
+            [
+              -76.990016,
+              38.899857
+            ],
+            [
+              -76.988779,
+              38.899857
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.988745,
+            38.899821
+          ],
+          [
+            -76.988737,
+            38.899824
+          ],
+          [
+            -76.988733,
+            38.89983
+          ],
+          [
+            -76.988733,
+            38.900077
+          ],
+          [
+            -76.988737,
+            38.900084
+          ],
+          [
+            -76.988743,
+            38.900086
+          ],
+          [
+            -76.99005,
+            38.900086
+          ],
+          [
+            -76.990057,
+            38.900085
+          ],
+          [
+            -76.990062,
+            38.900079
+          ],
+          [
+            -76.990062,
+            38.89983
+          ],
+          [
+            -76.99006,
+            38.899825
+          ],
+          [
+            -76.990053,
+            38.899821
+          ],
+          [
+            -76.988745,
+            38.899821
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20943: summary order (six-story building with below-grade parking and penthouse, 210 dwelling units)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20943",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1207 H Street NE (Autozone), 200 units, Pipeline (zoning case 22-03) (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. Six-story building replacing the AutoZone and its lot. The height (70 ft) is an estimate for six floors plus a penthouse; the summary order states no height. Units: 210 per the board, 200 per the city list. The lot is current lot 1004 0342 (3,104 m2) and the footprint is that lot shrunk to about 2,300 m2. No permit or construction news found.",
+  "batch": 2,
+  "groundElevationM": -18.6
+}

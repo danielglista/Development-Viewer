@@ -1,0 +1,117 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-09-11"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "credits": {},
+  "id": "5151-wisconsin-pud-building",
+  "sourceIds": [
+    "24-12"
+  ],
+  "name": "5151 Wisconsin Ave NW, east building (126 apartments)",
+  "caseNumbers": [
+    "ZC 24-12"
+  ],
+  "address": "5151 Wisconsin Ave NW",
+  "neighborhood": "Friendship Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-09-11",
+      "note": "ZC 24-12 final action"
+    }
+  ],
+  "program": {
+    "residentialUnits": 126
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "East building (four stories assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.082799,
+              38.956307
+            ],
+            [
+              -77.08236,
+              38.956307
+            ],
+            [
+              -77.08236,
+              38.956936
+            ],
+            [
+              -77.082799,
+              38.956936
+            ],
+            [
+              -77.082799,
+              38.956307
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.08281,
+            38.956298
+          ],
+          [
+            -77.082348,
+            38.956298
+          ],
+          [
+            -77.082348,
+            38.956945
+          ],
+          [
+            -77.08281,
+            38.956945
+          ],
+          [
+            -77.08281,
+            38.956298
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 71.7,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 24-12 order: 126-unit residential building, about 50 ft 3 in",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=24-12",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The second building on the Fox 5 lot. Placed by eye on the parking lot east of the old office building.",
+  "batch": 5
+}

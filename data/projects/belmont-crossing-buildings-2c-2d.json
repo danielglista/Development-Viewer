@@ -1,0 +1,308 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "belmont-crossing-buildings-2c-2d",
+  "sourceIds": [
+    "B2402324",
+    "B2402430"
+  ],
+  "name": "Belmont Crossing Buildings 2C and 2D",
+  "caseNumbers": [
+    "19-18",
+    "B2402324",
+    "B2402430"
+  ],
+  "address": "4225 and 4233 7th St SE",
+  "neighborhood": "Washington Highlands",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-12-18",
+      "note": "Building permits B2402430 (2C) and B2402324 (2D, 2024-12-19)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-01-13",
+      "note": "Raze permits for the old buildings; 2D received its certificate of occupancy 2026-12-04, 2C has none yet"
+    }
+  ],
+  "dates": {
+    "approved": "2024-12-18",
+    "constructionStart": "2025-01-13"
+  },
+  "program": {
+    "residentialUnits": 113
+  },
+  "heightFt": 46,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Building 2D (43 units, occupancy certificate issued)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997995,
+              38.826997
+            ],
+            [
+              -76.997802,
+              38.826928
+            ],
+            [
+              -76.99748,
+              38.827468
+            ],
+            [
+              -76.997643,
+              38.827528
+            ],
+            [
+              -76.99766,
+              38.827537
+            ],
+            [
+              -76.997668,
+              38.827546
+            ],
+            [
+              -76.997995,
+              38.826997
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.02,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Building 2C (70 units)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997828,
+              38.826841
+            ],
+            [
+              -76.998035,
+              38.826916
+            ],
+            [
+              -76.998117,
+              38.826778
+            ],
+            [
+              -76.997416,
+              38.826384
+            ],
+            [
+              -76.99733,
+              38.826509
+            ],
+            [
+              -76.99777,
+              38.826757
+            ],
+            [
+              -76.99779,
+              38.826773
+            ],
+            [
+              -76.997806,
+              38.826792
+            ],
+            [
+              -76.997818,
+              38.826812
+            ],
+            [
+              -76.997828,
+              38.826841
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.02,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.998005,
+            38.827001
+          ],
+          [
+            -76.998006,
+            38.826994
+          ],
+          [
+            -76.998,
+            38.826989
+          ],
+          [
+            -76.997807,
+            38.826919
+          ],
+          [
+            -76.997801,
+            38.826919
+          ],
+          [
+            -76.997793,
+            38.826922
+          ],
+          [
+            -76.99747,
+            38.827464
+          ],
+          [
+            -76.99747,
+            38.827473
+          ],
+          [
+            -76.997638,
+            38.827536
+          ],
+          [
+            -76.997651,
+            38.827543
+          ],
+          [
+            -76.997662,
+            38.827554
+          ],
+          [
+            -76.997676,
+            38.827553
+          ],
+          [
+            -76.998005,
+            38.827001
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.997816,
+            38.826842
+          ],
+          [
+            -76.997823,
+            38.826849
+          ],
+          [
+            -76.99803,
+            38.826924
+          ],
+          [
+            -76.998039,
+            38.826924
+          ],
+          [
+            -76.998045,
+            38.826919
+          ],
+          [
+            -76.998128,
+            38.826777
+          ],
+          [
+            -76.998123,
+            38.826771
+          ],
+          [
+            -76.997423,
+            38.826377
+          ],
+          [
+            -76.997414,
+            38.826375
+          ],
+          [
+            -76.997407,
+            38.826379
+          ],
+          [
+            -76.99732,
+            38.826504
+          ],
+          [
+            -76.99732,
+            38.826513
+          ],
+          [
+            -76.997762,
+            38.826764
+          ],
+          [
+            -76.997781,
+            38.826779
+          ],
+          [
+            -76.997796,
+            38.826796
+          ],
+          [
+            -76.997807,
+            38.826816
+          ],
+          [
+            -76.997816,
+            38.826842
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 19-18: rezoning for the Belmont Crossing redevelopment",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19-18",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2402324: Building 2D, 4 stories, 43 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2402324%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2402430: Building 2C, 4 stories, 70 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2402430%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "notes": "Unreviewed draft. Two buildings on one project: 2D (43 units) is finished, 2C (70 units) is not, so the whole is under construction. Height is an estimate. Each footprint is its lot shrunk to the permit's floor area.",
+  "batch": 7,
+  "groundElevationM": -13.1
+}

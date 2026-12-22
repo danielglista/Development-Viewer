@@ -1,0 +1,329 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-07-16",
+    "constructionStart": "2024-07-16"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt",
+      "stories",
+      "kind"
+    ]
+  },
+  "credits": {},
+  "id": "1634-north-capitol-st-nw",
+  "sourceIds": [
+    "B2401534",
+    "B2509362"
+  ],
+  "name": "1634 North Capitol St NW (85 guest rooms, fire repairs)",
+  "caseNumbers": [
+    "B2509362"
+  ],
+  "address": "1634 North Capitol St NW",
+  "neighborhood": "Bloomingdale",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-07-16",
+      "note": "Building permit B2401534 to finish work begun under B2008363 (2021)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-07-16",
+      "note": "Revision B2509362 (2026-10-06) restores fire damage during construction"
+    }
+  ],
+  "program": {
+    "hotelRooms": 85
+  },
+  "heightFt": 63,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Combined building (existing outline)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009603,
+              38.912045
+            ],
+            [
+              -77.009591,
+              38.912045
+            ],
+            [
+              -77.009591,
+              38.911964
+            ],
+            [
+              -77.009508,
+              38.911963
+            ],
+            [
+              -77.009508,
+              38.911975
+            ],
+            [
+              -77.009279,
+              38.911975
+            ],
+            [
+              -77.00928,
+              38.912103
+            ],
+            [
+              -77.009266,
+              38.912103
+            ],
+            [
+              -77.009266,
+              38.912139
+            ],
+            [
+              -77.00928,
+              38.912139
+            ],
+            [
+              -77.00928,
+              38.91217
+            ],
+            [
+              -77.009266,
+              38.91217
+            ],
+            [
+              -77.009266,
+              38.912206
+            ],
+            [
+              -77.009281,
+              38.912206
+            ],
+            [
+              -77.009281,
+              38.912257
+            ],
+            [
+              -77.00943,
+              38.912256
+            ],
+            [
+              -77.00943,
+              38.912233
+            ],
+            [
+              -77.009454,
+              38.912233
+            ],
+            [
+              -77.009455,
+              38.912257
+            ],
+            [
+              -77.009592,
+              38.912257
+            ],
+            [
+              -77.009591,
+              38.912075
+            ],
+            [
+              -77.009603,
+              38.912075
+            ],
+            [
+              -77.009603,
+              38.912045
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.2,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.009614,
+            38.912045
+          ],
+          [
+            -77.009611,
+            38.912038
+          ],
+          [
+            -77.009603,
+            38.912036
+          ],
+          [
+            -77.009603,
+            38.911964
+          ],
+          [
+            -77.009601,
+            38.911959
+          ],
+          [
+            -77.009594,
+            38.911955
+          ],
+          [
+            -77.009506,
+            38.911955
+          ],
+          [
+            -77.009498,
+            38.911958
+          ],
+          [
+            -77.009496,
+            38.911966
+          ],
+          [
+            -77.009272,
+            38.911967
+          ],
+          [
+            -77.009267,
+            38.911975
+          ],
+          [
+            -77.009268,
+            38.912094
+          ],
+          [
+            -77.009258,
+            38.912097
+          ],
+          [
+            -77.009254,
+            38.912103
+          ],
+          [
+            -77.009255,
+            38.91214
+          ],
+          [
+            -77.00926,
+            38.912146
+          ],
+          [
+            -77.009269,
+            38.912148
+          ],
+          [
+            -77.009269,
+            38.912161
+          ],
+          [
+            -77.009259,
+            38.912162
+          ],
+          [
+            -77.009254,
+            38.912168
+          ],
+          [
+            -77.009254,
+            38.912206
+          ],
+          [
+            -77.009259,
+            38.912213
+          ],
+          [
+            -77.009269,
+            38.912215
+          ],
+          [
+            -77.00927,
+            38.91226
+          ],
+          [
+            -77.009281,
+            38.912266
+          ],
+          [
+            -77.009433,
+            38.912265
+          ],
+          [
+            -77.009441,
+            38.91226
+          ],
+          [
+            -77.009443,
+            38.912242
+          ],
+          [
+            -77.009443,
+            38.912259
+          ],
+          [
+            -77.009452,
+            38.912266
+          ],
+          [
+            -77.009598,
+            38.912264
+          ],
+          [
+            -77.009603,
+            38.912257
+          ],
+          [
+            -77.009603,
+            38.912084
+          ],
+          [
+            -77.009611,
+            38.912081
+          ],
+          [
+            -77.009614,
+            38.912076
+          ],
+          [
+            -77.009614,
+            38.912045
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2509362: revision after fire damage, guest rooms reduced to 85 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2509362%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2401534: finish the combined building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2401534%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The city affordable housing list gives 97 units; the 2026 permit says 85 guest rooms. Joins 1626, 1634 and 1644 North Capitol. Height is from lidar.",
+  "batch": 5,
+  "groundElevationM": -6
+}

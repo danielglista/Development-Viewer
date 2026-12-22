@@ -1,0 +1,230 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-09-29"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "473-h-st-nw",
+  "sourceIds": [
+    "21328"
+  ],
+  "name": "473 H St NW (48 apartments, 11-story rear addition)",
+  "caseNumbers": [
+    "BZA 21328"
+  ],
+  "address": "473 H St NW",
+  "neighborhood": "Chinatown",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-09-29",
+      "note": "BZA 21328 summary order"
+    }
+  ],
+  "program": {
+    "residentialUnits": 48
+  },
+  "heightFt": 110,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Eleven-story rear addition",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018612,
+              38.900208
+            ],
+            [
+              -77.018612,
+              38.900045
+            ],
+            [
+              -77.018474,
+              38.900045
+            ],
+            [
+              -77.018474,
+              38.900208
+            ],
+            [
+              -77.018612,
+              38.900208
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Kept rowhouses (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018612,
+              38.900032
+            ],
+            [
+              -77.018612,
+              38.899941
+            ],
+            [
+              -77.018474,
+              38.899941
+            ],
+            [
+              -77.018474,
+              38.900032
+            ],
+            [
+              -77.018612,
+              38.900032
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.018617,
+            38.900221
+          ],
+          [
+            -77.018625,
+            38.900218
+          ],
+          [
+            -77.018628,
+            38.900212
+          ],
+          [
+            -77.018626,
+            38.900036
+          ],
+          [
+            -77.018617,
+            38.900032
+          ],
+          [
+            -77.018469,
+            38.900032
+          ],
+          [
+            -77.018461,
+            38.900035
+          ],
+          [
+            -77.018458,
+            38.900041
+          ],
+          [
+            -77.01846,
+            38.900217
+          ],
+          [
+            -77.018469,
+            38.900221
+          ],
+          [
+            -77.018617,
+            38.900221
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.018617,
+            38.900045
+          ],
+          [
+            -77.018625,
+            38.900042
+          ],
+          [
+            -77.018628,
+            38.900036
+          ],
+          [
+            -77.018628,
+            38.899937
+          ],
+          [
+            -77.018625,
+            38.899931
+          ],
+          [
+            -77.018617,
+            38.899928
+          ],
+          [
+            -77.018469,
+            38.899928
+          ],
+          [
+            -77.01846,
+            38.899932
+          ],
+          [
+            -77.018458,
+            38.900036
+          ],
+          [
+            -77.018461,
+            38.900042
+          ],
+          [
+            -77.018469,
+            38.900045
+          ],
+          [
+            -77.018617,
+            38.900045
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21328 order and OP report: keep two-story rowhouses and build an 11-story rear addition, 48 units, about 110 ft plus penthouse",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21328",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Which lots make up the site, and the split between old and new, are assumed.",
+  "batch": 5,
+  "groundElevationM": -18.5
+}

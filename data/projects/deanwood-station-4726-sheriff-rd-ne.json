@@ -1,0 +1,162 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "deanwood-station-4726-sheriff-rd-ne",
+  "sourceIds": [
+    "B2300894"
+  ],
+  "name": "Deanwood Station",
+  "caseNumbers": [
+    "21-21",
+    "B2300894"
+  ],
+  "address": "4726 Sheriff Rd NE",
+  "neighborhood": "Deanwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-05-09",
+      "note": "Building permit B2300894; revised by B2407489 on 2025-04-01"
+    }
+  ],
+  "dates": {
+    "approved": "2024-05-09"
+  },
+  "program": {
+    "residentialUnits": 26
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Mixed-use building with grocery (height assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.934785,
+              38.902971
+            ],
+            [
+              -76.934474,
+              38.902987
+            ],
+            [
+              -76.934496,
+              38.903229
+            ],
+            [
+              -76.934807,
+              38.903213
+            ],
+            [
+              -76.934785,
+              38.902971
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.934797,
+            38.90297
+          ],
+          [
+            -76.934793,
+            38.902964
+          ],
+          [
+            -76.934784,
+            38.902962
+          ],
+          [
+            -76.934473,
+            38.902979
+          ],
+          [
+            -76.934465,
+            38.902982
+          ],
+          [
+            -76.934463,
+            38.902988
+          ],
+          [
+            -76.934487,
+            38.903235
+          ],
+          [
+            -76.934497,
+            38.903238
+          ],
+          [
+            -76.934808,
+            38.903221
+          ],
+          [
+            -76.934815,
+            38.903218
+          ],
+          [
+            -76.934818,
+            38.903212
+          ],
+          [
+            -76.934797,
+            38.90297
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 21-21: rezoning of 4726 Sheriff Rd NE to MU-4",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21-21",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2300894: new mixed-use building with grocery and 26 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2300894%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2407489: value engineering revision (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2407489%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "Medici Road"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "heightFt",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. No building plans in the zoning case. Height is the MU-4 limit of 50 ft, and the four stories are read from the permit (floors 2 to 4 are housing). Footprint is a box on the vacant lot. City lists give 45 units, which appears to include a separate 9-unit building.",
+  "batch": 7,
+  "groundElevationM": -12.5
+}

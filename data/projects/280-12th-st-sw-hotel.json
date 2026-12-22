@@ -1,0 +1,165 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "280-12th-st-sw-hotel",
+  "sourceIds": [
+    "20-30",
+    "20-30A"
+  ],
+  "name": "280 12th St SW hotel",
+  "caseNumbers": [
+    "20-30",
+    "20-30A"
+  ],
+  "address": "280 12th St SW",
+  "neighborhood": "Southwest",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-03-25",
+      "note": "Zoning Commission approval in ZC 20-30"
+    },
+    {
+      "status": "approved",
+      "date": "2024-05-30",
+      "note": "Extension: permit application by 2026-05-06, start by 2027-05-06"
+    }
+  ],
+  "dates": {
+    "approved": "2021-03-25"
+  },
+  "program": {
+    "hotelRooms": 131
+  },
+  "heightFt": 124.5,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Hotel",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027622,
+              38.886137
+            ],
+            [
+              -77.027622,
+              38.886291
+            ],
+            [
+              -77.027708,
+              38.886371
+            ],
+            [
+              -77.027947,
+              38.886371
+            ],
+            [
+              -77.027947,
+              38.886137
+            ],
+            [
+              -77.027622,
+              38.886137
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 37.95,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.027622,
+            38.886128
+          ],
+          [
+            -77.027614,
+            38.88613
+          ],
+          [
+            -77.02761,
+            38.886137
+          ],
+          [
+            -77.027611,
+            38.886293
+          ],
+          [
+            -77.027701,
+            38.886379
+          ],
+          [
+            -77.027947,
+            38.88638
+          ],
+          [
+            -77.027956,
+            38.886376
+          ],
+          [
+            -77.027958,
+            38.886137
+          ],
+          [
+            -77.027955,
+            38.88613
+          ],
+          [
+            -77.027947,
+            38.886128
+          ],
+          [
+            -77.027622,
+            38.886128
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 20-30: approved hotel",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-30",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 20-30A: time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-30A",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit D2300439: demolition of asphalt paving (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27D2300439%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "status"
+    ]
+  },
+  "notes": "Unreviewed draft. Parking lot today. Whether a building permit application was filed by the 2026-05-06 deadline was not confirmed.",
+  "batch": 6,
+  "groundElevationM": -22.8
+}

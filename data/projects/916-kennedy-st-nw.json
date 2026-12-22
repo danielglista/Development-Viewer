@@ -1,0 +1,160 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-12-17"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "916-kennedy-st-nw",
+  "sourceIds": [
+    "B2401121"
+  ],
+  "name": "916 Kennedy St NW (11 condominiums)",
+  "caseNumbers": [
+    "B2401121"
+  ],
+  "address": "916 Kennedy St NW",
+  "neighborhood": "Brightwood Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-12-17",
+      "note": "Building permit B2401121 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-03-01",
+      "note": "Cleared and excavated lot in the 2025 aerial photo (date approximate)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 11
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story condominium building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.026515,
+              38.955762
+            ],
+            [
+              -77.026534,
+              38.956141
+            ],
+            [
+              -77.026598,
+              38.956139
+            ],
+            [
+              -77.026583,
+              38.955836
+            ],
+            [
+              -77.026536,
+              38.955761
+            ],
+            [
+              -77.026515,
+              38.955762
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.026506,
+            38.955747
+          ],
+          [
+            -77.026498,
+            38.95575
+          ],
+          [
+            -77.026495,
+            38.955756
+          ],
+          [
+            -77.026515,
+            38.956149
+          ],
+          [
+            -77.026518,
+            38.956154
+          ],
+          [
+            -77.026526,
+            38.956156
+          ],
+          [
+            -77.02661,
+            38.956153
+          ],
+          [
+            -77.026615,
+            38.956151
+          ],
+          [
+            -77.026618,
+            38.956144
+          ],
+          [
+            -77.026602,
+            38.955832
+          ],
+          [
+            -77.02655,
+            38.95575
+          ],
+          [
+            -77.026543,
+            38.955746
+          ],
+          [
+            -77.026506,
+            38.955747
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2401121: new four-story, 11-unit condominium building on a vacant lot (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2401121%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but four stories. Status rests on site work visible in one photo; check it. Height is an estimate.",
+  "batch": 4,
+  "groundElevationM": 34.7
+}

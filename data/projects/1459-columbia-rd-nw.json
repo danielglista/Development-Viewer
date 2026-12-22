@@ -1,0 +1,257 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-07-29"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {
+    "developer": "Beacon Properties",
+    "architect": "Torti Gallas + Partners"
+  },
+  "id": "1459-columbia-rd-nw",
+  "sourceIds": [
+    "21474",
+    "24-14"
+  ],
+  "name": "1459 Columbia Rd NW (Emory church, seven-story apartment addition)",
+  "caseNumbers": [
+    "BZA 21474",
+    "ZC 24-14"
+  ],
+  "address": "1459 Columbia Rd NW",
+  "neighborhood": "Columbia Heights",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-07-29",
+      "note": "BZA 21474 granted an area variance"
+    }
+  ],
+  "program": {
+    "residentialUnits": 87
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story apartment addition",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.034804,
+              38.927867
+            ],
+            [
+              -77.0345,
+              38.927867
+            ],
+            [
+              -77.0345,
+              38.927741
+            ],
+            [
+              -77.034488,
+              38.927741
+            ],
+            [
+              -77.034488,
+              38.927702
+            ],
+            [
+              -77.034455,
+              38.927702
+            ],
+            [
+              -77.034455,
+              38.927718
+            ],
+            [
+              -77.03432,
+              38.927718
+            ],
+            [
+              -77.03432,
+              38.927543
+            ],
+            [
+              -77.034619,
+              38.927543
+            ],
+            [
+              -77.034619,
+              38.927606
+            ],
+            [
+              -77.034693,
+              38.927606
+            ],
+            [
+              -77.034693,
+              38.927769
+            ],
+            [
+              -77.034804,
+              38.927769
+            ],
+            [
+              -77.034804,
+              38.927867
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.48,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Existing church (kept, height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.034804,
+              38.927769
+            ],
+            [
+              -77.034693,
+              38.927769
+            ],
+            [
+              -77.034693,
+              38.927606
+            ],
+            [
+              -77.034619,
+              38.927606
+            ],
+            [
+              -77.034619,
+              38.927528
+            ],
+            [
+              -77.034693,
+              38.927528
+            ],
+            [
+              -77.034693,
+              38.927543
+            ],
+            [
+              -77.034804,
+              38.927543
+            ],
+            [
+              -77.034804,
+              38.927769
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.19,
+      "use": "civic",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.034804,
+            38.927867
+          ],
+          [
+            -77.0345,
+            38.927867
+          ],
+          [
+            -77.0345,
+            38.927741
+          ],
+          [
+            -77.034488,
+            38.927741
+          ],
+          [
+            -77.034488,
+            38.927702
+          ],
+          [
+            -77.034455,
+            38.927702
+          ],
+          [
+            -77.034455,
+            38.927718
+          ],
+          [
+            -77.03432,
+            38.927718
+          ],
+          [
+            -77.03432,
+            38.927543
+          ],
+          [
+            -77.034619,
+            38.927543
+          ],
+          [
+            -77.034619,
+            38.927606
+          ],
+          [
+            -77.034693,
+            38.927606
+          ],
+          [
+            -77.034693,
+            38.927769
+          ],
+          [
+            -77.034804,
+            38.927769
+          ],
+          [
+            -77.034804,
+            38.927867
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21474: seven-story addition to a two-story former church, 87 apartments",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21474",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "BZA 21474 architectural plans, proposed site plan (Torti Gallas + Partners)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21474",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Outline traced from the proposed site plan and placed on the lot's center, so check the position. Height 80 ft 4 in from the Office of Planning report. A related map amendment (ZC 24-14) was still pending.",
+  "batch": 4,
+  "groundElevationM": 28.8
+}

@@ -1,0 +1,230 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2021-11-30"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {
+    "developer": "Lincoln Westmoreland Housing"
+  },
+  "id": "2911-rhode-island-ave-ne",
+  "sourceIds": [
+    "B1804510"
+  ],
+  "name": "2911 Rhode Island Ave NE (Brookland, affordable apartments over retail)",
+  "caseNumbers": [
+    "B1804510"
+  ],
+  "address": "2911 Rhode Island Ave NE",
+  "neighborhood": "Brookland",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-11-30",
+      "note": "Building permit B1804510 (new five-story wood building with penthouse over a two-story podium) issued 2021-11-30; the permit record now reads expired. Construction financing (bonds and a trust fund loan) was reported; no report of work found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 101
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story apartment building over retail and garage (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.966661,
+              38.933398
+            ],
+            [
+              -76.966786,
+              38.933338
+            ],
+            [
+              -76.966802,
+              38.933333
+            ],
+            [
+              -76.966827,
+              38.933336
+            ],
+            [
+              -76.966841,
+              38.933345
+            ],
+            [
+              -76.96685,
+              38.933356
+            ],
+            [
+              -76.966851,
+              38.933375
+            ],
+            [
+              -76.967644,
+              38.932994
+            ],
+            [
+              -76.966898,
+              38.932993
+            ],
+            [
+              -76.966869,
+              38.933224
+            ],
+            [
+              -76.966865,
+              38.933236
+            ],
+            [
+              -76.966849,
+              38.93325
+            ],
+            [
+              -76.966834,
+              38.933254
+            ],
+            [
+              -76.966641,
+              38.933255
+            ],
+            [
+              -76.966629,
+              38.933357
+            ],
+            [
+              -76.966661,
+              38.933398
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.966637,
+            38.933449
+          ],
+          [
+            -76.966645,
+            38.933453
+          ],
+          [
+            -76.966653,
+            38.933452
+          ],
+          [
+            -76.966795,
+            38.933384
+          ],
+          [
+            -76.966788,
+            38.93344
+          ],
+          [
+            -76.966794,
+            38.933447
+          ],
+          [
+            -76.966806,
+            38.933447
+          ],
+          [
+            -76.967802,
+            38.932968
+          ],
+          [
+            -76.967807,
+            38.932964
+          ],
+          [
+            -76.967807,
+            38.932957
+          ],
+          [
+            -76.967796,
+            38.932951
+          ],
+          [
+            -76.966853,
+            38.932952
+          ],
+          [
+            -76.966847,
+            38.932959
+          ],
+          [
+            -76.966816,
+            38.933212
+          ],
+          [
+            -76.966602,
+            38.933212
+          ],
+          [
+            -76.966591,
+            38.933219
+          ],
+          [
+            -76.966573,
+            38.933366
+          ],
+          [
+            -76.966637,
+            38.933449
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B1804510, issued 2021-11-30, new five-story wood residential building with penthouse over a two-story podium with retail and parking garage (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/3/query?where=PERMIT_ID%3D%27B1804510%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: New 100-unit affordable housing project planned on Rhode Island Avenue NE",
+      "url": "https://www.bisnow.com/news/washington-dc/affordable-housing/new-100-unit-affordable-housing-project-planned-on-rhode-island-avenue-ne-110179",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "news",
+      "title": "ConnectCRE: DCHFA finances multifamily development with 100 new apartments",
+      "url": "https://www.connectcre.com/stories/dchfa-finances-mf-development-with-100-new-apartments/",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The permit text is ambiguous (five stories with penthouse over a two-story podium), so five stories and 60 ft are estimates. Units: 101 per the permit and city list, 100 in the later financing news. The lot is current lot 4310 0051 (2,558 m2), the nearest to the permit point because lot 0808 no longer exists; the footprint is shrunk to about 1,600 m2 and should be checked. The permit has expired and no construction was reported, so the status stays approved; the city list shows a pipeline project.",
+  "batch": 2,
+  "groundElevationM": 1.6
+}

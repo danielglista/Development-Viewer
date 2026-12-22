@@ -1,0 +1,159 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-05-10"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "608-kennedy-st-nw",
+  "sourceIds": [
+    "B1907133"
+  ],
+  "name": "The Grid on Kennedy (608 Kennedy St NW, Petworth, apartments over retail)",
+  "caseNumbers": [
+    "B1907133"
+  ],
+  "address": "608 Kennedy St NW",
+  "neighborhood": "Petworth",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-05-10",
+      "note": "Building permit B1907133 (four stories plus penthouse, 77 units) issued 2022-05-10; extended since. Set to approved on 2026-12-21: the 2025 aerial photo shows a vacant lot and no work permit was found. The city list says under construction (completion 2026-03). The last permit extension found is from September 2024, so the approval may have lapsed; consider dropping the project."
+    }
+  ],
+  "program": {
+    "residentialUnits": 77
+  },
+  "heightFt": 55,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building with penthouse (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021753,
+              38.955911
+            ],
+            [
+              -77.021293,
+              38.955924
+            ],
+            [
+              -77.021308,
+              38.956263
+            ],
+            [
+              -77.021768,
+              38.95625
+            ],
+            [
+              -77.021753,
+              38.955911
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.021727,
+            38.955877
+          ],
+          [
+            -77.021258,
+            38.95589
+          ],
+          [
+            -77.02125,
+            38.955893
+          ],
+          [
+            -77.021247,
+            38.955899
+          ],
+          [
+            -77.021266,
+            38.956295
+          ],
+          [
+            -77.021276,
+            38.956299
+          ],
+          [
+            -77.021803,
+            38.956284
+          ],
+          [
+            -77.021811,
+            38.956281
+          ],
+          [
+            -77.021814,
+            38.956275
+          ],
+          [
+            -77.021797,
+            38.955896
+          ],
+          [
+            -77.021772,
+            38.955876
+          ],
+          [
+            -77.021727,
+            38.955877
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B1907133, issued 2022-05-10, new four-story plus penthouse building, ground-floor retail and 77 apartments over two below-grade levels (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B1907133%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: The Grid on Kennedy, 608 Kennedy St. NW, 77 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC permit B1907133-EXT-4: last extension of the new-building permit found, 2024-09 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B1907133-EXT-4%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The 55 ft height is an estimate for four floors plus a penthouse. The lot is current lot 3208 0082 (1,983 m2); the footprint is that lot shrunk to about 1,500 m2. Set to approved on 2026-12-21: the 2025 aerial photo shows a vacant lot and no work permit was found. The city list says under construction (completion 2026-03). The last permit extension found is from September 2024, so the approval may have lapsed; consider dropping the project.",
+  "batch": 2,
+  "groundElevationM": 31.3
+}

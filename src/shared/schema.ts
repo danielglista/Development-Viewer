@@ -40,6 +40,8 @@ export const Project = z.object({
   sourceIds: z.array(z.string()).optional(),
   /** Fields the owner has set by hand; automated updates must not change them. */
   ownerSet: z.array(z.string()).optional(),
+  /** Which batch of projects added this one, counting up across all areas (1 is the first tagged batch). The viewer's "Latest batch only" filter shows the highest number. Untagged projects were added before batches were numbered. */
+  batch: z.number().int().positive().optional(),
   /** Written by the automated process and not reviewed yet; the viewer labels it. */
   draft: z.boolean().optional(),
   name: z.string(),

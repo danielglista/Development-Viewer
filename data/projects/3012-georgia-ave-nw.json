@@ -1,0 +1,343 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "3012-georgia-ave-nw",
+  "sourceIds": [
+    "16-11"
+  ],
+  "name": "Bruce Monroe redevelopment, 3012 Georgia Ave NW",
+  "caseNumbers": [
+    "16-11"
+  ],
+  "address": "3012 Georgia Ave NW",
+  "neighborhood": "Park View",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2017-05-05",
+      "note": "Zoning Commission order 16-11 effective"
+    },
+    {
+      "status": "approved",
+      "date": "2021-08-21",
+      "note": "Order on remand effective"
+    }
+  ],
+  "dates": {
+    "approved": "2017-05-05"
+  },
+  "program": {
+    "residentialUnits": 273
+  },
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.023881,
+              38.928509
+            ],
+            [
+              -77.023303,
+              38.928509
+            ],
+            [
+              -77.023303,
+              38.928913
+            ],
+            [
+              -77.023881,
+              38.928913
+            ],
+            [
+              -77.023881,
+              38.928509
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Senior building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024443,
+              38.928662
+            ],
+            [
+              -77.023981,
+              38.928662
+            ],
+            [
+              -77.023981,
+              38.928877
+            ],
+            [
+              -77.024443,
+              38.928877
+            ],
+            [
+              -77.024443,
+              38.928662
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Rowhouses",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024616,
+              38.9285
+            ],
+            [
+              -77.024062,
+              38.9285
+            ],
+            [
+              -77.024062,
+              38.928599
+            ],
+            [
+              -77.024616,
+              38.928599
+            ],
+            [
+              -77.024616,
+              38.9285
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.023892,
+            38.928509
+          ],
+          [
+            -77.023889,
+            38.928503
+          ],
+          [
+            -77.023881,
+            38.9285
+          ],
+          [
+            -77.023303,
+            38.9285
+          ],
+          [
+            -77.023295,
+            38.928503
+          ],
+          [
+            -77.023292,
+            38.928509
+          ],
+          [
+            -77.023293,
+            38.928917
+          ],
+          [
+            -77.023303,
+            38.928922
+          ],
+          [
+            -77.023881,
+            38.928922
+          ],
+          [
+            -77.023889,
+            38.92892
+          ],
+          [
+            -77.023892,
+            38.928913
+          ],
+          [
+            -77.023892,
+            38.928509
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.024455,
+            38.928662
+          ],
+          [
+            -77.024451,
+            38.928655
+          ],
+          [
+            -77.024443,
+            38.928653
+          ],
+          [
+            -77.023975,
+            38.928654
+          ],
+          [
+            -77.02397,
+            38.928662
+          ],
+          [
+            -77.02397,
+            38.928881
+          ],
+          [
+            -77.023981,
+            38.928886
+          ],
+          [
+            -77.024449,
+            38.928885
+          ],
+          [
+            -77.024455,
+            38.928877
+          ],
+          [
+            -77.024455,
+            38.928662
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.024628,
+            38.9285
+          ],
+          [
+            -77.024624,
+            38.928494
+          ],
+          [
+            -77.024616,
+            38.928491
+          ],
+          [
+            -77.02406,
+            38.928491
+          ],
+          [
+            -77.024052,
+            38.928495
+          ],
+          [
+            -77.02405,
+            38.9285
+          ],
+          [
+            -77.024051,
+            38.928601
+          ],
+          [
+            -77.024055,
+            38.928606
+          ],
+          [
+            -77.024062,
+            38.928608
+          ],
+          [
+            -77.024618,
+            38.928608
+          ],
+          [
+            -77.024624,
+            38.928605
+          ],
+          [
+            -77.024628,
+            38.928599
+          ],
+          [
+            -77.024628,
+            38.9285
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 16-11: approved planned development",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-11",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "status",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Still a park. The approval runs six years from the order, so it may need extending. Building positions are estimates.",
+  "batch": 6,
+  "structures": [
+    {
+      "name": "Apartment building",
+      "heightFt": 90,
+      "stories": 8
+    },
+    {
+      "name": "Senior building",
+      "heightFt": 60,
+      "stories": 5
+    },
+    {
+      "name": "Rowhouses",
+      "heightFt": 35,
+      "stories": 3
+    }
+  ],
+  "groundElevationM": 25.3
+}

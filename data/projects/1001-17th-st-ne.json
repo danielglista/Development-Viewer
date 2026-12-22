@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-03-05"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1001-17th-st-ne",
+  "sourceIds": [
+    "B2300297"
+  ],
+  "name": "1001 17th St NE (Trinidad, 31 apartments)",
+  "caseNumbers": [
+    "B2300297"
+  ],
+  "address": "1001 17th St NE",
+  "neighborhood": "Trinidad",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-03-05",
+      "note": "Permit B2300297 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025",
+      "note": "Wood framing visible on the 2025 aerial photo"
+    }
+  ],
+  "program": {
+    "residentialUnits": 31
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.978586,
+              38.902618
+            ],
+            [
+              -76.978586,
+              38.902804
+            ],
+            [
+              -76.978855,
+              38.902804
+            ],
+            [
+              -76.978855,
+              38.902619
+            ],
+            [
+              -76.978586,
+              38.902618
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.978554,
+            38.902585
+          ],
+          [
+            -76.978546,
+            38.902587
+          ],
+          [
+            -76.978543,
+            38.902594
+          ],
+          [
+            -76.978542,
+            38.902829
+          ],
+          [
+            -76.978546,
+            38.902835
+          ],
+          [
+            -76.978554,
+            38.902838
+          ],
+          [
+            -76.978886,
+            38.902838
+          ],
+          [
+            -76.978896,
+            38.902834
+          ],
+          [
+            -76.978898,
+            38.902594
+          ],
+          [
+            -76.978894,
+            38.902588
+          ],
+          [
+            -76.978886,
+            38.902585
+          ],
+          [
+            -76.978554,
+            38.902585
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2300297: new four-story, 31-unit residential building, issued 2024-03-05 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2300297%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. May be finished by now. Height is an estimate; footprint is the current lot shrunk (the lot on the permit no longer exists).",
+  "batch": 3,
+  "groundElevationM": -0.8
+}

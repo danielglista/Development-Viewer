@@ -1,0 +1,164 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-08-07"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1341-pennsylvania-ave-se",
+  "sourceIds": [
+    "21372",
+    "B2109090"
+  ],
+  "name": "1341 Pennsylvania Ave SE (nine apartments)",
+  "caseNumbers": [
+    "BZA 21372",
+    "B2109090"
+  ],
+  "address": "1341 Pennsylvania Ave SE",
+  "neighborhood": "Capitol Hill",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-08-07",
+      "note": "BZA 21372: four-story, nine-unit building"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-03-01",
+      "note": "Construction visible in the 2025 aerial photo, after raze permit R2200080 (date approximate)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 9
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building with penthouse (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.987543,
+              38.880522
+            ],
+            [
+              -76.987472,
+              38.880522
+            ],
+            [
+              -76.987286,
+              38.880798
+            ],
+            [
+              -76.987342,
+              38.880821
+            ],
+            [
+              -76.987543,
+              38.880522
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.987411,
+            38.880587
+          ],
+          [
+            -76.987271,
+            38.880795
+          ],
+          [
+            -76.987271,
+            38.880802
+          ],
+          [
+            -76.987274,
+            38.880806
+          ],
+          [
+            -76.987341,
+            38.880833
+          ],
+          [
+            -76.987347,
+            38.880833
+          ],
+          [
+            -76.987354,
+            38.880829
+          ],
+          [
+            -76.987573,
+            38.880504
+          ],
+          [
+            -76.987569,
+            38.880389
+          ],
+          [
+            -76.987565,
+            38.880382
+          ],
+          [
+            -76.987557,
+            38.88038
+          ],
+          [
+            -76.987547,
+            38.880385
+          ],
+          [
+            -76.987411,
+            38.880587
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21372: construct an attached four-story, nine-unit apartment house",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21372",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2109090: nine-unit apartment building on four floors plus penthouse (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2109090%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but four stories. The permit reads completed although work shows in the photo; check the status. Height is an estimate.",
+  "batch": 4,
+  "groundElevationM": -11.4
+}

@@ -1,0 +1,127 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-02-25"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {
+    "architect": "Emotive Architecture",
+    "developer": "Hampton East Owner, LLC"
+  },
+  "id": "4730-benning-rd-se",
+  "sourceIds": [
+    "21377"
+  ],
+  "name": "4730 Benning Rd SE (Hampton East phase 2, 28 apartments)",
+  "caseNumbers": [
+    "BZA 21377"
+  ],
+  "address": "4730 Benning Rd SE",
+  "neighborhood": "Benning Ridge",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-02-25",
+      "note": "BZA 21377 decision and order"
+    }
+  ],
+  "program": {
+    "residentialUnits": 28
+  },
+  "heightFt": 38,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Three-story apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.933268,
+              38.883161
+            ],
+            [
+              -76.932755,
+              38.883392
+            ],
+            [
+              -76.932852,
+              38.883523
+            ],
+            [
+              -76.933365,
+              38.883292
+            ],
+            [
+              -76.933268,
+              38.883161
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 11.58,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.93327,
+            38.883149
+          ],
+          [
+            -76.93274,
+            38.883387
+          ],
+          [
+            -76.93285,
+            38.883535
+          ],
+          [
+            -76.93338,
+            38.883297
+          ],
+          [
+            -76.93327,
+            38.883149
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21377: new three-story, 28-unit apartment house",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21377",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "BZA 21377 updated architectural plans (schematic site plan, Emotive Architecture)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21377",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Size (168 by 55 ft) is from the site plan; the position and bearing were judged by eye from it, so check them. Height is an estimate for three floors and a penthouse.",
+  "batch": 4,
+  "groundElevationM": 12.2
+}

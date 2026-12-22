@@ -1,0 +1,167 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-12-21"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "5433-georgia-ave-nw",
+  "sourceIds": [
+    "20823",
+    "B2403601"
+  ],
+  "name": "5433 Georgia Ave NW (Brightwood, apartments over retail)",
+  "caseNumbers": [
+    "BZA 20823",
+    "B2403601"
+  ],
+  "address": "5433 Georgia Ave NW",
+  "neighborhood": "Brightwood",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-21",
+      "note": "BZA 20823 summary order; permit B2403601 issued 2025-01-08"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-06-05",
+      "note": "Sheeting and shoring permit SH2500029 (filed as 5427 Georgia Ave NW)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 22
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building (50 ft zone limit)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027596,
+              38.955967
+            ],
+            [
+              -77.027524,
+              38.955973
+            ],
+            [
+              -77.027601,
+              38.956098
+            ],
+            [
+              -77.027824,
+              38.956092
+            ],
+            [
+              -77.027805,
+              38.95595
+            ],
+            [
+              -77.027596,
+              38.955967
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.027593,
+            38.955944
+          ],
+          [
+            -77.027494,
+            38.955952
+          ],
+          [
+            -77.027486,
+            38.955955
+          ],
+          [
+            -77.027484,
+            38.95596
+          ],
+          [
+            -77.027582,
+            38.95612
+          ],
+          [
+            -77.02759,
+            38.956122
+          ],
+          [
+            -77.027846,
+            38.956115
+          ],
+          [
+            -77.027855,
+            38.95611
+          ],
+          [
+            -77.027857,
+            38.956105
+          ],
+          [
+            -77.027833,
+            38.955933
+          ],
+          [
+            -77.027829,
+            38.955927
+          ],
+          [
+            -77.027821,
+            38.955925
+          ],
+          [
+            -77.027593,
+            38.955944
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20823: summary order (raze and build a four-story, 22-unit mixed-use building, 5427 Georgia Ave NW)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20823",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2403601: new 21-unit residential building with ground-floor retail and office, issued 2025-01-08 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2403601%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The order says 22 units, the permit 21. Height follows the zone limit in the Office of Planning report. The footprint is lot 2996 0063 shrunk. The shoring permit is newer than the 2025 aerial photo, so work has not been seen.",
+  "batch": 3,
+  "groundElevationM": 37.5
+}

@@ -1,0 +1,152 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-02-25"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2739-martin-luther-king-jr-ave-se",
+  "sourceIds": [
+    "B2408169"
+  ],
+  "name": "2739 Martin Luther King Jr Ave SE (22 apartments)",
+  "caseNumbers": [
+    "B2408169"
+  ],
+  "address": "2739 Martin Luther King Jr Ave SE",
+  "neighborhood": "Congress Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-02-25",
+      "note": "Permit B2408169 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 22
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.996251,
+              38.847076
+            ],
+            [
+              -76.996684,
+              38.847127
+            ],
+            [
+              -76.996716,
+              38.847065
+            ],
+            [
+              -76.996269,
+              38.847012
+            ],
+            [
+              -76.996251,
+              38.847076
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.996228,
+            38.847081
+          ],
+          [
+            -76.99623,
+            38.847088
+          ],
+          [
+            -76.996237,
+            38.847091
+          ],
+          [
+            -76.996691,
+            38.847144
+          ],
+          [
+            -76.996701,
+            38.847139
+          ],
+          [
+            -76.996742,
+            38.847058
+          ],
+          [
+            -76.99674,
+            38.847053
+          ],
+          [
+            -76.996732,
+            38.847049
+          ],
+          [
+            -76.996261,
+            38.846994
+          ],
+          [
+            -76.996253,
+            38.846997
+          ],
+          [
+            -76.99625,
+            38.847001
+          ],
+          [
+            -76.996228,
+            38.847081
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408169: one-story commercial building to a four-story, 22-unit apartment building, issued 2025-02-25 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2408169%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 2739 Martin Luther King Jr. Avenue SE, 22 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The permit calls it a conversion of a one-story shop; it is modeled as a new building because almost all of it is new. No sign of work found. Footprint is the lot shrunk.",
+  "batch": 3,
+  "groundElevationM": 21.2
+}

@@ -1,0 +1,295 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2020-11-19"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1333-m-st-se",
+  "sourceIds": [
+    "20-06"
+  ],
+  "name": "1333 M St SE (three residential buildings by the Anacostia)",
+  "caseNumbers": [
+    "ZC 20-06",
+    "ZC 20-06A",
+    "ZC 20-06B",
+    "ZC 20-06C",
+    "ZC 20-06D",
+    "ZC 20-06E"
+  ],
+  "address": "1333 M St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2020-11-19",
+      "note": "ZC 20-06 approval; later second-stage and extension cases, the latest acted on in 2026"
+    }
+  ],
+  "program": {
+    "residentialUnits": 900
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "structures": [
+    {
+      "name": "East Tower (phase 1)",
+      "heightFt": 130,
+      "stories": 13
+    },
+    {
+      "name": "West Tower (phase 2)",
+      "heightFt": 130,
+      "stories": 13
+    },
+    {
+      "name": "Building 2 (phase 3)",
+      "heightFt": 87.5,
+      "stories": 8
+    }
+  ],
+  "masses": [
+    {
+      "name": "East Tower, 130 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.986438,
+              38.875701
+            ],
+            [
+              -76.986431,
+              38.875705
+            ],
+            [
+              -76.98643,
+              38.875726
+            ],
+            [
+              -76.986414,
+              38.875755
+            ],
+            [
+              -76.986386,
+              38.875777
+            ],
+            [
+              -76.985866,
+              38.876042
+            ],
+            [
+              -76.985866,
+              38.876331
+            ],
+            [
+              -76.986438,
+              38.876331
+            ],
+            [
+              -76.986438,
+              38.875701
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "West Tower, 130 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.987262,
+              38.876051
+            ],
+            [
+              -76.987201,
+              38.876034
+            ],
+            [
+              -76.987191,
+              38.876055
+            ],
+            [
+              -76.987181,
+              38.876069
+            ],
+            [
+              -76.987156,
+              38.87608
+            ],
+            [
+              -76.987136,
+              38.876081
+            ],
+            [
+              -76.986686,
+              38.875955
+            ],
+            [
+              -76.986686,
+              38.87637
+            ],
+            [
+              -76.987262,
+              38.87637
+            ],
+            [
+              -76.987262,
+              38.876051
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Building 2, 87.5 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.987849,
+              38.876362
+            ],
+            [
+              -76.987853,
+              38.876343
+            ],
+            [
+              -76.9879,
+              38.876239
+            ],
+            [
+              -76.987438,
+              38.87611
+            ],
+            [
+              -76.987438,
+              38.876362
+            ],
+            [
+              -76.987849,
+              38.876362
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 26.67,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.985412,
+            38.876131
+          ],
+          [
+            -76.984863,
+            38.876409
+          ],
+          [
+            -76.988086,
+            38.87641
+          ],
+          [
+            -76.98791,
+            38.876359
+          ],
+          [
+            -76.987978,
+            38.87621
+          ],
+          [
+            -76.987171,
+            38.875983
+          ],
+          [
+            -76.987144,
+            38.876042
+          ],
+          [
+            -76.986542,
+            38.875873
+          ],
+          [
+            -76.986637,
+            38.875666
+          ],
+          [
+            -76.986637,
+            38.875556
+          ],
+          [
+            -76.986608,
+            38.875522
+          ],
+          [
+            -76.986268,
+            38.875694
+          ],
+          [
+            -76.986331,
+            38.875712
+          ],
+          [
+            -76.985686,
+            38.87604
+          ],
+          [
+            -76.985412,
+            38.876131
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-06: Z.C. Order 20-06 (about 900 units; two 130 ft towers and an 87.5 ft building)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-06",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning map: PUD outline for ZC 20-06",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/63",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No plans read. Story counts are estimates and the order of the buildings from west to east is assumed. The city inventory's River's Edge may be the same project.",
+  "batch": 3,
+  "groundElevationM": -26.4
+}

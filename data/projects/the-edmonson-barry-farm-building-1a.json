@@ -1,0 +1,226 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2021-12-16"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "stories",
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "credits": {
+    "developer": "DC Housing Authority and Preservation of Affordable Housing (POAH)"
+  },
+  "id": "the-edmonson-barry-farm-building-1a",
+  "sourceIds": [
+    "20-21",
+    "B2303645"
+  ],
+  "name": "The Edmonson (Barry Farm Building 1A, 1100-1200 Sumner Rd SE, all-affordable)",
+  "caseNumbers": [
+    "ZC 20-21",
+    "B2303645"
+  ],
+  "address": "1100 Sumner Rd SE",
+  "neighborhood": "Barry Farm / Hillsdale",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-12-16",
+      "note": "ZC 20-21 (Barry Farm consolidated PUD) final vote 2021-12-16"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-11-21",
+      "note": "Groundbreaking held with the opening of The Asberry; completion expected end of 2026"
+    }
+  ],
+  "program": {
+    "residentialUnits": 139,
+    "retailSqFt": 20000
+  },
+  "heightFt": 52,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building over garage (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998542,
+              38.861621
+            ],
+            [
+              -76.99853,
+              38.861601
+            ],
+            [
+              -76.998526,
+              38.861583
+            ],
+            [
+              -76.997573,
+              38.860991
+            ],
+            [
+              -76.997428,
+              38.861134
+            ],
+            [
+              -76.997445,
+              38.861158
+            ],
+            [
+              -76.997449,
+              38.861174
+            ],
+            [
+              -76.99745,
+              38.861191
+            ],
+            [
+              -76.997446,
+              38.861207
+            ],
+            [
+              -76.997426,
+              38.861237
+            ],
+            [
+              -76.99735,
+              38.861312
+            ],
+            [
+              -76.998113,
+              38.861786
+            ],
+            [
+              -76.998542,
+              38.861621
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.85,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.998656,
+            38.861578
+          ],
+          [
+            -76.998678,
+            38.861569
+          ],
+          [
+            -76.99868,
+            38.861564
+          ],
+          [
+            -76.998678,
+            38.861558
+          ],
+          [
+            -76.997559,
+            38.860862
+          ],
+          [
+            -76.997547,
+            38.860865
+          ],
+          [
+            -76.997267,
+            38.861141
+          ],
+          [
+            -76.997268,
+            38.86115
+          ],
+          [
+            -76.997324,
+            38.861185
+          ],
+          [
+            -76.997185,
+            38.861325
+          ],
+          [
+            -76.997189,
+            38.861332
+          ],
+          [
+            -76.998082,
+            38.861886
+          ],
+          [
+            -76.99812,
+            38.861888
+          ],
+          [
+            -76.998748,
+            38.861645
+          ],
+          [
+            -76.99875,
+            38.86164
+          ],
+          [
+            -76.998745,
+            38.861634
+          ],
+          [
+            -76.998656,
+            38.861578
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-21: Z.C. Order 20-21 (Barry Farm PUD; the order allows up to 65 ft in the BF-1B zone)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-21",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2303645, issued 2023-09-22, 4-story mixed use, 139 affordable units, 221,240 sf (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2303645%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Mayor Bowser breaks ground on The Asberry; The Edmonson groundbreaking (DC.gov)",
+      "url": "https://mayor.dc.gov/release/mayor-bowser-breaks-ground-asberry-first-site-building-delivered-under-new-communities",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "POAH: Mayor Bowser, DCHA and POAH celebrate ribbon cutting and groundbreaking in Southeast DC",
+      "url": "https://poah.org/news/mayor-bowser-dcha-poah-celebrate-ribbon-cutting-and-groundbreaking-affordable-housing",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Building 1A of the Barry Farm redevelopment, 139 affordable units with 20,000 sf of ground-floor retail. The permit says a 4-story building with a below-grade garage and 221,240 sf in all (the story count is from the permit; the height of 52 ft is an estimate for four stories with a tall ground floor, since the master order was not read for this building). The footprint is lot 5862 0147 shrunk to about 3,900 m2. The city layer lists it as 1100 Sumner Rd and the press as 1200 Sumner Rd; the permit sits on lots 140, 147 and 973 of square 5862, of which only the current lot 0147 was used. It may be the same project as the permit address 1130 Sumner Rd SE.",
+  "groundElevationM": -23.8
+}

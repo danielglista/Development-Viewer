@@ -1,0 +1,230 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-12-19"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "martins-view-4337-mlk-ave-sw",
+  "sourceIds": [
+    "23-29"
+  ],
+  "name": "Martin's View (4337 Martin Luther King Jr Ave SW, four buildings)",
+  "caseNumbers": [
+    "ZC 23-29"
+  ],
+  "address": "4337 Martin Luther King Jr Ave SW",
+  "neighborhood": "Bellevue",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-12-19",
+      "note": "ZC 23-29 final action"
+    }
+  ],
+  "program": {
+    "residentialUnits": 821
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Building 1, five stories, 60 ft (position assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013946,
+              38.827313
+            ],
+            [
+              -77.013946,
+              38.827114
+            ],
+            [
+              -77.012863,
+              38.827114
+            ],
+            [
+              -77.012863,
+              38.827393
+            ],
+            [
+              -77.013946,
+              38.827313
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Building 2, five stories, 60 ft (position assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013942,
+              38.826889
+            ],
+            [
+              -77.013941,
+              38.826648
+            ],
+            [
+              -77.012867,
+              38.826648
+            ],
+            [
+              -77.012867,
+              38.826889
+            ],
+            [
+              -77.013942,
+              38.826889
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Building 3, five stories, 60 ft (position assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013941,
+              38.826401
+            ],
+            [
+              -77.013941,
+              38.826159
+            ],
+            [
+              -77.012867,
+              38.826159
+            ],
+            [
+              -77.012867,
+              38.826401
+            ],
+            [
+              -77.013941,
+              38.826401
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Building 4, five stories, 60 ft (position assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013949,
+              38.8259
+            ],
+            [
+              -77.013948,
+              38.825648
+            ],
+            [
+              -77.012853,
+              38.825676
+            ],
+            [
+              -77.012859,
+              38.8259
+            ],
+            [
+              -77.013949,
+              38.8259
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.012773,
+            38.825617
+          ],
+          [
+            -77.012781,
+            38.825845
+          ],
+          [
+            -77.012782,
+            38.827463
+          ],
+          [
+            -77.014028,
+            38.827371
+          ],
+          [
+            -77.014027,
+            38.825585
+          ],
+          [
+            -77.012773,
+            38.825617
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 23-29: Z.C. Order 23-29 (821 units in four five-story buildings, 60 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-29",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Martin's View PUD, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Replaces four two- to three-story apartment buildings (156 units) in phases. No plans read: the four footprints are equal slices of the site, about 2,500 m2 each, sized from the floor area.",
+  "batch": 3,
+  "groundElevationM": 17.8
+}

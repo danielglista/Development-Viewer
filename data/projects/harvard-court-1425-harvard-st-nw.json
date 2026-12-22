@@ -1,0 +1,215 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-10-07"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "credits": {
+    "developer": "The NHP Foundation, Change All Souls Housing Corp. and the Columbia Heights Village Tenants Association",
+    "architect": "Shalom Baranes Associates"
+  },
+  "id": "harvard-court-1425-harvard-st-nw",
+  "sourceIds": [
+    "B2400700"
+  ],
+  "name": "Harvard Court (1425 Harvard St NW, Columbia Heights Village expansion, all-affordable)",
+  "caseNumbers": [
+    "B2400700"
+  ],
+  "address": "1425 Harvard St NW",
+  "neighborhood": "Columbia Heights",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-10-07",
+      "note": "Permit B2400700 issued 2024-10-07"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-10-29",
+      "note": "Groundbreaking announced by the NHP Foundation; financing closed July 2025; completion targeted 2027"
+    }
+  ],
+  "program": {
+    "residentialUnits": 108
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story apartment building on former parking lot (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.033266,
+              38.926879
+            ],
+            [
+              -77.033792,
+              38.926846
+            ],
+            [
+              -77.033768,
+              38.926607
+            ],
+            [
+              -77.03303,
+              38.926652
+            ],
+            [
+              -77.033032,
+              38.926672
+            ],
+            [
+              -77.033107,
+              38.926668
+            ],
+            [
+              -77.033146,
+              38.926671
+            ],
+            [
+              -77.033181,
+              38.926686
+            ],
+            [
+              -77.033233,
+              38.92672
+            ],
+            [
+              -77.033251,
+              38.926747
+            ],
+            [
+              -77.033254,
+              38.926763
+            ],
+            [
+              -77.033266,
+              38.926879
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.38,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.033161,
+            38.926964
+          ],
+          [
+            -77.033165,
+            38.92697
+          ],
+          [
+            -77.033174,
+            38.926972
+          ],
+          [
+            -77.033909,
+            38.926926
+          ],
+          [
+            -77.033913,
+            38.926918
+          ],
+          [
+            -77.033872,
+            38.926518
+          ],
+          [
+            -77.03386,
+            38.926513
+          ],
+          [
+            -77.032914,
+            38.926573
+          ],
+          [
+            -77.03291,
+            38.92658
+          ],
+          [
+            -77.032929,
+            38.926761
+          ],
+          [
+            -77.03294,
+            38.926766
+          ],
+          [
+            -77.033105,
+            38.926756
+          ],
+          [
+            -77.033107,
+            38.926773
+          ],
+          [
+            -77.03311,
+            38.926778
+          ],
+          [
+            -77.033142,
+            38.926779
+          ],
+          [
+            -77.033161,
+            38.926964
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2400700, issued 2024-10-07, new 108-unit all-affordable residential building with one below-grade level (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2400700%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "The NHP Foundation and partners break ground on Harvard Court (PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/the-nhp-foundation-and-partners-break-ground-on-harvard-court-bringing-108-affordable-units-to-columbia-heights-302597938.html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: 108-unit Columbia Heights project gets financing",
+      "url": "https://www.bisnow.com/news/washington-dc/deal-sheet/108-unit-columbia-heights-project-gets-financing-the-dc-deal-sheet-130394",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "DCHFA press release: Harvard Court Apartments (December 2024)",
+      "url": "https://dchfa.org/wp-content/uploads/2024/12/Harvard-Court-Apts-Press-Release_FINAL.pdf",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Seven-story building (press) with 108 units (permit and press) over an underground garage of 85 spaces, built on the surface parking lot of Columbia Heights Village. No zoning case or drawings were found, so the 80 ft height is an estimate for seven residential floors. The footprint is current lot 2670 0099 (34,159 sf, the lot nearest the permit point and probably the parking lot) shrunk to about 1,300 m2; check the location first. The city list says it may be the same project as \"Harvard Court Apartments - Columbia Heights Village Expansion\", which this is. The demolition area is the lot, which holds no buildings of interest (a parking lot).",
+  "groundElevationM": 28.2
+}

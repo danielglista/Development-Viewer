@@ -1,0 +1,138 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-02-04"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1920-benning-rd-ne",
+  "sourceIds": [
+    "B2507757"
+  ],
+  "name": "1920 Benning Rd NE (8 condominiums)",
+  "caseNumbers": [
+    "B2507757"
+  ],
+  "address": "1920 Benning Rd NE",
+  "neighborhood": "Kingman Park",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-02-04",
+      "note": "Building permit B2507757 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 8
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "5-story building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.975269,
+              38.899096
+            ],
+            [
+              -76.975374,
+              38.899106
+            ],
+            [
+              -76.975436,
+              38.89889
+            ],
+            [
+              -76.975333,
+              38.898872
+            ],
+            [
+              -76.975269,
+              38.899096
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.975253,
+            38.899096
+          ],
+          [
+            -76.975255,
+            38.899103
+          ],
+          [
+            -76.975263,
+            38.899107
+          ],
+          [
+            -76.975375,
+            38.899118
+          ],
+          [
+            -76.975386,
+            38.899114
+          ],
+          [
+            -76.975451,
+            38.89889
+          ],
+          [
+            -76.975448,
+            38.898882
+          ],
+          [
+            -76.975333,
+            38.89886
+          ],
+          [
+            -76.975321,
+            38.898864
+          ],
+          [
+            -76.975253,
+            38.899096
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2507757: five-story building with 8 condominiums (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2507757%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under 20 units but five stories. Lot picked by position.",
+  "batch": 5,
+  "groundElevationM": -16.1
+}

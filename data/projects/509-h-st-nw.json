@@ -1,0 +1,201 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-05-09"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "509-h-st-nw",
+  "sourceIds": [
+    "20974",
+    "20974B"
+  ],
+  "name": "503-517 H St NW (Chinatown, extended-stay hotel behind historic fronts)",
+  "caseNumbers": [
+    "BZA 20974",
+    "BZA 20974A",
+    "BZA 20974B"
+  ],
+  "address": "509 H St NW",
+  "neighborhood": "Chinatown",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-05-09",
+      "note": "BZA 20974 order: nine-story addition with about 85 lodging units"
+    },
+    {
+      "status": "approved",
+      "date": "2026-09-09",
+      "note": "BZA 20974B order: tenth story added, about 154 lodging units (20974A had extended the approval)"
+    }
+  ],
+  "program": {
+    "hotelRooms": 154
+  },
+  "heightFt": 110,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Retained historic fronts (height and depth estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019602,
+              38.899984
+            ],
+            [
+              -77.019602,
+              38.89994
+            ],
+            [
+              -77.019141,
+              38.89994
+            ],
+            [
+              -77.019141,
+              38.899984
+            ],
+            [
+              -77.019602,
+              38.899984
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Ten-story hotel behind, 110 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019602,
+              38.900112
+            ],
+            [
+              -77.019602,
+              38.899984
+            ],
+            [
+              -77.019141,
+              38.899984
+            ],
+            [
+              -77.019141,
+              38.900159
+            ],
+            [
+              -77.019551,
+              38.900159
+            ],
+            [
+              -77.019551,
+              38.900112
+            ],
+            [
+              -77.019602,
+              38.900112
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.019602,
+            38.900117
+          ],
+          [
+            -77.019608,
+            38.900112
+          ],
+          [
+            -77.019608,
+            38.899984
+          ],
+          [
+            -77.019604,
+            38.899979
+          ],
+          [
+            -77.019141,
+            38.899979
+          ],
+          [
+            -77.019135,
+            38.899983
+          ],
+          [
+            -77.019135,
+            38.900159
+          ],
+          [
+            -77.019138,
+            38.900164
+          ],
+          [
+            -77.019552,
+            38.900164
+          ],
+          [
+            -77.019557,
+            38.900159
+          ],
+          [
+            -77.019557,
+            38.900117
+          ],
+          [
+            -77.019602,
+            38.900117
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20974B: summary order and Office of Planning report (10 stories, 110 ft, about 154 lodging units)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20974B",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "BZA 20974: summary order (the earlier nine-story, 85-unit approval, 99 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20974",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Parts of the existing three- and four-story buildings are kept at the front. Their depth (a fifth of the lot) and 45 ft height are assumptions, and the upper setbacks are not shown. A January 2025 permit covered interior removal only; no other work found.",
+  "batch": 3,
+  "groundElevationM": -18.7
+}

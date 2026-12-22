@@ -1,0 +1,191 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2021-06-24"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "status",
+      "program"
+    ]
+  },
+  "credits": {
+    "developer": "High Street District Development (Trammell Crow)"
+  },
+  "id": "7th-and-p-st-nw",
+  "sourceIds": [
+    "20-27"
+  ],
+  "name": "7th and P Streets NW (Shaw, apartments over retail)",
+  "caseNumbers": [
+    "ZC 20-27",
+    "ZC 20-27A",
+    "ZC 20-27B"
+  ],
+  "address": "631 P St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-06-24",
+      "note": "ZC 20-27 consolidated PUD and map amendment MU-4 to MU-6, final action 2021-06-24; later extended (20-27A, 20-27B, approved 2026-10-08). No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 223,
+    "retailSqFt": 7442
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Nine-story apartment building over retail",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021397,
+              38.910067
+            ],
+            [
+              -77.021751,
+              38.910067
+            ],
+            [
+              -77.021751,
+              38.909787
+            ],
+            [
+              -77.021028,
+              38.909787
+            ],
+            [
+              -77.021028,
+              38.910039
+            ],
+            [
+              -77.02138,
+              38.910039
+            ],
+            [
+              -77.021389,
+              38.910042
+            ],
+            [
+              -77.021395,
+              38.910047
+            ],
+            [
+              -77.021397,
+              38.910067
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.021369,
+            38.910079
+          ],
+          [
+            -77.021372,
+            38.910086
+          ],
+          [
+            -77.02138,
+            38.910088
+          ],
+          [
+            -77.021767,
+            38.910088
+          ],
+          [
+            -77.021775,
+            38.910086
+          ],
+          [
+            -77.021779,
+            38.910079
+          ],
+          [
+            -77.021777,
+            38.909769
+          ],
+          [
+            -77.021767,
+            38.909766
+          ],
+          [
+            -77.021011,
+            38.909766
+          ],
+          [
+            -77.021002,
+            38.90977
+          ],
+          [
+            -77.021,
+            38.910052
+          ],
+          [
+            -77.021003,
+            38.910058
+          ],
+          [
+            -77.021011,
+            38.910061
+          ],
+          [
+            -77.021369,
+            38.910061
+          ],
+          [
+            -77.021369,
+            38.910079
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-27: Z.C. Order 20-27 (nine stories, 90 ft, about 223 units, 163,595 sf, 7,442 sf retail; lot 22,824 sf)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-27",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 7th and P Streets (rental apartments, 230 units in press)",
+      "url": "https://dc.urbanturf.com/pipeline/958/7th_and_P_Streets",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: Trammell Crow files plans for 230-unit development in Shaw",
+      "url": "https://www.bisnow.com/news/washington-dc/mixed-use/trammell-crow-files-plans-for-230-unit-development-in-shaw-106615",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Approved nine-story building on the surface lot and one-story shops at 7th and P Streets. The order says about 223 units and 90 ft; the first filing and the press say 230 units and the city list 230. The order's lot (22,824 sf) is now the single lot 0445 0222; the footprint is that lot shrunk to about 1,850 m2 (lot occupancy 89% on the first floor, 86% above), not the plan outline. No permit or construction news found; press lists it as planned.",
+  "groundElevationM": -5.6
+}

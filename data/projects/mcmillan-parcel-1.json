@@ -1,0 +1,164 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "mcmillan-parcel-1",
+  "sourceIds": [
+    "13-14",
+    "13-14F"
+  ],
+  "name": "McMillan Parcel 1 healthcare and office",
+  "caseNumbers": [
+    "13-14",
+    "13-14F"
+  ],
+  "address": "Michigan Ave NW at McMillan",
+  "neighborhood": "McMillan",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2014-12-02",
+      "note": "Zoning Commission order (ZC 13-14) effective"
+    }
+  ],
+  "dates": {
+    "approved": "2014-12-02"
+  },
+  "program": {
+    "officeSqFt": 875000
+  },
+  "heightFt": 113,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Healthcare and office building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009662,
+              38.92575
+            ],
+            [
+              -77.009492,
+              38.92575
+            ],
+            [
+              -77.009492,
+              38.926312
+            ],
+            [
+              -77.011768,
+              38.926008
+            ],
+            [
+              -77.011768,
+              38.925747
+            ],
+            [
+              -77.009662,
+              38.92575
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 34.44,
+      "use": "office",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.009662,
+            38.925741
+          ],
+          [
+            -77.009492,
+            38.925741
+          ],
+          [
+            -77.009484,
+            38.925744
+          ],
+          [
+            -77.009481,
+            38.925748
+          ],
+          [
+            -77.009481,
+            38.926312
+          ],
+          [
+            -77.009488,
+            38.92632
+          ],
+          [
+            -77.01177,
+            38.926016
+          ],
+          [
+            -77.011776,
+            38.926014
+          ],
+          [
+            -77.01178,
+            38.926008
+          ],
+          [
+            -77.01178,
+            38.925747
+          ],
+          [
+            -77.011778,
+            38.925742
+          ],
+          [
+            -77.01177,
+            38.925739
+          ],
+          [
+            -77.009662,
+            38.925741
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 13-14: McMillan planned development",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 13-14F: pending modification",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14F",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "program.officeSqFt",
+      "status",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Vacant, with stormwater ponds. A modification (13-14F) was pending and could change the design. Stories and footprint are estimates.",
+  "batch": 6,
+  "groundElevationM": 20.3
+}

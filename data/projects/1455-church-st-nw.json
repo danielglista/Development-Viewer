@@ -1,0 +1,149 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-10-17"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1455-church-st-nw",
+  "sourceIds": [
+    "B2303630"
+  ],
+  "name": "1455 Church St NW (Logan Circle, 65 apartments)",
+  "caseNumbers": [
+    "B2303630"
+  ],
+  "address": "1455 Church St NW",
+  "neighborhood": "Logan Circle",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-10-17",
+      "note": "Permit B2303630 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-02-05",
+      "note": "Tower crane permit TC2500003; excavation on the 2025 aerial photo"
+    }
+  ],
+  "program": {
+    "residentialUnits": 65
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.033687,
+              38.910691
+            ],
+            [
+              -77.034133,
+              38.910691
+            ],
+            [
+              -77.034133,
+              38.910482
+            ],
+            [
+              -77.033686,
+              38.910482
+            ],
+            [
+              -77.033687,
+              38.910691
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.86,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.033651,
+            38.91071
+          ],
+          [
+            -77.033654,
+            38.910717
+          ],
+          [
+            -77.033662,
+            38.910719
+          ],
+          [
+            -77.034164,
+            38.910718
+          ],
+          [
+            -77.034169,
+            38.91071
+          ],
+          [
+            -77.034168,
+            38.91046
+          ],
+          [
+            -77.034158,
+            38.910454
+          ],
+          [
+            -77.033656,
+            38.910456
+          ],
+          [
+            -77.033651,
+            38.910463
+          ],
+          [
+            -77.033651,
+            38.91071
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2303630: new seven-story, 65-unit building keeping parts of three historic structures, issued 2024-10-17 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2303630%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1455-1469 Church Street NW, 65 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Parts of three historic buildings are kept; they are not shown separately. Height is an estimate for seven floors. Footprint is one lot shrunk.",
+  "batch": 3,
+  "groundElevationM": -5.1
+}

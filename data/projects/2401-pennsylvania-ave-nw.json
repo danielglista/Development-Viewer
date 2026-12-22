@@ -1,0 +1,298 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "2401-pennsylvania-ave-nw",
+  "sourceIds": [
+    "B2601741",
+    "88-02A"
+  ],
+  "name": "2401 Pennsylvania Ave NW office-to-residential",
+  "caseNumbers": [
+    "B2601741",
+    "88-02A"
+  ],
+  "address": "2401 Pennsylvania Ave NW",
+  "neighborhood": "West End",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-04-21",
+      "note": "Building permit B2601741 issued"
+    }
+  ],
+  "dates": {
+    "approved": "2026-04-21"
+  },
+  "program": {},
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Converted building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.052249,
+              38.903473
+            ],
+            [
+              -77.052049,
+              38.903405
+            ],
+            [
+              -77.052036,
+              38.903403
+            ],
+            [
+              -77.052,
+              38.903411
+            ],
+            [
+              -77.051972,
+              38.903412
+            ],
+            [
+              -77.051954,
+              38.903411
+            ],
+            [
+              -77.05192,
+              38.903403
+            ],
+            [
+              -77.0519,
+              38.903394
+            ],
+            [
+              -77.051875,
+              38.903376
+            ],
+            [
+              -77.05186,
+              38.90336
+            ],
+            [
+              -77.051842,
+              38.903333
+            ],
+            [
+              -77.05183,
+              38.903325
+            ],
+            [
+              -77.051631,
+              38.903255
+            ],
+            [
+              -77.051629,
+              38.903262
+            ],
+            [
+              -77.051615,
+              38.903262
+            ],
+            [
+              -77.051595,
+              38.903266
+            ],
+            [
+              -77.051584,
+              38.903275
+            ],
+            [
+              -77.051578,
+              38.903287
+            ],
+            [
+              -77.051568,
+              38.903287
+            ],
+            [
+              -77.051568,
+              38.903613
+            ],
+            [
+              -77.051573,
+              38.903622
+            ],
+            [
+              -77.051584,
+              38.903629
+            ],
+            [
+              -77.052204,
+              38.903629
+            ],
+            [
+              -77.052204,
+              38.903551
+            ],
+            [
+              -77.052249,
+              38.903473
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.05226,
+            38.903477
+          ],
+          [
+            -77.05226,
+            38.90347
+          ],
+          [
+            -77.052254,
+            38.903465
+          ],
+          [
+            -77.052053,
+            38.903396
+          ],
+          [
+            -77.052036,
+            38.903394
+          ],
+          [
+            -77.051997,
+            38.903402
+          ],
+          [
+            -77.051972,
+            38.903403
+          ],
+          [
+            -77.051924,
+            38.903395
+          ],
+          [
+            -77.051907,
+            38.903387
+          ],
+          [
+            -77.051883,
+            38.90337
+          ],
+          [
+            -77.051851,
+            38.903327
+          ],
+          [
+            -77.051836,
+            38.903318
+          ],
+          [
+            -77.051636,
+            38.903247
+          ],
+          [
+            -77.051627,
+            38.903247
+          ],
+          [
+            -77.05162,
+            38.903253
+          ],
+          [
+            -77.05159,
+            38.903258
+          ],
+          [
+            -77.051575,
+            38.903269
+          ],
+          [
+            -77.051569,
+            38.903278
+          ],
+          [
+            -77.051562,
+            38.90328
+          ],
+          [
+            -77.051557,
+            38.903286
+          ],
+          [
+            -77.051557,
+            38.903613
+          ],
+          [
+            -77.051563,
+            38.903627
+          ],
+          [
+            -77.051579,
+            38.903637
+          ],
+          [
+            -77.052206,
+            38.903638
+          ],
+          [
+            -77.052212,
+            38.903636
+          ],
+          [
+            -77.052216,
+            38.903629
+          ],
+          [
+            -77.052216,
+            38.903553
+          ],
+          [
+            -77.05226,
+            38.903477
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2601741: office floors converted to residential (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2601741%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 88-02A: planned development modification",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=88-02A",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "status",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Floors 2 to 4 convert from office to homes. Unit count was not found. Interior demolition was permitted in February 2026 and work may have started. Height and stories are guesses.",
+  "batch": 6,
+  "groundElevationM": -12.2
+}

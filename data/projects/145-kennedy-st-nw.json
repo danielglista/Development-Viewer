@@ -1,0 +1,162 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-07-28"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "dates",
+      "program"
+    ]
+  },
+  "credits": {},
+  "id": "145-kennedy-st-nw",
+  "sourceIds": [
+    "22-14",
+    "B2304686"
+  ],
+  "name": "145 Kennedy St NW (Phi Beta Sigma headquarters site, affordable apartments over office)",
+  "caseNumbers": [
+    "ZC 22-14",
+    "B2304686",
+    "B2506717"
+  ],
+  "address": "145 Kennedy St NW",
+  "neighborhood": "Petworth / Brightwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-07-28",
+      "note": "ZC 22-14 voluntary design review (date taken from the order file, confirm). Permit B2304686 issued 2025-05-23, revised 2025-06-06; PoPville reported the building being turned into apartments in June 2025"
+    }
+  ],
+  "program": {
+    "residentialUnits": 36,
+    "officeSqFt": 5500
+  },
+  "heightFt": 60.25,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story building over garage (penthouse not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.013165,
+              38.956697
+            ],
+            [
+              -77.013165,
+              38.956979
+            ],
+            [
+              -77.013527,
+              38.956979
+            ],
+            [
+              -77.013527,
+              38.956697
+            ],
+            [
+              -77.013165,
+              38.956697
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.36,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.013144,
+            38.956671
+          ],
+          [
+            -77.013136,
+            38.956674
+          ],
+          [
+            -77.013132,
+            38.95668
+          ],
+          [
+            -77.013132,
+            38.956996
+          ],
+          [
+            -77.013136,
+            38.957002
+          ],
+          [
+            -77.013144,
+            38.957005
+          ],
+          [
+            -77.013548,
+            38.957005
+          ],
+          [
+            -77.013558,
+            38.957001
+          ],
+          [
+            -77.01356,
+            38.95668
+          ],
+          [
+            -77.013556,
+            38.956674
+          ],
+          [
+            -77.013548,
+            38.956671
+          ],
+          [
+            -77.013144,
+            38.956671
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-14: Z.C. Order 22-14 (five stories, up to about 60 ft 3 in, about 36 units, 5,500 sf office headquarters)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-14",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2304686, issued 2025-05-23, 5 stories plus penthouse, 36 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2304686%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "PoPville: New apartments coming to Kennedy Street (June 2025)",
+      "url": "https://www.popville.com/2025/06/new-apartments-coming-to-kennedy-street/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. New five-story building with about 36 all-affordable units and 5,500 sf for the fraternity's headquarters. The city list says 61 units; the order and both permits say 36, so 36 is modeled. The lot (13,225 sf) is current lot 3390 0121 and matches the order; the footprint is that lot shrunk to about 980 m2 (the order says FAR 3.0, which is not enough to pin the plan outline). Raze and crane permits exist but no report of work starting was found, so the status stays approved.",
+  "groundElevationM": 32.8
+}

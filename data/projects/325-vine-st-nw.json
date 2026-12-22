@@ -1,0 +1,201 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-06-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM",
+      "status",
+      "program"
+    ]
+  },
+  "credits": {},
+  "id": "325-vine-st-nw",
+  "sourceIds": [
+    "B2204924"
+  ],
+  "name": "325 Vine St NW (Takoma Metro, new building and addition to 300-306 Carroll St NW)",
+  "caseNumbers": [
+    "B2204924"
+  ],
+  "address": "325 Vine St NW",
+  "neighborhood": "Takoma",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-06-27",
+      "note": "Permit B2204924 issued 2023-06-27 after Historic Preservation Review Board and ANC 4B support"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-19",
+      "note": "Sales listings call it under construction with delivery in September 2026; the site-work permits (foundation, shoring) are in the permit feed. Not confirmed by the owner"
+    }
+  ],
+  "program": {
+    "residentialUnits": 172
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "New building behind the Carroll St houses (height and stories are estimates)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.016237,
+              38.974356
+            ],
+            [
+              -77.01638,
+              38.974369
+            ],
+            [
+              -77.016399,
+              38.974379
+            ],
+            [
+              -77.016408,
+              38.974396
+            ],
+            [
+              -77.016336,
+              38.974917
+            ],
+            [
+              -77.016607,
+              38.97494
+            ],
+            [
+              -77.016674,
+              38.974455
+            ],
+            [
+              -77.016611,
+              38.974448
+            ],
+            [
+              -77.016599,
+              38.97444
+            ],
+            [
+              -77.016591,
+              38.974423
+            ],
+            [
+              -77.016643,
+              38.974038
+            ],
+            [
+              -77.016285,
+              38.974008
+            ],
+            [
+              -77.016237,
+              38.974356
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.016237,
+            38.974356
+          ],
+          [
+            -77.01638,
+            38.974369
+          ],
+          [
+            -77.016399,
+            38.974379
+          ],
+          [
+            -77.016408,
+            38.974396
+          ],
+          [
+            -77.016336,
+            38.974917
+          ],
+          [
+            -77.016607,
+            38.97494
+          ],
+          [
+            -77.016674,
+            38.974455
+          ],
+          [
+            -77.016611,
+            38.974448
+          ],
+          [
+            -77.016599,
+            38.97444
+          ],
+          [
+            -77.016591,
+            38.974423
+          ],
+          [
+            -77.016643,
+            38.974038
+          ],
+          [
+            -77.016285,
+            38.974008
+          ],
+          [
+            -77.016237,
+            38.974356
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2204924, issued 2023-06-27, new construction at 325 Vine St and addition to 300 and 306 Carroll St, Takoma Park Historic District (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2204924%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 170-unit development at Takoma Metro poised for key approval",
+      "url": "https://dc.urbanturf.com/articles/blog/170-unit-development-at-takoma-metro-poised-for-key-approval/16771",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "LoopNet listing: 325 Vine St NW, 172 units, under construction",
+      "url": "https://www.loopnet.ca/Listing/325-Vine-St-NW-Washington-DC/38693851/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft, weakest of the batch. There is no zoning case (it is by right in a historic district), so height and shape are estimates: the permit says 4 stories and UrbanTurf says the massing steps down to two stories next to the historic houses, so 55 ft and 5 stories at the tallest point is a guess. Units: 172 (listing and city list; the permit says 159; UrbanTurf 170). The footprint is merged lot 3354 0030 shrunk to about 2,600 m2. The existing Carroll St houses are kept; the demolition area is only the new footprint. Better drawings should be in HPRB case files (not fetched).",
+  "groundElevationM": 53.5
+}

@@ -1,0 +1,214 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-08-18"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.topM",
+      "groundElevationM",
+      "status",
+      "program"
+    ]
+  },
+  "credits": {
+    "developer": "Capstone Development, Quadrangle Development Corp. and Edens (with Howard University)"
+  },
+  "id": "howard-quadrangle-2200-georgia-ave-nw",
+  "sourceIds": [
+    "B2310164"
+  ],
+  "name": "Howard/Quadrangle residential building (2200 block of Georgia Ave NW)",
+  "caseNumbers": [
+    "B2310164"
+  ],
+  "address": "2200 Georgia Ave NW",
+  "neighborhood": "Pleasant Plains / Howard University",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-08-18",
+      "note": "Building permit B2310164 (new 11-story multifamily with ground-floor retail and two levels of garage) issued 2025-08-18. An earlier shoring permit (SH2400002, issued 2024-03-25, now expired) names an 8-story building, so work is not confirmed to have started"
+    }
+  ],
+  "program": {
+    "residentialUnits": 437
+  },
+  "heightFt": 120,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "11-story apartment building on the full block (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02209,
+              38.920179
+            ],
+            [
+              -77.02206,
+              38.920182
+            ],
+            [
+              -77.022165,
+              38.920896
+            ],
+            [
+              -77.023009,
+              38.92082
+            ],
+            [
+              -77.022865,
+              38.919838
+            ],
+            [
+              -77.022864,
+              38.919098
+            ],
+            [
+              -77.022015,
+              38.919099
+            ],
+            [
+              -77.022015,
+              38.919875
+            ],
+            [
+              -77.022045,
+              38.92008
+            ],
+            [
+              -77.022075,
+              38.920077
+            ],
+            [
+              -77.02209,
+              38.920179
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.022077,
+            38.920171
+          ],
+          [
+            -77.022054,
+            38.920174
+          ],
+          [
+            -77.022049,
+            38.920183
+          ],
+          [
+            -77.022153,
+            38.920897
+          ],
+          [
+            -77.022157,
+            38.920903
+          ],
+          [
+            -77.022166,
+            38.920905
+          ],
+          [
+            -77.02301,
+            38.920829
+          ],
+          [
+            -77.023019,
+            38.920825
+          ],
+          [
+            -77.022876,
+            38.919837
+          ],
+          [
+            -77.022876,
+            38.919098
+          ],
+          [
+            -77.022873,
+            38.919092
+          ],
+          [
+            -77.022864,
+            38.919089
+          ],
+          [
+            -77.022015,
+            38.91909
+          ],
+          [
+            -77.022005,
+            38.919094
+          ],
+          [
+            -77.022004,
+            38.919875
+          ],
+          [
+            -77.022034,
+            38.920081
+          ],
+          [
+            -77.022042,
+            38.920088
+          ],
+          [
+            -77.022065,
+            38.920087
+          ],
+          [
+            -77.022077,
+            38.920171
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2310164, issued 2025-08-18, new 11-story high-rise multifamily building with ground-level retail and 2 levels of below-grade parking (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2310164%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: Howard U. picks developers to build major research center, 430 apartments",
+      "url": "https://www.bisnow.com/news/washington-dc/healthcare/howard-university-selects-developers-for-major-mixed-use-project-on-georgia-avenue-109773",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: the 4 developments on the boards around Howard University",
+      "url": "https://dc.urbanturf.com/articles/blog/the_4_developments_on_the_boards_around_howard_university/24196",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft, weakest of the batch. Residential first phase of the Howard University Quadrangle project on the university's Georgia Ave parking lots, next to a planned research and office building. The permit says 11 stories; the Quadrangle site and UrbanTurf say ten stories and about 440 apartments; the city list says 437. No zoning case was found, so 120 ft is an estimate for 11 floors. The footprint is the whole of current lot 2877 1041 (14,402 m2; the permitted lot 1039 was renumbered): the owner, reading the drawing, says the building fills the full block. The demolition area is the same lot, an assumption that only parking is removed. The McDonald's in the project name is a later phase.",
+  "batch": 1,
+  "groundElevationM": 0.1
+}

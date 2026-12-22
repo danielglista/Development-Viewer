@@ -1,0 +1,154 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2021-06-11",
+    "constructionStart": "2021-04-08"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1201-jefferson-st-nw",
+  "sourceIds": [
+    "B2008901"
+  ],
+  "name": "1201 Jefferson St NW (47 apartments)",
+  "caseNumbers": [
+    "B2008901"
+  ],
+  "address": "1201 Jefferson St NW",
+  "neighborhood": "Brightwood",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-06-11",
+      "note": "Building permit B2008901 issued, later extended"
+    },
+    {
+      "status": "under_construction",
+      "date": "2021-04-08",
+      "note": "Sheeting-and-shoring permit SH2100007; the 2025 aerial photo shows an open excavation"
+    }
+  ],
+  "program": {
+    "residentialUnits": 47
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.028322,
+              38.955297
+            ],
+            [
+              -77.028083,
+              38.955297
+            ],
+            [
+              -77.028132,
+              38.955652
+            ],
+            [
+              -77.028369,
+              38.955652
+            ],
+            [
+              -77.028369,
+              38.955297
+            ],
+            [
+              -77.028322,
+              38.955297
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.028322,
+            38.955274
+          ],
+          [
+            -77.028064,
+            38.955274
+          ],
+          [
+            -77.028054,
+            38.955279
+          ],
+          [
+            -77.028105,
+            38.955667
+          ],
+          [
+            -77.02811,
+            38.955673
+          ],
+          [
+            -77.028387,
+            38.955675
+          ],
+          [
+            -77.028397,
+            38.955669
+          ],
+          [
+            -77.028398,
+            38.955281
+          ],
+          [
+            -77.028389,
+            38.955274
+          ],
+          [
+            -77.028322,
+            38.955274
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2008901: new 47-unit apartment building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/3/query?where=PERMIT_ID%3D%27B2008901%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit SH2100007: sheeting and shoring for a four-story apartment building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/3/query?where=PERMIT_ID%3D%27SH2100007%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Work has been slow: permit 2021, still an excavation in spring 2025. Confirm it is active.",
+  "batch": 5,
+  "groundElevationM": 36.8
+}

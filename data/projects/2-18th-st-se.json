@@ -1,0 +1,137 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "2-18th-st-se",
+  "sourceIds": [
+    "25-03"
+  ],
+  "name": "SOME apartments, 2 18th St SE",
+  "caseNumbers": [
+    "25-03"
+  ],
+  "address": "2 18th St SE",
+  "neighborhood": "Hill East",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-02-23",
+      "note": "Zoning Commission vote in ZC 25-03"
+    }
+  ],
+  "dates": {
+    "approved": "2026-02-23"
+  },
+  "program": {
+    "residentialUnits": 61
+  },
+  "heightFt": 46.7,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Rooming house with added fourth floor",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.978528,
+              38.889394
+            ],
+            [
+              -76.978528,
+              38.889583
+            ],
+            [
+              -76.978851,
+              38.889583
+            ],
+            [
+              -76.978852,
+              38.889394
+            ],
+            [
+              -76.978528,
+              38.889394
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.23,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.978528,
+            38.889385
+          ],
+          [
+            -76.97852,
+            38.889388
+          ],
+          [
+            -76.978517,
+            38.889394
+          ],
+          [
+            -76.978517,
+            38.889583
+          ],
+          [
+            -76.978522,
+            38.88959
+          ],
+          [
+            -76.978851,
+            38.889592
+          ],
+          [
+            -76.978862,
+            38.889586
+          ],
+          [
+            -76.978863,
+            38.889394
+          ],
+          [
+            -76.978858,
+            38.889387
+          ],
+          [
+            -76.978528,
+            38.889385
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 25-03: approved conversion and addition",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=25-03",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. Existing three-story rooming house gains a fourth floor; 58 to 64 units in the filings.",
+  "batch": 6,
+  "groundElevationM": -11.6
+}

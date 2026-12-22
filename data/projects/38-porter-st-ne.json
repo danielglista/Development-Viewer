@@ -1,0 +1,173 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2021-11-08",
+    "constructionStart": "2021-11-08"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt",
+      "status"
+    ]
+  },
+  "credits": {},
+  "id": "38-porter-st-ne",
+  "sourceIds": [
+    "B2009077"
+  ],
+  "name": "38 Porter St NE (19 apartments)",
+  "caseNumbers": [
+    "B2009077"
+  ],
+  "address": "38 Porter St NE",
+  "neighborhood": "Eckington",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-11-08",
+      "note": "Building permit B2009077 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2021-11-08",
+      "note": "A partly built structure is visible on the 2025 aerial photo"
+    }
+  ],
+  "program": {
+    "residentialUnits": 19
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four stories over a cellar (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.007773,
+              38.910448
+            ],
+            [
+              -77.007717,
+              38.910448
+            ],
+            [
+              -77.007717,
+              38.910696
+            ],
+            [
+              -77.007759,
+              38.910696
+            ],
+            [
+              -77.00776,
+              38.910687
+            ],
+            [
+              -77.007762,
+              38.910685
+            ],
+            [
+              -77.00783,
+              38.910685
+            ],
+            [
+              -77.00783,
+              38.910448
+            ],
+            [
+              -77.007773,
+              38.910448
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.007775,
+            38.910696
+          ],
+          [
+            -77.007835,
+            38.910696
+          ],
+          [
+            -77.007845,
+            38.910689
+          ],
+          [
+            -77.007845,
+            38.910444
+          ],
+          [
+            -77.007841,
+            38.910439
+          ],
+          [
+            -77.007833,
+            38.910437
+          ],
+          [
+            -77.007709,
+            38.910437
+          ],
+          [
+            -77.007702,
+            38.910446
+          ],
+          [
+            -77.007702,
+            38.9107
+          ],
+          [
+            -77.007711,
+            38.910707
+          ],
+          [
+            -77.007763,
+            38.910707
+          ],
+          [
+            -77.007773,
+            38.910703
+          ],
+          [
+            -77.007775,
+            38.910696
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2009077: 19-unit apartment building, four stories over a cellar with penthouse (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/3/query?where=PERMIT_ID%3D%27B2009077%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under 20 units but four stories. Status rests on the aerial photo.",
+  "batch": 5,
+  "groundElevationM": -10.6
+}

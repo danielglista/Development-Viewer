@@ -1,0 +1,193 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-10-23"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "901-monroe-st-ne",
+  "sourceIds": [
+    "24-15"
+  ],
+  "name": "901 Monroe St NE (Brookland, apartments)",
+  "caseNumbers": [
+    "ZC 24-15"
+  ],
+  "address": "901 Monroe St NE",
+  "neighborhood": "Brookland",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-10-23",
+      "note": "ZC 24-15 consolidated PUD, vote 2025-10-23. No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 233
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story apartment building (75 ft with step-backs; the stories are an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993357,
+              38.931597
+            ],
+            [
+              -76.993105,
+              38.93161
+            ],
+            [
+              -76.99313,
+              38.931945
+            ],
+            [
+              -76.993125,
+              38.931975
+            ],
+            [
+              -76.993106,
+              38.932001
+            ],
+            [
+              -76.993092,
+              38.932011
+            ],
+            [
+              -76.993057,
+              38.932024
+            ],
+            [
+              -76.992785,
+              38.93204
+            ],
+            [
+              -76.992805,
+              38.932297
+            ],
+            [
+              -76.993484,
+              38.932261
+            ],
+            [
+              -76.993433,
+              38.931593
+            ],
+            [
+              -76.993357,
+              38.931597
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.86,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.99335,
+            38.931511
+          ],
+          [
+            -76.992993,
+            38.931531
+          ],
+          [
+            -76.992988,
+            38.931539
+          ],
+          [
+            -76.993019,
+            38.931941
+          ],
+          [
+            -76.99268,
+            38.931959
+          ],
+          [
+            -76.99267,
+            38.931963
+          ],
+          [
+            -76.9927,
+            38.932379
+          ],
+          [
+            -76.992704,
+            38.932386
+          ],
+          [
+            -76.992712,
+            38.932388
+          ],
+          [
+            -76.993589,
+            38.932342
+          ],
+          [
+            -76.993599,
+            38.932338
+          ],
+          [
+            -76.993537,
+            38.931509
+          ],
+          [
+            -76.993534,
+            38.931504
+          ],
+          [
+            -76.993525,
+            38.931502
+          ],
+          [
+            -76.99335,
+            38.931511
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 24-15: Z.C. Order 24-15 (233 units, maximum height 75 ft with step-backs from about 60 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=24-15",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 24-15: Office of Planning report, exhibit 80 (same case)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=24-15",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. The order allows 75 ft with step-backs beginning at about 60 ft; the stories (7) are an estimate. The lot is current lot 3829 0023 (5,570 m2) and the footprint is that lot shrunk to about 3,000 m2, not the plan outline. Both sources are from this zoning case; no press, city list entry or permit was found.",
+  "batch": 2,
+  "groundElevationM": 19.2
+}

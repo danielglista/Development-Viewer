@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-03-26"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "credits": {
+    "developer": "350 Morse CPK Owner C2, LLC"
+  },
+  "id": "union-market-building-c2",
+  "sourceIds": [
+    "15-27G",
+    "15-27H"
+  ],
+  "name": "Union Market Building C2 (about 232 apartments)",
+  "caseNumbers": [
+    "ZC 15-27G",
+    "ZC 15-27H"
+  ],
+  "address": "1275 Union St NE",
+  "neighborhood": "Union Market",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-03-26",
+      "note": "ZC 15-27H: two-year extension; building permit application due by 2028-05-10"
+    }
+  ],
+  "program": {
+    "residentialUnits": 232
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Building C2 (13 stories assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.999853,
+              38.909306
+            ],
+            [
+              -77.000179,
+              38.909444
+            ],
+            [
+              -77.000487,
+              38.909001
+            ],
+            [
+              -77.000162,
+              38.908863
+            ],
+            [
+              -76.999853,
+              38.909306
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.999827,
+            38.909305
+          ],
+          [
+            -76.999826,
+            38.909312
+          ],
+          [
+            -76.999832,
+            38.909317
+          ],
+          [
+            -77.000178,
+            38.909464
+          ],
+          [
+            -77.000189,
+            38.909464
+          ],
+          [
+            -77.000513,
+            38.909002
+          ],
+          [
+            -77.000514,
+            38.908995
+          ],
+          [
+            -77.000508,
+            38.90899
+          ],
+          [
+            -77.000163,
+            38.908843
+          ],
+          [
+            -77.000152,
+            38.908843
+          ],
+          [
+            -76.999827,
+            38.909305
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 15-27G order: Building C2 as housing, 130 ft, about 232 units",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-27G",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 15-27H order: two-year time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-27H",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The footprint is the zoning site outline. The unit count may vary by 10%.",
+  "batch": 5,
+  "groundElevationM": -6.4
+}

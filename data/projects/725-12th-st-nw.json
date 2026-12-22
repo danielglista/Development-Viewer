@@ -1,0 +1,184 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-06-08",
+    "constructionStart": "2025-10-17"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "725-12th-st-nw",
+  "sourceIds": [
+    "B2506715"
+  ],
+  "name": "725 12th St NW (11-story office building)",
+  "caseNumbers": [
+    "B2506715"
+  ],
+  "address": "725 12th St NW",
+  "neighborhood": "Downtown",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-08",
+      "note": "Building permit B2506715 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-10-17",
+      "note": "Support-of-excavation permit SH2500028; demolition permit D2500238; revision SH2600018 in 2026"
+    }
+  ],
+  "program": {},
+  "heightFt": 130,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Eleven-story office building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027644,
+              38.899683
+            ],
+            [
+              -77.02792,
+              38.899683
+            ],
+            [
+              -77.027919,
+              38.898452
+            ],
+            [
+              -77.027239,
+              38.898452
+            ],
+            [
+              -77.027239,
+              38.899196
+            ],
+            [
+              -77.027632,
+              38.899196
+            ],
+            [
+              -77.027642,
+              38.8992
+            ],
+            [
+              -77.027644,
+              38.899683
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "office",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.027621,
+            38.899692
+          ],
+          [
+            -77.027624,
+            38.899699
+          ],
+          [
+            -77.027632,
+            38.899701
+          ],
+          [
+            -77.027931,
+            38.899701
+          ],
+          [
+            -77.027937,
+            38.8997
+          ],
+          [
+            -77.027942,
+            38.899694
+          ],
+          [
+            -77.027942,
+            38.898441
+          ],
+          [
+            -77.027939,
+            38.898436
+          ],
+          [
+            -77.027931,
+            38.898434
+          ],
+          [
+            -77.027223,
+            38.898435
+          ],
+          [
+            -77.027216,
+            38.898443
+          ],
+          [
+            -77.027216,
+            38.899207
+          ],
+          [
+            -77.027219,
+            38.899211
+          ],
+          [
+            -77.027228,
+            38.899214
+          ],
+          [
+            -77.02762,
+            38.899214
+          ],
+          [
+            -77.027621,
+            38.899692
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2506715: new building with 11 office floors above grade over existing parking (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2506715%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit SH2500028: support of excavation for the new building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27SH2500028%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Office building, no homes. Height is an estimate. The footprint is the whole lot.",
+  "batch": 5,
+  "groundElevationM": -19.5
+}

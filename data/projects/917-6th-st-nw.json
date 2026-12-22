@@ -1,0 +1,166 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-12-06"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "917-6th-st-nw",
+  "sourceIds": [
+    "21001",
+    "21001A"
+  ],
+  "name": "917 6th St NW (13-story hotel)",
+  "caseNumbers": [
+    "BZA 21001",
+    "BZA 21001A"
+  ],
+  "address": "917 6th St NW",
+  "neighborhood": "Mount Vernon Triangle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-12-06",
+      "note": "BZA 21001; extended two years by 21001A (approved 2025-10-07)"
+    }
+  ],
+  "program": {},
+  "heightFt": 120,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "13-story hotel",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019725,
+              38.902209
+            ],
+            [
+              -77.019725,
+              38.902056
+            ],
+            [
+              -77.019517,
+              38.902056
+            ],
+            [
+              -77.019517,
+              38.902209
+            ],
+            [
+              -77.019725,
+              38.902209
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.019495,
+            38.902102
+          ],
+          [
+            -77.019495,
+            38.902212
+          ],
+          [
+            -77.0195,
+            38.902219
+          ],
+          [
+            -77.019728,
+            38.902221
+          ],
+          [
+            -77.019739,
+            38.902215
+          ],
+          [
+            -77.01974,
+            38.902053
+          ],
+          [
+            -77.019735,
+            38.902046
+          ],
+          [
+            -77.019529,
+            38.902044
+          ],
+          [
+            -77.019527,
+            38.902034
+          ],
+          [
+            -77.019517,
+            38.90203
+          ],
+          [
+            -77.019418,
+            38.90203
+          ],
+          [
+            -77.019408,
+            38.902034
+          ],
+          [
+            -77.019406,
+            38.902049
+          ],
+          [
+            -77.019413,
+            38.902055
+          ],
+          [
+            -77.019495,
+            38.902056
+          ],
+          [
+            -77.019495,
+            38.902102
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21001: new 13-story lodging building with a penthouse restaurant",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21001",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "BZA 21001-A: two-year time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21001A",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Room count not found. The Office of Planning report gives 120 ft. The building covers nearly the whole narrow lot.",
+  "batch": 4,
+  "groundElevationM": -16.5
+}

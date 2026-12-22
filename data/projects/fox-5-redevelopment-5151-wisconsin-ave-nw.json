@@ -1,0 +1,508 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-03-02"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {
+    "developer": "Valor Development and Donohoe"
+  },
+  "id": "fox-5-redevelopment-5151-wisconsin-ave-nw",
+  "sourceIds": [
+    "BZA 20638",
+    "B2302079"
+  ],
+  "name": "Fox 5 headquarters redevelopment (5151 Wisconsin Ave NW, Friendship Heights, 210-unit building)",
+  "caseNumbers": [
+    "BZA 20638",
+    "B2302079",
+    "ZC 24-12"
+  ],
+  "address": "5151 Wisconsin Ave NW",
+  "neighborhood": "Friendship Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-03-02",
+      "note": "BZA 20638 decision 2022-03-02 (six-story, 210-unit mixed-use building in MU-4 and R-2 zones)"
+    },
+    {
+      "status": "approved",
+      "date": "2025-01-14",
+      "note": "Building permit B2302079 issued 2025-01-14 (new building, five residential levels over a two-story podium and two levels of garage). Set to approved on 2026-12-21: the 2025 aerial photo shows the old office building still standing and no construction permit beyond soil drilling and extensions was found. UrbanTurf (April 2026) and the city list disagree on status (under construction; pipeline), so demolition after the photo cannot be ruled out."
+    }
+  ],
+  "program": {
+    "residentialUnits": 210
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story apartment building with ground-floor retail (the old office building's outline stands in for the footprint)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.083341,
+              38.956891
+            ],
+            [
+              -77.083371,
+              38.956947
+            ],
+            [
+              -77.083445,
+              38.956924
+            ],
+            [
+              -77.083414,
+              38.956863
+            ],
+            [
+              -77.083494,
+              38.956838
+            ],
+            [
+              -77.08336,
+              38.956576
+            ],
+            [
+              -77.083386,
+              38.956568
+            ],
+            [
+              -77.083371,
+              38.956538
+            ],
+            [
+              -77.083369,
+              38.956534
+            ],
+            [
+              -77.083342,
+              38.956542
+            ],
+            [
+              -77.083247,
+              38.956357
+            ],
+            [
+              -77.082761,
+              38.95651
+            ],
+            [
+              -77.08275,
+              38.956488
+            ],
+            [
+              -77.082745,
+              38.95649
+            ],
+            [
+              -77.082742,
+              38.956485
+            ],
+            [
+              -77.082744,
+              38.956485
+            ],
+            [
+              -77.082741,
+              38.956465
+            ],
+            [
+              -77.082636,
+              38.956473
+            ],
+            [
+              -77.082638,
+              38.956492
+            ],
+            [
+              -77.082648,
+              38.956491
+            ],
+            [
+              -77.082662,
+              38.956526
+            ],
+            [
+              -77.08263,
+              38.956536
+            ],
+            [
+              -77.082666,
+              38.956606
+            ],
+            [
+              -77.082676,
+              38.956603
+            ],
+            [
+              -77.082678,
+              38.956607
+            ],
+            [
+              -77.082663,
+              38.956612
+            ],
+            [
+              -77.082671,
+              38.956627
+            ],
+            [
+              -77.082685,
+              38.956622
+            ],
+            [
+              -77.082707,
+              38.956664
+            ],
+            [
+              -77.082703,
+              38.956665
+            ],
+            [
+              -77.082828,
+              38.956908
+            ],
+            [
+              -77.082944,
+              38.956872
+            ],
+            [
+              -77.082963,
+              38.956909
+            ],
+            [
+              -77.083,
+              38.956897
+            ],
+            [
+              -77.083017,
+              38.95693
+            ],
+            [
+              -77.083062,
+              38.956916
+            ],
+            [
+              -77.083044,
+              38.956882
+            ],
+            [
+              -77.083054,
+              38.956879
+            ],
+            [
+              -77.083069,
+              38.956908
+            ],
+            [
+              -77.083085,
+              38.956903
+            ],
+            [
+              -77.083096,
+              38.956924
+            ],
+            [
+              -77.083244,
+              38.956878
+            ],
+            [
+              -77.08326,
+              38.956909
+            ],
+            [
+              -77.083339,
+              38.956885
+            ],
+            [
+              -77.083341,
+              38.956891
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.083332,
+            38.956896
+          ],
+          [
+            -77.08336,
+            38.95695
+          ],
+          [
+            -77.083366,
+            38.956955
+          ],
+          [
+            -77.083375,
+            38.956956
+          ],
+          [
+            -77.083449,
+            38.956932
+          ],
+          [
+            -77.083454,
+            38.956929
+          ],
+          [
+            -77.083456,
+            38.956922
+          ],
+          [
+            -77.083429,
+            38.956868
+          ],
+          [
+            -77.083501,
+            38.956845
+          ],
+          [
+            -77.083506,
+            38.956836
+          ],
+          [
+            -77.083375,
+            38.956581
+          ],
+          [
+            -77.083392,
+            38.956575
+          ],
+          [
+            -77.083398,
+            38.956568
+          ],
+          [
+            -77.083379,
+            38.956531
+          ],
+          [
+            -77.083369,
+            38.956525
+          ],
+          [
+            -77.083349,
+            38.956531
+          ],
+          [
+            -77.083254,
+            38.95635
+          ],
+          [
+            -77.083243,
+            38.956349
+          ],
+          [
+            -77.082767,
+            38.956498
+          ],
+          [
+            -77.082759,
+            38.956483
+          ],
+          [
+            -77.082755,
+            38.95648
+          ],
+          [
+            -77.082751,
+            38.956461
+          ],
+          [
+            -77.082744,
+            38.956456
+          ],
+          [
+            -77.082635,
+            38.956464
+          ],
+          [
+            -77.082626,
+            38.956469
+          ],
+          [
+            -77.082627,
+            38.956495
+          ],
+          [
+            -77.082633,
+            38.9565
+          ],
+          [
+            -77.08264,
+            38.956501
+          ],
+          [
+            -77.082647,
+            38.956521
+          ],
+          [
+            -77.082624,
+            38.956528
+          ],
+          [
+            -77.082619,
+            38.956537
+          ],
+          [
+            -77.082654,
+            38.956606
+          ],
+          [
+            -77.082652,
+            38.956615
+          ],
+          [
+            -77.082662,
+            38.956633
+          ],
+          [
+            -77.08267,
+            38.956636
+          ],
+          [
+            -77.082679,
+            38.956634
+          ],
+          [
+            -77.082693,
+            38.956661
+          ],
+          [
+            -77.082692,
+            38.956669
+          ],
+          [
+            -77.082821,
+            38.956916
+          ],
+          [
+            -77.082832,
+            38.956917
+          ],
+          [
+            -77.082937,
+            38.956884
+          ],
+          [
+            -77.082954,
+            38.956915
+          ],
+          [
+            -77.082965,
+            38.956917
+          ],
+          [
+            -77.082994,
+            38.956909
+          ],
+          [
+            -77.083008,
+            38.956935
+          ],
+          [
+            -77.083017,
+            38.956939
+          ],
+          [
+            -77.083066,
+            38.956925
+          ],
+          [
+            -77.083073,
+            38.956917
+          ],
+          [
+            -77.083079,
+            38.956915
+          ],
+          [
+            -77.083088,
+            38.956931
+          ],
+          [
+            -77.083098,
+            38.956933
+          ],
+          [
+            -77.083238,
+            38.95689
+          ],
+          [
+            -77.083251,
+            38.956914
+          ],
+          [
+            -77.08326,
+            38.956918
+          ],
+          [
+            -77.083332,
+            38.956896
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20638: summary order, decision 2022-03-02 (new six-story, 210-unit mixed-use building with first-floor retail)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20638",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2302079, issued 2025-01-14, new construction, five residential levels over a two-story podium and two levels of underground garage (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2302079%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: Fox 5 Headquarters Redevelopment (210 units, under construction, April 2026 update)",
+      "url": "https://dc.urbanturf.com/pipeline/834/Fox_5_Headquarters_Redevelopment",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Fox 5 Redevelopment - 5151 Wisconsin, 210 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. The 210-unit, six-story building is the BZA 20638 case; a second PUD (ZC 24-12, approved 2025) covers a 126-unit building on the Garrison St side of the same lot and is not modeled here. Heights are estimates: the permit says five residential levels over a two-story podium, early press said 65 ft, and a later filing 50 ft plus penthouse. The footprint is the outline of the existing building at the permit point (118863, 3,076 m2), a stand-in for the new building, and it is also the demolition area. Units: 210 in the board order and permit, 177 in an earlier filing. Set to approved on 2026-12-21: the 2025 aerial photo shows the old office building still standing and no construction permit beyond soil drilling and extensions was found. UrbanTurf (April 2026) and the city list disagree on status (under construction; pipeline), so demolition after the photo cannot be ruled out.",
+  "batch": 2,
+  "groundElevationM": 71.7
+}

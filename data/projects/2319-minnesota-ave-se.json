@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-11-03"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2319-minnesota-ave-se",
+  "sourceIds": [
+    "B2408964"
+  ],
+  "name": "2319 Minnesota Ave SE (10 apartments)",
+  "caseNumbers": [
+    "B2408964"
+  ],
+  "address": "2319 Minnesota Ave SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-11-03",
+      "note": "Building permit B2408964 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 10
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "4-story building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.972042,
+              38.872325
+            ],
+            [
+              -76.972239,
+              38.872567
+            ],
+            [
+              -76.972298,
+              38.872538
+            ],
+            [
+              -76.9721,
+              38.872296
+            ],
+            [
+              -76.972042,
+              38.872325
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.972023,
+            38.872315
+          ],
+          [
+            -76.972018,
+            38.872321
+          ],
+          [
+            -76.972019,
+            38.872328
+          ],
+          [
+            -76.972228,
+            38.872584
+          ],
+          [
+            -76.972234,
+            38.872586
+          ],
+          [
+            -76.972243,
+            38.872585
+          ],
+          [
+            -76.97232,
+            38.872546
+          ],
+          [
+            -76.97232,
+            38.872536
+          ],
+          [
+            -76.972111,
+            38.87228
+          ],
+          [
+            -76.972103,
+            38.872277
+          ],
+          [
+            -76.972097,
+            38.872278
+          ],
+          [
+            -76.972023,
+            38.872315
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408964: 10-unit, four-story apartment building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2408964%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under 20 units but four stories. The old house still stood in spring 2025.",
+  "batch": 5,
+  "groundElevationM": -16.2
+}

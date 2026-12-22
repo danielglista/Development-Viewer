@@ -1,0 +1,162 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-01-26"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "807-maine-ave-sw",
+  "sourceIds": [
+    "22-11"
+  ],
+  "name": "807 Maine Ave SW (Southwest, apartments over retail)",
+  "caseNumbers": [
+    "ZC 22-11",
+    "ZC 22-11A"
+  ],
+  "address": "807 Maine Ave SW",
+  "neighborhood": "Southwest",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-01-26",
+      "note": "ZC 22-11 consolidated PUD, vote 2023-01-26; modified (22-11A, later closed). No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 195
+  },
+  "heightFt": 110,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "10-story apartment building (110 ft plus a 20 ft penthouse; the stories are an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022177,
+              38.879252
+            ],
+            [
+              -77.022145,
+              38.879279
+            ],
+            [
+              -77.023134,
+              38.879279
+            ],
+            [
+              -77.022657,
+              38.878903
+            ],
+            [
+              -77.022177,
+              38.879252
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.022154,
+            38.879234
+          ],
+          [
+            -77.022122,
+            38.879261
+          ],
+          [
+            -77.022096,
+            38.879291
+          ],
+          [
+            -77.022094,
+            38.879297
+          ],
+          [
+            -77.022097,
+            38.879302
+          ],
+          [
+            -77.022105,
+            38.879305
+          ],
+          [
+            -77.023185,
+            38.879304
+          ],
+          [
+            -77.023194,
+            38.879302
+          ],
+          [
+            -77.023197,
+            38.879295
+          ],
+          [
+            -77.023194,
+            38.879289
+          ],
+          [
+            -77.022666,
+            38.878873
+          ],
+          [
+            -77.022658,
+            38.878871
+          ],
+          [
+            -77.02265,
+            38.878873
+          ],
+          [
+            -77.022154,
+            38.879234
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-11: Z.C. Order 22-11 (195 residential units, maximum height 110 ft plus a 20 ft penthouse, about 194,839 sf of gross floor area)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-11",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 807 Maine Ave SW PUD, 195 units, Pipeline (zoning case 22-11) (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. The order gives 110 ft plus a 20 ft penthouse; 10 stories is an estimate. The lot is current lot 0439S 0015 (2,197 m2) and the footprint is that lot shrunk to about 1,800 m2 (about 194,839 sf over 10 floors). No permit or construction news found.",
+  "batch": 2,
+  "groundElevationM": -26.8
+}

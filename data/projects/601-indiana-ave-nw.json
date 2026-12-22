@@ -1,0 +1,158 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-01-26",
+    "constructionStart": "2026-09-09"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "601-indiana-ave-nw",
+  "sourceIds": [
+    "B2509272"
+  ],
+  "name": "601 Indiana Ave NW (office to 122-room hotel)",
+  "caseNumbers": [
+    "B2509272"
+  ],
+  "address": "601 Indiana Ave NW",
+  "neighborhood": "Penn Quarter",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-01-26",
+      "note": "Building permit B2509272 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-09-09",
+      "note": "After-hours construction permits for the conversion (AH2600984 and later)"
+    }
+  ],
+  "program": {
+    "hotelRooms": 122
+  },
+  "heightFt": 122,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Existing ten-story building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.020414,
+              38.894524
+            ],
+            [
+              -77.020079,
+              38.894616
+            ],
+            [
+              -77.02008,
+              38.894706
+            ],
+            [
+              -77.020453,
+              38.894706
+            ],
+            [
+              -77.020453,
+              38.894609
+            ],
+            [
+              -77.020414,
+              38.894524
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 37.19,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.020425,
+            38.894521
+          ],
+          [
+            -77.020419,
+            38.894516
+          ],
+          [
+            -77.02041,
+            38.894516
+          ],
+          [
+            -77.020073,
+            38.894608
+          ],
+          [
+            -77.020068,
+            38.894616
+          ],
+          [
+            -77.020069,
+            38.89471
+          ],
+          [
+            -77.02008,
+            38.894715
+          ],
+          [
+            -77.02046,
+            38.894714
+          ],
+          [
+            -77.020465,
+            38.894706
+          ],
+          [
+            -77.020465,
+            38.894607
+          ],
+          [
+            -77.020425,
+            38.894521
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2509272: conversion of a 10-story office building into a 122-room hotel (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2509272%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit AH2600984: after-hours construction work for the conversion (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27AH2600984%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Office to hotel. Height is from lidar.",
+  "batch": 5,
+  "groundElevationM": -23.6
+}

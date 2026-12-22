@@ -1,0 +1,196 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-01-31"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "eckington-mews-1708-1st-st-ne",
+  "sourceIds": [
+    "23-24"
+  ],
+  "name": "Eckington Mews (1708-1710 1st St NE, 27 homes)",
+  "caseNumbers": [
+    "ZC 23-24"
+  ],
+  "address": "1708 1st St NE",
+  "neighborhood": "Eckington",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-01-31",
+      "note": "ZC 23-24 order published (effective date)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 27
+  },
+  "heightFt": 34,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Three-story building, 34 ft (step down to two stories not shown)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.007481,
+              38.913079
+            ],
+            [
+              -77.007119,
+              38.913079
+            ],
+            [
+              -77.007118,
+              38.913093
+            ],
+            [
+              -77.007109,
+              38.913109
+            ],
+            [
+              -77.007094,
+              38.913121
+            ],
+            [
+              -77.007074,
+              38.913127
+            ],
+            [
+              -77.006767,
+              38.913128
+            ],
+            [
+              -77.006767,
+              38.91317
+            ],
+            [
+              -77.007656,
+              38.913239
+            ],
+            [
+              -77.007776,
+              38.913239
+            ],
+            [
+              -77.007776,
+              38.913079
+            ],
+            [
+              -77.007481,
+              38.913079
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.36,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.007481,
+            38.913027
+          ],
+          [
+            -77.007063,
+            38.913027
+          ],
+          [
+            -77.007055,
+            38.913029
+          ],
+          [
+            -77.007052,
+            38.913034
+          ],
+          [
+            -77.007051,
+            38.913076
+          ],
+          [
+            -77.006707,
+            38.913077
+          ],
+          [
+            -77.0067,
+            38.913085
+          ],
+          [
+            -77.0067,
+            38.913211
+          ],
+          [
+            -77.00671,
+            38.913218
+          ],
+          [
+            -77.007652,
+            38.913292
+          ],
+          [
+            -77.007832,
+            38.913292
+          ],
+          [
+            -77.007842,
+            38.913288
+          ],
+          [
+            -77.007844,
+            38.913036
+          ],
+          [
+            -77.00784,
+            38.913029
+          ],
+          [
+            -77.007832,
+            38.913027
+          ],
+          [
+            -77.007481,
+            38.913027
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 23-24: order (27 for-sale units, about 34 ft, about 60% lot occupancy)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-24",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Eckington Mews PUD, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. For-sale homes, 15 with three or more bedrooms. Footprint is the PUD outline shrunk to about half.",
+  "batch": 3,
+  "groundElevationM": 0.5
+}

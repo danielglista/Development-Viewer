@@ -1,0 +1,152 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-09-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "4915-quarles-st-ne",
+  "sourceIds": [
+    "20898",
+    "B2306772"
+  ],
+  "name": "4915 Quarles St NE (36 apartments)",
+  "caseNumbers": [
+    "BZA 20898",
+    "B2306772"
+  ],
+  "address": "4915 Quarles St NE",
+  "neighborhood": "Deanwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-09-27",
+      "note": "BZA 20898 decision and order; building permit B2306772 issued 2026-01-30"
+    }
+  ],
+  "program": {
+    "residentialUnits": 36
+  },
+  "heightFt": 32,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Three-story apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.92982,
+              38.907892
+            ],
+            [
+              -76.92982,
+              38.908379
+            ],
+            [
+              -76.929946,
+              38.908379
+            ],
+            [
+              -76.929946,
+              38.907878
+            ],
+            [
+              -76.92982,
+              38.907859
+            ],
+            [
+              -76.92982,
+              38.907892
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.75,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.92974,
+            38.907892
+          ],
+          [
+            -76.92974,
+            38.908435
+          ],
+          [
+            -76.929751,
+            38.908441
+          ],
+          [
+            -76.930021,
+            38.90844
+          ],
+          [
+            -76.930026,
+            38.908432
+          ],
+          [
+            -76.930026,
+            38.90783
+          ],
+          [
+            -76.930017,
+            38.907824
+          ],
+          [
+            -76.929749,
+            38.907786
+          ],
+          [
+            -76.929742,
+            38.90779
+          ],
+          [
+            -76.92974,
+            38.907795
+          ],
+          [
+            -76.92974,
+            38.907892
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20898: new 36-unit apartment house, 32 ft and three stories",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20898",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2306772: addition to an existing house to make 36 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2306772%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The order describes a new building after a raze; the permit calls it an addition to the house. Height (32 ft) is from the zoning case. The footprint is the lot shrunk to its 40% lot occupancy.",
+  "batch": 4,
+  "groundElevationM": -20.9
+}

@@ -1,0 +1,124 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-05-14"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "301-m-st-sw-north-tower",
+  "sourceIds": [
+    "12-14",
+    "12-14F"
+  ],
+  "name": "301 M St SW North Tower (175 apartments)",
+  "caseNumbers": [
+    "ZC 12-14",
+    "ZC 12-14F"
+  ],
+  "address": "301 M St SW",
+  "neighborhood": "Southwest Waterfront",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-05-14",
+      "note": "ZC 12-14F: extension to file a permit application by 2028-04-27"
+    }
+  ],
+  "program": {
+    "residentialUnits": 175
+  },
+  "heightFt": 110,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "North Tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.01612,
+              38.878079
+            ],
+            [
+              -77.015451,
+              38.878079
+            ],
+            [
+              -77.015451,
+              38.878276
+            ],
+            [
+              -77.01612,
+              38.878276
+            ],
+            [
+              -77.01612,
+              38.878079
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.016143,
+            38.878061
+          ],
+          [
+            -77.015428,
+            38.878061
+          ],
+          [
+            -77.015428,
+            38.878294
+          ],
+          [
+            -77.016143,
+            38.878294
+          ],
+          [
+            -77.016143,
+            38.878061
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 12-14F order: extension for the North Building",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=12-14F",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 12-14 order: new 11-story North Tower of about 175 units, 110 ft",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=12-14",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Placed by eye on the parking lot at the north end of the site. The South Tower is not modeled.",
+  "batch": 5,
+  "groundElevationM": -27.6
+}

@@ -1,0 +1,130 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2015-05-11"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {
+    "developer": "New Congress Heights Partners, LLC"
+  },
+  "id": "congress-heights-metro-residential",
+  "sourceIds": [
+    "13-08",
+    "13-08D",
+    "13-08E"
+  ],
+  "name": "Congress Heights Metro residential (179 apartments)",
+  "caseNumbers": [
+    "ZC 13-08",
+    "ZC 13-08D",
+    "ZC 13-08E"
+  ],
+  "address": "1309 Alabama Ave SE",
+  "neighborhood": "Congress Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2015-05-11",
+      "note": "ZC 13-08 final action; residential part revised to 179 units; construction must start by 2027-12-05 (13-08E file)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 179
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Nine-story residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.988336,
+              38.844282
+            ],
+            [
+              -76.987719,
+              38.844282
+            ],
+            [
+              -76.987719,
+              38.844702
+            ],
+            [
+              -76.988336,
+              38.844535
+            ],
+            [
+              -76.988336,
+              38.844282
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.988343,
+            38.844278
+          ],
+          [
+            -76.987713,
+            38.844278
+          ],
+          [
+            -76.987713,
+            38.844709
+          ],
+          [
+            -76.988343,
+            38.844538
+          ],
+          [
+            -76.988343,
+            38.844278
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 13-08 order: mixed-use development, residential building about 90 ft",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-08",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 13-08D order: residential building revised to 179 units",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-08D",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Only the residential building; the approved eight-story office building is not modeled. The outline is a guess for the corner of Alabama Avenue and 13th Street.",
+  "batch": 4,
+  "groundElevationM": 23.7
+}

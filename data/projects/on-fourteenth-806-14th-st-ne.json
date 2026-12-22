@@ -1,0 +1,200 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-07-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "on-fourteenth-806-14th-st-ne",
+  "sourceIds": [
+    "B2103525",
+    "BZA 20744"
+  ],
+  "name": "On Fourteenth (806 14th St NE, Capitol Hill, apartments over retail)",
+  "caseNumbers": [
+    "BZA 20744",
+    "B2103525"
+  ],
+  "address": "806 14th St NE",
+  "neighborhood": "Capitol Hill",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-07-27",
+      "note": "BZA 20744 decision 2022-07-27 (raze three buildings, six-story mixed-use building with cellar and penthouse). Building permit B2103525 issued 2025-02-14. No sign of work found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 51
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story mixed-use building with penthouse (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.985918,
+              38.900636
+            ],
+            [
+              -76.985877,
+              38.900636
+            ],
+            [
+              -76.985869,
+              38.900633
+            ],
+            [
+              -76.985865,
+              38.900627
+            ],
+            [
+              -76.985865,
+              38.900621
+            ],
+            [
+              -76.985879,
+              38.900601
+            ],
+            [
+              -76.985879,
+              38.900479
+            ],
+            [
+              -76.985698,
+              38.900479
+            ],
+            [
+              -76.985698,
+              38.900707
+            ],
+            [
+              -76.985829,
+              38.900763
+            ],
+            [
+              -76.985918,
+              38.900636
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.985901,
+            38.900612
+          ],
+          [
+            -76.985905,
+            38.900605
+          ],
+          [
+            -76.985905,
+            38.900467
+          ],
+          [
+            -76.985902,
+            38.900461
+          ],
+          [
+            -76.985894,
+            38.900458
+          ],
+          [
+            -76.985683,
+            38.900458
+          ],
+          [
+            -76.985672,
+            38.900464
+          ],
+          [
+            -76.985671,
+            38.900713
+          ],
+          [
+            -76.985675,
+            38.90072
+          ],
+          [
+            -76.985829,
+            38.900787
+          ],
+          [
+            -76.98584,
+            38.900787
+          ],
+          [
+            -76.985948,
+            38.900636
+          ],
+          [
+            -76.985949,
+            38.900623
+          ],
+          [
+            -76.985944,
+            38.900617
+          ],
+          [
+            -76.985899,
+            38.900615
+          ],
+          [
+            -76.985901,
+            38.900612
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20744: summary order (raze three buildings, new six-story mixed-use building with cellar and penthouse)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20744",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2103525, issued 2025-02-14, new mixed-use six-story building with cellar and habitable penthouse (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2103525%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: On Fourteenth, 51 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The height (70 ft) is an estimate for six floors plus a penthouse. The assembled site is now current lot 1026 0183 (576 m2); the footprint is that lot shrunk to about 450 m2. The permit was issued in 2025, but no report of work was found, so the status stays approved.",
+  "batch": 2,
+  "groundElevationM": -17.6
+}

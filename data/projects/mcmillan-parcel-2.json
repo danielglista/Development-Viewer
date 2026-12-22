@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-07-31"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "credits": {},
+  "id": "mcmillan-parcel-2",
+  "sourceIds": [
+    "13-14E"
+  ],
+  "name": "McMillan Parcel 2 (266 apartments, two buildings)",
+  "caseNumbers": [
+    "ZC 13-14E"
+  ],
+  "address": "2751 Olmsted Ct NW",
+  "neighborhood": "McMillan",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-07-31",
+      "note": "ZC 13-14E final action"
+    }
+  ],
+  "program": {
+    "residentialUnits": 266
+  },
+  "heightFt": 83,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Parcel 2 West",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011956,
+              38.925245
+            ],
+            [
+              -77.011956,
+              38.92475
+            ],
+            [
+              -77.011477,
+              38.92475
+            ],
+            [
+              -77.011477,
+              38.925245
+            ],
+            [
+              -77.011956,
+              38.925245
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.3,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Parcel 2 East",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011337,
+              38.92475
+            ],
+            [
+              -77.010857,
+              38.92475
+            ],
+            [
+              -77.010857,
+              38.925246
+            ],
+            [
+              -77.011337,
+              38.925245
+            ],
+            [
+              -77.011337,
+              38.92475
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.3,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.010823,
+            38.924723
+          ],
+          [
+            -77.010823,
+            38.925273
+          ],
+          [
+            -77.011991,
+            38.925271
+          ],
+          [
+            -77.011991,
+            38.924723
+          ],
+          [
+            -77.010823,
+            38.924723
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 13-14E order: Parcel 2 as two buildings, 83 ft, about 266 units, 141 for seniors",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14E",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The lot was graded in spring 2025. The two buildings are the parcel split in half; story count assumed.",
+  "batch": 5,
+  "groundElevationM": 19.7
+}

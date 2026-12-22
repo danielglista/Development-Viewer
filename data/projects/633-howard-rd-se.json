@@ -1,0 +1,270 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "633-howard-rd-se",
+  "sourceIds": [
+    "22-39",
+    "22-39A"
+  ],
+  "name": "Bridge District Phase 2, 633 Howard Rd SE",
+  "caseNumbers": [
+    "22-39",
+    "22-39A"
+  ],
+  "address": "633 Howard Rd SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-08-25",
+      "note": "Zoning Commission order 22-39 effective; extended in 2025"
+    }
+  ],
+  "dates": {
+    "approved": "2023-08-25"
+  },
+  "program": {
+    "residentialUnits": 818
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "West building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.001174,
+              38.864718
+            ],
+            [
+              -77.000546,
+              38.864228
+            ],
+            [
+              -77.000304,
+              38.864111
+            ],
+            [
+              -77.000304,
+              38.86474
+            ],
+            [
+              -77.001082,
+              38.864938
+            ],
+            [
+              -77.001174,
+              38.864718
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "East building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.000141,
+              38.864033
+            ],
+            [
+              -76.999851,
+              38.863893
+            ],
+            [
+              -76.999831,
+              38.863889
+            ],
+            [
+              -76.999565,
+              38.863779
+            ],
+            [
+              -76.999274,
+              38.864478
+            ],
+            [
+              -77.000141,
+              38.864699
+            ],
+            [
+              -77.000141,
+              38.864033
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.001185,
+            38.864721
+          ],
+          [
+            -77.001182,
+            38.864712
+          ],
+          [
+            -77.000555,
+            38.864221
+          ],
+          [
+            -77.00031,
+            38.864104
+          ],
+          [
+            -77.000302,
+            38.864102
+          ],
+          [
+            -77.000295,
+            38.864106
+          ],
+          [
+            -77.000293,
+            38.86474
+          ],
+          [
+            -77.000297,
+            38.864747
+          ],
+          [
+            -77.001083,
+            38.864947
+          ],
+          [
+            -77.001093,
+            38.864941
+          ],
+          [
+            -77.001185,
+            38.864721
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.000152,
+            38.864033
+          ],
+          [
+            -77.000147,
+            38.864025
+          ],
+          [
+            -76.999857,
+            38.863886
+          ],
+          [
+            -76.999836,
+            38.863881
+          ],
+          [
+            -76.999571,
+            38.863771
+          ],
+          [
+            -76.99956,
+            38.863771
+          ],
+          [
+            -76.999554,
+            38.863776
+          ],
+          [
+            -76.999263,
+            38.864475
+          ],
+          [
+            -76.999264,
+            38.864482
+          ],
+          [
+            -76.99927,
+            38.864486
+          ],
+          [
+            -77.000137,
+            38.864707
+          ],
+          [
+            -77.000148,
+            38.864706
+          ],
+          [
+            -77.000152,
+            38.864699
+          ],
+          [
+            -77.000152,
+            38.864033
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 22-39: approved two buildings",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-39",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 22-39A: extension: permit application by 2027-08-25",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-39A",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. About 337 and 481 homes plus lodging. The split of the lot into two buildings is an estimate.",
+  "batch": 6,
+  "structures": [
+    {
+      "name": "West building",
+      "heightFt": 130,
+      "stories": 13
+    },
+    {
+      "name": "East building",
+      "heightFt": 130,
+      "stories": 13
+    }
+  ],
+  "groundElevationM": -27.8
+}

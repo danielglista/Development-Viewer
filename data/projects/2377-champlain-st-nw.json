@@ -1,0 +1,165 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2024-04-25"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM",
+      "program",
+      "status"
+    ]
+  },
+  "credits": {},
+  "id": "2377-champlain-st-nw",
+  "sourceIds": [
+    "B2306255"
+  ],
+  "name": "2377 Champlain St NW (Adams Morgan, new apartment building)",
+  "caseNumbers": [
+    "B2306255"
+  ],
+  "address": "2377 Champlain St NW",
+  "neighborhood": "Adams Morgan",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-04-25",
+      "note": "Building permit B2306255 (new 4-story plus cellar and penthouse building, 87 units) issued 2024-04-25"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-04-25",
+      "note": "City affordable housing list shows it under construction (2026-04-25); the old building was razed in 2024 (permit SH2400048 notes it) and a foundation revision was issued 2024-11-01. Not confirmed by the owner"
+    }
+  ],
+  "program": {
+    "residentialUnits": 87
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.040805,
+              38.922205
+            ],
+            [
+              -77.040826,
+              38.922572
+            ],
+            [
+              -77.041235,
+              38.922558
+            ],
+            [
+              -77.041214,
+              38.92219
+            ],
+            [
+              -77.040805,
+              38.922205
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.040775,
+            38.922175
+          ],
+          [
+            -77.040767,
+            38.922178
+          ],
+          [
+            -77.040764,
+            38.922184
+          ],
+          [
+            -77.040788,
+            38.922596
+          ],
+          [
+            -77.040792,
+            38.922602
+          ],
+          [
+            -77.0408,
+            38.922604
+          ],
+          [
+            -77.041265,
+            38.922588
+          ],
+          [
+            -77.041274,
+            38.922584
+          ],
+          [
+            -77.041253,
+            38.922167
+          ],
+          [
+            -77.041249,
+            38.922161
+          ],
+          [
+            -77.041241,
+            38.922159
+          ],
+          [
+            -77.040775,
+            38.922175
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2306255, issued 2024-04-25, new construction of a 4-story plus cellar and penthouse building, 87 units with two elevators (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2306255%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 2377 Champlain Street NW, 87 units, Under Construction (updated 2026-04-25)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "PoPville: check out what's coming to Champlain Street (October 2025)",
+      "url": "https://www.popville.com/2025/10/check-out-whats-coming-champlain-street/",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. No zoning case or drawings were found, so the 50 ft height is an estimate for four floors plus a penthouse. Units: the permit and the city affordable-housing list say 87; a PoPville post (October 2025) shows a rendering and, per a search summary not read in full, says zoning approval for 31 units, so the count needs checking. The old two-story building was razed in 2024. The lot is current lot 2563 0118 (1,845 m2), the nearest lot to the permit point; the footprint is that lot shrunk to about 1,450 m2.",
+  "groundElevationM": 20.5
+}

@@ -1,0 +1,262 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-09-28"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "7032-eastern-ave-nw",
+  "sourceIds": [
+    "22-36"
+  ],
+  "name": "Takoma Metro apartments (7032 Eastern Ave NW)",
+  "caseNumbers": [
+    "ZC 22-36",
+    "ZC 22-36A"
+  ],
+  "address": "7032 Eastern Ave NW",
+  "neighborhood": "Takoma",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-09-28",
+      "note": "ZC 22-36 consolidated PUD and map amendment (vote)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 434
+  },
+  "heightFt": 76,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Multi-use building, 76 ft measured height",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.017587,
+              38.976413
+            ],
+            [
+              -77.017367,
+              38.976037
+            ],
+            [
+              -77.017284,
+              38.975852
+            ],
+            [
+              -77.01716,
+              38.975515
+            ],
+            [
+              -77.017063,
+              38.97553
+            ],
+            [
+              -77.016972,
+              38.975529
+            ],
+            [
+              -77.016754,
+              38.97551
+            ],
+            [
+              -77.016736,
+              38.975641
+            ],
+            [
+              -77.016718,
+              38.975709
+            ],
+            [
+              -77.01669,
+              38.975781
+            ],
+            [
+              -77.016651,
+              38.975851
+            ],
+            [
+              -77.016456,
+              38.976125
+            ],
+            [
+              -77.017061,
+              38.976595
+            ],
+            [
+              -77.017164,
+              38.976514
+            ],
+            [
+              -77.017235,
+              38.976468
+            ],
+            [
+              -77.017316,
+              38.976434
+            ],
+            [
+              -77.017404,
+              38.976413
+            ],
+            [
+              -77.017495,
+              38.976406
+            ],
+            [
+              -77.017587,
+              38.976413
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 23.16,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.017584,
+            38.976422
+          ],
+          [
+            -77.017596,
+            38.976419
+          ],
+          [
+            -77.017598,
+            38.976409
+          ],
+          [
+            -77.017378,
+            38.976034
+          ],
+          [
+            -77.017295,
+            38.97585
+          ],
+          [
+            -77.017169,
+            38.975509
+          ],
+          [
+            -77.017158,
+            38.975506
+          ],
+          [
+            -77.017062,
+            38.975521
+          ],
+          [
+            -77.016973,
+            38.97552
+          ],
+          [
+            -77.016755,
+            38.975501
+          ],
+          [
+            -77.016745,
+            38.975504
+          ],
+          [
+            -77.016724,
+            38.97564
+          ],
+          [
+            -77.016707,
+            38.975706
+          ],
+          [
+            -77.016679,
+            38.975778
+          ],
+          [
+            -77.016641,
+            38.975847
+          ],
+          [
+            -77.016446,
+            38.976121
+          ],
+          [
+            -77.016447,
+            38.97613
+          ],
+          [
+            -77.017056,
+            38.976603
+          ],
+          [
+            -77.017069,
+            38.976601
+          ],
+          [
+            -77.017172,
+            38.97652
+          ],
+          [
+            -77.017241,
+            38.976476
+          ],
+          [
+            -77.01732,
+            38.976442
+          ],
+          [
+            -77.017406,
+            38.976422
+          ],
+          [
+            -77.017495,
+            38.976415
+          ],
+          [
+            -77.017584,
+            38.976422
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-36: Z.C. Order 22-36 (about 430-440 units, 76 ft measured height, about 495,260 sf)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-36",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning map: PUD outline for ZC 22-36",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/63",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No plans read. The building replaces the parking lot and bus loop at Takoma station, but where it sits in the large PUD outline is a guess: the footprint is that outline shrunk. It reads as up to 90 ft on the low side of the grade, about 8 stories.",
+  "batch": 3,
+  "groundElevationM": 51.6
+}

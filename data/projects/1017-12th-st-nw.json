@@ -1,0 +1,144 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "1017-12th-st-nw",
+  "sourceIds": [
+    "18878",
+    "18878F"
+  ],
+  "name": "1017 12th St NW office building",
+  "caseNumbers": [
+    "18878",
+    "18878F"
+  ],
+  "address": "1017 12th St NW",
+  "neighborhood": "Downtown",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2015-09-09",
+      "note": "BZA order 18878 (decided 2015-01-06); later extensions, valid to 2027-02-21"
+    }
+  ],
+  "dates": {
+    "approved": "2015-09-09"
+  },
+  "program": {},
+  "heightFt": 105,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Narrow office building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027928,
+              38.903314
+            ],
+            [
+              -77.027928,
+              38.90325
+            ],
+            [
+              -77.027758,
+              38.90325
+            ],
+            [
+              -77.027758,
+              38.903314
+            ],
+            [
+              -77.027928,
+              38.903314
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 32,
+      "use": "office",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.027928,
+            38.903323
+          ],
+          [
+            -77.027936,
+            38.90332
+          ],
+          [
+            -77.02794,
+            38.903314
+          ],
+          [
+            -77.02794,
+            38.90325
+          ],
+          [
+            -77.027935,
+            38.903243
+          ],
+          [
+            -77.027758,
+            38.903241
+          ],
+          [
+            -77.027747,
+            38.903247
+          ],
+          [
+            -77.027746,
+            38.903314
+          ],
+          [
+            -77.027751,
+            38.903321
+          ],
+          [
+            -77.027928,
+            38.903323
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 18878: approved office building",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=18878",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 18878F: latest extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=18878F",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "heightFt",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. A very narrow 1,250 sq ft lot. Height is an estimate.",
+  "batch": 6,
+  "groundElevationM": -7.5
+}

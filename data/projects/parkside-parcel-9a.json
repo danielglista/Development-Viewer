@@ -1,0 +1,147 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "parkside-parcel-9a",
+  "sourceIds": [
+    "05-28AC",
+    "05-28AL"
+  ],
+  "name": "Parkside Parcel 9A apartments",
+  "caseNumbers": [
+    "05-28AC",
+    "05-28AL"
+  ],
+  "address": "Kenilworth Terrace NE at Parkside",
+  "neighborhood": "Parkside",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-07-10",
+      "note": "Zoning Commission vote in ZC 05-28AC"
+    }
+  ],
+  "dates": {
+    "approved": "2023-07-10"
+  },
+  "program": {
+    "residentialUnits": 127,
+    "retailSqFt": 8500
+  },
+  "heightFt": 82,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments over ground-floor retail",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.949469,
+              38.899502
+            ],
+            [
+              -76.94902,
+              38.899851
+            ],
+            [
+              -76.949347,
+              38.900105
+            ],
+            [
+              -76.949795,
+              38.899756
+            ],
+            [
+              -76.949469,
+              38.899502
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.99,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.949477,
+            38.899495
+          ],
+          [
+            -76.949469,
+            38.899493
+          ],
+          [
+            -76.949461,
+            38.899495
+          ],
+          [
+            -76.949009,
+            38.899849
+          ],
+          [
+            -76.949012,
+            38.899858
+          ],
+          [
+            -76.949344,
+            38.900114
+          ],
+          [
+            -76.949355,
+            38.900112
+          ],
+          [
+            -76.949807,
+            38.899758
+          ],
+          [
+            -76.949804,
+            38.89975
+          ],
+          [
+            -76.949477,
+            38.899495
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 05-28AC: approved modification",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=05-28AC",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 05-28AL: extension: construction start by 2027-10-06",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=05-28AL",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Which part of the lot the building takes is a guess. Story count is an estimate.",
+  "batch": 6,
+  "groundElevationM": -21.4
+}

@@ -1,0 +1,145 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-11-16"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1800-hamlin-st-ne",
+  "sourceIds": [
+    "23-18"
+  ],
+  "name": "Pleasant Grove Baptist Church development (1800 Hamlin St NE, senior apartments)",
+  "caseNumbers": [
+    "ZC 23-18",
+    "ZC 23-18A"
+  ],
+  "address": "1800 Hamlin St NE",
+  "neighborhood": "Brentwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-11-16",
+      "note": "ZC 23-18 approval (vote); later modification case"
+    }
+  ],
+  "program": {
+    "residentialUnits": 70
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story senior housing, 60 ft (church wing not shown)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97913,
+              38.928662
+            ],
+            [
+              -76.979103,
+              38.928294
+            ],
+            [
+              -76.978779,
+              38.928311
+            ],
+            [
+              -76.979009,
+              38.928704
+            ],
+            [
+              -76.97913,
+              38.928662
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.979174,
+            38.928689
+          ],
+          [
+            -76.979181,
+            38.92868
+          ],
+          [
+            -76.979147,
+            38.928258
+          ],
+          [
+            -76.979137,
+            38.928255
+          ],
+          [
+            -76.978722,
+            38.928276
+          ],
+          [
+            -76.978713,
+            38.92828
+          ],
+          [
+            -76.978712,
+            38.928288
+          ],
+          [
+            -76.978982,
+            38.928749
+          ],
+          [
+            -76.978995,
+            38.928751
+          ],
+          [
+            -76.979174,
+            38.928689
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 23-18: order and Office of Planning report (70 senior units, five stories, about 60 ft, with a 34 ft church)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-18",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Pleasant Grove Baptist Church Development, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No plans read. The one-story church part is left out. The footprint is three lots shrunk, matched by position, so check it.",
+  "batch": 3,
+  "groundElevationM": 17.2
+}

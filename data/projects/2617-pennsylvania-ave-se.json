@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-02-13"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "2617-pennsylvania-ave-se",
+  "sourceIds": [
+    "B2211051"
+  ],
+  "name": "2617 Pennsylvania Ave SE (Fairlawn, apartments)",
+  "caseNumbers": [
+    "B2211051"
+  ],
+  "address": "2617 Pennsylvania Ave SE",
+  "neighborhood": "Fairlawn",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-02-13",
+      "note": "Building permit B2211051 (new five-story building with cellar) issued 2024-02-13; extended since. Set to approved on 2026-12-21: the 2025 aerial photo shows a cleared, empty lot and no excavation or crane permit was found. The city list says under construction (completion 2026-02). The original permit reads expired but was extended, last in January 2026."
+    }
+  ],
+  "program": {
+    "residentialUnits": 50
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story apartment building (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.969163,
+              38.87237
+            ],
+            [
+              -76.969163,
+              38.872603
+            ],
+            [
+              -76.969427,
+              38.872711
+            ],
+            [
+              -76.969654,
+              38.87237
+            ],
+            [
+              -76.969163,
+              38.87237
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.96913,
+            38.872335
+          ],
+          [
+            -76.969121,
+            38.872338
+          ],
+          [
+            -76.969118,
+            38.872344
+          ],
+          [
+            -76.96912,
+            38.872623
+          ],
+          [
+            -76.96944,
+            38.872755
+          ],
+          [
+            -76.969451,
+            38.87275
+          ],
+          [
+            -76.969721,
+            38.872345
+          ],
+          [
+            -76.969717,
+            38.872338
+          ],
+          [
+            -76.969709,
+            38.872335
+          ],
+          [
+            -76.96913,
+            38.872335
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2211051, issued 2024-02-13, new five-story plus cellar apartment building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2211051%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 2617 Pennsylvania Avenue SE, 50 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC permit B2211051-EXT-3: extension of the new-building permit (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2211051-EXT-3%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. A zoning commission case is linked to the site, but no plans were read. The 60 ft height is an estimate for five floors. The lot is current lot 5579 0064 (1,531 m2); the footprint is that lot shrunk to about 1,100 m2. Set to approved on 2026-12-21: the 2025 aerial photo shows a cleared, empty lot and no excavation or crane permit was found. The city list says under construction (completion 2026-02). The original permit reads expired but was extended, last in January 2026.",
+  "batch": 2,
+  "groundElevationM": -15.7
+}

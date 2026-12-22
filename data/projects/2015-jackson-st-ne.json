@@ -1,0 +1,148 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-06-25"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2015-jackson-st-ne",
+  "sourceIds": [
+    "B2309599",
+    "20435"
+  ],
+  "name": "2015 Jackson St NE (10 apartments)",
+  "caseNumbers": [
+    "B2309599",
+    "BZA 20435"
+  ],
+  "address": "2015 Jackson St NE",
+  "neighborhood": "Woodridge",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-25",
+      "note": "Building permit B2309599 issued; earlier zoning relief BZA 20435 (2020)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 10
+  },
+  "heightFt": 48,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-level apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.975243,
+              38.929946
+            ],
+            [
+              -76.975242,
+              38.930061
+            ],
+            [
+              -76.975401,
+              38.930061
+            ],
+            [
+              -76.975401,
+              38.929946
+            ],
+            [
+              -76.975243,
+              38.929946
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.63,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.975225,
+            38.929923
+          ],
+          [
+            -76.975217,
+            38.929926
+          ],
+          [
+            -76.975214,
+            38.929932
+          ],
+          [
+            -76.975214,
+            38.930075
+          ],
+          [
+            -76.975217,
+            38.930081
+          ],
+          [
+            -76.975225,
+            38.930084
+          ],
+          [
+            -76.975418,
+            38.930084
+          ],
+          [
+            -76.975428,
+            38.93008
+          ],
+          [
+            -76.97543,
+            38.929932
+          ],
+          [
+            -76.975427,
+            38.929926
+          ],
+          [
+            -76.975419,
+            38.929923
+          ],
+          [
+            -76.975225,
+            38.929923
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2309599: 10-unit residential building on four levels plus cellar and mezzanine (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2309599%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but four stories. The 2025 photo shows a cleared lot and no new structure. Height is an estimate.",
+  "batch": 4,
+  "groundElevationM": 12.8
+}

@@ -1,0 +1,153 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "2502-mlk-jr-ave-se",
+  "sourceIds": [
+    "21406"
+  ],
+  "name": "2502 Martin Luther King Jr Ave SE (37 apartments)",
+  "caseNumbers": [
+    "21406"
+  ],
+  "address": "2502 Martin Luther King Jr Ave SE",
+  "neighborhood": "Barry Farm",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-03",
+      "note": "Board of Zoning Adjustment vote in BZA 21406 (order dated 2026-06-10)"
+    }
+  ],
+  "dates": {
+    "approved": "2026-06-03"
+  },
+  "program": {
+    "residentialUnits": 37
+  },
+  "heightFt": 49.5,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Mixed-use apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994089,
+              38.860888
+            ],
+            [
+              -76.994035,
+              38.860791
+            ],
+            [
+              -76.993776,
+              38.860791
+            ],
+            [
+              -76.993843,
+              38.861205
+            ],
+            [
+              -76.993877,
+              38.861218
+            ],
+            [
+              -76.994089,
+              38.860888
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.09,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.9941,
+            38.860892
+          ],
+          [
+            -76.9941,
+            38.860885
+          ],
+          [
+            -76.994045,
+            38.860787
+          ],
+          [
+            -76.994039,
+            38.860783
+          ],
+          [
+            -76.993776,
+            38.860782
+          ],
+          [
+            -76.993766,
+            38.860786
+          ],
+          [
+            -76.993764,
+            38.860792
+          ],
+          [
+            -76.993834,
+            38.861211
+          ],
+          [
+            -76.993874,
+            38.861227
+          ],
+          [
+            -76.993886,
+            38.861224
+          ],
+          [
+            -76.9941,
+            38.860892
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 21406: summary order and approved plans (Exhibit 24A)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21406",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2205201: temporary mobile office on the site (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2205201%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "The Consys Group",
+    "architect": "Michael Graves"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint"
+    ]
+  },
+  "notes": "Unreviewed draft. Height (49 ft 6 in) is from the approved elevations. The footprint follows the plan's 8,424 sq ft area but is cut from the lot, not traced. Penthouse not shown separately. The lot now holds a small office trailer.",
+  "batch": 7,
+  "groundElevationM": -22
+}

@@ -1,0 +1,164 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2021-12-01"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "5821-dix-st-ne",
+  "sourceIds": [
+    "B2011832"
+  ],
+  "name": "5821 Dix St NE (Deanwood, apartments)",
+  "caseNumbers": [
+    "B2011832"
+  ],
+  "address": "5821 Dix St NE",
+  "neighborhood": "Deanwood",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-12-01",
+      "note": "Building permit B2011832 (43 units, five stories plus penthouse, vacant lot) issued 2021-12-01"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-09-03",
+      "note": "The 2025 aerial photo shows the building standing with solar panels, so it may be complete; kept under construction because no certificate of occupancy was found. Mechanical permit issued 2026-08."
+    }
+  ],
+  "program": {
+    "residentialUnits": 43
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story apartment building with penthouse (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.917007,
+              38.894086
+            ],
+            [
+              -76.916849,
+              38.894086
+            ],
+            [
+              -76.916848,
+              38.894349
+            ],
+            [
+              -76.917077,
+              38.894349
+            ],
+            [
+              -76.917077,
+              38.894086
+            ],
+            [
+              -76.917007,
+              38.894086
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.917007,
+            38.894064
+          ],
+          [
+            -76.916831,
+            38.894063
+          ],
+          [
+            -76.916821,
+            38.894069
+          ],
+          [
+            -76.916819,
+            38.894363
+          ],
+          [
+            -76.916824,
+            38.89437
+          ],
+          [
+            -76.917094,
+            38.894372
+          ],
+          [
+            -76.917105,
+            38.894366
+          ],
+          [
+            -76.917106,
+            38.894071
+          ],
+          [
+            -76.917103,
+            38.894066
+          ],
+          [
+            -76.917095,
+            38.894064
+          ],
+          [
+            -76.917007,
+            38.894064
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2011832, issued 2021-12-01, new 43-unit apartment building, five stories plus penthouse, on a vacant lot (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/3/query?where=PERMIT_ID%3D%27B2011832%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 5821 Dix St. NE, 43 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC permit EN2500815: new elevator (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27EN2500815%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The 60 ft height is an estimate for five floors plus a penthouse. The lot is current lot 5264 0063 (736 m2); the footprint is that lot shrunk to about 580 m2. No press found. The 2025 aerial photo shows the building standing with solar panels, so it may be complete; kept under construction because no certificate of occupancy was found. Mechanical permit issued 2026-08.",
+  "batch": 2,
+  "groundElevationM": -8.9
+}

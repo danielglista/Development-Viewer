@@ -1,0 +1,777 @@
+[
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2020-07-03"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "groundElevationM",
+    "dates",
+    "status"
+   ]
+  },
+  "credits": {
+   "developer": "Mill Creek Residential and PGIM Real Estate"
+  },
+  "id": "ladybird-4330-48th-st-nw",
+  "sourceIds": [
+   "19-10",
+   "B2012612"
+  ],
+  "name": "The Ladybird (Spring Valley Shopping Center, 4330 48th St NW, apartments over grocery)",
+  "caseNumbers": [
+   "ZC 19-10",
+   "B2012612"
+  ],
+  "address": "4330 48th St NW",
+  "neighborhood": "Spring Valley / AU Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2020-07-03",
+    "note": "ZC 19-10 consolidated PUD order (date is the order date in the file; confirm effective date). Court challenge ended in the Zoning Commission's favor"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-09-25",
+    "note": "Permit B2012612 issued 2025-09-25; UrbanTurf pipeline (updated February 2026) lists it under construction with move-ins in 2027. Start of work not confirmed independently"
+   }
+  ],
+  "program": {
+   "residentialUnits": 234,
+   "retailSqFt": 18000
+  },
+  "heightFt": 43.5,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Four-story apartment building over grocery (12 ft penthouse not modeled)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5077753
+      ],
+      "steps": [
+       {
+        "insetToArea": 5500
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 13.26,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5077753
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5077753
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 19-10: Z.C. Order 19-10 (building height about 43.5 ft plus penthouse, about 219 units in the order; 18,000 sf retail)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19-10",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2012612, issued 2025-09-25, 234 units, 4 stories plus penthouse (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2012612%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: developers land $92M construction loan to start long-delayed apartments in Upper Northwest",
+    "url": "https://bisnow.com/washington-dc/news/capital-markets/developers-land-92m-construction-loan-to-start-long-delayed-apartments-in-upper-northwest-127534",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: The Lady Bird (Modera Lady Bird), 4330 48th St NW",
+    "url": "https://dc.urbanturf.com/pipeline/497/Modera_Lady_Bird",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Four-story apartment building over a grocery store and four levels of garage. The order says about 219 units and 43.5 ft plus a penthouse; the permit and the pipeline list say 234 units (234 modeled). The lot is a guess: the large Spring Valley lot (121,272 sf) holds the whole shopping center, so the footprint is that lot shrunk to about 5,500 m2 (four floors for roughly 250,000 sf of building), not the plan outline. The order date and the status date should be confirmed."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2021-12-16"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "stories",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM"
+   ]
+  },
+  "credits": {
+   "developer": "DC Housing Authority and Preservation of Affordable Housing (POAH)"
+  },
+  "id": "the-edmonson-barry-farm-building-1a",
+  "sourceIds": [
+   "20-21",
+   "B2303645"
+  ],
+  "name": "The Edmonson (Barry Farm Building 1A, 1100-1200 Sumner Rd SE, all-affordable)",
+  "caseNumbers": [
+   "ZC 20-21",
+   "B2303645"
+  ],
+  "address": "1100 Sumner Rd SE",
+  "neighborhood": "Barry Farm / Hillsdale",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-12-16",
+    "note": "ZC 20-21 (Barry Farm consolidated PUD) final vote 2021-12-16"
+   },
+   {
+    "status": "under_construction",
+    "date": "2024-11-21",
+    "note": "Groundbreaking held with the opening of The Asberry; completion expected end of 2026"
+   }
+  ],
+  "program": {
+   "residentialUnits": 139,
+   "retailSqFt": 20000
+  },
+  "heightFt": 52,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Four-story mixed-use building over garage (height is an estimate)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5144258
+      ],
+      "steps": [
+       {
+        "insetToArea": 3900
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 15.85,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5144258
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5144258
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 20-21: Z.C. Order 20-21 (Barry Farm PUD; the order allows up to 65 ft in the BF-1B zone)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-21",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2303645, issued 2023-09-22, 4-story mixed use, 139 affordable units, 221,240 sf (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2303645%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Mayor Bowser breaks ground on The Asberry; The Edmonson groundbreaking (DC.gov)",
+    "url": "https://mayor.dc.gov/release/mayor-bowser-breaks-ground-asberry-first-site-building-delivered-under-new-communities",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "POAH: Mayor Bowser, DCHA and POAH celebrate ribbon cutting and groundbreaking in Southeast DC",
+    "url": "https://poah.org/news/mayor-bowser-dcha-poah-celebrate-ribbon-cutting-and-groundbreaking-affordable-housing",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Building 1A of the Barry Farm redevelopment, 139 affordable units with 20,000 sf of ground-floor retail. The permit says a 4-story building with a below-grade garage and 221,240 sf in all (the story count is from the permit; the height of 52 ft is an estimate for four stories with a tall ground floor, since the master order was not read for this building). The footprint is lot 5862 0147 shrunk to about 3,900 m2. The city layer lists it as 1100 Sumner Rd and the press as 1200 Sumner Rd; the permit sits on lots 140, 147 and 973 of square 5862, of which only the current lot 0147 was used. It may be the same project as the permit address 1130 Sumner Rd SE."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2023-03-13"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "groundElevationM",
+    "dates"
+   ]
+  },
+  "credits": {},
+  "id": "2229-m-st-ne",
+  "sourceIds": [
+   "22-21",
+   "B2505855"
+  ],
+  "name": "2229 M St NE (senior affordable apartments, Carver-Langston)",
+  "caseNumbers": [
+   "ZC 22-21",
+   "ZC 22-21A",
+   "ZC 22-21B",
+   "B2505855"
+  ],
+  "address": "2229 M St NE",
+  "neighborhood": "Carver-Langston",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-03-13",
+    "note": "ZC 22-21 consolidated PUD and map amendment RA-2 to RA-4 (date from the order file, confirm); modified by 22-21A and extended by 22-21B. Building permit B2505855 issued 2026-09-22; no sign of work found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 92
+  },
+  "heightFt": 71.5,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Seven-story senior apartment building (penthouse not modeled)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5126250
+      ],
+      "steps": [
+       {
+        "insetToArea": 1000
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 21.79,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5126250
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5126250
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 22-21: Z.C. Order 22-21 (seven stories, about 71.5 ft, about 92 units, 66,687 sf, lot 15,068 sf), architectural plans Ex. 47B1-47B5",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-21",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2505855, issued 2026-09-22, 7 stories with cellar and penthouse, 92 units (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2505855%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. All-affordable senior (55+) building replacing a former child-development centre and a two-story building. Height 71.5 ft and 7 stories from the order (reduced from 8 stories and 87.5 ft during review); 92 units from the order and permit. The lot (15,068 sf) matches current lot 4465 0040 exactly; the footprint is that lot shrunk to about 1,000 m2 (66,687 sf over 7 floors), not the plan outline. The press search found no article for this project, so the second source is the order itself and the status stays approved."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2020-10-29"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "credits": {
+   "developer": "Justice Housing and the Miller Group"
+  },
+  "id": "wagner-senior-2419-25th-st-se",
+  "sourceIds": [
+   "20-09",
+   "B2108078"
+  ],
+  "name": "Wagner Senior Residences (2419 25th St SE, senior affordable apartments)",
+  "caseNumbers": [
+   "ZC 20-09",
+   "ZC 20-09A",
+   "B2108078"
+  ],
+  "address": "2419 25th St SE",
+  "neighborhood": "Skyland / Fort Stanton",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2020-10-29",
+    "note": "ZC 20-09 consolidated PUD and map amendment R-3 to RA-2, vote 2020-10-29; extended by 20-09A. Permit B2108078 issued 2022-04-22"
+   }
+  ],
+  "program": {
+   "residentialUnits": 67
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Five-story senior apartment building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5105958
+      ],
+      "steps": [
+       {
+        "insetToArea": 965
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 16.76,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5105958
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5105958
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 20-09: Z.C. Order 20-09 (five stories, 55 ft, 67 units, 50,733 sf, lot occupancy 53%), architectural drawings Ex. 30A1-30A4",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-09",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2108078, issued 2022-04-22, 67 dwelling units (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B2108078%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "DCHFA press release: Wagner Senior financing (September 2025)",
+    "url": "https://dchfa.org/wp-content/uploads/2025/09/Wagner-Senior-Press-Release-Final2025090204.pdf",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Commercial Observer: D.C. affordable housing development lands $62M in construction financing",
+    "url": "https://commercialobserver.com/?p=541726",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Five-story building of 67 senior affordable units (order: 55 ft; the permit calls it 6 stories counting the basement). DCHFA closed construction financing in August 2025, so work has probably started, but no report of a groundbreaking was found, so the status stays approved. The lot (19,601 sf) is current lot 5740 0337, which matches the order; the footprint is the lot shrunk to the order's 53% lot occupancy (about 965 m2), not the plan outline."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2022-07-28"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "groundElevationM",
+    "dates",
+    "program"
+   ]
+  },
+  "credits": {},
+  "id": "145-kennedy-st-nw",
+  "sourceIds": [
+   "22-14",
+   "B2304686"
+  ],
+  "name": "145 Kennedy St NW (Phi Beta Sigma headquarters site, affordable apartments over office)",
+  "caseNumbers": [
+   "ZC 22-14",
+   "B2304686",
+   "B2506717"
+  ],
+  "address": "145 Kennedy St NW",
+  "neighborhood": "Petworth / Brightwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-07-28",
+    "note": "ZC 22-14 voluntary design review (date taken from the order file, confirm). Permit B2304686 issued 2025-05-23, revised 2025-06-06; PoPville reported the building being turned into apartments in June 2025"
+   }
+  ],
+  "program": {
+   "residentialUnits": 36,
+   "officeSqFt": 5500
+  },
+  "heightFt": 60.25,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Five-story building over garage (penthouse not modeled)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5198775
+      ],
+      "steps": [
+       {
+        "insetToArea": 980
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 18.36,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5198775
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5198775
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 22-14: Z.C. Order 22-14 (five stories, up to about 60 ft 3 in, about 36 units, 5,500 sf office headquarters)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-14",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2304686, issued 2025-05-23, 5 stories plus penthouse, 36 units (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2304686%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "PoPville: New apartments coming to Kennedy Street (June 2025)",
+    "url": "https://www.popville.com/2025/06/new-apartments-coming-to-kennedy-street/",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. New five-story building with about 36 all-affordable units and 5,500 sf for the fraternity's headquarters. The city list says 61 units; the order and both permits say 36, so 36 is modeled. The lot (13,225 sf) is current lot 3390 0121 and matches the order; the footprint is that lot shrunk to about 980 m2 (the order says FAR 3.0, which is not enough to pin the plan outline). Raze and crane permits exist but no report of work starting was found, so the status stays approved."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2023-06-27"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "heightFt",
+    "stories",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM",
+    "status",
+    "program"
+   ]
+  },
+  "credits": {},
+  "id": "325-vine-st-nw",
+  "sourceIds": [
+   "B2204924"
+  ],
+  "name": "325 Vine St NW (Takoma Metro, new building and addition to 300-306 Carroll St NW)",
+  "caseNumbers": [
+   "B2204924"
+  ],
+  "address": "325 Vine St NW",
+  "neighborhood": "Takoma",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-06-27",
+    "note": "Permit B2204924 issued 2023-06-27 after Historic Preservation Review Board and ANC 4B support"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-12-19",
+    "note": "Sales listings call it under construction with delivery in September 2026; the site-work permits (foundation, shoring) are in the permit feed. Not confirmed by the owner"
+   }
+  ],
+  "program": {
+   "residentialUnits": 172
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "New building behind the Carroll St houses (height and stories are estimates)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5100199
+      ],
+      "steps": [
+       {
+        "insetToArea": 2600
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 16.76,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5100199
+     ],
+     "steps": [
+      {
+       "insetToArea": 2600
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5100199
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2204924, issued 2023-06-27, new construction at 325 Vine St and addition to 300 and 306 Carroll St, Takoma Park Historic District (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2204924%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 170-unit development at Takoma Metro poised for key approval",
+    "url": "https://dc.urbanturf.com/articles/blog/170-unit-development-at-takoma-metro-poised-for-key-approval/16771",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "LoopNet listing: 325 Vine St NW, 172 units, under construction",
+    "url": "https://www.loopnet.ca/Listing/325-Vine-St-NW-Washington-DC/38693851/",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft, weakest of the batch. There is no zoning case (it is by right in a historic district), so height and shape are estimates: the permit says 4 stories and UrbanTurf says the massing steps down to two stories next to the historic houses, so 55 ft and 5 stories at the tallest point is a guess. Units: 172 (listing and city list; the permit says 159; UrbanTurf 170). The footprint is merged lot 3354 0030 shrunk to about 2,600 m2. The existing Carroll St houses are kept; the demolition area is only the new footprint. Better drawings should be in HPRB case files (not fetched)."
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2024-10-07"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM"
+   ]
+  },
+  "credits": {
+   "developer": "The NHP Foundation, Change All Souls Housing Corp. and the Columbia Heights Village Tenants Association",
+   "architect": "Shalom Baranes Associates"
+  },
+  "id": "harvard-court-1425-harvard-st-nw",
+  "sourceIds": [
+   "B2400700"
+  ],
+  "name": "Harvard Court (1425 Harvard St NW, Columbia Heights Village expansion, all-affordable)",
+  "caseNumbers": [
+   "B2400700"
+  ],
+  "address": "1425 Harvard St NW",
+  "neighborhood": "Columbia Heights",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-10-07",
+    "note": "Permit B2400700 issued 2024-10-07"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-10-29",
+    "note": "Groundbreaking announced by the NHP Foundation; financing closed July 2025; completion targeted 2027"
+   }
+  ],
+  "program": {
+   "residentialUnits": 108
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Seven-story apartment building on former parking lot (height is an estimate)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5090462
+      ],
+      "steps": [
+       {
+        "insetToArea": 1300
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 24.38,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5090462
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5090462
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2400700, issued 2024-10-07, new 108-unit all-affordable residential building with one below-grade level (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2400700%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "The NHP Foundation and partners break ground on Harvard Court (PR Newswire)",
+    "url": "https://www.prnewswire.com/news-releases/the-nhp-foundation-and-partners-break-ground-on-harvard-court-bringing-108-affordable-units-to-columbia-heights-302597938.html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: 108-unit Columbia Heights project gets financing",
+    "url": "https://www.bisnow.com/news/washington-dc/deal-sheet/108-unit-columbia-heights-project-gets-financing-the-dc-deal-sheet-130394",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "DCHFA press release: Harvard Court Apartments (December 2024)",
+    "url": "https://dchfa.org/wp-content/uploads/2024/12/Harvard-Court-Apts-Press-Release_FINAL.pdf",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Seven-story building (press) with 108 units (permit and press) over an underground garage of 85 spaces, built on the surface parking lot of Columbia Heights Village. No zoning case or drawings were found, so the 80 ft height is an estimate for seven residential floors. The footprint is current lot 2670 0099 (34,159 sf, the lot nearest the permit point and probably the parking lot) shrunk to about 1,300 m2; check the location first. The city list says it may be the same project as \"Harvard Court Apartments - Columbia Heights Village Expansion\", which this is. The demolition area is the lot, which holds no buildings of interest (a parking lot)."
+ }
+]

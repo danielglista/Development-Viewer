@@ -1,0 +1,194 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-09-08"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "1200-bladensburg-rd-ne",
+  "sourceIds": [
+    "B2006007"
+  ],
+  "name": "1200 Bladensburg Rd NE (Trinidad, apartments)",
+  "caseNumbers": [
+    "B2006007"
+  ],
+  "address": "1200 Bladensburg Rd NE",
+  "neighborhood": "Trinidad",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-09-08",
+      "note": "Building permit B2006007 (new building) issued 2022-09-08"
+    },
+    {
+      "status": "under_construction",
+      "date": "2023-07-25",
+      "note": "Under construction confirmed by the 2025 aerial photo, a shoring permit and UrbanTurf (leasing up, September 2026)."
+    }
+  ],
+  "program": {
+    "residentialUnits": 37
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97997,
+              38.905705
+            ],
+            [
+              -76.980235,
+              38.905809
+            ],
+            [
+              -76.980335,
+              38.905652
+            ],
+            [
+              -76.980343,
+              38.905647
+            ],
+            [
+              -76.980357,
+              38.905645
+            ],
+            [
+              -76.980402,
+              38.905661
+            ],
+            [
+              -76.98043,
+              38.905622
+            ],
+            [
+              -76.980106,
+              38.905495
+            ],
+            [
+              -76.97997,
+              38.905705
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.979926,
+            38.90571
+          ],
+          [
+            -76.979925,
+            38.905717
+          ],
+          [
+            -76.979931,
+            38.905722
+          ],
+          [
+            -76.980247,
+            38.905844
+          ],
+          [
+            -76.980256,
+            38.905839
+          ],
+          [
+            -76.98036,
+            38.905676
+          ],
+          [
+            -76.980408,
+            38.905695
+          ],
+          [
+            -76.980418,
+            38.905693
+          ],
+          [
+            -76.980476,
+            38.905614
+          ],
+          [
+            -76.98047,
+            38.905606
+          ],
+          [
+            -76.9801,
+            38.905461
+          ],
+          [
+            -76.980091,
+            38.90546
+          ],
+          [
+            -76.980084,
+            38.905465
+          ],
+          [
+            -76.979926,
+            38.90571
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2006007, issued 2022-09-08, new building permit (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B2006007%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1200 Bladensburg Rd NE, 37 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC permit SH2300010: sheeting and shoring (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27SH2300010%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 1200 Bladensburg Road NE, The Magenta (under construction, leasing up; updated 2026-09-25)",
+      "url": "https://dc.urbanturf.com/pipeline/928/1200_Bladensburg_Road_NE",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. Four stories (50 ft) is an estimate from the find script's story count for the permit. The lot is current lot 4078 0238 (965 m2); the footprint is that lot shrunk to about 700 m2. Under construction confirmed by the 2025 aerial photo, a shoring permit and UrbanTurf (leasing up, September 2026).",
+  "batch": 2,
+  "groundElevationM": -7.8
+}

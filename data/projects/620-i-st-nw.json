@@ -1,0 +1,228 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-01-31",
+    "constructionStart": "2026-04-21"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "620-i-st-nw",
+  "sourceIds": [
+    "B2509391",
+    "19124"
+  ],
+  "name": "620 I St NW (Chinatown, two eight-story apartment buildings)",
+  "caseNumbers": [
+    "B2509391",
+    "BZA 19124"
+  ],
+  "address": "620 I St NW",
+  "neighborhood": "Chinatown",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-01-31",
+      "note": "BZA 19124-C/D time extension for the mixed-use residential building; permit B2509391 ready for issuance 2026-06-10"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-04-21",
+      "note": "Sheeting-and-shoring permits SH2600001, SH2600005 and SH2600009 issued"
+    }
+  ],
+  "program": {},
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "West building (8 stories, height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021113,
+              38.900752
+            ],
+            [
+              -77.021113,
+              38.900396
+            ],
+            [
+              -77.020802,
+              38.900396
+            ],
+            [
+              -77.020802,
+              38.900752
+            ],
+            [
+              -77.021113,
+              38.900752
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "East building (8 stories, height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02075,
+              38.900395
+            ],
+            [
+              -77.020748,
+              38.900355
+            ],
+            [
+              -77.020545,
+              38.900355
+            ],
+            [
+              -77.020545,
+              38.900392
+            ],
+            [
+              -77.020541,
+              38.900396
+            ],
+            [
+              -77.020439,
+              38.900396
+            ],
+            [
+              -77.020439,
+              38.900752
+            ],
+            [
+              -77.02075,
+              38.900752
+            ],
+            [
+              -77.02075,
+              38.900395
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.020527,
+            38.900383
+          ],
+          [
+            -77.020433,
+            38.900383
+          ],
+          [
+            -77.020425,
+            38.900385
+          ],
+          [
+            -77.020422,
+            38.90039
+          ],
+          [
+            -77.020422,
+            38.900756
+          ],
+          [
+            -77.020427,
+            38.900764
+          ],
+          [
+            -77.021119,
+            38.900765
+          ],
+          [
+            -77.021129,
+            38.90076
+          ],
+          [
+            -77.02113,
+            38.900391
+          ],
+          [
+            -77.021125,
+            38.900384
+          ],
+          [
+            -77.020765,
+            38.900383
+          ],
+          [
+            -77.020765,
+            38.900349
+          ],
+          [
+            -77.020762,
+            38.900344
+          ],
+          [
+            -77.020754,
+            38.900341
+          ],
+          [
+            -77.020537,
+            38.900342
+          ],
+          [
+            -77.020528,
+            38.900349
+          ],
+          [
+            -77.020527,
+            38.900383
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2509391: new mixed-use retail and apartment project, two eight-story residential buildings, historic rowhouses on I Street kept (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2509391%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "BZA 19124-C: time extension for a new mixed-use residential building",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19124C",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Unit count not found. Height is an estimate for eight floors (five wood floors over a three-level podium). The footprint is the lot split in two; the kept historic rowhouses along I Street are not shown.",
+  "batch": 4,
+  "groundElevationM": -17.6
+}

@@ -1,0 +1,214 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "some-shalom-house-1876-4th-st-ne",
+  "sourceIds": [
+    "21030",
+    "21030A"
+  ],
+  "name": "SOME Shalom House",
+  "caseNumbers": [
+    "21030",
+    "21030A"
+  ],
+  "address": "1876 4th St NE",
+  "neighborhood": "Eckington",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-01-31",
+      "note": "Board of Zoning Adjustment vote in BZA 21030 (order dated 2024-02-13)"
+    },
+    {
+      "status": "approved",
+      "date": "2026-02-06",
+      "note": "Two-year extension (BZA 21030A)"
+    }
+  ],
+  "dates": {
+    "approved": "2024-01-31"
+  },
+  "program": {
+    "residentialUnits": 73
+  },
+  "heightFt": 32.2,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Existing building, 93 rooms and units to become 73 apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.000773,
+              38.915405
+            ],
+            [
+              -77.000924,
+              38.915405
+            ],
+            [
+              -77.000924,
+              38.915169
+            ],
+            [
+              -77.000896,
+              38.915169
+            ],
+            [
+              -77.000896,
+              38.91515
+            ],
+            [
+              -77.001098,
+              38.91515
+            ],
+            [
+              -77.001098,
+              38.914937
+            ],
+            [
+              -77.000773,
+              38.914937
+            ],
+            [
+              -77.000773,
+              38.915148
+            ],
+            [
+              -77.000754,
+              38.915149
+            ],
+            [
+              -77.000754,
+              38.915175
+            ],
+            [
+              -77.000773,
+              38.915175
+            ],
+            [
+              -77.000773,
+              38.915405
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.81,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.000767,
+            38.915405
+          ],
+          [
+            -77.000773,
+            38.915409
+          ],
+          [
+            -77.000924,
+            38.915409
+          ],
+          [
+            -77.000929,
+            38.915407
+          ],
+          [
+            -77.00093,
+            38.915169
+          ],
+          [
+            -77.000925,
+            38.915165
+          ],
+          [
+            -77.000902,
+            38.915165
+          ],
+          [
+            -77.000902,
+            38.915154
+          ],
+          [
+            -77.001103,
+            38.915152
+          ],
+          [
+            -77.001102,
+            38.914933
+          ],
+          [
+            -77.000768,
+            38.914934
+          ],
+          [
+            -77.000767,
+            38.915144
+          ],
+          [
+            -77.000753,
+            38.915145
+          ],
+          [
+            -77.000748,
+            38.915149
+          ],
+          [
+            -77.000749,
+            38.915177
+          ],
+          [
+            -77.000753,
+            38.915179
+          ],
+          [
+            -77.000767,
+            38.915179
+          ],
+          [
+            -77.000767,
+            38.915405
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 21030: summary order and approved plans (Exhibit 5)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21030",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 21030A: time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21030A",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "So Others Might Eat"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Interior renovation with a new street entrance and patio; no floors are added. It meets the size cutoff on units only. Batch 6 had left it out as an interior conversion.",
+  "batch": 7,
+  "groundElevationM": -5.3
+}

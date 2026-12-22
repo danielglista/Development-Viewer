@@ -1,0 +1,304 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-06-17"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1112-eastern-ave-ne",
+  "sourceIds": [
+    "21420"
+  ],
+  "name": "1106-1112 Eastern Ave NE (apartment houses joined, 47 units)",
+  "caseNumbers": [
+    "BZA 21420"
+  ],
+  "address": "1112 Eastern Ave NE",
+  "neighborhood": "Deanwood",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-17",
+      "note": "BZA 21420 decision"
+    }
+  ],
+  "program": {
+    "residentialUnits": 47
+  },
+  "heightFt": 35,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Existing west apartment house",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.925486,
+              38.9053
+            ],
+            [
+              -76.925491,
+              38.905304
+            ],
+            [
+              -76.925505,
+              38.905293
+            ],
+            [
+              -76.925554,
+              38.905331
+            ],
+            [
+              -76.925532,
+              38.905349
+            ],
+            [
+              -76.92558,
+              38.905386
+            ],
+            [
+              -76.925717,
+              38.905278
+            ],
+            [
+              -76.925652,
+              38.905228
+            ],
+            [
+              -76.925634,
+              38.905242
+            ],
+            [
+              -76.925553,
+              38.905179
+            ],
+            [
+              -76.925571,
+              38.905165
+            ],
+            [
+              -76.925507,
+              38.905115
+            ],
+            [
+              -76.92537,
+              38.905222
+            ],
+            [
+              -76.925417,
+              38.905258
+            ],
+            [
+              -76.925439,
+              38.905241
+            ],
+            [
+              -76.925486,
+              38.905278
+            ],
+            [
+              -76.925474,
+              38.90529
+            ],
+            [
+              -76.925486,
+              38.9053
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Existing east apartment house",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.925086,
+              38.904984
+            ],
+            [
+              -76.925098,
+              38.904993
+            ],
+            [
+              -76.925108,
+              38.904986
+            ],
+            [
+              -76.925112,
+              38.904988
+            ],
+            [
+              -76.925115,
+              38.904985
+            ],
+            [
+              -76.925165,
+              38.905024
+            ],
+            [
+              -76.925143,
+              38.905041
+            ],
+            [
+              -76.925189,
+              38.905077
+            ],
+            [
+              -76.925326,
+              38.904971
+            ],
+            [
+              -76.925261,
+              38.90492
+            ],
+            [
+              -76.925242,
+              38.904935
+            ],
+            [
+              -76.925161,
+              38.904871
+            ],
+            [
+              -76.92518,
+              38.904857
+            ],
+            [
+              -76.925115,
+              38.904806
+            ],
+            [
+              -76.924979,
+              38.904913
+            ],
+            [
+              -76.925026,
+              38.90495
+            ],
+            [
+              -76.925048,
+              38.904933
+            ],
+            [
+              -76.925095,
+              38.90497
+            ],
+            [
+              -76.925082,
+              38.90498
+            ],
+            [
+              -76.925086,
+              38.904984
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Three-story connecting addition",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.925472,
+              38.90514
+            ],
+            [
+              -76.925292,
+              38.905001
+            ],
+            [
+              -76.925178,
+              38.90509
+            ],
+            [
+              -76.925358,
+              38.905229
+            ],
+            [
+              -76.925472,
+              38.90514
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.67,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.925488,
+            38.90514
+          ],
+          [
+            -76.925292,
+            38.904988
+          ],
+          [
+            -76.925162,
+            38.90509
+          ],
+          [
+            -76.925358,
+            38.905242
+          ],
+          [
+            -76.925488,
+            38.90514
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21420: combine two apartment houses with a three-story plus cellar addition, 47 units",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21420",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "BZA 21420 revised architectural plans (3877)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21420",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The existing houses are the city's outlines; the addition is a placed rectangle. Heights are estimates.",
+  "batch": 4,
+  "groundElevationM": -7.3
+}

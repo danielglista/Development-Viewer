@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2021-12-16"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "westminster-400-i-st-sw",
+  "sourceIds": [
+    "20-12"
+  ],
+  "name": "Westminster Presbyterian Church redevelopment (400 I St SW, two apartment towers)",
+  "caseNumbers": [
+    "ZC 20-12",
+    "ZC 20-12A",
+    "ZC 20-12B"
+  ],
+  "address": "400 I St SW",
+  "neighborhood": "Southwest",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-12-16",
+      "note": "ZC 20-12 consolidated PUD, vote 2021-12-16; extended twice (20-12A, 20-12B). No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 222
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Nine-story apartment building (the order's two towers are shown as one mass)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018028,
+              38.878841
+            ],
+            [
+              -77.018028,
+              38.879158
+            ],
+            [
+              -77.018749,
+              38.879158
+            ],
+            [
+              -77.018749,
+              38.878841
+            ],
+            [
+              -77.018028,
+              38.878841
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.017993,
+            38.878805
+          ],
+          [
+            -77.017985,
+            38.878808
+          ],
+          [
+            -77.017982,
+            38.878814
+          ],
+          [
+            -77.017982,
+            38.879185
+          ],
+          [
+            -77.017987,
+            38.879192
+          ],
+          [
+            -77.018784,
+            38.879194
+          ],
+          [
+            -77.018794,
+            38.879188
+          ],
+          [
+            -77.018795,
+            38.878814
+          ],
+          [
+            -77.01879,
+            38.878807
+          ],
+          [
+            -77.017993,
+            38.878805
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-12: Z.C. Order 20-12 (East Tower 123 senior units and West Tower 99 units, maximum height 90 ft not including the penthouse, about 214,338 sf)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-12",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Westminster Presbyterian Church Redevelopment - 400 I St SW, 222 units, Pipeline (zoning case 20-12) (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft. The order approves two towers, 123 senior affordable units in the East Tower and 99 units in the West Tower, with a new church space; they are shown as one 90 ft, nine-story mass because the plans were not read. The lot is current lot 0499 0052 (2,820 m2) and the footprint is that lot shrunk to about 2,200 m2. The demolition area is the whole lot, an assumption. No permit or construction news found.",
+  "batch": 2,
+  "groundElevationM": -26.3
+}

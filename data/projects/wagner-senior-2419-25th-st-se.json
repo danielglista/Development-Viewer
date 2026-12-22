@@ -1,0 +1,171 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2020-10-29"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {
+    "developer": "Justice Housing and the Miller Group"
+  },
+  "id": "wagner-senior-2419-25th-st-se",
+  "sourceIds": [
+    "20-09",
+    "B2108078"
+  ],
+  "name": "Wagner Senior Residences (2419 25th St SE, senior affordable apartments)",
+  "caseNumbers": [
+    "ZC 20-09",
+    "ZC 20-09A",
+    "B2108078"
+  ],
+  "address": "2419 25th St SE",
+  "neighborhood": "Skyland / Fort Stanton",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2020-10-29",
+      "note": "ZC 20-09 consolidated PUD and map amendment R-3 to RA-2, vote 2020-10-29; extended by 20-09A. Permit B2108078 issued 2022-04-22"
+    }
+  ],
+  "program": {
+    "residentialUnits": 67
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story senior apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.970211,
+              38.85912
+            ],
+            [
+              -76.970209,
+              38.859143
+            ],
+            [
+              -76.970768,
+              38.859178
+            ],
+            [
+              -76.970781,
+              38.859001
+            ],
+            [
+              -76.970211,
+              38.858965
+            ],
+            [
+              -76.970211,
+              38.85912
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.970137,
+            38.85912
+          ],
+          [
+            -76.97013,
+            38.859186
+          ],
+          [
+            -76.970133,
+            38.859193
+          ],
+          [
+            -76.970139,
+            38.859196
+          ],
+          [
+            -76.970829,
+            38.859239
+          ],
+          [
+            -76.970837,
+            38.859231
+          ],
+          [
+            -76.970858,
+            38.858956
+          ],
+          [
+            -76.970855,
+            38.858951
+          ],
+          [
+            -76.970847,
+            38.858948
+          ],
+          [
+            -76.970145,
+            38.858903
+          ],
+          [
+            -76.970137,
+            38.858912
+          ],
+          [
+            -76.970137,
+            38.85912
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-09: Z.C. Order 20-09 (five stories, 55 ft, 67 units, 50,733 sf, lot occupancy 53%), architectural drawings Ex. 30A1-30A4",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-09",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2108078, issued 2022-04-22, 67 dwelling units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B2108078%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "DCHFA press release: Wagner Senior financing (September 2025)",
+      "url": "https://dchfa.org/wp-content/uploads/2025/09/Wagner-Senior-Press-Release-Final2025090204.pdf",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Commercial Observer: D.C. affordable housing development lands $62M in construction financing",
+      "url": "https://commercialobserver.com/?p=541726",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Five-story building of 67 senior affordable units (order: 55 ft; the permit calls it 6 stories counting the basement). DCHFA closed construction financing in August 2025, so work has probably started, but no report of a groundbreaking was found, so the status stays approved. The lot (19,601 sf) is current lot 5740 0337, which matches the order; the footprint is the lot shrunk to the order's 53% lot occupancy (about 965 m2), not the plan outline.",
+  "groundElevationM": 51.4
+}

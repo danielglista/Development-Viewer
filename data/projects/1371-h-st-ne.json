@@ -1,0 +1,193 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-11-09"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt",
+      "kind"
+    ]
+  },
+  "credits": {},
+  "id": "1371-h-st-ne",
+  "sourceIds": [
+    "20967",
+    "20967A"
+  ],
+  "name": "1371-1375 H St NE (30 units, six stories)",
+  "caseNumbers": [
+    "BZA 20967",
+    "BZA 20967A"
+  ],
+  "address": "1371 H St NE",
+  "neighborhood": "H Street Corridor",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-11-09",
+      "note": "BZA 20967 summary order; time extension 20967A approved 2025"
+    }
+  ],
+  "program": {
+    "residentialUnits": 30
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story mixed-use building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.985917,
+              38.900073
+            ],
+            [
+              -76.986087,
+              38.900073
+            ],
+            [
+              -76.986087,
+              38.899806
+            ],
+            [
+              -76.986002,
+              38.899806
+            ],
+            [
+              -76.986002,
+              38.899817
+            ],
+            [
+              -76.985997,
+              38.89982
+            ],
+            [
+              -76.985954,
+              38.89982
+            ],
+            [
+              -76.98595,
+              38.899817
+            ],
+            [
+              -76.98595,
+              38.899806
+            ],
+            [
+              -76.985917,
+              38.899806
+            ],
+            [
+              -76.985917,
+              38.900073
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.985901,
+            38.900077
+          ],
+          [
+            -76.985905,
+            38.900083
+          ],
+          [
+            -76.985913,
+            38.900086
+          ],
+          [
+            -76.986092,
+            38.900086
+          ],
+          [
+            -76.986102,
+            38.900082
+          ],
+          [
+            -76.986104,
+            38.899802
+          ],
+          [
+            -76.9861,
+            38.899796
+          ],
+          [
+            -76.986092,
+            38.899793
+          ],
+          [
+            -76.985995,
+            38.899794
+          ],
+          [
+            -76.985986,
+            38.899799
+          ],
+          [
+            -76.985986,
+            38.899807
+          ],
+          [
+            -76.985967,
+            38.899807
+          ],
+          [
+            -76.985966,
+            38.899799
+          ],
+          [
+            -76.985957,
+            38.899794
+          ],
+          [
+            -76.985913,
+            38.899793
+          ],
+          [
+            -76.985903,
+            38.899797
+          ],
+          [
+            -76.985901,
+            38.900077
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20967 order: six-story, 30-unit mixed-use building with roof deck",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20967",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. An existing building on the lot had a certificate of occupancy in 2026, so no work has begun on the approval.",
+  "batch": 5,
+  "groundElevationM": -18.4
+}

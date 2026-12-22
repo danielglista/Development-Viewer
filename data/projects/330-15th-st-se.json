@@ -1,0 +1,180 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-06-23"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "330-15th-st-se",
+  "sourceIds": [
+    "B2209404"
+  ],
+  "name": "330 15th St SE (Capitol Hill, 12 apartments)",
+  "caseNumbers": [
+    "B2209404"
+  ],
+  "address": "330 15th St SE",
+  "neighborhood": "Capitol Hill",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-06-23",
+      "note": "Building permit B2209404 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2023-12-05",
+      "note": "Sheeting-and-shoring permit SH2400007; raze permit R2200140"
+    }
+  ],
+  "program": {
+    "residentialUnits": 12
+  },
+  "heightFt": 56,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.983144,
+              38.884594
+            ],
+            [
+              -76.982986,
+              38.884594
+            ],
+            [
+              -76.982986,
+              38.884719
+            ],
+            [
+              -76.983144,
+              38.884719
+            ],
+            [
+              -76.983144,
+              38.884594
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 17.07,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.982971,
+            38.884721
+          ],
+          [
+            -76.982974,
+            38.884728
+          ],
+          [
+            -76.982982,
+            38.88473
+          ],
+          [
+            -76.983163,
+            38.88473
+          ],
+          [
+            -76.983169,
+            38.884728
+          ],
+          [
+            -76.983172,
+            38.884722
+          ],
+          [
+            -76.983172,
+            38.884637
+          ],
+          [
+            -76.983499,
+            38.884637
+          ],
+          [
+            -76.983508,
+            38.88463
+          ],
+          [
+            -76.983508,
+            38.884605
+          ],
+          [
+            -76.983505,
+            38.8846
+          ],
+          [
+            -76.983497,
+            38.884598
+          ],
+          [
+            -76.983172,
+            38.884598
+          ],
+          [
+            -76.983171,
+            38.884586
+          ],
+          [
+            -76.983161,
+            38.884582
+          ],
+          [
+            -76.98298,
+            38.884582
+          ],
+          [
+            -76.982973,
+            38.884586
+          ],
+          [
+            -76.982971,
+            38.884591
+          ],
+          [
+            -76.982971,
+            38.884721
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2209404: new five-story, 12-unit multifamily structure (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2209404%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but five stories. The building looks complete in the 2025 aerial photo, but no certificate of occupancy was found. Height is an estimate.",
+  "batch": 4,
+  "groundElevationM": -9.5
+}

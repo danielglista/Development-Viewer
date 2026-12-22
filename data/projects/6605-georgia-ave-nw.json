@@ -1,0 +1,156 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-10-06"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "6605-georgia-ave-nw",
+  "sourceIds": [
+    "B2209476"
+  ],
+  "name": "6605 Georgia Ave NW (13 apartments)",
+  "caseNumbers": [
+    "B2209476"
+  ],
+  "address": "6605 Georgia Ave NW",
+  "neighborhood": "Takoma",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-10-06",
+      "note": "Building permit B2209476 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-03-01",
+      "note": "Building standing in the 2025 aerial photo (date approximate)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 13
+  },
+  "heightFt": 48,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.026736,
+              38.970206
+            ],
+            [
+              -77.027063,
+              38.970206
+            ],
+            [
+              -77.027068,
+              38.970143
+            ],
+            [
+              -77.026741,
+              38.970142
+            ],
+            [
+              -77.026736,
+              38.970206
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.63,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.026712,
+            38.970215
+          ],
+          [
+            -77.026715,
+            38.970222
+          ],
+          [
+            -77.026723,
+            38.970224
+          ],
+          [
+            -77.027076,
+            38.970224
+          ],
+          [
+            -77.027082,
+            38.970222
+          ],
+          [
+            -77.027085,
+            38.970216
+          ],
+          [
+            -77.027093,
+            38.970132
+          ],
+          [
+            -77.02709,
+            38.970127
+          ],
+          [
+            -77.027081,
+            38.970124
+          ],
+          [
+            -77.026727,
+            38.970124
+          ],
+          [
+            -77.02672,
+            38.970128
+          ],
+          [
+            -77.026718,
+            38.970133
+          ],
+          [
+            -77.026712,
+            38.970215
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2209476: new four-story, 13-unit apartment house (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2209476%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but four stories. It looks built, but no certificate of occupancy was found. Height is an estimate.",
+  "batch": 4,
+  "groundElevationM": 58.1
+}

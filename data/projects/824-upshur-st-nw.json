@@ -1,0 +1,153 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-03-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "824-upshur-st-nw",
+  "sourceIds": [
+    "B2304117"
+  ],
+  "name": "824 Upshur St NW (Petworth, 30 apartments)",
+  "caseNumbers": [
+    "B2304117"
+  ],
+  "address": "824 Upshur St NW",
+  "neighborhood": "Petworth",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-03-27",
+      "note": "Permit B2304117 issued; it now reads expired"
+    }
+  ],
+  "program": {
+    "residentialUnits": 30
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024274,
+              38.941386
+            ],
+            [
+              -77.024284,
+              38.941775
+            ],
+            [
+              -77.024396,
+              38.941773
+            ],
+            [
+              -77.024386,
+              38.941384
+            ],
+            [
+              -77.024274,
+              38.941386
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.02425,
+            38.941359
+          ],
+          [
+            -77.024242,
+            38.941362
+          ],
+          [
+            -77.024239,
+            38.941368
+          ],
+          [
+            -77.024249,
+            38.941796
+          ],
+          [
+            -77.024255,
+            38.941801
+          ],
+          [
+            -77.024261,
+            38.941803
+          ],
+          [
+            -77.024424,
+            38.9418
+          ],
+          [
+            -77.024431,
+            38.941791
+          ],
+          [
+            -77.024421,
+            38.941364
+          ],
+          [
+            -77.024417,
+            38.941359
+          ],
+          [
+            -77.024409,
+            38.941357
+          ],
+          [
+            -77.02425,
+            38.941359
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2304117: new four-story, 30-unit building with penthouse, issued 2024-03-27 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2304117%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 824 Upshur Street NW, 30 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The city list says under construction, but the permit reads expired and the 2025 aerial photo shows no clear work, so it is recorded as approved. The approval may have lapsed. Footprint is the lot shrunk.",
+  "batch": 3,
+  "groundElevationM": 27.1
+}

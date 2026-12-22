@@ -1,0 +1,165 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-06-17"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "hope-view-1337-good-hope-rd-se",
+  "sourceIds": [
+    "B2301371"
+  ],
+  "name": "Hope View Apartments (1337 Good Hope Rd SE, Anacostia)",
+  "caseNumbers": [
+    "B2301371"
+  ],
+  "address": "1337 Good Hope Rd SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-06-17",
+      "note": "Building permit B2301371 (four-story mixed-use building, 42 units, LIHTC) issued 2024-06-17"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-09-09",
+      "note": "Under construction confirmed by a shoring permit and the 2025 aerial photo (excavation); elevator (2025-12) and plumbing (2026-01) permits followed."
+    }
+  ],
+  "program": {
+    "residentialUnits": 42,
+    "retailSqFt": 8000
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.985703,
+              38.866759
+            ],
+            [
+              -76.986041,
+              38.86682
+            ],
+            [
+              -76.986128,
+              38.866529
+            ],
+            [
+              -76.985789,
+              38.866467
+            ],
+            [
+              -76.985703,
+              38.866759
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.985647,
+            38.866778
+          ],
+          [
+            -76.985649,
+            38.866785
+          ],
+          [
+            -76.985656,
+            38.866789
+          ],
+          [
+            -76.986066,
+            38.866864
+          ],
+          [
+            -76.986075,
+            38.866863
+          ],
+          [
+            -76.98608,
+            38.866857
+          ],
+          [
+            -76.986183,
+            38.866504
+          ],
+          [
+            -76.986175,
+            38.866498
+          ],
+          [
+            -76.985764,
+            38.866424
+          ],
+          [
+            -76.985756,
+            38.866425
+          ],
+          [
+            -76.98575,
+            38.866431
+          ],
+          [
+            -76.985647,
+            38.866778
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2301371, issued 2024-06-17, new four-story mixed-use building with 42 units and about 8,000 sf of tenant space (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2301371%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Hope View Apartments, 42 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC permit SH2400043: sheeting and shoring (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27SH2400043%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The 50 ft height is an estimate for four floors. The lot is current lot 5768 0305 (1,448 m2); the footprint is that lot shrunk to about 1,000 m2. Under construction confirmed by a shoring permit and the 2025 aerial photo (excavation); elevator (2025-12) and plumbing (2026-01) permits followed.",
+  "batch": 2,
+  "groundElevationM": -21.9
+}

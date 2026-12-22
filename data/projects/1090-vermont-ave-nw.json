@@ -1,0 +1,218 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-11-30"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "status",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {
+    "developer": "Duball",
+    "architect": "Hickok Cole"
+  },
+  "id": "1090-vermont-ave-nw",
+  "sourceIds": [
+    "B2603671"
+  ],
+  "name": "1090 Vermont Ave NW (McPherson Square office-to-residential conversion)",
+  "caseNumbers": [
+    "B2603671"
+  ],
+  "address": "1090 Vermont Ave NW",
+  "neighborhood": "Downtown",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-11-30",
+      "note": "Building permit B2603671 (alteration of the 12-story office building to 150 apartments) issued 2026-11-30; construction financing reported (EagleBank loan, $58.6M). No report of work starting"
+    }
+  ],
+  "program": {
+    "residentialUnits": 150,
+    "retailSqFt": 6800
+  },
+  "heightFt": 140,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Existing 12-story office building (kept; the existing penthouse is to be demolished)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.033687,
+              38.903625
+            ],
+            [
+              -77.033841,
+              38.903625
+            ],
+            [
+              -77.033842,
+              38.90361
+            ],
+            [
+              -77.033906,
+              38.903612
+            ],
+            [
+              -77.033905,
+              38.903499
+            ],
+            [
+              -77.033841,
+              38.903499
+            ],
+            [
+              -77.033843,
+              38.903434
+            ],
+            [
+              -77.0339,
+              38.903332
+            ],
+            [
+              -77.033625,
+              38.903233
+            ],
+            [
+              -77.033398,
+              38.903624
+            ],
+            [
+              -77.033678,
+              38.903625
+            ],
+            [
+              -77.033683,
+              38.90362
+            ],
+            [
+              -77.033687,
+              38.903625
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 42.67,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.033682,
+            38.903633
+          ],
+          [
+            -77.03384,
+            38.903634
+          ],
+          [
+            -77.03385,
+            38.903631
+          ],
+          [
+            -77.033852,
+            38.90362
+          ],
+          [
+            -77.033905,
+            38.903621
+          ],
+          [
+            -77.033915,
+            38.903617
+          ],
+          [
+            -77.033916,
+            38.903496
+          ],
+          [
+            -77.033908,
+            38.90349
+          ],
+          [
+            -77.033853,
+            38.90349
+          ],
+          [
+            -77.033854,
+            38.903436
+          ],
+          [
+            -77.033911,
+            38.90333
+          ],
+          [
+            -77.033905,
+            38.903324
+          ],
+          [
+            -77.033623,
+            38.903224
+          ],
+          [
+            -77.033615,
+            38.903229
+          ],
+          [
+            -77.033387,
+            38.903625
+          ],
+          [
+            -77.03339,
+            38.90363
+          ],
+          [
+            -77.033398,
+            38.903633
+          ],
+          [
+            -77.033682,
+            38.903633
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2603671, issued 2026-11-30, level 3 alteration of the existing 12-story office building to residential use, 150 units, existing penthouse demolished (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2603671%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: Duball tees up $100M office conversion downtown (150 units, EagleBank loan)",
+      "url": "https://www.bisnow.com/news/washington-dc/construction-development/duball-tees-up-100m-office-conversion-downtown-135429",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 1090 Vermont Avenue (12 stories, about 6,800 sf ground-floor retail)",
+      "url": "https://dc.urbanturf.com/pipeline/1382/1090_Vermont_Avenue",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. A 12-story office building over three levels of garage becomes 150 apartments with amenity and retail on the ground floor. The outline is the city footprint at the permit point (1,267 m2). The 140 ft roof is an estimate for 12 office floors (the lidar was not checked); the new rooftop work is not shown. UrbanTurf still lists it as planned.",
+  "batch": 2,
+  "groundElevationM": -12
+}

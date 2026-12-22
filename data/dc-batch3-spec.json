@@ -1,0 +1,1148 @@
+[
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2025-07-03"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.topM",
+    "heightFt",
+    "groundElevationM",
+    "status"
+   ]
+  },
+  "credits": {
+   "developer": "Duball",
+   "architect": "Maurice Walters Architect"
+  },
+  "id": "1201-connecticut-ave-nw",
+  "sourceIds": [
+   "B2501517"
+  ],
+  "name": "1201 Connecticut Ave NW (Longfellow Building office-to-residential conversion)",
+  "caseNumbers": [
+   "B2501517"
+  ],
+  "address": "1201 Connecticut Ave NW",
+  "neighborhood": "Dupont Circle",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-07-03",
+    "note": "Building permit B2501517 (conversion to 160 apartments) issued 2025-07-03"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-12-19",
+    "note": "Bisnow reports construction underway after the developer closed its construction loan; the city inventory lists it under construction. The date of the start is not confirmed"
+   }
+  ],
+  "program": {
+   "residentialUnits": 161
+  },
+  "heightFt": 144,
+  "stories": 12,
+  "masses": [
+   {
+    "name": "Existing 12-story office building (kept; rooftop amenity penthouse not modeled)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       78396
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 43.9,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      78396
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 78396
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2501517, issued 2025-07-03, conversion of a 12-story plus cellar office building to 160 apartments with new penthouse amenities (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2501517%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: Downtown office conversion starts work with loan from local bank (EagleBank, 161 units)",
+    "url": "https://www.bisnow.com/news/washington-dc/multifamily/dc-office-to-residential-conversion-gets-underway-with-loan-from-local-bank-128922",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "JLL: 1201 Connecticut Ave NW trades in conversion play (161-unit conversion)",
+    "url": "https://www.jll.com/en-us/newsroom/1201-connecticut-ave-nw-trades-in-conversion-play",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 161-unit office-to-residential conversion pitched for Dupont Circle",
+    "url": "https://dc.urbanturf.com/articles/blog/161-unit_office-to-residential_conversion_pitched_for_dupont_circle/22463",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft, no public drawings read. Reuse of the 12-story Longfellow Building (a 1941 Lescaze design in the Dupont Circle Historic District) with restored facades, ground-floor retail and a rooftop pool and amenity space. Units: 161 (press and the city inventory); the permit says 160. The outline is the city footprint (lot 0159 0855 no longer resolves by number). Roof height is an estimate: the city lidar reads 150 ft at the highest point, including rooftop equipment, so 144 ft (12 floors) is used and the new penthouse is not shown.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2026-06-29"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.topM",
+    "heightFt",
+    "groundElevationM",
+    "status",
+    "program"
+   ]
+  },
+  "credits": {
+   "developer": "Starwood"
+  },
+  "id": "1200-k-st-nw",
+  "sourceIds": [
+   "B2601422"
+  ],
+  "name": "1200 K St NW (office-to-residential conversion)",
+  "caseNumbers": [
+   "B2601422"
+  ],
+  "address": "1200 K St NW",
+  "neighborhood": "Downtown",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-06-29",
+    "note": "Building permit B2601422 (alteration of the 12-story office building for residential use) issued 2026-06-29; an earlier interior demolition permit exists. No report of conversion work starting was found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 269
+  },
+  "heightFt": 150,
+  "stories": 12,
+  "masses": [
+   {
+    "name": "Existing 12-story office building (kept)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       66113
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 45.7,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      66113
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 66113
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2601422, issued 2026-06-29, Level 3 alteration of the existing 12-story office building to residential use, 269 units (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2601422%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: Starwood's plans for K Street conversion in DC (floors 2 to 12 become 269 apartments)",
+    "url": "https://www.bisnow.com/news/washington-dc/multifamily/starwoods-plans-for-k-street-conversion-in-dc-135191",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft, no public drawings read. The existing 12-story office building over five levels of garage is kept; floors 2 to 12 become 269 apartments and the lower floors retail and amenity space. Starwood took the building in a 2024 foreclosure auction as lender; whether it is also the developer is not confirmed, and the press calls the count about 270. Roof height is an estimate: the city lidar reads 155 ft including equipment, so 150 ft is used. A 12-story building is shown unchanged from the outside because no addition is described.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2026-08-04"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "heightFt",
+    "stories",
+    "masses.topM",
+    "groundElevationM",
+    "status"
+   ]
+  },
+  "credits": {
+   "developer": "Rockpoint, LCOR and Potomac Investment Properties"
+  },
+  "id": "1050-thomas-jefferson-st-nw",
+  "sourceIds": [
+   "B2506014",
+   "B2506013"
+  ],
+  "name": "1000 and 1050 Thomas Jefferson St NW (Georgetown office-to-residential conversion, two buildings)",
+  "caseNumbers": [
+   "B2506014",
+   "B2505444",
+   "B2506013",
+   "B2505443"
+  ],
+  "address": "1050 Thomas Jefferson St NW",
+  "neighborhood": "Georgetown",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-08-04",
+    "note": "Building permits B2506014 (1050 Thomas Jefferson, 179 apartments) and B2506013 (1000 Thomas Jefferson, 120 apartments) issued 2026-08-04, after the demolition and structural permits B2505444 and B2505443 (2026-02-04). After-hours permits for facade and structural demolition at both addresses were issued for the second half of 2026, so demolition work looks to be under way; no report calling it a start of construction was found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 299,
+   "retailSqFt": 18100
+  },
+  "heightFt": 100,
+  "stories": 10,
+  "masses": [
+   {
+    "name": "1050 Thomas Jefferson building as converted (existing outline, height estimated)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       80689
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 30.5,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "1000 Thomas Jefferson building as converted (existing outline, height estimated)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       64244
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 27.4,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      80689
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "bldg": [
+      64244
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 80689
+   },
+   {
+    "bldg": 64244
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2506014, 1050 Thomas Jefferson St, issued 2026-08-04, alteration and addition converting office to ground-level retail and 179 apartments, 234,398 sf (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2506014%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2506013, issued 2026-08-04, 1000 Thomas Jefferson St: alteration and addition converting office to ground-level retail and 120 apartments, 172,545 sf (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2506013%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "The Real Deal: Joint venture plots historic Georgetown conversion (June 2026)",
+    "url": "https://therealdeal.com/national/2026/06/17/joint-venture-plots-historic-georgetown-conversion/",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Multihousing News: DC offices to be converted into 300-unit apartment community",
+    "url": "https://www.multihousingnews.com/dc-offices-to-be-converted-into-300-unit-apartment-community/",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 300-unit office-to-residential conversion in Georgetown files updated design",
+    "url": "https://dc.urbanturf.com/articles/blog/300-unit_office-to-residential_conversion_in_georgetown_files_updated_desig/22926",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft, no drawings read. A two-building conversion by Rockpoint, LCOR and Potomac Investment Properties, as UrbanTurf describes it: 1050 Thomas Jefferson (10 stories, 179 apartments, permit B2506014) and the building directly south, 1000 Thomas Jefferson (9 stories, 120 apartments, permit B2506013), about 299 apartments and 18,100 sf of retail in all, with the 282-space garage kept. The outlines are the city footprints at each permit's point (80689 and 64244); the city lidar shows the existing roofs at about 91 ft and 81 ft. The press gives 10 and 9 stories after the work, so 100 ft and 90 ft are used, both estimates. Facade and structural demolition permits are active at both addresses, so the status may move to under construction once confirmed.",
+  "batch": 1,
+  "structures": [
+   {
+    "name": "1050 Thomas Jefferson (10 stories, 179 units)",
+    "heightFt": 100,
+    "stories": 10
+   },
+   {
+    "name": "1000 Thomas Jefferson (9 stories, 120 units)",
+    "heightFt": 90,
+    "stories": 9
+   }
+  ]
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2023-02-09"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "groundElevationM",
+    "status",
+    "program"
+   ]
+  },
+  "credits": {
+   "developer": "MCF Heritage 1700, LLC (MidCity Development)"
+  },
+  "id": "1707-8th-st-nw",
+  "sourceIds": [
+   "22-09"
+  ],
+  "name": "Heritage at Shaw Station (1707 8th St NW, replacing the 1700 block apartments)",
+  "caseNumbers": [
+   "ZC 22-09",
+   "ZC 22-09A"
+  ],
+  "address": "1707 8th St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-02-09",
+    "note": "ZC 22-09 consolidated PUD and map amendment RA-4 to MU-8A, final action 2023-02-09; two-year time extension 22-09A approved 2025-10-23. No building permit found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 317
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Nine-story apartment building (six stories at the S St property line)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5144905
+      ],
+      "steps": [
+       {
+        "insetToArea": 2700
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5144905
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5144905
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 22-09: Z.C. Order 22-09 (nine stories, 90 ft, 317 units, 261,558 sf residential, 93 garage spaces; lot 36,312 sf)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-09",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: 1707 8th Street NW (316 units, planned)",
+    "url": "https://dc.urbanturf.com/pipeline/990/1707_8th_Street_NW",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: Heritage at Shaw Station (MidCity, nine stories, planned)",
+    "url": "https://dc.urbanturf.com/pipeline/1151/Heritage_at_Shaw_Station",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Approved nine-story building replacing three vacant three-story garden apartment buildings (about 50 units) next to the Shaw Metro station. The order says 317 units and a maximum height of 90 ft; UrbanTurf says 316. The lot (36,312 sf) is current lot 0419 0034; the footprint is that lot shrunk to about 2,700 m2 (about 261,000 sf over 9 floors), not the plan outline. Press lists it as planned, so the status stays approved; the order was extended in 2025.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2021-06-24"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "groundElevationM",
+    "status",
+    "program"
+   ]
+  },
+  "credits": {
+   "developer": "High Street District Development (Trammell Crow)"
+  },
+  "id": "7th-and-p-st-nw",
+  "sourceIds": [
+   "20-27"
+  ],
+  "name": "7th and P Streets NW (Shaw, apartments over retail)",
+  "caseNumbers": [
+   "ZC 20-27",
+   "ZC 20-27A",
+   "ZC 20-27B"
+  ],
+  "address": "631 P St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-06-24",
+    "note": "ZC 20-27 consolidated PUD and map amendment MU-4 to MU-6, final action 2021-06-24; later extended (20-27A, 20-27B, approved 2026-10-08). No building permit found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 223,
+   "retailSqFt": 7442
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Nine-story apartment building over retail",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5162314
+      ],
+      "steps": [
+       {
+        "insetToArea": 1850
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5162314
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5162314
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 20-27: Z.C. Order 20-27 (nine stories, 90 ft, about 223 units, 163,595 sf, 7,442 sf retail; lot 22,824 sf)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-27",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: 7th and P Streets (rental apartments, 230 units in press)",
+    "url": "https://dc.urbanturf.com/pipeline/958/7th_and_P_Streets",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: Trammell Crow files plans for 230-unit development in Shaw",
+    "url": "https://www.bisnow.com/news/washington-dc/mixed-use/trammell-crow-files-plans-for-230-unit-development-in-shaw-106615",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Approved nine-story building on the surface lot and one-story shops at 7th and P Streets. The order says about 223 units and 90 ft; the first filing and the press say 230 units and the city list 230. The order's lot (22,824 sf) is now the single lot 0445 0222; the footprint is that lot shrunk to about 1,850 m2 (lot occupancy 89% on the first floor, 86% above), not the plan outline. No permit or construction news found; press lists it as planned.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2022-12-21"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "stories",
+    "groundElevationM",
+    "status",
+    "dates"
+   ]
+  },
+  "credits": {
+   "developer": "BXP and Steuart Investment Company"
+  },
+  "id": "1001-6th-st-nw",
+  "sourceIds": [
+   "20832"
+  ],
+  "name": "1001 6th St NW (Mount Vernon Triangle, apartments)",
+  "caseNumbers": [
+   "BZA 20832",
+   "BZA 20832A",
+   "BZA 20832B"
+  ],
+  "address": "1001 6th St NW",
+  "neighborhood": "Mount Vernon Triangle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-12-21",
+    "note": "BZA 20832 summary order, decision 2022-12-21 (special exception from the build-to line for a new 14-story, 550-unit building); first extension 20832A approved; a second extension 20832B was pending at 2026-12-07, so the approval is still alive. No building permit found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 550
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "13-story apartment building plus penthouse (the footprint is a guess)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5097402
+      ],
+      "steps": [
+       {
+        "insetToArea": 3400
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5097402
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5097402
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "BZA 20832: summary order (550-unit residential building, 14 stories counting the penthouse) and Office of Planning report (13 stories plus penthouse, up to 130 ft)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20832",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: Boston Properties JV pivots from office to residential for Mount Vernon Triangle site",
+    "url": "https://www.bisnow.com/news/washington-dc/multifamily/boston-properties-pivots-mount-vernon-triangle-office-to-residential-115341",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 550 units or residential/hotel combo, the two visions for a Mt. Vernon Triangle parking lot",
+    "url": "https://dc.urbanturf.com/articles/blog/550-units-the-big-plans-for-a-mt-vernon-triangle-parking-lot/20038",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. 550 apartments in one building on a surface parking lot (the former planned office site). The summary order says 14 stories, the Office of Planning report 13 stories plus penthouse up to 130 ft; 13 stories and 130 ft are modeled. The lot (square 483 lot 9, 56,300 sf) is much larger than the building, so the footprint is that lot shrunk to about 3,400 m2 (about 550 units over 13 floors); the real outline is in the plans (Ex. 30A) and should replace it. The press says design was early in 2022 and no construction date has been announced.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2023-02-09"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "stories",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM",
+    "status"
+   ]
+  },
+  "credits": {
+   "developer": "Jair Lynch Real Estate Partners"
+  },
+  "id": "899-maine-ave-sw",
+  "sourceIds": [
+   "22-06"
+  ],
+  "name": "899 Maine Ave SW (Southwest Waterfront, apartments over retail)",
+  "caseNumbers": [
+   "ZC 22-06",
+   "ZC 22-06A",
+   "ZC 22-06B"
+  ],
+  "address": "800 9th St SW",
+  "neighborhood": "Southwest Waterfront",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-02-09",
+    "note": "ZC 22-06 consolidated PUD and map amendment MU-12 to MU-9A, final action 2023-02-09; modified and extended (22-06A, 22-06B, approved 2025-09-23). No building permit found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 498,
+   "retailSqFt": 24169
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "structures": [
+   {
+    "name": "Maine Ave side",
+    "heightFt": 130
+   },
+   {
+    "name": "G St side",
+    "heightFt": 90
+   }
+  ],
+  "masses": [
+   {
+    "name": "Maine Ave side (130 ft)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5118352
+      ],
+      "steps": [
+       {
+        "insetToArea": 4000
+       },
+       {
+        "band": {
+         "axis": "lat",
+         "from": 0,
+         "to": 0.5
+        }
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "G St side (90 ft)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5118352
+      ],
+      "steps": [
+       {
+        "insetToArea": 4000
+       },
+       {
+        "band": {
+         "axis": "lat",
+         "from": 0.5,
+         "to": 1
+        }
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5118352
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5118352
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 22-06: Z.C. Order 22-06 (498 units, 24,169 sf retail, 458,644 sf, 130 ft on Maine Ave stepping down to 90 ft on G St; lot 53,363 sf)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-06",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: a new application paints a better picture of 498-unit development near the Wharf",
+    "url": "https://dc.urbanturf.com/articles/blog/a-new-application-filed-for-498-unit-development-near-the-wharf/19278",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. Replaces a four-story office building. The order sets 130 ft along Maine Ave stepping down to 90 ft along G St; the split is modeled as a south half at 130 ft and a north half at 90 ft, assuming Maine Ave is on the south side of the lot, which should be checked against the plans. The story count (12) is an estimate from the height. The lot (53,363 sf) is current lot 0390 0053; the footprint is that lot shrunk to about 4,000 m2, cut in two, not the plan outline. Press (UrbanTurf, at filing) said 100 to 120 ft, 244 parking spaces and a rooftop pool; no permit or construction news found.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2026-03-23"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "masses.topM",
+    "heightFt",
+    "groundElevationM",
+    "status",
+    "program"
+   ]
+  },
+  "credits": {
+   "developer": "The Georgetown Company",
+   "architect": "Eric Colbert & Associates"
+  },
+  "id": "450-5th-st-nw",
+  "sourceIds": [
+   "78-17A"
+  ],
+  "name": "450 5th St NW (Judiciary Plaza office-to-residential conversion)",
+  "caseNumbers": [
+   "ZC 78-17A"
+  ],
+  "address": "450 5th St NW",
+  "neighborhood": "Judiciary Square",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-03-23",
+    "note": "ZC 78-17A PUD modification to change the building from office to residential, final action 2026-03-23. No building permit found"
+   }
+  ],
+  "program": {
+   "residentialUnits": 500
+  },
+  "heightFt": 120,
+  "stories": 11,
+  "masses": [
+   {
+    "name": "Existing 11-story Brutalist office building (kept)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       71837
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 36.58,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      71837
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 71837
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 78-17A: Z.C. Order 78-17A (office to residential in the existing building, about 500 units, 424,566 sf, about 120 ft)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=78-17A",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: developer pitches 500-unit conversion near Judiciary Square",
+    "url": "https://bisnow.com/washington-dc/news/multifamily/developer-pitches-500-unit-conversion-near-judiciary-square-128126",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: 450 5th Street NW (planned)",
+    "url": "https://dc.urbanturf.com/pipeline/1251/450_5th_Street_NW",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. The 1981 Judiciary Plaza office building (the Justice Department was the tenant) is converted to about 500 apartments with the Brutalist exterior kept, new windows and a rooftop pool; the order cuts a new court into the floor plate, which is not shown here. The outline is the city footprint of the main building; the 120 ft top is from the order (city lidar reads 142 ft including rooftop equipment). Press lists it as planned and no permit was found, so it stays approved.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2025-08-18"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "heightFt",
+    "stories",
+    "masses.topM",
+    "groundElevationM",
+    "status",
+    "program"
+   ]
+  },
+  "credits": {
+   "developer": "Capstone Development, Quadrangle Development Corp. and Edens (with Howard University)"
+  },
+  "id": "howard-quadrangle-2200-georgia-ave-nw",
+  "sourceIds": [
+   "B2310164"
+  ],
+  "name": "Howard/Quadrangle residential building (2200 block of Georgia Ave NW)",
+  "caseNumbers": [
+   "B2310164"
+  ],
+  "address": "2200 Georgia Ave NW",
+  "neighborhood": "Pleasant Plains / Howard University",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-08-18",
+    "note": "Building permit B2310164 (new 11-story multifamily with ground-floor retail and two levels of garage) issued 2025-08-18. An earlier shoring permit (SH2400002, issued 2024-03-25, now expired) names an 8-story building, so work is not confirmed to have started"
+   }
+  ],
+  "program": {
+   "residentialUnits": 437
+  },
+  "heightFt": 120,
+  "stories": 11,
+  "masses": [
+   {
+    "name": "11-story apartment building on the full block (height is an estimate)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5216702
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 36.58,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5216702
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5216702
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2310164, issued 2025-08-18, new 11-story high-rise multifamily building with ground-level retail and 2 levels of below-grade parking (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2310164%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "Bisnow: Howard U. picks developers to build major research center, 430 apartments",
+    "url": "https://www.bisnow.com/news/washington-dc/healthcare/howard-university-selects-developers-for-major-mixed-use-project-on-georgia-avenue-109773",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: the 4 developments on the boards around Howard University",
+    "url": "https://dc.urbanturf.com/articles/blog/the_4_developments_on_the_boards_around_howard_university/24196",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft, weakest of the batch. Residential first phase of the Howard University Quadrangle project on the university's Georgia Ave parking lots, next to a planned research and office building. The permit says 11 stories; the Quadrangle site and UrbanTurf say ten stories and about 440 apartments; the city list says 437. No zoning case was found, so 120 ft is an estimate for 11 floors. The footprint is the whole of current lot 2877 1041 (14,402 m2; the permitted lot 1039 was renumbered): the owner, reading the drawing, says the building fills the full block. The demolition area is the same lot, an assumption that only parking is removed. The McDonald's in the project name is a later phase.",
+  "batch": 1
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+   "approved": "2024-04-25"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+   "extractedAt": "2026-12-19",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM",
+    "program",
+    "status"
+   ]
+  },
+  "credits": {},
+  "id": "2377-champlain-st-nw",
+  "sourceIds": [
+   "B2306255"
+  ],
+  "name": "2377 Champlain St NW (Adams Morgan, new apartment building)",
+  "caseNumbers": [
+   "B2306255"
+  ],
+  "address": "2377 Champlain St NW",
+  "neighborhood": "Adams Morgan",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-04-25",
+    "note": "Building permit B2306255 (new 4-story plus cellar and penthouse building, 87 units) issued 2024-04-25"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-04-25",
+    "note": "City affordable housing list shows it under construction (2026-04-25); the old building was razed in 2024 (permit SH2400048 notes it) and a foundation revision was issued 2024-11-01. Not confirmed by the owner"
+   }
+  ],
+  "program": {
+   "residentialUnits": 87
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Four-story apartment building (height is an estimate)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5144277
+      ],
+      "steps": [
+       {
+        "insetToArea": 1450
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5144277
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5144277
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2306255, issued 2024-04-25, new construction of a 4-story plus cellar and penthouse building, 87 units with two elevators (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2306255%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "gis",
+    "title": "DC affordable housing layer: 2377 Champlain Street NW, 87 units, Under Construction (updated 2026-04-25)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+    "retrieved": "2026-12-19"
+   },
+   {
+    "kind": "news",
+    "title": "PoPville: check out what's coming to Champlain Street (October 2025)",
+    "url": "https://www.popville.com/2025/10/check-out-whats-coming-champlain-street/",
+    "retrieved": "2026-12-19"
+   }
+  ],
+  "notes": "Unreviewed draft. No zoning case or drawings were found, so the 50 ft height is an estimate for four floors plus a penthouse. Units: the permit and the city affordable-housing list say 87; a PoPville post (October 2025) shows a rendering and, per a search summary not read in full, says zoning approval for 31 units, so the count needs checking. The old two-story building was razed in 2024. The lot is current lot 2563 0118 (1,845 m2), the nearest lot to the permit point; the footprint is that lot shrunk to about 1,450 m2.",
+  "batch": 1
+ }
+]

@@ -1,0 +1,213 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-08-23"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "1101-h-st-ne",
+  "sourceIds": [
+    "B2109279",
+    "BZA 20455"
+  ],
+  "name": "1101 H St NE (H Street, apartments over retail)",
+  "caseNumbers": [
+    "BZA 20455",
+    "B2109279"
+  ],
+  "address": "1101 H St NE",
+  "neighborhood": "H Street Corridor",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-08-23",
+      "note": "Building permit B2109279 (new seven-story building, one level below grade) issued 2023-08-23; extended since. BZA case 20455 approved six stories and 53 units. Set to approved on 2026-12-21: the 2025 aerial photo shows partial demolition only, with no excavation. A shoring permit exists (extended in 2025), but the building permit's last extension found is from February 2025 and it may have lapsed. The city list says under construction (completion 2026-02)."
+    }
+  ],
+  "program": {
+    "residentialUnits": 54
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story mixed-use building (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.991051,
+              38.899812
+            ],
+            [
+              -76.991051,
+              38.900062
+            ],
+            [
+              -76.99134,
+              38.900062
+            ],
+            [
+              -76.99134,
+              38.899836
+            ],
+            [
+              -76.991156,
+              38.899834
+            ],
+            [
+              -76.991145,
+              38.899829
+            ],
+            [
+              -76.991137,
+              38.899817
+            ],
+            [
+              -76.991136,
+              38.899753
+            ],
+            [
+              -76.99105,
+              38.899753
+            ],
+            [
+              -76.991051,
+              38.899812
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.38,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.991008,
+            38.899812
+          ],
+          [
+            -76.991008,
+            38.900086
+          ],
+          [
+            -76.991012,
+            38.900093
+          ],
+          [
+            -76.99102,
+            38.900095
+          ],
+          [
+            -76.991371,
+            38.900096
+          ],
+          [
+            -76.991381,
+            38.900092
+          ],
+          [
+            -76.991383,
+            38.899812
+          ],
+          [
+            -76.991379,
+            38.899806
+          ],
+          [
+            -76.991371,
+            38.899803
+          ],
+          [
+            -76.991179,
+            38.899803
+          ],
+          [
+            -76.991179,
+            38.899729
+          ],
+          [
+            -76.991177,
+            38.899724
+          ],
+          [
+            -76.99117,
+            38.899721
+          ],
+          [
+            -76.990949,
+            38.89972
+          ],
+          [
+            -76.990941,
+            38.899723
+          ],
+          [
+            -76.990937,
+            38.899729
+          ],
+          [
+            -76.990937,
+            38.899757
+          ],
+          [
+            -76.990943,
+            38.899764
+          ],
+          [
+            -76.991008,
+            38.899766
+          ],
+          [
+            -76.991008,
+            38.899812
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2109279, issued 2023-08-23, new seven-story non-high-rise building with one level below grade, retail and residential floors above (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2109279%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "staff_report",
+      "title": "BZA 20455: summary order (raze existing buildings, six-story mixed-use building with 53 units)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20455",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1101 H St. NE, 54 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The permit says seven stories and the board approved six; seven is used because it is the later document. The height (80 ft) is an estimate. The permitted lots were renumbered; the footprint is the nearest lot (0982 0072, 1,065 m2) shrunk to about 700 m2. That lot match is a guess and should be checked first. Set to approved on 2026-12-21: the 2025 aerial photo shows partial demolition only, with no excavation. A shoring permit exists (extended in 2025), but the building permit's last extension found is from February 2025 and it may have lapsed. The city list says under construction (completion 2026-02).",
+  "batch": 2,
+  "groundElevationM": -19.1
+}

@@ -1,0 +1,196 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-01-12"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "3000-m-st-nw",
+  "sourceIds": [
+    "22-16",
+    "22-16A"
+  ],
+  "name": "3000 M St NW (Georgetown, 97-room hotel)",
+  "caseNumbers": [
+    "ZC 22-16",
+    "ZC 22-16A"
+  ],
+  "address": "3000 M St NW",
+  "neighborhood": "Georgetown",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-01-12",
+      "note": "ZC 22-16 final action; one-year extension in 22-16A"
+    }
+  ],
+  "program": {
+    "hotelRooms": 97,
+    "retailSqFt": 10000
+  },
+  "heightFt": 64,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Hotel with ground-floor retail (stories estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.059733,
+              38.90484
+            ],
+            [
+              -77.059733,
+              38.90474
+            ],
+            [
+              -77.059706,
+              38.90474
+            ],
+            [
+              -77.05969,
+              38.904744
+            ],
+            [
+              -77.059296,
+              38.904744
+            ],
+            [
+              -77.059296,
+              38.905084
+            ],
+            [
+              -77.05972,
+              38.905083
+            ],
+            [
+              -77.05972,
+              38.904859
+            ],
+            [
+              -77.059724,
+              38.904846
+            ],
+            [
+              -77.059733,
+              38.90484
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.51,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.05968,
+            38.904712
+          ],
+          [
+            -77.059267,
+            38.904713
+          ],
+          [
+            -77.059259,
+            38.904715
+          ],
+          [
+            -77.059255,
+            38.904722
+          ],
+          [
+            -77.059257,
+            38.905111
+          ],
+          [
+            -77.059267,
+            38.905115
+          ],
+          [
+            -77.059753,
+            38.905114
+          ],
+          [
+            -77.05976,
+            38.905106
+          ],
+          [
+            -77.05976,
+            38.904868
+          ],
+          [
+            -77.060061,
+            38.904868
+          ],
+          [
+            -77.060067,
+            38.904866
+          ],
+          [
+            -77.060072,
+            38.90486
+          ],
+          [
+            -77.060072,
+            38.904843
+          ],
+          [
+            -77.060063,
+            38.904836
+          ],
+          [
+            -77.059773,
+            38.904836
+          ],
+          [
+            -77.059771,
+            38.904712
+          ],
+          [
+            -77.059762,
+            38.904708
+          ],
+          [
+            -77.05969,
+            38.904708
+          ],
+          [
+            -77.05968,
+            38.904712
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-16 order: planned unit development, about 97 hotel rooms and 10,000 sq ft of retail, 64 ft",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-16",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Replaces the Latham Hotel, demolished under permit D2300137; the 2025 photo shows a cleared site. No building permit for the new hotel was found. Story count is an estimate.",
+  "batch": 4,
+  "groundElevationM": -19.1
+}

@@ -1,0 +1,157 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-07-09"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "2365-rhode-island-ave-ne",
+  "sourceIds": [
+    "B2507373"
+  ],
+  "name": "2365 Rhode Island Ave NE (Woodridge, apartments)",
+  "caseNumbers": [
+    "B2507373"
+  ],
+  "address": "2365 Rhode Island Ave NE",
+  "neighborhood": "Woodridge",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-07-09",
+      "note": "Building permit B2507373 (new four-story building with cellar and penthouse, 41 units, 42,534 sf; raze under R2500084) issued 2026-07-09. No report of work"
+    }
+  ],
+  "program": {
+    "residentialUnits": 41
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building with penthouse (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.972718,
+              38.930182
+            ],
+            [
+              -76.972593,
+              38.930359
+            ],
+            [
+              -76.97271,
+              38.930507
+            ],
+            [
+              -76.972963,
+              38.930386
+            ],
+            [
+              -76.97273,
+              38.930089
+            ],
+            [
+              -76.972718,
+              38.930182
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.972687,
+            38.930178
+          ],
+          [
+            -76.972559,
+            38.930355
+          ],
+          [
+            -76.972558,
+            38.930361
+          ],
+          [
+            -76.972696,
+            38.930537
+          ],
+          [
+            -76.972709,
+            38.930537
+          ],
+          [
+            -76.973002,
+            38.930395
+          ],
+          [
+            -76.973001,
+            38.930386
+          ],
+          [
+            -76.972725,
+            38.930035
+          ],
+          [
+            -76.972718,
+            38.930031
+          ],
+          [
+            -76.972708,
+            38.930033
+          ],
+          [
+            -76.972704,
+            38.930039
+          ],
+          [
+            -76.972687,
+            38.930178
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2507373, issued 2026-07-09, new four-story plus cellar and penthouse residential building, 41 dwelling units, 42,534 sf, raze of existing structure (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2507373%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 2365 Rhode Island Ave. NE, 40 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The 50 ft height is an estimate for four floors plus a penthouse. Units: 41 on the permit, 40 on the city list. The lot is current lot 4249 0020 (922 m2); the footprint is that lot shrunk to about 700 m2.",
+  "batch": 2,
+  "groundElevationM": 13.7
+}

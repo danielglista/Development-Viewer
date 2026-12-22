@@ -1,0 +1,154 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-11-20"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "10-q-st-nw",
+  "sourceIds": [
+    "21197",
+    "B2408324"
+  ],
+  "name": "The Barnett Aden (10 Q St NW, Truxton Circle)",
+  "caseNumbers": [
+    "BZA 21197",
+    "B2408324"
+  ],
+  "address": "10 Q St NW",
+  "neighborhood": "Truxton Circle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-11-20",
+      "note": "BZA 21197 decision; raze and building permits issued November 2025"
+    }
+  ],
+  "program": {
+    "residentialUnits": 29
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010098,
+              38.910967
+            ],
+            [
+              -77.010098,
+              38.91076
+            ],
+            [
+              -77.009735,
+              38.91076
+            ],
+            [
+              -77.009735,
+              38.910922
+            ],
+            [
+              -77.00984,
+              38.910967
+            ],
+            [
+              -77.010098,
+              38.910967
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.009824,
+            38.911009
+          ],
+          [
+            -77.010142,
+            38.91101
+          ],
+          [
+            -77.01015,
+            38.911007
+          ],
+          [
+            -77.010154,
+            38.911001
+          ],
+          [
+            -77.010152,
+            38.910721
+          ],
+          [
+            -77.010142,
+            38.910717
+          ],
+          [
+            -77.009691,
+            38.910717
+          ],
+          [
+            -77.009683,
+            38.91072
+          ],
+          [
+            -77.009679,
+            38.910726
+          ],
+          [
+            -77.00968,
+            38.910945
+          ],
+          [
+            -77.009824,
+            38.911009
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21197: summary order (new four-story, 29-unit apartment house with art gallery and community room)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21197",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2408324: new four-story apartment building with ground-floor meeting space, issued 2025-11-25 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2408324%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The raze permit is newer than the 2025 aerial photo, so no work has been seen. Footprint is the lot shrunk; bays and the step down to the rowhouses are not shown.",
+  "batch": 3,
+  "groundElevationM": -10.1
+}

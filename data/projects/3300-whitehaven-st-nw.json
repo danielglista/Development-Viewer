@@ -1,0 +1,247 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "3300-whitehaven-st-nw",
+  "sourceIds": [
+    "86-04B"
+  ],
+  "name": "3300 Whitehaven St NW apartments",
+  "caseNumbers": [
+    "86-04B"
+  ],
+  "address": "3300 Whitehaven St NW",
+  "neighborhood": "Glover Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-05-30",
+      "note": "Zoning Commission vote in ZC 86-04B"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-01-21",
+      "note": "Support-of-excavation permit SH2500030"
+    }
+  ],
+  "dates": {
+    "approved": "2024-05-30",
+    "constructionStart": "2026-01-21"
+  },
+  "program": {
+    "residentialUnits": 268
+  },
+  "heightFt": 60.5,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Residential building (existing office outline)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.066904,
+              38.916989
+            ],
+            [
+              -77.067289,
+              38.917472
+            ],
+            [
+              -77.06767,
+              38.917286
+            ],
+            [
+              -77.06752,
+              38.917098
+            ],
+            [
+              -77.067527,
+              38.917094
+            ],
+            [
+              -77.067434,
+              38.916977
+            ],
+            [
+              -77.067427,
+              38.916981
+            ],
+            [
+              -77.067277,
+              38.916793
+            ],
+            [
+              -77.06709,
+              38.916885
+            ],
+            [
+              -77.067068,
+              38.916857
+            ],
+            [
+              -77.066997,
+              38.916892
+            ],
+            [
+              -77.067019,
+              38.916919
+            ],
+            [
+              -77.066896,
+              38.916979
+            ],
+            [
+              -77.066904,
+              38.916989
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.44,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.067536,
+            38.9171
+          ],
+          [
+            -77.067539,
+            38.917094
+          ],
+          [
+            -77.067537,
+            38.917089
+          ],
+          [
+            -77.067444,
+            38.916972
+          ],
+          [
+            -77.067431,
+            38.916969
+          ],
+          [
+            -77.067287,
+            38.916789
+          ],
+          [
+            -77.06728,
+            38.916785
+          ],
+          [
+            -77.067271,
+            38.916786
+          ],
+          [
+            -77.067093,
+            38.916873
+          ],
+          [
+            -77.067076,
+            38.916851
+          ],
+          [
+            -77.06707,
+            38.916849
+          ],
+          [
+            -77.067062,
+            38.91685
+          ],
+          [
+            -77.066988,
+            38.916887
+          ],
+          [
+            -77.066986,
+            38.916896
+          ],
+          [
+            -77.067003,
+            38.916916
+          ],
+          [
+            -77.06689,
+            38.916972
+          ],
+          [
+            -77.066885,
+            38.916979
+          ],
+          [
+            -77.066894,
+            38.916994
+          ],
+          [
+            -77.067279,
+            38.917477
+          ],
+          [
+            -77.067286,
+            38.917481
+          ],
+          [
+            -77.067295,
+            38.917479
+          ],
+          [
+            -77.067681,
+            38.91729
+          ],
+          [
+            -77.06768,
+            38.917281
+          ],
+          [
+            -77.067536,
+            38.9171
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 86-04B: approved replacement of the office building",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=86-04B",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit SH2500030: support of excavation (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27SH2500030%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit D2500281: partial demolition of the office building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27D2500281%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. Replaces a five-story office building. Includes about 5,700 sq ft of education space. The new outline is assumed to follow the old one.",
+  "batch": 6,
+  "groundElevationM": 25.9
+}

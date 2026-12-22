@@ -1,0 +1,152 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-06-23"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2420-martin-luther-king-jr-ave-se",
+  "sourceIds": [
+    "B2400901"
+  ],
+  "name": "2420 Martin Luther King Jr Ave SE (Anacostia, apartments over retail)",
+  "caseNumbers": [
+    "B2400901"
+  ],
+  "address": "2420 Martin Luther King Jr Ave SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-06-23",
+      "note": "Permit B2400901 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 44
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.992852,
+              38.862322
+            ],
+            [
+              -76.993075,
+              38.862201
+            ],
+            [
+              -76.992671,
+              38.861944
+            ],
+            [
+              -76.992567,
+              38.862001
+            ],
+            [
+              -76.992852,
+              38.862322
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.992642,
+            38.861926
+          ],
+          [
+            -76.992527,
+            38.861989
+          ],
+          [
+            -76.992522,
+            38.861995
+          ],
+          [
+            -76.992523,
+            38.862
+          ],
+          [
+            -76.992839,
+            38.862356
+          ],
+          [
+            -76.992852,
+            38.862356
+          ],
+          [
+            -76.993125,
+            38.862206
+          ],
+          [
+            -76.993126,
+            38.8622
+          ],
+          [
+            -76.993122,
+            38.862196
+          ],
+          [
+            -76.992679,
+            38.861914
+          ],
+          [
+            -76.992667,
+            38.861913
+          ],
+          [
+            -76.992642,
+            38.861926
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2400901: new mixed-use building, 44 units, cellar, four floors and penthouse, issued 2025-06-23 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2400901%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 2420 Martin Luther King Jr. Ave. SE, 44 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No sign of work found. Footprint is the lot shrunk.",
+  "batch": 3,
+  "groundElevationM": -17.5
+}

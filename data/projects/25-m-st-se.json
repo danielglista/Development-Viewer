@@ -1,0 +1,145 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "25-m-st-se",
+  "sourceIds": [
+    "08-30",
+    "08-30F"
+  ],
+  "name": "25 M St SE office, phase 2",
+  "caseNumbers": [
+    "08-30",
+    "08-30F"
+  ],
+  "address": "25 M St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2009-04-10",
+      "note": "Zoning Commission order 08-30; extended several times"
+    }
+  ],
+  "dates": {
+    "approved": "2009-04-10"
+  },
+  "program": {},
+  "heightFt": 110,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Office building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008125,
+              38.875844
+            ],
+            [
+              -77.007606,
+              38.875844
+            ],
+            [
+              -77.007606,
+              38.87637
+            ],
+            [
+              -77.008125,
+              38.87637
+            ],
+            [
+              -77.008125,
+              38.875844
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "office",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.008137,
+            38.875844
+          ],
+          [
+            -77.008133,
+            38.875838
+          ],
+          [
+            -77.008125,
+            38.875835
+          ],
+          [
+            -77.007606,
+            38.875835
+          ],
+          [
+            -77.007596,
+            38.875839
+          ],
+          [
+            -77.007596,
+            38.876375
+          ],
+          [
+            -77.007606,
+            38.876379
+          ],
+          [
+            -77.008125,
+            38.876379
+          ],
+          [
+            -77.008135,
+            38.876375
+          ],
+          [
+            -77.008137,
+            38.875844
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 08-30: approved office development",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-30",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 08-30F: pending extension to 2028",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-30F",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "status",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. The listed deadline of 2026-12-03 has passed with a further extension request pending, so the approval may lapse. Stories and footprint are estimates.",
+  "batch": 6,
+  "groundElevationM": -22.9
+}

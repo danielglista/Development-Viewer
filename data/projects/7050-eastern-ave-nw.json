@@ -1,0 +1,164 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-04-25"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {
+    "developer": "Elm Gardens Owner, LLC"
+  },
+  "id": "7050-eastern-ave-nw",
+  "sourceIds": [
+    "23-19",
+    "23-19A"
+  ],
+  "name": "Elm Gardens (7050 Eastern Ave NW, 80 affordable apartments)",
+  "caseNumbers": [
+    "ZC 23-19",
+    "ZC 23-19A"
+  ],
+  "address": "7050 Eastern Ave NW",
+  "neighborhood": "Takoma",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-04-25",
+      "note": "ZC 23-19 final action; two-year extension requested in 23-19A (pending)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 80
+  },
+  "heightFt": 40,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018251,
+              38.976755
+            ],
+            [
+              -77.018171,
+              38.976619
+            ],
+            [
+              -77.017775,
+              38.977168
+            ],
+            [
+              -77.017491,
+              38.977392
+            ],
+            [
+              -77.017607,
+              38.977484
+            ],
+            [
+              -77.017878,
+              38.977272
+            ],
+            [
+              -77.018251,
+              38.976755
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.19,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.017844,
+            38.976976
+          ],
+          [
+            -77.017723,
+            38.977143
+          ],
+          [
+            -77.017411,
+            38.977389
+          ],
+          [
+            -77.017414,
+            38.977399
+          ],
+          [
+            -77.0176,
+            38.977546
+          ],
+          [
+            -77.017607,
+            38.977548
+          ],
+          [
+            -77.017615,
+            38.977545
+          ],
+          [
+            -77.017927,
+            38.9773
+          ],
+          [
+            -77.018317,
+            38.976761
+          ],
+          [
+            -77.018317,
+            38.976753
+          ],
+          [
+            -77.018183,
+            38.976529
+          ],
+          [
+            -77.018175,
+            38.976526
+          ],
+          [
+            -77.018165,
+            38.976531
+          ],
+          [
+            -77.017844,
+            38.976976
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 23-19 order: four-story, 80-unit all-affordable building replacing 36 units, about 40 ft",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-19",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Replaces the three-story, 36-unit Elm Gardens. The footprint is the lot shrunk to about the floor area of one floor.",
+  "batch": 4,
+  "groundElevationM": 55.4
+}

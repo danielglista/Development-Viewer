@@ -1,0 +1,147 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-06-06"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "838-20th-st-ne",
+  "sourceIds": [
+    "B2211909"
+  ],
+  "name": "838 20th St NE (Kingman Park, 27 apartments)",
+  "caseNumbers": [
+    "B2211909"
+  ],
+  "address": "838 20th St NE",
+  "neighborhood": "Kingman Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-06-06",
+      "note": "Permit B2211909 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025",
+      "note": "Construction visible on the 2025 aerial photo"
+    }
+  ],
+  "program": {
+    "residentialUnits": 27
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.975347,
+              38.901198
+            ],
+            [
+              -76.975347,
+              38.901297
+            ],
+            [
+              -76.975668,
+              38.901297
+            ],
+            [
+              -76.975668,
+              38.901198
+            ],
+            [
+              -76.975347,
+              38.901198
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.975347,
+            38.901189
+          ],
+          [
+            -76.975339,
+            38.901192
+          ],
+          [
+            -76.975336,
+            38.901198
+          ],
+          [
+            -76.975336,
+            38.901297
+          ],
+          [
+            -76.975343,
+            38.901305
+          ],
+          [
+            -76.975668,
+            38.901306
+          ],
+          [
+            -76.975674,
+            38.901305
+          ],
+          [
+            -76.975679,
+            38.901299
+          ],
+          [
+            -76.97568,
+            38.901198
+          ],
+          [
+            -76.975672,
+            38.90119
+          ],
+          [
+            -76.975347,
+            38.901189
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2211909: new four-story, 27-unit building with cellar and penthouse, issued 2023-06-06 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2211909%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The permit reads expired, but the photo shows work, so it was probably extended. Footprint is the whole lot (305 m2); a second lot may be part of the site.",
+  "batch": 3,
+  "groundElevationM": -9.1
+}

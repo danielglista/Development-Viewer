@@ -1,0 +1,391 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-08-04"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.topM",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "credits": {
+    "developer": "Rockpoint, LCOR and Potomac Investment Properties"
+  },
+  "id": "1050-thomas-jefferson-st-nw",
+  "sourceIds": [
+    "B2506014",
+    "B2506013"
+  ],
+  "name": "1000 and 1050 Thomas Jefferson St NW (Georgetown office-to-residential conversion, two buildings)",
+  "caseNumbers": [
+    "B2506014",
+    "B2505444",
+    "B2506013",
+    "B2505443"
+  ],
+  "address": "1050 Thomas Jefferson St NW",
+  "neighborhood": "Georgetown",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-08-04",
+      "note": "Building permits B2506014 (1050 Thomas Jefferson, 179 apartments) and B2506013 (1000 Thomas Jefferson, 120 apartments) issued 2026-08-04, after the demolition and structural permits B2505444 and B2505443 (2026-02-04). After-hours permits for facade and structural demolition at both addresses were issued for the second half of 2026, so demolition work looks to be under way; no report calling it a start of construction was found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 299,
+    "retailSqFt": 18100
+  },
+  "heightFt": 100,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "1050 Thomas Jefferson building as converted (existing outline, height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.060545,
+              38.903949
+            ],
+            [
+              -77.06054,
+              38.903781
+            ],
+            [
+              -77.060608,
+              38.903703
+            ],
+            [
+              -77.060591,
+              38.903054
+            ],
+            [
+              -77.060223,
+              38.90305
+            ],
+            [
+              -77.060228,
+              38.903215
+            ],
+            [
+              -77.060239,
+              38.903222
+            ],
+            [
+              -77.06024,
+              38.90329
+            ],
+            [
+              -77.060229,
+              38.903291
+            ],
+            [
+              -77.06024,
+              38.90371
+            ],
+            [
+              -77.060251,
+              38.903709
+            ],
+            [
+              -77.060252,
+              38.903777
+            ],
+            [
+              -77.060242,
+              38.903785
+            ],
+            [
+              -77.060245,
+              38.903953
+            ],
+            [
+              -77.060545,
+              38.903949
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "1000 Thomas Jefferson building as converted (existing outline, height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.060223,
+              38.903014
+            ],
+            [
+              -77.060223,
+              38.903019
+            ],
+            [
+              -77.060767,
+              38.903027
+            ],
+            [
+              -77.060769,
+              38.902971
+            ],
+            [
+              -77.060979,
+              38.902974
+            ],
+            [
+              -77.06102,
+              38.902945
+            ],
+            [
+              -77.061026,
+              38.902689
+            ],
+            [
+              -77.060232,
+              38.902677
+            ],
+            [
+              -77.060223,
+              38.903014
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.4,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.060545,
+            38.903958
+          ],
+          [
+            -77.060553,
+            38.903956
+          ],
+          [
+            -77.060556,
+            38.903949
+          ],
+          [
+            -77.060552,
+            38.903784
+          ],
+          [
+            -77.06062,
+            38.903703
+          ],
+          [
+            -77.060603,
+            38.903052
+          ],
+          [
+            -77.060599,
+            38.903047
+          ],
+          [
+            -77.060591,
+            38.903045
+          ],
+          [
+            -77.060219,
+            38.903042
+          ],
+          [
+            -77.060212,
+            38.90305
+          ],
+          [
+            -77.060216,
+            38.903215
+          ],
+          [
+            -77.060227,
+            38.903226
+          ],
+          [
+            -77.060229,
+            38.903282
+          ],
+          [
+            -77.06022,
+            38.903284
+          ],
+          [
+            -77.060217,
+            38.903291
+          ],
+          [
+            -77.060229,
+            38.90371
+          ],
+          [
+            -77.060232,
+            38.903716
+          ],
+          [
+            -77.060239,
+            38.903718
+          ],
+          [
+            -77.06024,
+            38.903773
+          ],
+          [
+            -77.060231,
+            38.903785
+          ],
+          [
+            -77.060234,
+            38.903955
+          ],
+          [
+            -77.060237,
+            38.90396
+          ],
+          [
+            -77.060245,
+            38.903962
+          ],
+          [
+            -77.060545,
+            38.903958
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.060211,
+            38.903014
+          ],
+          [
+            -77.060213,
+            38.903024
+          ],
+          [
+            -77.060223,
+            38.903028
+          ],
+          [
+            -77.060767,
+            38.903036
+          ],
+          [
+            -77.060774,
+            38.903035
+          ],
+          [
+            -77.060779,
+            38.903029
+          ],
+          [
+            -77.06078,
+            38.90298
+          ],
+          [
+            -77.060985,
+            38.902982
+          ],
+          [
+            -77.061031,
+            38.902947
+          ],
+          [
+            -77.061037,
+            38.902686
+          ],
+          [
+            -77.061026,
+            38.90268
+          ],
+          [
+            -77.060225,
+            38.902669
+          ],
+          [
+            -77.06022,
+            38.902676
+          ],
+          [
+            -77.060211,
+            38.903014
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2506014, 1050 Thomas Jefferson St, issued 2026-08-04, alteration and addition converting office to ground-level retail and 179 apartments, 234,398 sf (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2506014%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2506013, issued 2026-08-04, 1000 Thomas Jefferson St: alteration and addition converting office to ground-level retail and 120 apartments, 172,545 sf (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2506013%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "The Real Deal: Joint venture plots historic Georgetown conversion (June 2026)",
+      "url": "https://therealdeal.com/national/2026/06/17/joint-venture-plots-historic-georgetown-conversion/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Multihousing News: DC offices to be converted into 300-unit apartment community",
+      "url": "https://www.multihousingnews.com/dc-offices-to-be-converted-into-300-unit-apartment-community/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 300-unit office-to-residential conversion in Georgetown files updated design",
+      "url": "https://dc.urbanturf.com/articles/blog/300-unit_office-to-residential_conversion_in_georgetown_files_updated_desig/22926",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. A two-building conversion by Rockpoint, LCOR and Potomac Investment Properties, as UrbanTurf describes it: 1050 Thomas Jefferson (10 stories, 179 apartments, permit B2506014) and the building directly south, 1000 Thomas Jefferson (9 stories, 120 apartments, permit B2506013), about 299 apartments and 18,100 sf of retail in all, with the 282-space garage kept. The outlines are the city footprints at each permit's point (80689 and 64244); the city lidar shows the existing roofs at about 91 ft and 81 ft. The press gives 10 and 9 stories after the work, so 100 ft and 90 ft are used, both estimates. Facade and structural demolition permits are active at both addresses, so the status may move to under construction once confirmed.",
+  "batch": 1,
+  "structures": [
+    {
+      "name": "1050 Thomas Jefferson (10 stories, 179 units)",
+      "heightFt": 100,
+      "stories": 10
+    },
+    {
+      "name": "1000 Thomas Jefferson (9 stories, 120 units)",
+      "heightFt": 90,
+      "stories": 9
+    }
+  ],
+  "groundElevationM": -23.5
+}

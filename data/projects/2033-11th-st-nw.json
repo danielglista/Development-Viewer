@@ -1,0 +1,145 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-12-18"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2033-11th-st-nw",
+  "sourceIds": [
+    "21208"
+  ],
+  "name": "2033 11th St NW (U Street, apartments and child care at Christian Tabernacle)",
+  "caseNumbers": [
+    "BZA 21208",
+    "BZA 21208A"
+  ],
+  "address": "2033 11th St NW",
+  "neighborhood": "U Street",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-12-18",
+      "note": "BZA 21208 decision; one-year extension 21208A pending"
+    }
+  ],
+  "program": {
+    "residentialUnits": 65
+  },
+  "heightFt": 70,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story building, 70 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.0265,
+              38.917875
+            ],
+            [
+              -77.0265,
+              38.917999
+            ],
+            [
+              -77.026835,
+              38.917999
+            ],
+            [
+              -77.026834,
+              38.917875
+            ],
+            [
+              -77.0265,
+              38.917875
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.026492,
+            38.917859
+          ],
+          [
+            -77.026484,
+            38.917862
+          ],
+          [
+            -77.02648,
+            38.917868
+          ],
+          [
+            -77.02648,
+            38.918006
+          ],
+          [
+            -77.026487,
+            38.918014
+          ],
+          [
+            -77.026843,
+            38.918015
+          ],
+          [
+            -77.026854,
+            38.918009
+          ],
+          [
+            -77.026854,
+            38.917868
+          ],
+          [
+            -77.026847,
+            38.91786
+          ],
+          [
+            -77.026492,
+            38.917859
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21208: summary order and Office of Planning report (seven stories, about 65 units, child development center, 70 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21208",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning cases since 2020 (layer 46): BZA 21208 and 21208A",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/46",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The footprint is one record lot (0087) shrunk, matched by position: the order names assessment lot 807. Check it first.",
+  "batch": 3,
+  "groundElevationM": -2.8
+}

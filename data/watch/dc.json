@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T23:00:23.859Z",
+  "fetchedAt": "2026-12-21T16:10:10.893Z",
   "permitsSince": 2020,
   "zoningSince": "2019-01-01",
   "inventoryEdition": "2024-2025",
@@ -9,7 +9,7 @@
       "check": 194,
       "watch": 123,
       "done": 481,
-      "drop": 1830
+      "drop": 1831
     },
     "keptByStage": {
       "under_construction": 68,
@@ -497,7 +497,7 @@
       "stories": 9,
       "plans": "none_found",
       "flags": [
-        "site-work permits: foundation only, sheeting and shoring, tower crane"
+        "site-work permits: foundation only, tower crane, sheeting and shoring"
       ],
       "lon": -77.048174,
       "lat": 38.896433,
@@ -529,8 +529,8 @@
       "flags": [
         "site-work permits: sheeting and shoring, tower crane, foundation only"
       ],
-      "lon": -76.998782,
-      "lat": 38.864669,
+      "lon": -76.999173,
+      "lat": 38.864717,
       "lots": [
         "5860 0099",
         "5860 1070"
@@ -2196,8 +2196,8 @@
       "flags": [
         "site-work permits: foundation only"
       ],
-      "lon": -77.072638,
-      "lat": 38.935842,
+      "lon": -77.072752,
+      "lat": 38.935896,
       "lots": [
         "1913 0008",
         "1913 0009",
@@ -3598,10 +3598,10 @@
       "stories": 4,
       "plans": "zoning_commission",
       "flags": [
-        "may be the same project as 1149 SUMNER RD SE, 1200 EATON RD SE, 1201 SUMNER RD SE"
+        "may be the same project as 1149 SUMNER RD SE, 1200 EATON RD SE, 1201 SUMNER RD SE, 1224 EATON RD SE"
       ],
-      "lon": -76.998619,
-      "lat": 38.860858,
+      "lon": -76.998732,
+      "lat": 38.86075,
       "lots": [
         "5865 0275"
       ],
@@ -3734,7 +3734,7 @@
       "stories": 4,
       "plans": "zoning_commission",
       "flags": [
-        "may be the same project as 1149 SUMNER RD SE, 1200 EATON RD SE, 1201 SUMNER RD SE"
+        "may be the same project as 1121 SUMNER RD SE, 1149 SUMNER RD SE, 1200 EATON RD SE, 1201 SUMNER RD SE"
       ],
       "lon": -76.998332,
       "lat": 38.859757,
@@ -3888,8 +3888,8 @@
       "stories": 4,
       "plans": "zoning_commission",
       "flags": [],
-      "lon": -76.998966,
-      "lat": 38.860531,
+      "lon": -76.998844,
+      "lat": 38.860637,
       "lots": [
         "5865 0267"
       ],
@@ -6605,7 +6605,7 @@
       "flags": [
         "unit counts differ: 327, 384, 1100",
         "3 new-building addresses: may be several buildings",
-        "site-work permits: sheeting and shoring, tower crane, excavation only",
+        "site-work permits: excavation only, sheeting and shoring, tower crane",
         "occupancy certificate 2026-06-10, 413 units"
       ],
       "lon": -77.013454,
@@ -8687,8 +8687,8 @@
         "unit counts differ: 6, 46",
         "occupancy certificate 2022-09-07"
       ],
-      "lon": -76.927741,
-      "lat": 38.8992,
+      "lon": -76.927656,
+      "lat": 38.899205,
       "lots": [
         "5197 0061"
       ],
@@ -8918,8 +8918,8 @@
       "stories": 5,
       "plans": "none_found",
       "flags": [],
-      "lon": -76.981414,
-      "lat": 38.903612,
+      "lon": -76.981408,
+      "lat": 38.903582,
       "lots": [
         "4074 0825"
       ],
@@ -17137,7 +17137,7 @@
       "stories": 7,
       "plans": "none_found",
       "flags": [
-        "site-work permits: sheeting and shoring, foundation only, tower crane",
+        "site-work permits: foundation only, tower crane, sheeting and shoring",
         "occupancy certificate 2025-11-04, 325 units"
       ],
       "lon": -76.978663,
@@ -17370,7 +17370,7 @@
       "stories": 13,
       "plans": "none_found",
       "flags": [
-        "site-work permits: tower crane, sheeting and shoring",
+        "site-work permits: sheeting and shoring, tower crane",
         "occupancy certificate 2023-06-16"
       ],
       "lon": -76.997257,
@@ -18383,7 +18383,7 @@
       ]
     },
     {
-      "name": "218 Vine St NW - 4%",
+      "name": "218 Vine Street - 9%",
       "address": "218 VINE ST NW",
       "decision": "done",
       "reason": "Listed as completed",
@@ -18405,18 +18405,18 @@
       "evidence": [
         {
           "source": "affordable",
-          "ref": "218 Vine St NW - 4%",
-          "status": "Completed 2015 to Date",
-          "date": "2022-09-29",
-          "units": 92,
-          "text": ""
-        },
-        {
-          "source": "affordable",
           "ref": "218 Vine Street - 9%",
           "status": "Completed 2015 to Date",
           "date": "2022-09-29",
           "units": 37,
+          "text": ""
+        },
+        {
+          "source": "affordable",
+          "ref": "218 Vine St NW - 4%",
+          "status": "Completed 2015 to Date",
+          "date": "2022-09-29",
+          "units": 92,
           "text": ""
         },
         {
@@ -19384,7 +19384,7 @@
         {
           "source": "permit",
           "ref": "B2205440",
-          "status": "PERMIT ISSUED",
+          "status": "COMPLETED",
           "date": "2023-09-29",
           "stories": 4,
           "text": "construction of a Four (4) story apartment Building"
@@ -19826,7 +19826,7 @@
         {
           "source": "permit",
           "ref": "B2301332",
-          "status": "PERMIT ISSUED",
+          "status": "EXPIRED",
           "date": "2025-06-16",
           "units": 20,
           "stories": 4,

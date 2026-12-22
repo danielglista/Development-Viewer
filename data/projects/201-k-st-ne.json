@@ -1,0 +1,344 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-12-22"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "201-k-st-ne",
+  "sourceIds": [
+    "B2200071"
+  ],
+  "name": "201 K St NE (NoMa, apartments)",
+  "caseNumbers": [
+    "B2200071"
+  ],
+  "address": "201 K St NE",
+  "neighborhood": "NoMa",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-22",
+      "note": "Building permit B2200071 (new six-story building, 49 units) issued 2022-12-22; sheeting, shoring and tower crane permits exist"
+    },
+    {
+      "status": "under_construction",
+      "date": "2023-03-03",
+      "note": "Under construction confirmed by a tower crane permit (2023-03) and the 2025 aerial photo, which shows the structure up; plumbing permits run to 2026-11. It may be nearly complete."
+    }
+  ],
+  "program": {
+    "residentialUnits": 49
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story apartment building over garage (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.003241,
+              38.902333
+            ],
+            [
+              -77.003291,
+              38.902333
+            ],
+            [
+              -77.003291,
+              38.902322
+            ],
+            [
+              -77.003306,
+              38.902322
+            ],
+            [
+              -77.003306,
+              38.902332
+            ],
+            [
+              -77.003358,
+              38.902332
+            ],
+            [
+              -77.003359,
+              38.902263
+            ],
+            [
+              -77.003341,
+              38.902263
+            ],
+            [
+              -77.003341,
+              38.902248
+            ],
+            [
+              -77.003359,
+              38.902248
+            ],
+            [
+              -77.00336,
+              38.902158
+            ],
+            [
+              -77.003335,
+              38.902158
+            ],
+            [
+              -77.003335,
+              38.902147
+            ],
+            [
+              -77.003361,
+              38.902147
+            ],
+            [
+              -77.003361,
+              38.902083
+            ],
+            [
+              -77.003344,
+              38.902083
+            ],
+            [
+              -77.003344,
+              38.902067
+            ],
+            [
+              -77.003359,
+              38.902067
+            ],
+            [
+              -77.00336,
+              38.902005
+            ],
+            [
+              -77.003344,
+              38.902005
+            ],
+            [
+              -77.003344,
+              38.901986
+            ],
+            [
+              -77.003357,
+              38.901986
+            ],
+            [
+              -77.003358,
+              38.901917
+            ],
+            [
+              -77.003075,
+              38.901916
+            ],
+            [
+              -77.003075,
+              38.902008
+            ],
+            [
+              -77.003158,
+              38.902008
+            ],
+            [
+              -77.003158,
+              38.90203
+            ],
+            [
+              -77.003243,
+              38.90203
+            ],
+            [
+              -77.003241,
+              38.902333
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.003369,
+            38.902153
+          ],
+          [
+            -77.003372,
+            38.902147
+          ],
+          [
+            -77.003372,
+            38.902083
+          ],
+          [
+            -77.003366,
+            38.902075
+          ],
+          [
+            -77.003371,
+            38.902067
+          ],
+          [
+            -77.003371,
+            38.902005
+          ],
+          [
+            -77.003366,
+            38.901997
+          ],
+          [
+            -77.003355,
+            38.901996
+          ],
+          [
+            -77.003365,
+            38.901992
+          ],
+          [
+            -77.003369,
+            38.901986
+          ],
+          [
+            -77.003369,
+            38.901917
+          ],
+          [
+            -77.003366,
+            38.901911
+          ],
+          [
+            -77.003358,
+            38.901908
+          ],
+          [
+            -77.003075,
+            38.901907
+          ],
+          [
+            -77.003066,
+            38.901911
+          ],
+          [
+            -77.003063,
+            38.902008
+          ],
+          [
+            -77.003067,
+            38.902014
+          ],
+          [
+            -77.003075,
+            38.902017
+          ],
+          [
+            -77.003146,
+            38.902017
+          ],
+          [
+            -77.003147,
+            38.902034
+          ],
+          [
+            -77.003155,
+            38.902039
+          ],
+          [
+            -77.003231,
+            38.902039
+          ],
+          [
+            -77.00323,
+            38.902333
+          ],
+          [
+            -77.003233,
+            38.902339
+          ],
+          [
+            -77.003241,
+            38.902342
+          ],
+          [
+            -77.003291,
+            38.902342
+          ],
+          [
+            -77.003299,
+            38.902339
+          ],
+          [
+            -77.003358,
+            38.902341
+          ],
+          [
+            -77.003368,
+            38.902337
+          ],
+          [
+            -77.00337,
+            38.902263
+          ],
+          [
+            -77.003365,
+            38.902256
+          ],
+          [
+            -77.003371,
+            38.902248
+          ],
+          [
+            -77.003369,
+            38.902153
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2200071, issued 2022-12-22, new six-story plus garage residential building, 49 units (5 inclusionary), about 33,104 sf (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B2200071%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 201 K Street NE, 49 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC permit TC2300008: tower crane (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27TC2300008%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The footprint is the outline of the building at the permit point in the city footprint layer (622 m2), a stand-in because the lot was renumbered; the new building may differ. The 70 ft height is an estimate for six floors. No press found. Under construction confirmed by a tower crane permit (2023-03) and the 2025 aerial photo, which shows the structure up; plumbing permits run to 2026-11. It may be nearly complete.",
+  "batch": 2,
+  "groundElevationM": -17.3
+}

@@ -1,0 +1,155 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2026-06-29"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.topM",
+      "heightFt",
+      "groundElevationM",
+      "status",
+      "program"
+    ]
+  },
+  "credits": {
+    "developer": "Starwood"
+  },
+  "id": "1200-k-st-nw",
+  "sourceIds": [
+    "B2601422"
+  ],
+  "name": "1200 K St NW (office-to-residential conversion)",
+  "caseNumbers": [
+    "B2601422"
+  ],
+  "address": "1200 K St NW",
+  "neighborhood": "Downtown",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-29",
+      "note": "Building permit B2601422 (alteration of the 12-story office building for residential use) issued 2026-06-29; an earlier interior demolition permit exists. No report of conversion work starting was found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 269
+  },
+  "heightFt": 150,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Existing 12-story office building (kept)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.028959,
+              38.901935
+            ],
+            [
+              -77.028232,
+              38.901936
+            ],
+            [
+              -77.028232,
+              38.902329
+            ],
+            [
+              -77.029063,
+              38.902329
+            ],
+            [
+              -77.029063,
+              38.901935
+            ],
+            [
+              -77.028959,
+              38.901935
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.028959,
+            38.901926
+          ],
+          [
+            -77.028225,
+            38.901928
+          ],
+          [
+            -77.02822,
+            38.901936
+          ],
+          [
+            -77.028221,
+            38.902333
+          ],
+          [
+            -77.028232,
+            38.902338
+          ],
+          [
+            -77.02907,
+            38.902336
+          ],
+          [
+            -77.029075,
+            38.902329
+          ],
+          [
+            -77.029075,
+            38.901934
+          ],
+          [
+            -77.029072,
+            38.901929
+          ],
+          [
+            -77.029063,
+            38.901926
+          ],
+          [
+            -77.028959,
+            38.901926
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2601422, issued 2026-06-29, Level 3 alteration of the existing 12-story office building to residential use, 269 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2601422%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: Starwood's plans for K Street conversion in DC (floors 2 to 12 become 269 apartments)",
+      "url": "https://www.bisnow.com/news/washington-dc/multifamily/starwoods-plans-for-k-street-conversion-in-dc-135191",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft, no public drawings read. The existing 12-story office building over five levels of garage is kept; floors 2 to 12 become 269 apartments and the lower floors retail and amenity space. Starwood took the building in a 2024 foreclosure auction as lender; whether it is also the developer is not confirmed, and the press calls the count about 270. Roof height is an estimate: the city lidar reads 155 ft including equipment, so 150 ft is used. A 12-story building is shown unchanged from the outside because no addition is described.",
+  "groundElevationM": -11.3
+}

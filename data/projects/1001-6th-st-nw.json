@@ -1,0 +1,171 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2022-12-21"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "stories",
+      "groundElevationM",
+      "status",
+      "dates"
+    ]
+  },
+  "credits": {
+    "developer": "BXP and Steuart Investment Company"
+  },
+  "id": "1001-6th-st-nw",
+  "sourceIds": [
+    "20832"
+  ],
+  "name": "1001 6th St NW (Mount Vernon Triangle, apartments)",
+  "caseNumbers": [
+    "BZA 20832",
+    "BZA 20832A",
+    "BZA 20832B"
+  ],
+  "address": "1001 6th St NW",
+  "neighborhood": "Mount Vernon Triangle",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-21",
+      "note": "BZA 20832 summary order, decision 2022-12-21 (special exception from the build-to line for a new 14-story, 550-unit building); first extension 20832A approved; a second extension 20832B was pending at 2026-12-07, so the approval is still alive. No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 550
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "13-story apartment building plus penthouse (the footprint is a guess)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019528,
+              38.902786
+            ],
+            [
+              -77.019131,
+              38.902786
+            ],
+            [
+              -77.019132,
+              38.903554
+            ],
+            [
+              -77.019216,
+              38.903554
+            ],
+            [
+              -77.019631,
+              38.903408
+            ],
+            [
+              -77.019631,
+              38.902786
+            ],
+            [
+              -77.019528,
+              38.902786
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.019528,
+            38.902717
+          ],
+          [
+            -77.019053,
+            38.902717
+          ],
+          [
+            -77.019043,
+            38.902722
+          ],
+          [
+            -77.019042,
+            38.903615
+          ],
+          [
+            -77.019047,
+            38.903622
+          ],
+          [
+            -77.019235,
+            38.903624
+          ],
+          [
+            -77.019714,
+            38.903456
+          ],
+          [
+            -77.01972,
+            38.903451
+          ],
+          [
+            -77.019721,
+            38.902724
+          ],
+          [
+            -77.019718,
+            38.902719
+          ],
+          [
+            -77.019709,
+            38.902716
+          ],
+          [
+            -77.019528,
+            38.902717
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20832: summary order (550-unit residential building, 14 stories counting the penthouse) and Office of Planning report (13 stories plus penthouse, up to 130 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20832",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: Boston Properties JV pivots from office to residential for Mount Vernon Triangle site",
+      "url": "https://www.bisnow.com/news/washington-dc/multifamily/boston-properties-pivots-mount-vernon-triangle-office-to-residential-115341",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 550 units or residential/hotel combo, the two visions for a Mt. Vernon Triangle parking lot",
+      "url": "https://dc.urbanturf.com/articles/blog/550-units-the-big-plans-for-a-mt-vernon-triangle-parking-lot/20038",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. 550 apartments in one building on a surface parking lot (the former planned office site). The summary order says 14 stories, the Office of Planning report 13 stories plus penthouse up to 130 ft; 13 stories and 130 ft are modeled. The lot (square 483 lot 9, 56,300 sf) is much larger than the building, so the footprint is that lot shrunk to about 3,400 m2 (about 550 units over 13 floors); the real outline is in the plans (Ex. 30A) and should replace it. The press says design was early in 2022 and no construction date has been announced.",
+  "groundElevationM": -14.9
+}

@@ -1,0 +1,215 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "1710-16th-st-nw",
+  "sourceIds": [
+    "B2509020"
+  ],
+  "name": "1710 16th St NW office-to-residential",
+  "caseNumbers": [
+    "B2509020"
+  ],
+  "address": "1710 16th St NW",
+  "neighborhood": "Dupont Circle",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-12-02",
+      "note": "Building permit B2509020 issued"
+    }
+  ],
+  "dates": {
+    "approved": "2025-12-02"
+  },
+  "program": {
+    "residentialUnits": 7
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Converted rowhouse office (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.036803,
+              38.913108
+            ],
+            [
+              -77.03704,
+              38.913108
+            ],
+            [
+              -77.03704,
+              38.913071
+            ],
+            [
+              -77.037007,
+              38.913071
+            ],
+            [
+              -77.037007,
+              38.913059
+            ],
+            [
+              -77.036934,
+              38.913059
+            ],
+            [
+              -77.036935,
+              38.913045
+            ],
+            [
+              -77.036795,
+              38.913046
+            ],
+            [
+              -77.036794,
+              38.913049
+            ],
+            [
+              -77.03678,
+              38.913059
+            ],
+            [
+              -77.036777,
+              38.913069
+            ],
+            [
+              -77.036781,
+              38.913078
+            ],
+            [
+              -77.036794,
+              38.913085
+            ],
+            [
+              -77.036794,
+              38.913108
+            ],
+            [
+              -77.036803,
+              38.913108
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.036803,
+            38.913117
+          ],
+          [
+            -77.037042,
+            38.913116
+          ],
+          [
+            -77.037051,
+            38.913109
+          ],
+          [
+            -77.037051,
+            38.913069
+          ],
+          [
+            -77.037042,
+            38.913062
+          ],
+          [
+            -77.037018,
+            38.913062
+          ],
+          [
+            -77.037017,
+            38.913054
+          ],
+          [
+            -77.037009,
+            38.91305
+          ],
+          [
+            -77.036946,
+            38.91305
+          ],
+          [
+            -77.036945,
+            38.913042
+          ],
+          [
+            -77.036937,
+            38.913036
+          ],
+          [
+            -77.036792,
+            38.913037
+          ],
+          [
+            -77.036771,
+            38.913054
+          ],
+          [
+            -77.036766,
+            38.91307
+          ],
+          [
+            -77.036771,
+            38.913082
+          ],
+          [
+            -77.036782,
+            38.913091
+          ],
+          [
+            -77.036785,
+            38.913113
+          ],
+          [
+            -77.036792,
+            38.913116
+          ],
+          [
+            -77.036803,
+            38.913117
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2509020: office converted to a 7-unit apartment house (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2509020%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "status"
+    ]
+  },
+  "notes": "Unreviewed draft. Only source is the permit. Height is a guess.",
+  "batch": 6,
+  "groundElevationM": -5.4
+}

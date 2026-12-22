@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-12-19"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "726-50th-st-ne",
+  "sourceIds": [
+    "B2304365"
+  ],
+  "name": "726 50th St NE (10 apartments, six stories)",
+  "caseNumbers": [
+    "B2304365"
+  ],
+  "address": "726 50th St NE",
+  "neighborhood": "Deanwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-12-19",
+      "note": "Building permit B2304365 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 10
+  },
+  "heightFt": 65,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Six-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.929694,
+              38.899033
+            ],
+            [
+              -76.930061,
+              38.899033
+            ],
+            [
+              -76.930071,
+              38.898985
+            ],
+            [
+              -76.929694,
+              38.898985
+            ],
+            [
+              -76.929694,
+              38.899033
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.81,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.929669,
+            38.899043
+          ],
+          [
+            -76.929672,
+            38.899049
+          ],
+          [
+            -76.92968,
+            38.899052
+          ],
+          [
+            -76.930075,
+            38.899052
+          ],
+          [
+            -76.930084,
+            38.899045
+          ],
+          [
+            -76.930098,
+            38.898974
+          ],
+          [
+            -76.930095,
+            38.898968
+          ],
+          [
+            -76.930087,
+            38.898966
+          ],
+          [
+            -76.929678,
+            38.898966
+          ],
+          [
+            -76.929671,
+            38.898969
+          ],
+          [
+            -76.929669,
+            38.898974
+          ],
+          [
+            -76.929669,
+            38.899043
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2304365: new six-story, 10-unit building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2304365%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but six stories. The 2025 photo shows the old house still standing. Height is an estimate.",
+  "batch": 4,
+  "groundElevationM": -17.5
+}

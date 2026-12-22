@@ -1,0 +1,246 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-08-28"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "3427-wisconsin-ave-nw",
+  "sourceIds": [
+    "B2401641",
+    "22-17"
+  ],
+  "name": "3427 Wisconsin Ave NW (Cleveland Park, 23 apartments)",
+  "caseNumbers": [
+    "B2401641",
+    "B2606255",
+    "ZC 22-17"
+  ],
+  "address": "3427 Wisconsin Ave NW",
+  "neighborhood": "Cleveland Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-08-28",
+      "note": "Permit B2401641 issued for the new building (map amendment ZC 22-17 approved earlier)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025",
+      "note": "Excavation visible on the 2025 aerial photo"
+    }
+  ],
+  "program": {
+    "residentialUnits": 23
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.072804,
+              38.936137
+            ],
+            [
+              -77.072865,
+              38.936062
+            ],
+            [
+              -77.072689,
+              38.935675
+            ],
+            [
+              -77.072514,
+              38.935675
+            ],
+            [
+              -77.072514,
+              38.935842
+            ],
+            [
+              -77.072511,
+              38.935853
+            ],
+            [
+              -77.072568,
+              38.935856
+            ],
+            [
+              -77.072583,
+              38.935864
+            ],
+            [
+              -77.072593,
+              38.935876
+            ],
+            [
+              -77.072597,
+              38.935899
+            ],
+            [
+              -77.072643,
+              38.9359
+            ],
+            [
+              -77.072668,
+              38.935911
+            ],
+            [
+              -77.072678,
+              38.935925
+            ],
+            [
+              -77.072712,
+              38.936012
+            ],
+            [
+              -77.072713,
+              38.936137
+            ],
+            [
+              -77.072804,
+              38.936137
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.07283,
+            38.936183
+          ],
+          [
+            -77.072839,
+            38.936178
+          ],
+          [
+            -77.072926,
+            38.936071
+          ],
+          [
+            -77.072928,
+            38.936065
+          ],
+          [
+            -77.072732,
+            38.935634
+          ],
+          [
+            -77.072722,
+            38.935629
+          ],
+          [
+            -77.072467,
+            38.935629
+          ],
+          [
+            -77.072459,
+            38.935632
+          ],
+          [
+            -77.072455,
+            38.935638
+          ],
+          [
+            -77.072456,
+            38.935833
+          ],
+          [
+            -77.072397,
+            38.935833
+          ],
+          [
+            -77.072389,
+            38.935836
+          ],
+          [
+            -77.072386,
+            38.935842
+          ],
+          [
+            -77.072387,
+            38.935893
+          ],
+          [
+            -77.072397,
+            38.935899
+          ],
+          [
+            -77.072539,
+            38.935899
+          ],
+          [
+            -77.072539,
+            38.935936
+          ],
+          [
+            -77.072544,
+            38.935943
+          ],
+          [
+            -77.072625,
+            38.935944
+          ],
+          [
+            -77.072654,
+            38.936019
+          ],
+          [
+            -77.072655,
+            38.936174
+          ],
+          [
+            -77.072658,
+            38.93618
+          ],
+          [
+            -77.072666,
+            38.936183
+          ],
+          [
+            -77.07283,
+            38.936183
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2401641: new 23-unit, four-story apartment building with penthouse, issued 2024-08-28 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2401641%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Height is an estimate for four floors. The footprint is the current lot shrunk, not the plan outline. A revision permit (B2606255, 2026-10-05) moves some units and equipment.",
+  "batch": 3,
+  "groundElevationM": 84.9
+}

@@ -1,0 +1,153 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-06-24",
+    "constructionStart": "2024-06-24"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt",
+      "status"
+    ]
+  },
+  "credits": {},
+  "id": "1111-v-st-nw",
+  "sourceIds": [
+    "B2303360"
+  ],
+  "name": "1111 V St NW (6 apartments, five stories)",
+  "caseNumbers": [
+    "B2303360"
+  ],
+  "address": "1111 V St NW",
+  "neighborhood": "U Street",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-06-24",
+      "note": "Building permit B2303360 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-06-24",
+      "note": "Permitted work visible on the 2025 aerial photo"
+    }
+  ],
+  "program": {
+    "residentialUnits": 6
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027659,
+              38.918232
+            ],
+            [
+              -77.027607,
+              38.918232
+            ],
+            [
+              -77.027607,
+              38.918424
+            ],
+            [
+              -77.027712,
+              38.918424
+            ],
+            [
+              -77.027712,
+              38.918232
+            ],
+            [
+              -77.027659,
+              38.918232
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.027659,
+            38.91822
+          ],
+          [
+            -77.027602,
+            38.91822
+          ],
+          [
+            -77.027593,
+            38.918227
+          ],
+          [
+            -77.027593,
+            38.918429
+          ],
+          [
+            -77.027598,
+            38.918434
+          ],
+          [
+            -77.027604,
+            38.918436
+          ],
+          [
+            -77.02772,
+            38.918435
+          ],
+          [
+            -77.027727,
+            38.918427
+          ],
+          [
+            -77.027726,
+            38.918227
+          ],
+          [
+            -77.027717,
+            38.91822
+          ],
+          [
+            -77.027659,
+            38.91822
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2303360: five stories plus cellar and penthouse, six units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2303360%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under 20 units but five stories. Status rests on the aerial photo.",
+  "batch": 5,
+  "groundElevationM": -1.6
+}

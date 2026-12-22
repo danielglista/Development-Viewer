@@ -1,0 +1,257 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2020-07-03"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "dates",
+      "status"
+    ]
+  },
+  "credits": {
+    "developer": "Mill Creek Residential and PGIM Real Estate"
+  },
+  "id": "ladybird-4330-48th-st-nw",
+  "sourceIds": [
+    "19-10",
+    "B2012612"
+  ],
+  "name": "The Ladybird (Spring Valley Shopping Center, 4330 48th St NW, apartments over grocery)",
+  "caseNumbers": [
+    "ZC 19-10",
+    "B2012612"
+  ],
+  "address": "4330 48th St NW",
+  "neighborhood": "Spring Valley / AU Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2020-07-03",
+      "note": "ZC 19-10 consolidated PUD order (date is the order date in the file; confirm effective date). Court challenge ended in the Zoning Commission's favor"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-09-25",
+      "note": "Permit B2012612 issued 2025-09-25; UrbanTurf pipeline (updated February 2026) lists it under construction with move-ins in 2027. Start of work not confirmed independently"
+    }
+  ],
+  "program": {
+    "residentialUnits": 234,
+    "retailSqFt": 18000
+  },
+  "heightFt": 43.5,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building over grocery (12 ft penthouse not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.095443,
+              38.945698
+            ],
+            [
+              -77.09512,
+              38.945698
+            ],
+            [
+              -77.095068,
+              38.945691
+            ],
+            [
+              -77.095044,
+              38.945681
+            ],
+            [
+              -77.095023,
+              38.945668
+            ],
+            [
+              -77.094893,
+              38.945574
+            ],
+            [
+              -77.094874,
+              38.945557
+            ],
+            [
+              -77.09486,
+              38.945539
+            ],
+            [
+              -77.094851,
+              38.945518
+            ],
+            [
+              -77.094848,
+              38.945497
+            ],
+            [
+              -77.094849,
+              38.945475
+            ],
+            [
+              -77.094856,
+              38.945455
+            ],
+            [
+              -77.094869,
+              38.945435
+            ],
+            [
+              -77.094885,
+              38.945418
+            ],
+            [
+              -77.095197,
+              38.945157
+            ],
+            [
+              -77.09473,
+              38.944817
+            ],
+            [
+              -77.094646,
+              38.944888
+            ],
+            [
+              -77.094648,
+              38.946063
+            ],
+            [
+              -77.095443,
+              38.946062
+            ],
+            [
+              -77.095443,
+              38.945698
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.26,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.094496,
+            38.944839
+          ],
+          [
+            -77.094493,
+            38.944845
+          ],
+          [
+            -77.094496,
+            38.946178
+          ],
+          [
+            -77.094506,
+            38.946182
+          ],
+          [
+            -77.095585,
+            38.946181
+          ],
+          [
+            -77.095593,
+            38.946179
+          ],
+          [
+            -77.095597,
+            38.946172
+          ],
+          [
+            -77.095594,
+            38.945596
+          ],
+          [
+            -77.095575,
+            38.945581
+          ],
+          [
+            -77.095567,
+            38.945578
+          ],
+          [
+            -77.095124,
+            38.945579
+          ],
+          [
+            -77.095006,
+            38.945493
+          ],
+          [
+            -77.095406,
+            38.945158
+          ],
+          [
+            -77.095409,
+            38.945153
+          ],
+          [
+            -77.095407,
+            38.945146
+          ],
+          [
+            -77.094727,
+            38.944653
+          ],
+          [
+            -77.094715,
+            38.944655
+          ],
+          [
+            -77.094496,
+            38.944839
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 19-10: Z.C. Order 19-10 (building height about 43.5 ft plus penthouse, about 219 units in the order; 18,000 sf retail)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19-10",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2012612, issued 2025-09-25, 234 units, 4 stories plus penthouse (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2012612%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: developers land $92M construction loan to start long-delayed apartments in Upper Northwest",
+      "url": "https://bisnow.com/washington-dc/news/capital-markets/developers-land-92m-construction-loan-to-start-long-delayed-apartments-in-upper-northwest-127534",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: The Lady Bird (Modera Lady Bird), 4330 48th St NW",
+      "url": "https://dc.urbanturf.com/pipeline/497/Modera_Lady_Bird",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Four-story apartment building over a grocery store and four levels of garage. The order says about 219 units and 43.5 ft plus a penthouse; the permit and the pipeline list say 234 units (234 modeled). The lot is a guess: the large Spring Valley lot (121,272 sf) holds the whole shopping center, so the footprint is that lot shrunk to about 5,500 m2 (four floors for roughly 250,000 sf of building), not the plan outline. The order date and the status date should be confirmed.",
+  "groundElevationM": 43.5
+}

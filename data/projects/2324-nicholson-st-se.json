@@ -1,0 +1,148 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-02-11"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2324-nicholson-st-se",
+  "sourceIds": [
+    "21410"
+  ],
+  "name": "2318-2324 Nicholson St SE (Randle Highlands, 62 apartments)",
+  "caseNumbers": [
+    "BZA 21410"
+  ],
+  "address": "2324 Nicholson St SE",
+  "neighborhood": "Randle Highlands",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-02-11",
+      "note": "BZA 21410 decision"
+    }
+  ],
+  "program": {
+    "residentialUnits": 62
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.972672,
+              38.873173
+            ],
+            [
+              -76.972479,
+              38.87308
+            ],
+            [
+              -76.972249,
+              38.873372
+            ],
+            [
+              -76.972443,
+              38.873465
+            ],
+            [
+              -76.972672,
+              38.873173
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.972743,
+            38.873166
+          ],
+          [
+            -76.972745,
+            38.87316
+          ],
+          [
+            -76.972739,
+            38.873154
+          ],
+          [
+            -76.97247,
+            38.873025
+          ],
+          [
+            -76.972459,
+            38.873024
+          ],
+          [
+            -76.972178,
+            38.873378
+          ],
+          [
+            -76.972177,
+            38.873385
+          ],
+          [
+            -76.972182,
+            38.873391
+          ],
+          [
+            -76.972451,
+            38.87352
+          ],
+          [
+            -76.972462,
+            38.873521
+          ],
+          [
+            -76.972743,
+            38.873166
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21410: summary order (five stories plus cellar, 62 units)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21410",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning cases since 2020 (layer 46): BZA 21410",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/46",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No permit found. The three lots were matched by address and position; the footprint is them shrunk.",
+  "batch": 3,
+  "groundElevationM": -22.2
+}

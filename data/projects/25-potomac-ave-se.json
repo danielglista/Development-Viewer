@@ -1,0 +1,252 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "25-potomac-ave-se",
+  "sourceIds": [
+    "04-14H"
+  ],
+  "name": "25 Potomac Ave SE (Riverfront Phases III and IV)",
+  "caseNumbers": [
+    "04-14H"
+  ],
+  "address": "25 Potomac Ave SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-03-13",
+      "note": "Zoning Commission vote in ZC 04-14H"
+    }
+  ],
+  "dates": {
+    "approved": "2025-03-13"
+  },
+  "program": {
+    "residentialUnits": 590
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Phase III building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.007999,
+              38.870322
+            ],
+            [
+              -77.00758,
+              38.870473
+            ],
+            [
+              -77.007863,
+              38.870946
+            ],
+            [
+              -77.008281,
+              38.870794
+            ],
+            [
+              -77.007999,
+              38.870322
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Phase IV building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.007832,
+              38.869711
+            ],
+            [
+              -77.007288,
+              38.869908
+            ],
+            [
+              -77.007522,
+              38.870299
+            ],
+            [
+              -77.008066,
+              38.870101
+            ],
+            [
+              -77.007832,
+              38.869711
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.008009,
+            38.870318
+          ],
+          [
+            -77.008002,
+            38.870313
+          ],
+          [
+            -77.007994,
+            38.870313
+          ],
+          [
+            -77.007575,
+            38.870465
+          ],
+          [
+            -77.007569,
+            38.870472
+          ],
+          [
+            -77.007853,
+            38.870949
+          ],
+          [
+            -77.007859,
+            38.870954
+          ],
+          [
+            -77.007868,
+            38.870954
+          ],
+          [
+            -77.008286,
+            38.870802
+          ],
+          [
+            -77.008293,
+            38.870795
+          ],
+          [
+            -77.008009,
+            38.870318
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.007842,
+            38.869707
+          ],
+          [
+            -77.007836,
+            38.869702
+          ],
+          [
+            -77.007827,
+            38.869702
+          ],
+          [
+            -77.007283,
+            38.8699
+          ],
+          [
+            -77.007277,
+            38.869905
+          ],
+          [
+            -77.007278,
+            38.869912
+          ],
+          [
+            -77.007516,
+            38.870307
+          ],
+          [
+            -77.007527,
+            38.870307
+          ],
+          [
+            -77.008071,
+            38.87011
+          ],
+          [
+            -77.008077,
+            38.870105
+          ],
+          [
+            -77.008076,
+            38.870098
+          ],
+          [
+            -77.007842,
+            38.869707
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 04-14H: approved two buildings",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=04-14H",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 25 Potomac Avenue SE",
+      "url": "https://dc.urbanturf.com/pipeline/1228/25_Potomac_Avenue_SE",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "MRP / Florida Rock"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "status",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. UrbanTurf lists it as under construction, but the 2025 aerial and permit data show no work, so it is kept as approved. The split into two footprints is an estimate.",
+  "batch": 6,
+  "structures": [
+    {
+      "name": "Phase III",
+      "heightFt": 130,
+      "stories": 13
+    },
+    {
+      "name": "Phase IV",
+      "heightFt": 130,
+      "stories": 13
+    }
+  ],
+  "groundElevationM": -28
+}

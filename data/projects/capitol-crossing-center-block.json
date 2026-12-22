@@ -1,0 +1,188 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-01-15"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "credits": {
+    "developer": "Capitol Crossing III and IV, LLC"
+  },
+  "id": "capitol-crossing-center-block",
+  "sourceIds": [
+    "08-34L",
+    "08-34O"
+  ],
+  "name": "Capitol Crossing Center Block (166 apartments and 221-room hotel)",
+  "caseNumbers": [
+    "ZC 08-34L",
+    "ZC 08-34O"
+  ],
+  "address": "201 F St NW",
+  "neighborhood": "Downtown East",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-01-15",
+      "note": "ZC 08-34O: extension; residential permit application due by 2028-03-25"
+    }
+  ],
+  "program": {
+    "residentialUnits": 166,
+    "hotelRooms": 221
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Residential and hotel buildings on a shared podium (drawn as one block)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.014682,
+              38.897915
+            ],
+            [
+              -77.014356,
+              38.897915
+            ],
+            [
+              -77.014342,
+              38.897909
+            ],
+            [
+              -77.014339,
+              38.897901
+            ],
+            [
+              -77.014339,
+              38.897496
+            ],
+            [
+              -77.013847,
+              38.897496
+            ],
+            [
+              -77.013847,
+              38.898176
+            ],
+            [
+              -77.014682,
+              38.898176
+            ],
+            [
+              -77.014682,
+              38.897915
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.014585,
+            38.898198
+          ],
+          [
+            -77.0147,
+            38.898198
+          ],
+          [
+            -77.01471,
+            38.898193
+          ],
+          [
+            -77.014711,
+            38.897899
+          ],
+          [
+            -77.014708,
+            38.897895
+          ],
+          [
+            -77.0147,
+            38.897892
+          ],
+          [
+            -77.014368,
+            38.897892
+          ],
+          [
+            -77.014368,
+            38.897483
+          ],
+          [
+            -77.014364,
+            38.897476
+          ],
+          [
+            -77.014356,
+            38.897474
+          ],
+          [
+            -77.01383,
+            38.897474
+          ],
+          [
+            -77.01382,
+            38.897478
+          ],
+          [
+            -77.013818,
+            38.89819
+          ],
+          [
+            -77.013822,
+            38.898196
+          ],
+          [
+            -77.01383,
+            38.898199
+          ],
+          [
+            -77.014585,
+            38.898198
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 08-34L order: 130 ft residential and hotel buildings, about 166 units and 221 rooms",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-34L",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 08-34O order: two-year time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-34O",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The order does not say in the text read which side is which, so the two are not separated.",
+  "batch": 5,
+  "groundElevationM": -23.3
+}

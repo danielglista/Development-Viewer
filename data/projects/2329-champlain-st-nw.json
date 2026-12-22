@@ -1,0 +1,190 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-03-23"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "kind",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "2329-champlain-st-nw",
+  "sourceIds": [
+    "20584",
+    "R2300116"
+  ],
+  "name": "2329 Champlain St NW (Adams Morgan, 33 apartments)",
+  "caseNumbers": [
+    "BZA 20584",
+    "R2300116"
+  ],
+  "address": "2329 Champlain St NW",
+  "neighborhood": "Adams Morgan",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-03-23",
+      "note": "BZA 20584; extended by 20584A and 20584B (2026-03-10); raze permit R2300116 issued 2024-12-09"
+    }
+  ],
+  "program": {
+    "residentialUnits": 33
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.04072,
+              38.921372
+            ],
+            [
+              -77.040899,
+              38.921339
+            ],
+            [
+              -77.040908,
+              38.921341
+            ],
+            [
+              -77.040915,
+              38.921346
+            ],
+            [
+              -77.040922,
+              38.921371
+            ],
+            [
+              -77.041144,
+              38.921329
+            ],
+            [
+              -77.041068,
+              38.921103
+            ],
+            [
+              -77.040735,
+              38.921167
+            ],
+            [
+              -77.040739,
+              38.921239
+            ],
+            [
+              -77.04072,
+              38.921372
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.34,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.040692,
+            38.921372
+          ],
+          [
+            -77.040694,
+            38.921392
+          ],
+          [
+            -77.040705,
+            38.921397
+          ],
+          [
+            -77.040892,
+            38.921362
+          ],
+          [
+            -77.0409,
+            38.921389
+          ],
+          [
+            -77.040911,
+            38.921395
+          ],
+          [
+            -77.041171,
+            38.921344
+          ],
+          [
+            -77.041174,
+            38.921336
+          ],
+          [
+            -77.041156,
+            38.921274
+          ],
+          [
+            -77.04109,
+            38.921084
+          ],
+          [
+            -77.041086,
+            38.92108
+          ],
+          [
+            -77.041077,
+            38.921079
+          ],
+          [
+            -77.04071,
+            38.921152
+          ],
+          [
+            -77.040707,
+            38.921158
+          ],
+          [
+            -77.040712,
+            38.921237
+          ],
+          [
+            -77.040692,
+            38.921372
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20584: expand a two-story building into a four-story, 33-unit apartment house",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20584",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "BZA 20584-B: time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20584B",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The order describes an expansion of the two-story building, but a raze permit followed; recorded as an expansion. No confirmed sign of new work. Height about 50 ft 4 in from the plans.",
+  "batch": 4,
+  "groundElevationM": 14.9
+}

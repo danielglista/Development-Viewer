@@ -1,0 +1,3207 @@
+[
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "yards-parcel-f-office-110-n-st-se",
+  "sourceIds": [
+   "20-28",
+   "20-28B"
+  ],
+  "name": "The Yards Parcel F office",
+  "caseNumbers": [
+   "20-28",
+   "20-28B"
+  ],
+  "address": "110 N St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-02-08",
+    "note": "Zoning Commission approval in ZC 20-28"
+   },
+   {
+    "status": "approved",
+    "date": "2026-05-14",
+    "note": "Extension vote (ZC 20-28B); valid to 2028-05-21"
+   }
+  ],
+  "dates": {
+   "approved": "2021-02-08"
+  },
+  "program": {
+   "officeSqFt": 290261
+  },
+  "heightFt": 130,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Office building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0053,
+        38.875
+       ],
+       "dx": -1.5,
+       "dy": 4.5,
+       "w": 63.0,
+       "d": 54.0,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "office",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0053,
+       38.875
+      ],
+      "dx": -1.5,
+      "dy": 4.5,
+      "w": 63.0,
+      "d": 54.0,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5216358
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 20-28: approved office building",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-28",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 20-28B: time extension",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-28B",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {
+   "developer": "Brookfield"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. The site is still a parking lot on the 2025 aerial although a city list calls it under construction. Footprint is placed over the lot by eye.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "1100-south-capitol-st-se",
+  "sourceIds": [
+   "22-28",
+   "22-28A",
+   "22-28B"
+  ],
+  "name": "1100 South Capitol St SE apartments",
+  "caseNumbers": [
+   "22-28",
+   "22-28A",
+   "22-28B"
+  ],
+  "address": "1100 South Capitol St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-11-17",
+    "note": "Zoning Commission vote in ZC 22-28"
+   }
+  ],
+  "dates": {
+   "approved": "2022-11-17"
+  },
+  "program": {
+   "residentialUnits": 263
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "Apartment building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5168490
+      ],
+      "steps": [
+       {
+        "inset": 1
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5168490
+     ],
+     "steps": [
+      {
+       "inset": 1
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5168490
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 22-28: approved apartment building",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-28",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 22-28A: modification",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-28A",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit SH2300013: sheeting and shoring (since expired) (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27SH2300013%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. A 2024 shoring permit expired and the site is still a parking lot. A further filing (22-28B) was pending. The upper floors set back at 110 ft; drawn as one block.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "850-south-capitol-st-se",
+  "sourceIds": [
+   "21-12",
+   "21-12A"
+  ],
+  "name": "850 South Capitol St SE apartments",
+  "caseNumbers": [
+   "21-12",
+   "21-12A"
+  ],
+  "address": "850 South Capitol St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-12-09",
+    "note": "Zoning Commission approval in ZC 21-12"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-08-20",
+    "note": "Foundation-to-grade permit FD2400008"
+   }
+  ],
+  "dates": {
+   "approved": "2021-12-09",
+   "constructionStart": "2025-08-20"
+  },
+  "program": {
+   "residentialUnits": 520
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "Apartment building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0083,
+        38.8807
+       ],
+       "dx": -27.5,
+       "dy": 5.0,
+       "w": 38.3,
+       "d": 123.3,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0083,
+       38.8807
+      ],
+      "dx": -27.5,
+      "dy": 5.0,
+      "w": 38.3,
+      "d": 123.3,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5144323
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 21-12: approved apartment building",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21-12",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 21-12A: time extension",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21-12A",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit FD2400008: foundation to grade (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27FD2400008%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {
+   "developer": "WC Smith"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "status"
+   ]
+  },
+  "notes": "Unreviewed draft. Construction status rests on the 2025 foundation permit only; the aerial predates it and no news of a start was found.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "923-5th-st-nw",
+  "sourceIds": [
+   "19722",
+   "19722A"
+  ],
+  "name": "923 5th St NW hotel",
+  "caseNumbers": [
+   "19722",
+   "19722A"
+  ],
+  "address": "923 5th St NW",
+  "neighborhood": "Mount Vernon Triangle",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2019-01-09",
+    "note": "BZA order 19722 (decided 2018-07-18), later extended"
+   },
+   {
+    "status": "under_construction",
+    "date": "2024-10-30",
+    "note": "Sheeting and shoring permit SH2400038; excavation visible"
+   }
+  ],
+  "dates": {
+   "approved": "2019-01-09",
+   "constructionStart": "2024-10-30"
+  },
+  "program": {
+   "hotelRooms": 153
+  },
+  "heightFt": 99,
+  "stories": 11,
+  "masses": [
+   {
+    "name": "Hotel",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5162416,
+       5216770
+      ],
+      "steps": [
+       {
+        "inset": 0.3
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 30.18,
+    "use": "hotel",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5162416,
+      5216770
+     ],
+     "steps": [
+      {
+       "inset": 0.3
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5162416
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 19722: approved hotel",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19722",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 19722A: time extension",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19722A",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit SH2400038: sheeting and shoring (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27SH2400038%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {
+   "developer": "Kline Operations"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. Room count is 152 to 153 in the filings.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "280-12th-st-sw-hotel",
+  "sourceIds": [
+   "20-30",
+   "20-30A"
+  ],
+  "name": "280 12th St SW hotel",
+  "caseNumbers": [
+   "20-30",
+   "20-30A"
+  ],
+  "address": "280 12th St SW",
+  "neighborhood": "Southwest",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-03-25",
+    "note": "Zoning Commission approval in ZC 20-30"
+   },
+   {
+    "status": "approved",
+    "date": "2024-05-30",
+    "note": "Extension: permit application by 2026-05-06, start by 2027-05-06"
+   }
+  ],
+  "dates": {
+   "approved": "2021-03-25"
+  },
+  "program": {
+   "hotelRooms": 131
+  },
+  "heightFt": 124.5,
+  "stories": 12,
+  "masses": [
+   {
+    "name": "Hotel",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5098180
+      ],
+      "steps": [
+       {
+        "insetToArea": 700
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 37.95,
+    "use": "hotel",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5098180
+     ],
+     "steps": [
+      {
+       "insetToArea": 700
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5098180
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 20-30: approved hotel",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-30",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 20-30A: time extension",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-30A",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit D2300439: demolition of asphalt paving (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27D2300439%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "status"
+   ]
+  },
+  "notes": "Unreviewed draft. Parking lot today. Whether a building permit application was filed by the 2026-05-06 deadline was not confirmed.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "805-howard-rd-se",
+  "sourceIds": [
+   "26-07"
+  ],
+  "name": "805 Howard Rd SE hotel (Bridge District Parcel 7)",
+  "caseNumbers": [
+   "26-07"
+  ],
+  "address": "805 Howard Rd SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-06-01",
+    "note": "Design review application ZC 26-07 filed in 2026 (day approximate)"
+   }
+  ],
+  "dates": {
+   "filed": "2026-06-01"
+  },
+  "program": {
+   "hotelRooms": 160
+  },
+  "heightFt": 99,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Hotel",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.99685,
+        38.86444
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 40,
+       "d": 28,
+       "angle": 38
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 30.18,
+    "use": "hotel",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -76.99685,
+       38.86444
+      ],
+      "dx": 0,
+      "dy": 0,
+      "w": 40,
+      "d": 28,
+      "angle": 38
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5098197
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 26-07: proposed hotel (Office of Planning report 2026-09-04)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=26-07",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "dates.filed",
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "program.hotelRooms"
+   ]
+  },
+  "notes": "Unreviewed draft. Not yet approved when drafted. The filing date is approximate and the footprint is a placeholder rectangle on the parcel.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "hill-east-parcels-b1-b2",
+  "sourceIds": [
+   "23-28",
+   "23-28B"
+  ],
+  "name": "Hill East Parcels B-1 and B-2",
+  "caseNumbers": [
+   "23-28",
+   "23-28B"
+  ],
+  "address": "Independence Ave SE at Hill East",
+  "neighborhood": "Hill East",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-04-08",
+    "note": "Zoning Commission vote in ZC 23-28"
+   },
+   {
+    "status": "approved",
+    "date": "2026-10-08",
+    "note": "Modification vote (ZC 23-28B)"
+   }
+  ],
+  "dates": {
+   "approved": "2024-04-08"
+  },
+  "program": {
+   "residentialUnits": 486
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Building B-1",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.9748,
+        38.8868
+       ],
+       "dx": 52,
+       "dy": 28,
+       "w": 80,
+       "d": 60,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 24.38,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Building B-2",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.9748,
+        38.8868
+       ],
+       "dx": 52,
+       "dy": -32,
+       "w": 75,
+       "d": 37,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 23.77,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -76.9748,
+       38.8868
+      ],
+      "dx": 52,
+      "dy": 28,
+      "w": 80,
+      "d": 60,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -76.9748,
+       38.8868
+      ],
+      "dx": 52,
+      "dy": -32,
+      "w": 75,
+      "d": 37,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5086112
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 23-28: approved two apartment buildings",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-28",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 23-28B: modification",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-28B",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. Vacant land. Building outlines are estimated rectangles.",
+  "batch": 6,
+  "structures": [
+   {
+    "name": "Building B-1",
+    "heightFt": 80,
+    "stories": 7
+   },
+   {
+    "name": "Building B-2",
+    "heightFt": 78,
+    "stories": 7
+   }
+  ]
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "2-18th-st-se",
+  "sourceIds": [
+   "25-03"
+  ],
+  "name": "SOME apartments, 2 18th St SE",
+  "caseNumbers": [
+   "25-03"
+  ],
+  "address": "2 18th St SE",
+  "neighborhood": "Hill East",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-02-23",
+    "note": "Zoning Commission vote in ZC 25-03"
+   }
+  ],
+  "dates": {
+   "approved": "2026-02-23"
+  },
+  "program": {
+   "residentialUnits": 61
+  },
+  "heightFt": 46.7,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Rooming house with added fourth floor",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5115109
+      ],
+      "steps": [
+       {
+        "inset": 0.5
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 14.23,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5115109
+     ],
+     "steps": [
+      {
+       "inset": 0.5
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5115109
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 25-03: approved conversion and addition",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=25-03",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. Existing three-story rooming house gains a fourth floor; 58 to 64 units in the filings.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "mcmillan-parcel-4",
+  "sourceIds": [
+   "13-14"
+  ],
+  "name": "McMillan Parcel 4 apartments and grocery",
+  "caseNumbers": [
+   "13-14"
+  ],
+  "address": "North Capitol St NW at McMillan",
+  "neighborhood": "McMillan",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2014-12-02",
+    "note": "Zoning Commission order (ZC 13-14, 13-14(6)) effective"
+   }
+  ],
+  "dates": {
+   "approved": "2014-12-02"
+  },
+  "program": {
+   "residentialUnits": 281
+  },
+  "heightFt": 77,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartments over grocery",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5216642
+      ],
+      "steps": [
+       {
+        "inset": 6
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 23.47,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5216642
+     ],
+     "steps": [
+      {
+       "inset": 6
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5216642
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 13-14: McMillan planned development",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit SH2200044: support of excavation, Parcel 4 (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27SH2200044%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "program.residentialUnits",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Story count is an estimate. Unit count includes about 85 senior units; filings range from about 281 to 306.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "mcmillan-parcel-1",
+  "sourceIds": [
+   "13-14",
+   "13-14F"
+  ],
+  "name": "McMillan Parcel 1 healthcare and office",
+  "caseNumbers": [
+   "13-14",
+   "13-14F"
+  ],
+  "address": "Michigan Ave NW at McMillan",
+  "neighborhood": "McMillan",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2014-12-02",
+    "note": "Zoning Commission order (ZC 13-14) effective"
+   }
+  ],
+  "dates": {
+   "approved": "2014-12-02"
+  },
+  "program": {
+   "officeSqFt": 875000
+  },
+  "heightFt": 113,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Healthcare and office building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5162282
+      ],
+      "steps": [
+       {
+        "insetToArea": 9000
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 34.44,
+    "use": "office",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5162282
+     ],
+     "steps": [
+      {
+       "insetToArea": 9000
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5162282
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 13-14: McMillan planned development",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 13-14F: pending modification",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14F",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "program.officeSqFt",
+    "status",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Vacant, with stormwater ponds. A modification (13-14F) was pending and could change the design. Stories and footprint are estimates.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "3300-whitehaven-st-nw",
+  "sourceIds": [
+   "86-04B"
+  ],
+  "name": "3300 Whitehaven St NW apartments",
+  "caseNumbers": [
+   "86-04B"
+  ],
+  "address": "3300 Whitehaven St NW",
+  "neighborhood": "Glover Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-05-30",
+    "note": "Zoning Commission vote in ZC 86-04B"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-01-21",
+    "note": "Support-of-excavation permit SH2500030"
+   }
+  ],
+  "dates": {
+   "approved": "2024-05-30",
+   "constructionStart": "2026-01-21"
+  },
+  "program": {
+   "residentialUnits": 268
+  },
+  "heightFt": 60.5,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Residential building (existing office outline)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       84620
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 18.44,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      84620
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 84620
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 86-04B: approved replacement of the office building",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=86-04B",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit SH2500030: support of excavation (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27SH2500030%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit D2500281: partial demolition of the office building (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27D2500281%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. Replaces a five-story office building. Includes about 5,700 sq ft of education space. The new outline is assumed to follow the old one.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "2401-pennsylvania-ave-nw",
+  "sourceIds": [
+   "B2601741",
+   "88-02A"
+  ],
+  "name": "2401 Pennsylvania Ave NW office-to-residential",
+  "caseNumbers": [
+   "B2601741",
+   "88-02A"
+  ],
+  "address": "2401 Pennsylvania Ave NW",
+  "neighborhood": "West End",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-04-21",
+    "note": "Building permit B2601741 issued"
+   }
+  ],
+  "dates": {
+   "approved": "2026-04-21"
+  },
+  "program": {},
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Converted building (height estimated)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       61690
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 27.43,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      61690
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 61690
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2601741: office floors converted to residential (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2601741%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 88-02A: planned development modification",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=88-02A",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "status",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Floors 2 to 4 convert from office to homes. Unit count was not found. Interior demolition was permitted in February 2026 and work may have started. Height and stories are guesses.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "4016-4022-south-capitol-st-se",
+  "sourceIds": [
+   "4016-4022 S Capitol Street SE"
+  ],
+  "name": "4016-4022 South Capitol St SE apartments",
+  "caseNumbers": [
+   "4016-4022 S Capitol Street SE"
+  ],
+  "address": "4016 South Capitol St SE",
+  "neighborhood": "Bellevue",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "under_construction",
+    "date": "2026-02-01",
+    "note": "Listed as under construction on the city affordable housing list"
+   }
+  ],
+  "dates": {
+   "constructionStart": "2026-02-01"
+  },
+  "program": {
+   "residentialUnits": 41
+  },
+  "heightFt": 42,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Building 1",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       95304
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 12.8,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 2",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       96028
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 12.8,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 3",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       90973
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 12.8,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 4",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       92706
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 12.8,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      95304
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "bldg": [
+      96028
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "bldg": [
+      90973
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "bldg": [
+      92706
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 95304
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC affordable housing list: 4016-4022 S Capitol Street SE, 41 units, under construction",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/MapServer/62/query?where=PROJECT_NAME%3D%274016-4022+S+Capitol+Street+SE%27&outFields=*&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "heightFt",
+    "kind",
+    "masses.footprint",
+    "masses.topM",
+    "status",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Only one source. No zoning case or construction permit was found. Height, stories and which buildings are included are estimates.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "1341-h-st-ne",
+  "sourceIds": [
+   "B2211831",
+   "19358"
+  ],
+  "name": "Bearden Arts apartments, 1341 H St NE",
+  "caseNumbers": [
+   "B2211831",
+   "19358"
+  ],
+  "address": "1341 H St NE",
+  "neighborhood": "H Street NE",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-11-03",
+    "note": "Building permit B2211831 (BZA 19358 modification)"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-02-14",
+    "note": "New elevator permit EN2500912"
+   }
+  ],
+  "dates": {
+   "approved": "2023-11-03",
+   "constructionStart": "2025-02-14"
+  },
+  "program": {
+   "residentialUnits": 20
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Addition and renovation",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       1286
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 16.76,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      1286
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 1286
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 19358: special exception, modified",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19358",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2211831: 20 homes on floors 2 to 5 (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2211831%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit EN2500912: new elevator (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27EN2500912%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. Height is an estimate.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "100-potomac-ave-sw",
+  "sourceIds": [
+   "16-02",
+   "16-02E"
+  ],
+  "name": "Buzzard Point Parcel B, 100 Potomac Ave SW",
+  "caseNumbers": [
+   "16-02",
+   "16-02E"
+  ],
+  "address": "100 Potomac Ave SW",
+  "neighborhood": "Buzzard Point",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2017-04-21",
+    "note": "Zoning Commission order 16-02 effective"
+   }
+  ],
+  "dates": {
+   "approved": "2017-04-21"
+  },
+  "program": {
+   "residentialUnits": 455
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "masses": [
+   {
+    "name": "Apartment building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0118,
+        38.8687
+       ],
+       "dx": 61.8,
+       "dy": 15.2,
+       "w": 45.5,
+       "d": 99.7,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0118,
+       38.8687
+      ],
+      "dx": 61.8,
+      "dy": 15.2,
+      "w": 45.5,
+      "d": 99.7,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5198446
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 16-02: approved planned development",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-02",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 16-02E: extension: construction start by 2027-07-01",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-02E",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. Vacant lot east of Audi Field. Footprint is placed by eye.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "633-howard-rd-se",
+  "sourceIds": [
+   "22-39",
+   "22-39A"
+  ],
+  "name": "Bridge District Phase 2, 633 Howard Rd SE",
+  "caseNumbers": [
+   "22-39",
+   "22-39A"
+  ],
+  "address": "633 Howard Rd SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-08-25",
+    "note": "Zoning Commission order 22-39 effective; extended in 2025"
+   }
+  ],
+  "dates": {
+   "approved": "2023-08-25"
+  },
+  "program": {
+   "residentialUnits": 818
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "West building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5090483
+      ],
+      "steps": [
+       {
+        "band": {
+         "axis": "lon",
+         "from": 0,
+         "to": 0.47
+        }
+       },
+       {
+        "inset": 2
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "East building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5090483
+      ],
+      "steps": [
+       {
+        "band": {
+         "axis": "lon",
+         "from": 0.53,
+         "to": 1
+        }
+       },
+       {
+        "inset": 2
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5090483
+     ],
+     "steps": [
+      {
+       "band": {
+        "axis": "lon",
+        "from": 0,
+        "to": 0.47
+       }
+      },
+      {
+       "inset": 2
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "parcels": [
+      5090483
+     ],
+     "steps": [
+      {
+       "band": {
+        "axis": "lon",
+        "from": 0.53,
+        "to": 1
+       }
+      },
+      {
+       "inset": 2
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5090483
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 22-39: approved two buildings",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-39",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 22-39A: extension: permit application by 2027-08-25",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-39A",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. About 337 and 481 homes plus lodging. The split of the lot into two buildings is an estimate.",
+  "batch": 6,
+  "structures": [
+   {
+    "name": "West building",
+    "heightFt": 130,
+    "stories": 13
+   },
+   {
+    "name": "East building",
+    "heightFt": 130,
+    "stories": 13
+   }
+  ]
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "1017-12th-st-nw",
+  "sourceIds": [
+   "18878",
+   "18878F"
+  ],
+  "name": "1017 12th St NW office building",
+  "caseNumbers": [
+   "18878",
+   "18878F"
+  ],
+  "address": "1017 12th St NW",
+  "neighborhood": "Downtown",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2015-09-09",
+    "note": "BZA order 18878 (decided 2015-01-06); later extensions, valid to 2027-02-21"
+   }
+  ],
+  "dates": {
+   "approved": "2015-09-09"
+  },
+  "program": {},
+  "heightFt": 105,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Narrow office building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5119411
+      ],
+      "steps": [
+       {
+        "inset": 0.3
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 32.0,
+    "use": "office",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5119411
+     ],
+     "steps": [
+      {
+       "inset": 0.3
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5119411
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 18878: approved office building",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=18878",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 18878F: latest extension",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=18878F",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. A very narrow 1,250 sq ft lot. Height is an estimate.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "parkside-parcel-9a",
+  "sourceIds": [
+   "05-28AC",
+   "05-28AL"
+  ],
+  "name": "Parkside Parcel 9A apartments",
+  "caseNumbers": [
+   "05-28AC",
+   "05-28AL"
+  ],
+  "address": "Kenilworth Terrace NE at Parkside",
+  "neighborhood": "Parkside",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-07-10",
+    "note": "Zoning Commission vote in ZC 05-28AC"
+   }
+  ],
+  "dates": {
+   "approved": "2023-07-10"
+  },
+  "program": {
+   "residentialUnits": 127,
+   "retailSqFt": 8500
+  },
+  "heightFt": 82,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Apartments over ground-floor retail",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.9492,
+        38.9001
+       ],
+       "dx": -18,
+       "dy": -33,
+       "w": 55,
+       "d": 40,
+       "angle": -45
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 24.99,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -76.9492,
+       38.9001
+      ],
+      "dx": -18,
+      "dy": -33,
+      "w": 55,
+      "d": 40,
+      "angle": -45
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5162154
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 05-28AC: approved modification",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=05-28AC",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 05-28AL: extension: construction start by 2027-10-06",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=05-28AL",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Which part of the lot the building takes is a guess. Story count is an estimate.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "25-m-st-se",
+  "sourceIds": [
+   "08-30",
+   "08-30F"
+  ],
+  "name": "25 M St SE office, phase 2",
+  "caseNumbers": [
+   "08-30",
+   "08-30F"
+  ],
+  "address": "25 M St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2009-04-10",
+    "note": "Zoning Commission order 08-30; extended several times"
+   }
+  ],
+  "dates": {
+   "approved": "2009-04-10"
+  },
+  "program": {},
+  "heightFt": 110,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Office building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0079,
+        38.8761
+       ],
+       "dx": 3.0,
+       "dy": 0.8,
+       "w": 45.0,
+       "d": 58.5,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 33.53,
+    "use": "office",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0079,
+       38.8761
+      ],
+      "dx": 3.0,
+      "dy": 0.8,
+      "w": 45.0,
+      "d": 58.5,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5126031
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 08-30: approved office development",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-30",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 08-30F: pending extension to 2028",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-30F",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "status",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. The listed deadline of 2026-12-03 has passed with a further extension request pending, so the approval may lapse. Stories and footprint are estimates.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "200-f-st-nw",
+  "sourceIds": [
+   "08-34A",
+   "08-34N"
+  ],
+  "name": "Capitol Crossing South Block office, 200 F St NW",
+  "caseNumbers": [
+   "08-34A",
+   "08-34N"
+  ],
+  "address": "200 F St NW",
+  "neighborhood": "Judiciary Square",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2013-03-01",
+    "note": "Second-stage order 08-34A effective; extended in 2025"
+   }
+  ],
+  "dates": {
+   "approved": "2013-03-01"
+  },
+  "program": {},
+  "heightFt": 130,
+  "stories": 10,
+  "masses": [
+   {
+    "name": "Office building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0142,
+        38.8967
+       ],
+       "dx": 1.8,
+       "dy": 7.3,
+       "w": 58.7,
+       "d": 102.7,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "office",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0142,
+       38.8967
+      ],
+      "dx": 1.8,
+      "dy": 7.3,
+      "w": 58.7,
+      "d": 102.7,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5117255
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 08-34A: approved second stage",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-34A",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 08-34N: time extension",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=08-34N",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Vacant platform over the highway. Stories and footprint are estimates.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "3012-georgia-ave-nw",
+  "sourceIds": [
+   "16-11"
+  ],
+  "name": "Bruce Monroe redevelopment, 3012 Georgia Ave NW",
+  "caseNumbers": [
+   "16-11"
+  ],
+  "address": "3012 Georgia Ave NW",
+  "neighborhood": "Park View",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2017-05-05",
+    "note": "Zoning Commission order 16-11 effective"
+   },
+   {
+    "status": "approved",
+    "date": "2021-08-21",
+    "note": "Order on remand effective"
+   }
+  ],
+  "dates": {
+   "approved": "2017-05-05"
+  },
+  "program": {
+   "residentialUnits": 273
+  },
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Apartment building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0236,
+        38.9285
+       ],
+       "dx": 0.7,
+       "dy": 23.5,
+       "w": 50,
+       "d": 45,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Senior building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0236,
+        38.9285
+       ],
+       "dx": -53,
+       "dy": 30,
+       "w": 40,
+       "d": 24,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 18.29,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Rowhouses",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0236,
+        38.9285
+       ],
+       "dx": -64,
+       "dy": 5.5,
+       "w": 48,
+       "d": 11,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 10.67,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0236,
+       38.9285
+      ],
+      "dx": 0.7,
+      "dy": 23.5,
+      "w": 50,
+      "d": 45,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0236,
+       38.9285
+      ],
+      "dx": -53,
+      "dy": 30,
+      "w": 40,
+      "d": 24,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0236,
+       38.9285
+      ],
+      "dx": -64,
+      "dy": 5.5,
+      "w": 48,
+      "d": 11,
+      "angle": 0
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5108323
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 16-11: approved planned development",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-11",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "status",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Still a park. The approval runs six years from the order, so it may need extending. Building positions are estimates.",
+  "batch": 6,
+  "structures": [
+   {
+    "name": "Apartment building",
+    "heightFt": 90,
+    "stories": 8
+   },
+   {
+    "name": "Senior building",
+    "heightFt": 60,
+    "stories": 5
+   },
+   {
+    "name": "Rowhouses",
+    "heightFt": 35,
+    "stories": 3
+   }
+  ]
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "25-potomac-ave-se",
+  "sourceIds": [
+   "04-14H"
+  ],
+  "name": "25 Potomac Ave SE (Riverfront Phases III and IV)",
+  "caseNumbers": [
+   "04-14H"
+  ],
+  "address": "25 Potomac Ave SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-03-13",
+    "note": "Zoning Commission vote in ZC 04-14H"
+   }
+  ],
+  "dates": {
+   "approved": "2025-03-13"
+  },
+  "program": {
+   "residentialUnits": 590
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "Phase III building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0083,
+        38.8704
+       ],
+       "dx": 32,
+       "dy": 26,
+       "w": 40,
+       "d": 58,
+       "angle": -25
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Phase IV building",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -77.0083,
+        38.8704
+       ],
+       "dx": 54,
+       "dy": -44,
+       "w": 52,
+       "d": 48,
+       "angle": -25
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "mixed",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0083,
+       38.8704
+      ],
+      "dx": 32,
+      "dy": 26,
+      "w": 40,
+      "d": 58,
+      "angle": -25
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -77.0083,
+       38.8704
+      ],
+      "dx": 54,
+      "dy": -44,
+      "w": 52,
+      "d": 48,
+      "angle": -25
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5216497
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 04-14H: approved two buildings",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=04-14H",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: 25 Potomac Avenue SE",
+    "url": "https://dc.urbanturf.com/pipeline/1228/25_Potomac_Avenue_SE",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {
+   "developer": "MRP / Florida Rock"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "status",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. UrbanTurf lists it as under construction, but the 2025 aerial and permit data show no work, so it is kept as approved. The split into two footprints is an estimate.",
+  "batch": 6,
+  "structures": [
+   {
+    "name": "Phase III",
+    "heightFt": 130,
+    "stories": 13
+   },
+   {
+    "name": "Phase IV",
+    "heightFt": 130,
+    "stories": 13
+   }
+  ]
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "120-f-st-nw",
+  "sourceIds": [
+   "23-10",
+   "23-10C"
+  ],
+  "name": "Georgetown Law Daniel Tsai Hall",
+  "caseNumbers": [
+   "23-10",
+   "23-10C"
+  ],
+  "address": "120 F St NW",
+  "neighborhood": "Judiciary Square",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-07-17",
+    "note": "Zoning Commission vote in ZC 23-10"
+   }
+  ],
+  "dates": {
+   "approved": "2023-07-17"
+  },
+  "program": {},
+  "heightFt": 130,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Academic building (replaces Gewirz Student Center)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       59863
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "civic",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      59863
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 59863
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 23-10: approved campus building",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-10",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 23-10C: pending modification",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-10C",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. About 164,478 sq ft. The outline follows the building it replaces.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "1710-16th-st-nw",
+  "sourceIds": [
+   "B2509020"
+  ],
+  "name": "1710 16th St NW office-to-residential",
+  "caseNumbers": [
+   "B2509020"
+  ],
+  "address": "1710 16th St NW",
+  "neighborhood": "Dupont Circle",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-12-02",
+    "note": "Building permit B2509020 issued"
+   }
+  ],
+  "dates": {
+   "approved": "2025-12-02"
+  },
+  "program": {
+   "residentialUnits": 7
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Converted rowhouse office (height estimated)",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       78798
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 18.29,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      78798
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 78798
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2509020: office converted to a 7-unit apartment house (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2509020%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM",
+    "status"
+   ]
+  },
+  "notes": "Unreviewed draft. Only source is the permit. Height is a guess.",
+  "batch": 6
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "801-buchanan-st-ne",
+  "sourceIds": [
+   "21509"
+  ],
+  "name": "Buchanan Street townhomes, 801 Buchanan St NE",
+  "caseNumbers": [
+   "21509"
+  ],
+  "address": "801 Buchanan St NE",
+  "neighborhood": "Michigan Park",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-09-25",
+    "note": "BZA order 21509 (decided 2026-09-16)"
+   }
+  ],
+  "dates": {
+   "approved": "2026-09-25"
+  },
+  "program": {
+   "residentialUnits": 80
+  },
+  "heightFt": 40,
+  "stories": 3,
+  "masses": [
+   {
+    "name": "Townhouse row 1",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.994439,
+        38.946104
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.3,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 2",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993972,
+        38.946104
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 32.9,
+       "d": 12.3,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 3",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993503,
+        38.946104
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.3,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 4",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.994439,
+        38.945818
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.3,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 5",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993972,
+        38.945818
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 32.9,
+       "d": 12.3,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 6",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993503,
+        38.945818
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.3,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 7",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.994439,
+        38.945511
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.4,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 8",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993972,
+        38.945511
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 32.9,
+       "d": 12.4,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 9",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993503,
+        38.945511
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.4,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 10",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.994439,
+        38.945228
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.4,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 11",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993972,
+        38.945228
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 32.9,
+       "d": 12.4,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouse row 12",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.993503,
+        38.945228
+       ],
+       "dx": 0,
+       "dy": 0,
+       "w": 37.7,
+       "d": 12.4,
+       "angle": 0
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      103956
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5198830
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 21509: approved 80 townhouse units in twelve buildings",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21509",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "heightFt",
+    "masses.footprint",
+    "masses.topM"
+   ]
+  },
+  "notes": "Unreviewed draft. Positions follow the building plat in the case file. Height of about 40 ft is an estimate. Replaces the Kennedy Institute building.",
+  "batch": 6
+ }
+]

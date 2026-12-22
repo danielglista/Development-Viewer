@@ -1,0 +1,155 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-03-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "status",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {
+    "developer": "The Davis Companies"
+  },
+  "id": "1200-18th-st-nw",
+  "sourceIds": [
+    "B2507306"
+  ],
+  "name": "1200 18th St NW (Ring Building, Dimora Dupont office-to-residential conversion)",
+  "caseNumbers": [
+    "B2507306"
+  ],
+  "address": "1200 18th St NW",
+  "neighborhood": "Dupont Circle",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-03-27",
+      "note": "Building permit B2507306 (convert the 12-story plus penthouse office building to 166 apartments, 202,813 sf affected) issued 2026-03-27. No report of work starting"
+    }
+  ],
+  "program": {
+    "residentialUnits": 166,
+    "retailSqFt": 6446
+  },
+  "heightFt": 145,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Existing 12-story office building plus penthouse (kept)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041843,
+              38.906123
+            ],
+            [
+              -77.042274,
+              38.906123
+            ],
+            [
+              -77.042274,
+              38.905788
+            ],
+            [
+              -77.041845,
+              38.905788
+            ],
+            [
+              -77.041843,
+              38.906123
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 44.2,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.041832,
+            38.906123
+          ],
+          [
+            -77.041835,
+            38.90613
+          ],
+          [
+            -77.041843,
+            38.906132
+          ],
+          [
+            -77.042274,
+            38.906132
+          ],
+          [
+            -77.042283,
+            38.90613
+          ],
+          [
+            -77.042286,
+            38.906123
+          ],
+          [
+            -77.042284,
+            38.905783
+          ],
+          [
+            -77.042274,
+            38.905779
+          ],
+          [
+            -77.041845,
+            38.905779
+          ],
+          [
+            -77.041836,
+            38.905782
+          ],
+          [
+            -77.041833,
+            38.905788
+          ],
+          [
+            -77.041832,
+            38.906123
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2507306, issued 2026-03-27, conversion of the existing 12-story plus penthouse office building to 166 apartments (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2507306%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "news",
+      "title": "PoPville: Dupont Circle office-to-residential conversion (Davis Companies, July 2026)",
+      "url": "https://www.popville.com/2026/07/davis-dimora-dupont-dc-office-to-residential-conversion/",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. The Ring Building (12 stories plus penthouse) keeps its facade and becomes 166 apartments with about 6,446 sf of ground-floor retail; a restaurant is announced for August 2027. The outline is the city footprint at the permit point (1,387 m2). The 145 ft height is an estimate. The find script flagged it as possibly the same project as 1201 Connecticut Ave; it is a separate building a few blocks away.",
+  "batch": 2,
+  "groundElevationM": -13.3
+}

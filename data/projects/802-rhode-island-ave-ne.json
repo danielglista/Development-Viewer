@@ -1,0 +1,236 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "filed": "2026-11-30"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "802-rhode-island-ave-ne",
+  "sourceIds": [
+    "21568"
+  ],
+  "name": "802 Rhode Island Ave NE (Brentwood, 245 apartments)",
+  "caseNumbers": [
+    "BZA 21568"
+  ],
+  "address": "802 Rhode Island Ave NE",
+  "neighborhood": "Brentwood",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11-30",
+      "note": "BZA application 21568 filed; pending"
+    }
+  ],
+  "program": {
+    "residentialUnits": 245
+  },
+  "heightFt": 110,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Ten-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994713,
+              38.921936
+            ],
+            [
+              -76.994005,
+              38.922154
+            ],
+            [
+              -76.993977,
+              38.922295
+            ],
+            [
+              -76.994093,
+              38.922309
+            ],
+            [
+              -76.994106,
+              38.922318
+            ],
+            [
+              -76.994107,
+              38.922331
+            ],
+            [
+              -76.994111,
+              38.922332
+            ],
+            [
+              -76.99412,
+              38.92232
+            ],
+            [
+              -76.994133,
+              38.922317
+            ],
+            [
+              -76.99419,
+              38.922323
+            ],
+            [
+              -76.994203,
+              38.922261
+            ],
+            [
+              -76.994211,
+              38.922252
+            ],
+            [
+              -76.994229,
+              38.922249
+            ],
+            [
+              -76.994356,
+              38.922265
+            ],
+            [
+              -76.994631,
+              38.922346
+            ],
+            [
+              -76.994713,
+              38.921936
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.994345,
+            38.92229
+          ],
+          [
+            -76.994646,
+            38.922379
+          ],
+          [
+            -76.994658,
+            38.922377
+          ],
+          [
+            -76.994753,
+            38.921914
+          ],
+          [
+            -76.994751,
+            38.921907
+          ],
+          [
+            -76.994743,
+            38.921904
+          ],
+          [
+            -76.994727,
+            38.921903
+          ],
+          [
+            -76.993978,
+            38.922134
+          ],
+          [
+            -76.993972,
+            38.92214
+          ],
+          [
+            -76.993939,
+            38.92231
+          ],
+          [
+            -76.993943,
+            38.922316
+          ],
+          [
+            -76.993949,
+            38.922319
+          ],
+          [
+            -76.994071,
+            38.922333
+          ],
+          [
+            -76.994069,
+            38.922347
+          ],
+          [
+            -76.994075,
+            38.922354
+          ],
+          [
+            -76.994131,
+            38.922361
+          ],
+          [
+            -76.99414,
+            38.922357
+          ],
+          [
+            -76.994143,
+            38.922345
+          ],
+          [
+            -76.994208,
+            38.922353
+          ],
+          [
+            -76.994218,
+            38.92235
+          ],
+          [
+            -76.994235,
+            38.922277
+          ],
+          [
+            -76.994345,
+            38.92229
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21568: application and corrected architectural plans (10 stories plus penthouse, 245 units)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21568",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning cases since 2020 (layer 46): BZA 21568, pending",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/46",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Plans are filed but only their text was searched, so the height is an estimate and the courtyard and setbacks are not shown. Footprint is the lot shrunk.",
+  "batch": 3,
+  "groundElevationM": 2.5
+}

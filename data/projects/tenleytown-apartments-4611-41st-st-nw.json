@@ -32,17 +32,12 @@
   "address": "4611 41st St NW",
   "neighborhood": "Tenleytown",
   "kind": "new",
-  "status": "under_construction",
+  "status": "approved",
   "statusHistory": [
     {
       "status": "approved",
       "date": "2018-10-29",
-      "note": "Zoning Commission approved the consolidated PUD (ZC 18-03); time extensions followed; permit B2203165 issued 2023-06-05"
-    },
-    {
-      "status": "under_construction",
-      "date": "2026-12-19",
-      "note": "The affordable housing layer lists it as under construction. A third extension (18-03C) is shown as pending"
+      "note": "Zoning Commission approved the consolidated PUD (ZC 18-03); time extensions followed; permit B2203165 issued 2023-06-05. Set to approved on 2026-12-21: the 2025 aerial photo shows the lot with demolition rubble and no excavation, and no shoring, foundation or crane permit was found. The new-building permit was extended 2026-11-24, so the approval is live. The city list says under construction."
     }
   ],
   "program": {
@@ -172,6 +167,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. New building replacing the Dancing Crab building (raze application, per UrbanTurf). Height is 79 ft 4 in not including the penthouse (restaurant/bar use on the roof), 8 stories above a cellar, about 41 units (the permit also says 41), 34,535 sf GFA on a 6,855 sf lot (matches lot 1769 0032). Early press called it seven stories; the order and the permit say eight. The footprint is the lot shrunk to about 500 m2; the building is probably a little smaller or larger.",
+  "notes": "Unreviewed draft. New building replacing the Dancing Crab building (raze application, per UrbanTurf). Height is 79 ft 4 in not including the penthouse (restaurant/bar use on the roof), 8 stories above a cellar, about 41 units (the permit also says 41), 34,535 sf GFA on a 6,855 sf lot (matches lot 1769 0032). Early press called it seven stories; the order and the permit say eight. The footprint is the lot shrunk to about 500 m2; the building is probably a little smaller or larger. Set to approved on 2026-12-21: the 2025 aerial photo shows the lot with demolition rubble and no excavation, and no shoring, foundation or crane permit was found. The new-building permit was extended 2026-11-24, so the approval is live. The city list says under construction.",
   "groundElevationM": 90
 }

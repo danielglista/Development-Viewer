@@ -1,0 +1,150 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-11-30"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "brookland-lanes-3726-10th-st-ne",
+  "sourceIds": [
+    "23-15"
+  ],
+  "name": "Brookland Lanes (3726 10th St NE, apartments on the bowling alley site)",
+  "caseNumbers": [
+    "ZC 23-15",
+    "ZC 23-15A"
+  ],
+  "address": "3726 10th St NE",
+  "neighborhood": "Brookland",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-11-30",
+      "note": "ZC 23-15 consolidated PUD, vote 2023-11-30; extended (23-15A). No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 337
+  },
+  "heightFt": 59,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story apartment building (59 ft; the stories are an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993959,
+              38.936111
+            ],
+            [
+              -76.993886,
+              38.935926
+            ],
+            [
+              -76.993421,
+              38.936037
+            ],
+            [
+              -76.993529,
+              38.936314
+            ],
+            [
+              -76.993933,
+              38.936218
+            ],
+            [
+              -76.993959,
+              38.936111
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 17.98,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.993986,
+            38.936112
+          ],
+          [
+            -76.993908,
+            38.935908
+          ],
+          [
+            -76.993898,
+            38.935902
+          ],
+          [
+            -76.993398,
+            38.93602
+          ],
+          [
+            -76.99339,
+            38.936028
+          ],
+          [
+            -76.993508,
+            38.936332
+          ],
+          [
+            -76.993518,
+            38.936338
+          ],
+          [
+            -76.993952,
+            38.936235
+          ],
+          [
+            -76.993958,
+            38.936229
+          ],
+          [
+            -76.993986,
+            38.936112
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 23-15: Z.C. Order 23-15 (about 337 residential units, maximum height 59 ft not including the penthouse, lower height on part of the site)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-15",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Brookland Lanes, 337 units, Pipeline (zoning case 23-15) (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. The order sets 59 ft on the southern part and lower heights toward the neighbors; the whole building is shown at 59 ft and five stories (an estimate). The footprint is the largest connected piece of three lots matched by position (about 1,330 m2), which is far too small for a 337-unit building; the spec (data/dc-batch4-spec.json) has a corrected footprint from three adjacent lots (about 2,100 m2) that was not yet regenerated because the city parcel service was down. Check the site first. Check the site first. No permit or construction news found.",
+  "batch": 2,
+  "groundElevationM": 10
+}

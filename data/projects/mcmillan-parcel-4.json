@@ -1,0 +1,145 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "mcmillan-parcel-4",
+  "sourceIds": [
+    "13-14"
+  ],
+  "name": "McMillan Parcel 4 apartments and grocery",
+  "caseNumbers": [
+    "13-14"
+  ],
+  "address": "North Capitol St NW at McMillan",
+  "neighborhood": "McMillan",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2014-12-02",
+      "note": "Zoning Commission order (ZC 13-14, 13-14(6)) effective"
+    }
+  ],
+  "dates": {
+    "approved": "2014-12-02"
+  },
+  "program": {
+    "residentialUnits": 281
+  },
+  "heightFt": 77,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments over grocery",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.009338,
+              38.924368
+            ],
+            [
+              -77.009339,
+              38.925221
+            ],
+            [
+              -77.010165,
+              38.92522
+            ],
+            [
+              -77.010165,
+              38.924366
+            ],
+            [
+              -77.009338,
+              38.924368
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 23.47,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.009338,
+            38.924359
+          ],
+          [
+            -77.00933,
+            38.924362
+          ],
+          [
+            -77.009327,
+            38.924368
+          ],
+          [
+            -77.009329,
+            38.925226
+          ],
+          [
+            -77.009339,
+            38.92523
+          ],
+          [
+            -77.010165,
+            38.925229
+          ],
+          [
+            -77.010174,
+            38.925225
+          ],
+          [
+            -77.010175,
+            38.924361
+          ],
+          [
+            -77.010165,
+            38.924357
+          ],
+          [
+            -77.009338,
+            38.924359
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 13-14: McMillan planned development",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=13-14",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit SH2200044: support of excavation, Parcel 4 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27SH2200044%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "program.residentialUnits",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Story count is an estimate. Unit count includes about 85 senior units; filings range from about 281 to 306.",
+  "batch": 6,
+  "groundElevationM": 19.6
+}

@@ -1,0 +1,161 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "1100-south-capitol-st-se",
+  "sourceIds": [
+    "22-28",
+    "22-28A",
+    "22-28B"
+  ],
+  "name": "1100 South Capitol St SE apartments",
+  "caseNumbers": [
+    "22-28",
+    "22-28A",
+    "22-28B"
+  ],
+  "address": "1100 South Capitol St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-11-17",
+      "note": "Zoning Commission vote in ZC 22-28"
+    }
+  ],
+  "dates": {
+    "approved": "2022-11-17"
+  },
+  "program": {
+    "residentialUnits": 263
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008255,
+              38.876896
+            ],
+            [
+              -77.008255,
+              38.877408
+            ],
+            [
+              -77.008823,
+              38.877408
+            ],
+            [
+              -77.008823,
+              38.876896
+            ],
+            [
+              -77.008255,
+              38.876896
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.008255,
+            38.876887
+          ],
+          [
+            -77.008247,
+            38.87689
+          ],
+          [
+            -77.008244,
+            38.876896
+          ],
+          [
+            -77.008244,
+            38.877408
+          ],
+          [
+            -77.008247,
+            38.877414
+          ],
+          [
+            -77.008255,
+            38.877417
+          ],
+          [
+            -77.008823,
+            38.877417
+          ],
+          [
+            -77.008832,
+            38.877413
+          ],
+          [
+            -77.008834,
+            38.876896
+          ],
+          [
+            -77.008831,
+            38.87689
+          ],
+          [
+            -77.008823,
+            38.876887
+          ],
+          [
+            -77.008255,
+            38.876887
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 22-28: approved apartment building",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-28",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 22-28A: modification",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-28A",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit SH2300013: sheeting and shoring (since expired) (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27SH2300013%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. A 2024 shoring permit expired and the site is still a parking lot. A further filing (22-28B) was pending. The upper floors set back at 110 ft; drawn as one block.",
+  "batch": 6,
+  "groundElevationM": -24
+}

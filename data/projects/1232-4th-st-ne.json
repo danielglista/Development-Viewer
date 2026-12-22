@@ -1,0 +1,146 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-07-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1232-4th-st-ne",
+  "sourceIds": [
+    "22-32"
+  ],
+  "name": "1232 4th St NE (Union Market area, affordable apartments)",
+  "caseNumbers": [
+    "ZC 22-32",
+    "ZC 22-32A"
+  ],
+  "address": "1232 4th St NE",
+  "neighborhood": "Union Market",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-07-27",
+      "note": "ZC 22-32 consolidated PUD, decision 2023-07-27 (date from the city zoning layer, not the order's vote line); an extension (22-32A) is pending"
+    }
+  ],
+  "program": {
+    "residentialUnits": 96
+  },
+  "heightFt": 105,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Apartment building (105 ft plus a 20 ft penthouse; the stories are an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.001216,
+              38.906489
+            ],
+            [
+              -77.001216,
+              38.906202
+            ],
+            [
+              -77.000744,
+              38.906202
+            ],
+            [
+              -77.000744,
+              38.906489
+            ],
+            [
+              -77.001216,
+              38.906489
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 32,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.001243,
+            38.906519
+          ],
+          [
+            -77.001251,
+            38.906517
+          ],
+          [
+            -77.001255,
+            38.90651
+          ],
+          [
+            -77.001255,
+            38.906181
+          ],
+          [
+            -77.00125,
+            38.906173
+          ],
+          [
+            -77.000717,
+            38.906172
+          ],
+          [
+            -77.000706,
+            38.906177
+          ],
+          [
+            -77.000705,
+            38.90651
+          ],
+          [
+            -77.000711,
+            38.906518
+          ],
+          [
+            -77.001243,
+            38.906519
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-32: Z.C. Order 22-32 (about 96 units of affordable housing, maximum height 105 ft plus a 20 ft penthouse)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-32",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1232 4th Street NE PUD, 98 units, Pipeline (zoning case 22-32) (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. The order says about 96 affordable units and 105 ft plus a 20 ft penthouse; the city list says 98. Ten stories is an estimate. The footprint is the two adjacent lots 0016 and 0017 (1,668 m2) shrunk to about 1,300 m2. The existing two-story building on the lot would be removed. The extension (22-32A) is pending, so the approval is alive; no permit found.",
+  "batch": 2,
+  "groundElevationM": -11.8
+}

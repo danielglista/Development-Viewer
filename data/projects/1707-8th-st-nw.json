@@ -1,0 +1,161 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2023-02-09"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "status",
+      "program"
+    ]
+  },
+  "credits": {
+    "developer": "MCF Heritage 1700, LLC (MidCity Development)"
+  },
+  "id": "1707-8th-st-nw",
+  "sourceIds": [
+    "22-09"
+  ],
+  "name": "Heritage at Shaw Station (1707 8th St NW, replacing the 1700 block apartments)",
+  "caseNumbers": [
+    "ZC 22-09",
+    "ZC 22-09A"
+  ],
+  "address": "1707 8th St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-02-09",
+      "note": "ZC 22-09 consolidated PUD and map amendment RA-4 to MU-8A, final action 2023-02-09; two-year time extension 22-09A approved 2025-10-23. No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 317
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Nine-story apartment building (six stories at the S St property line)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022485,
+              38.912875
+            ],
+            [
+              -77.022485,
+              38.913954
+            ],
+            [
+              -77.022745,
+              38.913954
+            ],
+            [
+              -77.022745,
+              38.912875
+            ],
+            [
+              -77.022485,
+              38.912875
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.022458,
+            38.912846
+          ],
+          [
+            -77.02245,
+            38.912849
+          ],
+          [
+            -77.022447,
+            38.912855
+          ],
+          [
+            -77.022447,
+            38.913977
+          ],
+          [
+            -77.022452,
+            38.913982
+          ],
+          [
+            -77.022459,
+            38.913984
+          ],
+          [
+            -77.022776,
+            38.913983
+          ],
+          [
+            -77.022783,
+            38.913975
+          ],
+          [
+            -77.022782,
+            38.912853
+          ],
+          [
+            -77.022779,
+            38.912848
+          ],
+          [
+            -77.022771,
+            38.912846
+          ],
+          [
+            -77.022458,
+            38.912846
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-09: Z.C. Order 22-09 (nine stories, 90 ft, 317 units, 261,558 sf residential, 93 garage spaces; lot 36,312 sf)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-09",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 1707 8th Street NW (316 units, planned)",
+      "url": "https://dc.urbanturf.com/pipeline/990/1707_8th_Street_NW",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: Heritage at Shaw Station (MidCity, nine stories, planned)",
+      "url": "https://dc.urbanturf.com/pipeline/1151/Heritage_at_Shaw_Station",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Approved nine-story building replacing three vacant three-story garden apartment buildings (about 50 units) next to the Shaw Metro station. The order says 317 units and a maximum height of 90 ft; UrbanTurf says 316. The lot (36,312 sf) is current lot 0419 0034; the footprint is that lot shrunk to about 2,700 m2 (about 261,000 sf over 9 floors), not the plan outline. Press lists it as planned, so the status stays approved; the order was extended in 2025.",
+  "groundElevationM": -7.8
+}

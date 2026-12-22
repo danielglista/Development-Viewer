@@ -1,0 +1,138 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-12-01"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1927-rhode-island-ave-ne",
+  "sourceIds": [
+    "B2509830"
+  ],
+  "name": "1927 Rhode Island Ave NE (28 apartments)",
+  "caseNumbers": [
+    "B2509830"
+  ],
+  "address": "1927 Rhode Island Ave NE",
+  "neighborhood": "Woodridge",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-12-01",
+      "note": "Building permit B2509830 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 28
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97641,
+              38.928436
+            ],
+            [
+              -76.97641,
+              38.928737
+            ],
+            [
+              -76.976672,
+              38.928612
+            ],
+            [
+              -76.9765,
+              38.928393
+            ],
+            [
+              -76.97641,
+              38.928436
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.976393,
+            38.928423
+          ],
+          [
+            -76.976387,
+            38.928431
+          ],
+          [
+            -76.976387,
+            38.928753
+          ],
+          [
+            -76.976392,
+            38.928761
+          ],
+          [
+            -76.976405,
+            38.928761
+          ],
+          [
+            -76.976698,
+            38.928618
+          ],
+          [
+            -76.976698,
+            38.92861
+          ],
+          [
+            -76.97651,
+            38.928373
+          ],
+          [
+            -76.976497,
+            38.928373
+          ],
+          [
+            -76.976393,
+            38.928423
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2509830: five-story, 28-unit apartment building with ground-floor retail (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2509830%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No sign of work yet.",
+  "batch": 5,
+  "groundElevationM": 17.1
+}

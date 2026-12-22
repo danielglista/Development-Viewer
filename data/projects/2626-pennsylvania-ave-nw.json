@@ -1,0 +1,191 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-11-20"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2626-pennsylvania-ave-nw",
+  "sourceIds": [
+    "20978",
+    "B2508195"
+  ],
+  "name": "2626 Pennsylvania Ave NW (West End, nine-story apartments)",
+  "caseNumbers": [
+    "BZA 20978",
+    "B2508195"
+  ],
+  "address": "2626 Pennsylvania Ave NW",
+  "neighborhood": "West End",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-11-20",
+      "note": "BZA 20978 summary order (date of order); permit B2508195 issued 2026-06-11"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-01-28",
+      "note": "Demolition and sheeting-and-shoring permits issued January 2026; tower crane permit 2026-10-02"
+    }
+  ],
+  "program": {
+    "residentialUnits": 32
+  },
+  "heightFt": 95,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Nine-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.05527,
+              38.904
+            ],
+            [
+              -77.055209,
+              38.90411
+            ],
+            [
+              -77.055388,
+              38.904172
+            ],
+            [
+              -77.05555,
+              38.903887
+            ],
+            [
+              -77.055214,
+              38.903887
+            ],
+            [
+              -77.055214,
+              38.903962
+            ],
+            [
+              -77.055253,
+              38.903962
+            ],
+            [
+              -77.055264,
+              38.903967
+            ],
+            [
+              -77.05527,
+              38.903975
+            ],
+            [
+              -77.05527,
+              38.904
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 28.96,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.055238,
+            38.903998
+          ],
+          [
+            -77.055171,
+            38.904115
+          ],
+          [
+            -77.055172,
+            38.904123
+          ],
+          [
+            -77.055393,
+            38.904202
+          ],
+          [
+            -77.055402,
+            38.904202
+          ],
+          [
+            -77.055409,
+            38.904197
+          ],
+          [
+            -77.055593,
+            38.903869
+          ],
+          [
+            -77.05559,
+            38.903865
+          ],
+          [
+            -77.055582,
+            38.903862
+          ],
+          [
+            -77.055188,
+            38.903863
+          ],
+          [
+            -77.055181,
+            38.903871
+          ],
+          [
+            -77.055182,
+            38.90398
+          ],
+          [
+            -77.055191,
+            38.903987
+          ],
+          [
+            -77.055238,
+            38.903987
+          ],
+          [
+            -77.055238,
+            38.903998
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20978: corrected summary order (raze and build a nine-story, 32-unit residential building)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20978",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2508195: new nine-story, 32-unit residential building, issued 2026-06-11 (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2508195%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Replaces a five-story office building. Height is an estimate for nine floors (the zone allows 100 ft with inclusionary units). The footprint is lot 0027 shrunk to about 600 m2, not the plan outline. The work permits are newer than the 2025 aerial photo, so no photo confirms the work.",
+  "batch": 3,
+  "groundElevationM": -18.2
+}

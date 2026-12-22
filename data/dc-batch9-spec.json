@@ -1,0 +1,582 @@
+[
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "2502-mlk-jr-ave-se",
+  "sourceIds": [
+   "21406"
+  ],
+  "name": "2502 Martin Luther King Jr Ave SE (37 apartments)",
+  "caseNumbers": [
+   "21406"
+  ],
+  "address": "2502 Martin Luther King Jr Ave SE",
+  "neighborhood": "Barry Farm",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-06-03",
+    "note": "Board of Zoning Adjustment vote in BZA 21406 (order dated 2026-06-10)"
+   }
+  ],
+  "dates": {
+   "approved": "2026-06-03"
+  },
+  "program": {
+   "residentialUnits": 37
+  },
+  "heightFt": 49.5,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Mixed-use apartment building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5144284
+      ],
+      "steps": [
+       {
+        "band": {
+         "axis": "lat",
+         "from": 0.17,
+         "to": 1
+        }
+       },
+       {
+        "insetToArea": 783
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 15.09,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5144284
+     ],
+     "steps": [
+      {
+       "band": {
+        "axis": "lat",
+        "from": 0.17,
+        "to": 1
+       }
+      },
+      {
+       "insetToArea": 783
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5144284
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 21406: summary order and approved plans (Exhibit 24A)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21406",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2205201: temporary mobile office on the site (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2205201%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {
+   "developer": "The Consys Group",
+   "architect": "Michael Graves"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint"
+   ]
+  },
+  "notes": "Unreviewed draft. Height (49 ft 6 in) is from the approved elevations. The footprint follows the plan's 8,424 sq ft area but is cut from the lot, not traced. Penthouse not shown separately. The lot now holds a small office trailer.",
+  "batch": 7
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "belmont-crossing-buildings-2c-2d",
+  "sourceIds": [
+   "B2402324",
+   "B2402430"
+  ],
+  "name": "Belmont Crossing Buildings 2C and 2D",
+  "caseNumbers": [
+   "19-18",
+   "B2402324",
+   "B2402430"
+  ],
+  "address": "4225 and 4233 7th St SE",
+  "neighborhood": "Washington Highlands",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-12-18",
+    "note": "Building permits B2402430 (2C) and B2402324 (2D, 2024-12-19)"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-01-13",
+    "note": "Raze permits for the old buildings; 2D received its certificate of occupancy 2026-12-04, 2C has none yet"
+   }
+  ],
+  "dates": {
+   "approved": "2024-12-18",
+   "constructionStart": "2025-01-13"
+  },
+  "program": {
+   "residentialUnits": 113
+  },
+  "heightFt": 46,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Building 2D (43 units, occupancy certificate issued)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5090495
+      ],
+      "steps": [
+       {
+        "insetToArea": 1220
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 14.02,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Building 2C (70 units)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5090494
+      ],
+      "steps": [
+       {
+        "insetToArea": 1245
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 14.02,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5090495
+     ],
+     "steps": [
+      {
+       "insetToArea": 1220
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "parcels": [
+      5090494
+     ],
+     "steps": [
+      {
+       "insetToArea": 1245
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5090495,
+   5090494
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 19-18: rezoning for the Belmont Crossing redevelopment",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19-18",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2402324: Building 2D, 4 stories, 43 units (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2402324%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2402430: Building 2C, 4 stories, 70 units (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2402430%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "heightFt"
+   ]
+  },
+  "notes": "Unreviewed draft. Two buildings on one project: 2D (43 units) is finished, 2C (70 units) is not, so the whole is under construction. Height is an estimate. Each footprint is its lot shrunk to the permit's floor area.",
+  "batch": 7
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "deanwood-station-4726-sheriff-rd-ne",
+  "sourceIds": [
+   "B2300894"
+  ],
+  "name": "Deanwood Station",
+  "caseNumbers": [
+   "21-21",
+   "B2300894"
+  ],
+  "address": "4726 Sheriff Rd NE",
+  "neighborhood": "Deanwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-05-09",
+    "note": "Building permit B2300894; revised by B2407489 on 2025-04-01"
+   }
+  ],
+  "dates": {
+   "approved": "2024-05-09"
+  },
+  "program": {
+   "residentialUnits": 26
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Mixed-use building with grocery (height assumed)",
+    "footprint": {
+     "$geom": {
+      "rect": {
+       "at": [
+        -76.9346,
+        38.9031
+       ],
+       "dx": -3.5,
+       "dy": 0,
+       "w": 27,
+       "d": 27,
+       "angle": -4
+      }
+     }
+    },
+    "baseM": 0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "rect": {
+      "at": [
+       -76.9346,
+       38.9031
+      ],
+      "dx": -3.5,
+      "dy": 0,
+      "w": 27,
+      "d": 27,
+      "angle": -4
+     },
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 19325
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 21-21: rezoning of 4726 Sheriff Rd NE to MU-4",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21-21",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2300894: new mixed-use building with grocery and 26 units (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2300894%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "gis",
+    "title": "DC building permit B2407489: value engineering revision (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2407489%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {
+   "developer": "Medici Road"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "heightFt",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. No building plans in the zoning case. Height is the MU-4 limit of 50 ft, and the four stories are read from the permit (floors 2 to 4 are housing). Footprint is a box on the vacant lot. City lists give 45 units, which appears to include a separate 9-unit building.",
+  "batch": 7
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "840-18th-st-ne",
+  "sourceIds": [
+   "B2110855"
+  ],
+  "name": "840 18th St NE apartments",
+  "caseNumbers": [
+   "B2110855"
+  ],
+  "address": "840 18th St NE",
+  "neighborhood": "Trinidad",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2022-10-11",
+    "note": "Building permit B2110855 issued"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-03-01",
+    "note": "Excavation in the 2025 aerial photo (date approximate)"
+   }
+  ],
+  "dates": {
+   "approved": "2022-10-11"
+  },
+  "program": {
+   "residentialUnits": 38
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Seven-story apartment building (height estimated)",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5136891
+      ],
+      "steps": [
+       {
+        "inset": 1
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 22.86,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5136891
+     ],
+     "steps": [
+      {
+       "inset": 1
+      },
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   5136891
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2110855: new 7-story, 38-unit apartment building (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B2110855%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {},
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "status",
+    "groundElevationM",
+    "masses.footprint",
+    "masses.topM",
+    "heightFt"
+   ]
+  },
+  "notes": "Unreviewed draft. Rests on one permit; a second source is still needed. Status rests on excavation seen in one photo, and the permit is from 2022, so check that work is continuing. Height is an estimate.",
+  "batch": 7
+ },
+ {
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "some-shalom-house-1876-4th-st-ne",
+  "sourceIds": [
+   "21030",
+   "21030A"
+  ],
+  "name": "SOME Shalom House",
+  "caseNumbers": [
+   "21030",
+   "21030A"
+  ],
+  "address": "1876 4th St NE",
+  "neighborhood": "Eckington",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-01-31",
+    "note": "Board of Zoning Adjustment vote in BZA 21030 (order dated 2024-02-13)"
+   },
+   {
+    "status": "approved",
+    "date": "2026-02-06",
+    "note": "Two-year extension (BZA 21030A)"
+   }
+  ],
+  "dates": {
+   "approved": "2024-01-31"
+  },
+  "program": {
+   "residentialUnits": 73
+  },
+  "heightFt": 32.2,
+  "stories": 3,
+  "masses": [
+   {
+    "name": "Existing building, 93 rooms and units to become 73 apartments",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       73185
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 9.81,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      73185
+     ],
+     "steps": [
+      {
+       "buffer": 0.5
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 73185
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 21030: summary order and approved plans (Exhibit 5)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21030",
+    "retrieved": "2026-12-21"
+   },
+   {
+    "kind": "staff_report",
+    "title": "DC Office of Zoning case 21030A: time extension",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21030A",
+    "retrieved": "2026-12-21"
+   }
+  ],
+  "credits": {
+   "developer": "So Others Might Eat"
+  },
+  "extraction": {
+   "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+   "extractedAt": "2026-12-21",
+   "lowConfidenceFields": [
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Interior renovation with a new street entrance and patio; no floors are added. It meets the size cutoff on units only. Batch 6 had left it out as an interior conversion.",
+  "batch": 7
+ }
+]

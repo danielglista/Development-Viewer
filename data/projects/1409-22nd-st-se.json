@@ -1,0 +1,142 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-06-23"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1409-22nd-st-se",
+  "sourceIds": [
+    "B2112683"
+  ],
+  "name": "1409 22nd St SE (48 apartments)",
+  "caseNumbers": [
+    "B2112683"
+  ],
+  "address": "1409 22nd St SE",
+  "neighborhood": "Randle Highlands",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-06-23",
+      "note": "Building permit B2112683 issued"
+    }
+  ],
+  "program": {
+    "residentialUnits": 48
+  },
+  "heightFt": 46,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.975618,
+              38.873553
+            ],
+            [
+              -76.975136,
+              38.873553
+            ],
+            [
+              -76.975136,
+              38.873683
+            ],
+            [
+              -76.975617,
+              38.873683
+            ],
+            [
+              -76.975618,
+              38.873553
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.02,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.975652,
+            38.873536
+          ],
+          [
+            -76.975648,
+            38.873529
+          ],
+          [
+            -76.97564,
+            38.873527
+          ],
+          [
+            -76.975109,
+            38.873527
+          ],
+          [
+            -76.975102,
+            38.873536
+          ],
+          [
+            -76.975102,
+            38.873702
+          ],
+          [
+            -76.975107,
+            38.873708
+          ],
+          [
+            -76.975113,
+            38.873709
+          ],
+          [
+            -76.975645,
+            38.873709
+          ],
+          [
+            -76.975652,
+            38.8737
+          ],
+          [
+            -76.975652,
+            38.873536
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2112683: new four-story, 48-unit apartment building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2112683%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No sign of work: the 2025 photo shows a cleared lot. The permit's lot number is not current, so four lots were picked by position. Height is an estimate.",
+  "batch": 4,
+  "groundElevationM": -27.3
+}

@@ -1,0 +1,160 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "850-south-capitol-st-se",
+  "sourceIds": [
+    "21-12",
+    "21-12A"
+  ],
+  "name": "850 South Capitol St SE apartments",
+  "caseNumbers": [
+    "21-12",
+    "21-12A"
+  ],
+  "address": "850 South Capitol St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-12-09",
+      "note": "Zoning Commission approval in ZC 21-12"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-08-20",
+      "note": "Foundation-to-grade permit FD2400008"
+    }
+  ],
+  "dates": {
+    "approved": "2021-12-09",
+    "constructionStart": "2025-08-20"
+  },
+  "program": {
+    "residentialUnits": 520
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.008838,
+              38.880191
+            ],
+            [
+              -77.008396,
+              38.880191
+            ],
+            [
+              -77.008396,
+              38.881299
+            ],
+            [
+              -77.008838,
+              38.881299
+            ],
+            [
+              -77.008838,
+              38.880191
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.00885,
+            38.880191
+          ],
+          [
+            -77.008846,
+            38.880185
+          ],
+          [
+            -77.008838,
+            38.880182
+          ],
+          [
+            -77.008396,
+            38.880182
+          ],
+          [
+            -77.008386,
+            38.880188
+          ],
+          [
+            -77.008385,
+            38.881299
+          ],
+          [
+            -77.008392,
+            38.881307
+          ],
+          [
+            -77.008838,
+            38.881308
+          ],
+          [
+            -77.008849,
+            38.881302
+          ],
+          [
+            -77.00885,
+            38.880191
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 21-12: approved apartment building",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21-12",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 21-12A: time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21-12A",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit FD2400008: foundation to grade (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27FD2400008%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "WC Smith"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "status"
+    ]
+  },
+  "notes": "Unreviewed draft. Construction status rests on the 2025 foundation permit only; the aerial predates it and no news of a start was found.",
+  "batch": 6,
+  "groundElevationM": -26.3
+}

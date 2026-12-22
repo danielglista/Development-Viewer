@@ -1,0 +1,203 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "923-5th-st-nw",
+  "sourceIds": [
+    "19722",
+    "19722A"
+  ],
+  "name": "923 5th St NW hotel",
+  "caseNumbers": [
+    "19722",
+    "19722A"
+  ],
+  "address": "923 5th St NW",
+  "neighborhood": "Mount Vernon Triangle",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2019-01-09",
+      "note": "BZA order 19722 (decided 2018-07-18), later extended"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-10-30",
+      "note": "Sheeting and shoring permit SH2400038; excavation visible"
+    }
+  ],
+  "dates": {
+    "approved": "2019-01-09",
+    "constructionStart": "2024-10-30"
+  },
+  "program": {
+    "hotelRooms": 153
+  },
+  "heightFt": 99,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Hotel",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.018787,
+              38.902167
+            ],
+            [
+              -77.018787,
+              38.90197
+            ],
+            [
+              -77.018443,
+              38.90197
+            ],
+            [
+              -77.018442,
+              38.902002
+            ],
+            [
+              -77.018402,
+              38.902003
+            ],
+            [
+              -77.018402,
+              38.902159
+            ],
+            [
+              -77.01851,
+              38.902159
+            ],
+            [
+              -77.018513,
+              38.902161
+            ],
+            [
+              -77.018513,
+              38.902167
+            ],
+            [
+              -77.018787,
+              38.902167
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.18,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.018787,
+            38.902176
+          ],
+          [
+            -77.018795,
+            38.902174
+          ],
+          [
+            -77.018799,
+            38.902167
+          ],
+          [
+            -77.018799,
+            38.90197
+          ],
+          [
+            -77.018794,
+            38.901962
+          ],
+          [
+            -77.018441,
+            38.901961
+          ],
+          [
+            -77.018431,
+            38.901968
+          ],
+          [
+            -77.018431,
+            38.901994
+          ],
+          [
+            -77.0184,
+            38.901994
+          ],
+          [
+            -77.018392,
+            38.901999
+          ],
+          [
+            -77.018391,
+            38.902159
+          ],
+          [
+            -77.018396,
+            38.902167
+          ],
+          [
+            -77.018502,
+            38.902168
+          ],
+          [
+            -77.018505,
+            38.902174
+          ],
+          [
+            -77.018513,
+            38.902176
+          ],
+          [
+            -77.018787,
+            38.902176
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 19722: approved hotel",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19722",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 19722A: time extension",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=19722A",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit SH2400038: sheeting and shoring (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27SH2400038%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "Kline Operations"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. Room count is 152 to 153 in the filings.",
+  "batch": 6,
+  "groundElevationM": -16.8
+}

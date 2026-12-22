@@ -1,0 +1,212 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-05-03"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "1000-h-st-ne",
+  "sourceIds": [
+    "BZA 20880"
+  ],
+  "name": "1000 H St NE (H Street, apartments)",
+  "caseNumbers": [
+    "BZA 20880"
+  ],
+  "address": "1000 H St NE",
+  "neighborhood": "H Street Corridor",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-05-03",
+      "note": "BZA 20880 summary order, decision 2023-05-03 (five-story building with cellar and penthouse, 76 apartments). No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 76
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story apartment building (height is an estimate)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.992464,
+              38.900347
+            ],
+            [
+              -76.992082,
+              38.900347
+            ],
+            [
+              -76.992082,
+              38.900613
+            ],
+            [
+              -76.992181,
+              38.900613
+            ],
+            [
+              -76.992181,
+              38.900576
+            ],
+            [
+              -76.992185,
+              38.900566
+            ],
+            [
+              -76.992199,
+              38.900559
+            ],
+            [
+              -76.992233,
+              38.900558
+            ],
+            [
+              -76.992235,
+              38.900542
+            ],
+            [
+              -76.99224,
+              38.900536
+            ],
+            [
+              -76.992252,
+              38.900531
+            ],
+            [
+              -76.99248,
+              38.900531
+            ],
+            [
+              -76.99248,
+              38.900347
+            ],
+            [
+              -76.992464,
+              38.900347
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.992464,
+            38.90032
+          ],
+          [
+            -76.992059,
+            38.90032
+          ],
+          [
+            -76.992051,
+            38.900323
+          ],
+          [
+            -76.992048,
+            38.900329
+          ],
+          [
+            -76.99205,
+            38.900636
+          ],
+          [
+            -76.992059,
+            38.90064
+          ],
+          [
+            -76.992208,
+            38.900639
+          ],
+          [
+            -76.992215,
+            38.900633
+          ],
+          [
+            -76.992215,
+            38.900585
+          ],
+          [
+            -76.992262,
+            38.900584
+          ],
+          [
+            -76.992267,
+            38.900578
+          ],
+          [
+            -76.992268,
+            38.900558
+          ],
+          [
+            -76.992503,
+            38.900558
+          ],
+          [
+            -76.992511,
+            38.900555
+          ],
+          [
+            -76.992514,
+            38.900549
+          ],
+          [
+            -76.992514,
+            38.900327
+          ],
+          [
+            -76.992505,
+            38.90032
+          ],
+          [
+            -76.992464,
+            38.90032
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 20880: summary order (five-story building with cellar and penthouse, 76-unit apartment house)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20880",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1000 H Street NE, 76 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. The order gives five stories with a cellar and penthouse and no height; 60 ft is an estimate. The permitted lots were renumbered; the footprint is the nearest lot (0958 0057, 1,065 m2) shrunk to about 800 m2. That lot match is a guess and should be checked first. No permit or construction news found.",
+  "batch": 2,
+  "groundElevationM": -19.7
+}

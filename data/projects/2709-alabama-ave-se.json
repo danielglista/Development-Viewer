@@ -1,0 +1,143 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-04-10",
+    "constructionStart": "2024-04-10"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt",
+      "status"
+    ]
+  },
+  "credits": {},
+  "id": "2709-alabama-ave-se",
+  "sourceIds": [
+    "B2308649"
+  ],
+  "name": "2709 Alabama Ave SE (four-story mixed-use building)",
+  "caseNumbers": [
+    "B2308649"
+  ],
+  "address": "2709 Alabama Ave SE",
+  "neighborhood": "Hillcrest",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-04-10",
+      "note": "Building permit B2308649 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-04-10",
+      "note": "Raze permit R2300084; the 2025 aerial photo shows excavation"
+    }
+  ],
+  "program": {},
+  "heightFt": 48,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story mixed-use building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.967614,
+              38.859144
+            ],
+            [
+              -76.96773,
+              38.859148
+            ],
+            [
+              -76.967831,
+              38.859032
+            ],
+            [
+              -76.967621,
+              38.859025
+            ],
+            [
+              -76.967614,
+              38.859144
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.63,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.96759,
+            38.859152
+          ],
+          [
+            -76.967593,
+            38.859159
+          ],
+          [
+            -76.967601,
+            38.859162
+          ],
+          [
+            -76.967742,
+            38.859165
+          ],
+          [
+            -76.967862,
+            38.859029
+          ],
+          [
+            -76.967863,
+            38.859021
+          ],
+          [
+            -76.967853,
+            38.859015
+          ],
+          [
+            -76.967604,
+            38.859008
+          ],
+          [
+            -76.967598,
+            38.859015
+          ],
+          [
+            -76.96759,
+            38.859152
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2308649: raze and construct a four-story mixed-use building with penthouse (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2308649%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Unit count not found. Status rests on the aerial photo.",
+  "batch": 5,
+  "groundElevationM": 52.2
+}

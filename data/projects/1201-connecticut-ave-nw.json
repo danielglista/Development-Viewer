@@ -1,0 +1,236 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2025-07-03"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.topM",
+      "heightFt",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "credits": {
+    "developer": "Duball",
+    "architect": "Maurice Walters Architect"
+  },
+  "id": "1201-connecticut-ave-nw",
+  "sourceIds": [
+    "B2501517"
+  ],
+  "name": "1201 Connecticut Ave NW (Longfellow Building office-to-residential conversion)",
+  "caseNumbers": [
+    "B2501517"
+  ],
+  "address": "1201 Connecticut Ave NW",
+  "neighborhood": "Dupont Circle",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-07-03",
+      "note": "Building permit B2501517 (conversion to 160 apartments) issued 2025-07-03"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-12-19",
+      "note": "Bisnow reports construction underway after the developer closed its construction loan; the city inventory lists it under construction. The date of the start is not confirmed"
+    }
+  ],
+  "program": {
+    "residentialUnits": 161
+  },
+  "heightFt": 144,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Existing 12-story office building (kept; rooftop amenity penthouse not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041124,
+              38.906111
+            ],
+            [
+              -77.041138,
+              38.906105
+            ],
+            [
+              -77.041017,
+              38.905893
+            ],
+            [
+              -77.04101,
+              38.905887
+            ],
+            [
+              -77.041,
+              38.905885
+            ],
+            [
+              -77.04098,
+              38.90589
+            ],
+            [
+              -77.040984,
+              38.905896
+            ],
+            [
+              -77.040443,
+              38.906085
+            ],
+            [
+              -77.040477,
+              38.906146
+            ],
+            [
+              -77.04046,
+              38.906152
+            ],
+            [
+              -77.040574,
+              38.906352
+            ],
+            [
+              -77.040667,
+              38.90632
+            ],
+            [
+              -77.040642,
+              38.906276
+            ],
+            [
+              -77.041124,
+              38.906111
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 43.9,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.041134,
+            38.906116
+          ],
+          [
+            -77.041147,
+            38.906111
+          ],
+          [
+            -77.041149,
+            38.906101
+          ],
+          [
+            -77.041027,
+            38.905889
+          ],
+          [
+            -77.041016,
+            38.90588
+          ],
+          [
+            -77.041,
+            38.905876
+          ],
+          [
+            -77.040973,
+            38.905883
+          ],
+          [
+            -77.040969,
+            38.905892
+          ],
+          [
+            -77.040438,
+            38.906077
+          ],
+          [
+            -77.040431,
+            38.906085
+          ],
+          [
+            -77.040462,
+            38.906141
+          ],
+          [
+            -77.04045,
+            38.906147
+          ],
+          [
+            -77.040449,
+            38.906155
+          ],
+          [
+            -77.040563,
+            38.906356
+          ],
+          [
+            -77.040574,
+            38.906361
+          ],
+          [
+            -77.040675,
+            38.906326
+          ],
+          [
+            -77.040678,
+            38.906318
+          ],
+          [
+            -77.040657,
+            38.906281
+          ],
+          [
+            -77.041134,
+            38.906116
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2501517, issued 2025-07-03, conversion of a 12-story plus cellar office building to 160 apartments with new penthouse amenities (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2501517%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: Downtown office conversion starts work with loan from local bank (EagleBank, 161 units)",
+      "url": "https://www.bisnow.com/news/washington-dc/multifamily/dc-office-to-residential-conversion-gets-underway-with-loan-from-local-bank-128922",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "JLL: 1201 Connecticut Ave NW trades in conversion play (161-unit conversion)",
+      "url": "https://www.jll.com/en-us/newsroom/1201-connecticut-ave-nw-trades-in-conversion-play",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 161-unit office-to-residential conversion pitched for Dupont Circle",
+      "url": "https://dc.urbanturf.com/articles/blog/161-unit_office-to-residential_conversion_pitched_for_dupont_circle/22463",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft, no public drawings read. Reuse of the 12-story Longfellow Building (a 1941 Lescaze design in the Dupont Circle Historic District) with restored facades, ground-floor retail and a rooftop pool and amenity space. Units: 161 (press and the city inventory); the permit says 160. The outline is the city footprint (lot 0159 0855 no longer resolves by number). Roof height is an estimate: the city lidar reads 150 ft at the highest point, including rooftop equipment, so 144 ft (12 floors) is used and the new penthouse is not shown.",
+  "groundElevationM": -13.1
+}

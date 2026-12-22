@@ -1,0 +1,184 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2017-01-23",
+    "constructionStart": "2025-06-26"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "2715-pennsylvania-ave-nw",
+  "sourceIds": [
+    "15-18",
+    "B2505608",
+    "B2605527"
+  ],
+  "name": "2715 Pennsylvania Ave NW (Georgetown, five-story mixed use)",
+  "caseNumbers": [
+    "ZC 15-18",
+    "B2505608",
+    "B2605527"
+  ],
+  "address": "2715 Pennsylvania Ave NW",
+  "neighborhood": "Georgetown",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2017-01-23",
+      "note": "ZC 15-18 planned unit development approved; extended several times, last by ZC 15-18E"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-06-26",
+      "note": "Tower crane permit TC2500010; foundation permit FD2500008; excavator on site in the 2025 aerial photo"
+    }
+  ],
+  "program": {
+    "residentialUnits": 7
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.056469,
+              38.904977
+            ],
+            [
+              -77.056402,
+              38.905076
+            ],
+            [
+              -77.056402,
+              38.905128
+            ],
+            [
+              -77.056668,
+              38.905128
+            ],
+            [
+              -77.056685,
+              38.905087
+            ],
+            [
+              -77.05671,
+              38.905042
+            ],
+            [
+              -77.056739,
+              38.904998
+            ],
+            [
+              -77.056764,
+              38.904968
+            ],
+            [
+              -77.056533,
+              38.904885
+            ],
+            [
+              -77.056469,
+              38.904977
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.056447,
+            38.904968
+          ],
+          [
+            -77.056377,
+            38.90507
+          ],
+          [
+            -77.056376,
+            38.905139
+          ],
+          [
+            -77.056383,
+            38.905147
+          ],
+          [
+            -77.056683,
+            38.905147
+          ],
+          [
+            -77.056689,
+            38.905142
+          ],
+          [
+            -77.056709,
+            38.905094
+          ],
+          [
+            -77.056733,
+            38.90505
+          ],
+          [
+            -77.056796,
+            38.904964
+          ],
+          [
+            -77.05679,
+            38.904956
+          ],
+          [
+            -77.056527,
+            38.904862
+          ],
+          [
+            -77.056516,
+            38.904867
+          ],
+          [
+            -77.056447,
+            38.904968
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 15-18 order: planned unit development, 60 ft building with a ground-floor restaurant and seven apartments",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-18",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2505608: new five-story mixed-use building with seven residential units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2505608%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Under the 20-unit cutoff but five stories. Height (60 ft) is from the 2017 order. The footprint is the lot shrunk, not the plan outline.",
+  "batch": 4,
+  "groundElevationM": -22.8
+}

@@ -1,0 +1,145 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "100-potomac-ave-sw",
+  "sourceIds": [
+    "16-02",
+    "16-02E"
+  ],
+  "name": "Buzzard Point Parcel B, 100 Potomac Ave SW",
+  "caseNumbers": [
+    "16-02",
+    "16-02E"
+  ],
+  "address": "100 Potomac Ave SW",
+  "neighborhood": "Buzzard Point",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2017-04-21",
+      "note": "Zoning Commission order 16-02 effective"
+    }
+  ],
+  "dates": {
+    "approved": "2017-04-21"
+  },
+  "program": {
+    "residentialUnits": 455
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011349,
+              38.868389
+            ],
+            [
+              -77.010824,
+              38.868389
+            ],
+            [
+              -77.010824,
+              38.869284
+            ],
+            [
+              -77.011349,
+              38.869284
+            ],
+            [
+              -77.011349,
+              38.868389
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.011361,
+            38.868389
+          ],
+          [
+            -77.011358,
+            38.868382
+          ],
+          [
+            -77.011349,
+            38.86838
+          ],
+          [
+            -77.010824,
+            38.86838
+          ],
+          [
+            -77.010814,
+            38.868385
+          ],
+          [
+            -77.010813,
+            38.869284
+          ],
+          [
+            -77.010818,
+            38.869292
+          ],
+          [
+            -77.011349,
+            38.869293
+          ],
+          [
+            -77.01136,
+            38.869288
+          ],
+          [
+            -77.011361,
+            38.868389
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 16-02: approved planned development",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-02",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 16-02E: extension: construction start by 2027-07-01",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=16-02E",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. Vacant lot east of Audi Field. Footprint is placed by eye.",
+  "batch": 6,
+  "groundElevationM": -26.4
+}

@@ -1,0 +1,286 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-04-30"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2600-virginia-ave-nw",
+  "sourceIds": [
+    "62-19D"
+  ],
+  "name": "Watergate 2600 Virginia Ave NW (office to 87 homes)",
+  "caseNumbers": [
+    "ZC 62-19D"
+  ],
+  "address": "2600 Virginia Ave NW",
+  "neighborhood": "Foggy Bottom",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-04-30",
+      "note": "ZC 62-19D final action"
+    }
+  ],
+  "program": {
+    "residentialUnits": 87
+  },
+  "heightFt": 140,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Existing twelve-story office building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.055389,
+              38.899779
+            ],
+            [
+              -77.055479,
+              38.899827
+            ],
+            [
+              -77.055551,
+              38.899833
+            ],
+            [
+              -77.055669,
+              38.899897
+            ],
+            [
+              -77.0557,
+              38.899874
+            ],
+            [
+              -77.05582,
+              38.899739
+            ],
+            [
+              -77.055837,
+              38.899708
+            ],
+            [
+              -77.055661,
+              38.899612
+            ],
+            [
+              -77.055651,
+              38.8996
+            ],
+            [
+              -77.055646,
+              38.899587
+            ],
+            [
+              -77.055647,
+              38.899573
+            ],
+            [
+              -77.055652,
+              38.89956
+            ],
+            [
+              -77.05552,
+              38.899488
+            ],
+            [
+              -77.055499,
+              38.899495
+            ],
+            [
+              -77.055477,
+              38.899497
+            ],
+            [
+              -77.055455,
+              38.899495
+            ],
+            [
+              -77.055434,
+              38.899488
+            ],
+            [
+              -77.05527,
+              38.899399
+            ],
+            [
+              -77.055239,
+              38.899421
+            ],
+            [
+              -77.055118,
+              38.899556
+            ],
+            [
+              -77.055101,
+              38.899588
+            ],
+            [
+              -77.055223,
+              38.899654
+            ],
+            [
+              -77.055252,
+              38.899704
+            ],
+            [
+              -77.055389,
+              38.899779
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 42.67,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.055383,
+            38.899786
+          ],
+          [
+            -77.055474,
+            38.899835
+          ],
+          [
+            -77.055547,
+            38.899841
+          ],
+          [
+            -77.055662,
+            38.899904
+          ],
+          [
+            -77.055671,
+            38.899906
+          ],
+          [
+            -77.055709,
+            38.899879
+          ],
+          [
+            -77.05583,
+            38.899744
+          ],
+          [
+            -77.055849,
+            38.899707
+          ],
+          [
+            -77.055844,
+            38.899701
+          ],
+          [
+            -77.055672,
+            38.899607
+          ],
+          [
+            -77.055662,
+            38.899597
+          ],
+          [
+            -77.055658,
+            38.899587
+          ],
+          [
+            -77.055658,
+            38.899575
+          ],
+          [
+            -77.055664,
+            38.89956
+          ],
+          [
+            -77.055661,
+            38.899554
+          ],
+          [
+            -77.055527,
+            38.89948
+          ],
+          [
+            -77.055519,
+            38.899479
+          ],
+          [
+            -77.055479,
+            38.899488
+          ],
+          [
+            -77.055446,
+            38.899483
+          ],
+          [
+            -77.055277,
+            38.899392
+          ],
+          [
+            -77.055266,
+            38.899391
+          ],
+          [
+            -77.055229,
+            38.899416
+          ],
+          [
+            -77.055109,
+            38.899551
+          ],
+          [
+            -77.05509,
+            38.899589
+          ],
+          [
+            -77.055095,
+            38.899595
+          ],
+          [
+            -77.055214,
+            38.89966
+          ],
+          [
+            -77.055243,
+            38.89971
+          ],
+          [
+            -77.055383,
+            38.899786
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 62-19D order: convert floors 6 to 11 of the 12-story office building to about 87 units",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=62-19D",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Only floors 6 to 11 convert. Height is from lidar.",
+  "batch": 5,
+  "groundElevationM": -23.5
+}

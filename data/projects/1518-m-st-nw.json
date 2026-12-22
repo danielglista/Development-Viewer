@@ -1,0 +1,144 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-06-10"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1518-m-st-nw",
+  "sourceIds": [
+    "21428"
+  ],
+  "name": "1518 M St NW (apartment addition behind Metropolitan AME Church)",
+  "caseNumbers": [
+    "BZA 21428"
+  ],
+  "address": "1518 M St NW",
+  "neighborhood": "Downtown",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-10",
+      "note": "BZA 21428 decision"
+    }
+  ],
+  "program": {
+    "residentialUnits": 28
+  },
+  "heightFt": 110,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "12-story rear addition (position and height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035642,
+              38.905306
+            ],
+            [
+              -77.035642,
+              38.905168
+            ],
+            [
+              -77.035311,
+              38.905168
+            ],
+            [
+              -77.035311,
+              38.905306
+            ],
+            [
+              -77.035642,
+              38.905306
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.035642,
+            38.905315
+          ],
+          [
+            -77.03565,
+            38.905312
+          ],
+          [
+            -77.035653,
+            38.905306
+          ],
+          [
+            -77.035653,
+            38.905168
+          ],
+          [
+            -77.035648,
+            38.905161
+          ],
+          [
+            -77.035311,
+            38.905159
+          ],
+          [
+            -77.035301,
+            38.905165
+          ],
+          [
+            -77.0353,
+            38.905306
+          ],
+          [
+            -77.035305,
+            38.905314
+          ],
+          [
+            -77.035642,
+            38.905315
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21428: summary order and Office of Planning report (12-story, 28-unit rear addition to a church; about 110 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21428",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning cases since 2020 (layer 46): BZA 21428",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/46",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The historic church stays. The addition is shown on the rear 38% of the lot, away from M Street: an assumption from the order calling it a rear addition.",
+  "batch": 3,
+  "groundElevationM": -12.4
+}

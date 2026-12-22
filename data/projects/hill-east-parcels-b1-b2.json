@@ -1,0 +1,247 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "hill-east-parcels-b1-b2",
+  "sourceIds": [
+    "23-28",
+    "23-28B"
+  ],
+  "name": "Hill East Parcels B-1 and B-2",
+  "caseNumbers": [
+    "23-28",
+    "23-28B"
+  ],
+  "address": "Independence Ave SE at Hill East",
+  "neighborhood": "Hill East",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-04-08",
+      "note": "Zoning Commission vote in ZC 23-28"
+    },
+    {
+      "status": "approved",
+      "date": "2026-10-08",
+      "note": "Modification vote (ZC 23-28B)"
+    }
+  ],
+  "dates": {
+    "approved": "2024-04-08"
+  },
+  "program": {
+    "residentialUnits": 486
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Building B-1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.974662,
+              38.886782
+            ],
+            [
+              -76.973738,
+              38.886782
+            ],
+            [
+              -76.973738,
+              38.887321
+            ],
+            [
+              -76.974662,
+              38.887321
+            ],
+            [
+              -76.974662,
+              38.886782
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.38,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Building B-2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.974633,
+              38.886346
+            ],
+            [
+              -76.973767,
+              38.886346
+            ],
+            [
+              -76.973767,
+              38.886679
+            ],
+            [
+              -76.974633,
+              38.886679
+            ],
+            [
+              -76.974633,
+              38.886346
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 23.77,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.974673,
+            38.886782
+          ],
+          [
+            -76.97467,
+            38.886776
+          ],
+          [
+            -76.974662,
+            38.886773
+          ],
+          [
+            -76.973732,
+            38.886775
+          ],
+          [
+            -76.973727,
+            38.886782
+          ],
+          [
+            -76.973728,
+            38.887324
+          ],
+          [
+            -76.973738,
+            38.88733
+          ],
+          [
+            -76.974668,
+            38.887328
+          ],
+          [
+            -76.974673,
+            38.887321
+          ],
+          [
+            -76.974673,
+            38.886782
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.974644,
+            38.886346
+          ],
+          [
+            -76.974641,
+            38.88634
+          ],
+          [
+            -76.974633,
+            38.886337
+          ],
+          [
+            -76.973763,
+            38.886338
+          ],
+          [
+            -76.973756,
+            38.886346
+          ],
+          [
+            -76.973756,
+            38.88668
+          ],
+          [
+            -76.973761,
+            38.886686
+          ],
+          [
+            -76.973767,
+            38.886688
+          ],
+          [
+            -76.974637,
+            38.886687
+          ],
+          [
+            -76.974644,
+            38.886679
+          ],
+          [
+            -76.974644,
+            38.886346
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 23-28: approved two apartment buildings",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-28",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 23-28B: modification",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=23-28B",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM"
+    ]
+  },
+  "notes": "Unreviewed draft. Vacant land. Building outlines are estimated rectangles.",
+  "batch": 6,
+  "structures": [
+    {
+      "name": "Building B-1",
+      "heightFt": 80,
+      "stories": 7
+    },
+    {
+      "name": "Building B-2",
+      "heightFt": 78,
+      "stories": 7
+    }
+  ],
+  "groundElevationM": -18.1
+}

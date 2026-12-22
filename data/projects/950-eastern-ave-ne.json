@@ -1,0 +1,181 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2026-06-04"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "950-eastern-ave-ne",
+  "sourceIds": [
+    "B2302709"
+  ],
+  "name": "950 Eastern Ave NE (Deanwood, apartments over retail)",
+  "caseNumbers": [
+    "B2302709"
+  ],
+  "address": "950 Eastern Ave NE",
+  "neighborhood": "Deanwood",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-04",
+      "note": "Building permit B2302709 (new five-story building, 56 units, 84,627 sf) issued 2026-06-04; sheeting and shoring permits exist, but no report of work"
+    }
+  ],
+  "program": {
+    "residentialUnits": 56
+  },
+  "heightFt": 55.5,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story mixed-use building (55 ft 6 in per the permit)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.923059,
+              38.903399
+            ],
+            [
+              -76.923522,
+              38.903764
+            ],
+            [
+              -76.923666,
+              38.903361
+            ],
+            [
+              -76.923403,
+              38.903304
+            ],
+            [
+              -76.923387,
+              38.903314
+            ],
+            [
+              -76.923372,
+              38.903316
+            ],
+            [
+              -76.92336,
+              38.90331
+            ],
+            [
+              -76.923332,
+              38.903288
+            ],
+            [
+              -76.923231,
+              38.903266
+            ],
+            [
+              -76.923059,
+              38.903399
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.92,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.923016,
+            38.903393
+          ],
+          [
+            -76.923013,
+            38.903399
+          ],
+          [
+            -76.923016,
+            38.903405
+          ],
+          [
+            -76.923526,
+            38.903807
+          ],
+          [
+            -76.923536,
+            38.903809
+          ],
+          [
+            -76.923545,
+            38.903803
+          ],
+          [
+            -76.923708,
+            38.903347
+          ],
+          [
+            -76.9237,
+            38.90334
+          ],
+          [
+            -76.923399,
+            38.903274
+          ],
+          [
+            -76.92339,
+            38.903275
+          ],
+          [
+            -76.923377,
+            38.903284
+          ],
+          [
+            -76.92335,
+            38.903263
+          ],
+          [
+            -76.923222,
+            38.903236
+          ],
+          [
+            -76.923016,
+            38.903393
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2302709, issued 2026-06-04, new five-story mixed-use building, 55 ft 6 in from the building height measuring point, 56 units, 84,627 sf (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2302709%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 950 Eastern Ave NE, 65 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no drawings read. Height is from the permit. Units: 56 on the permit, 65 on the city list. The lot is current lot 5203 0043 (1,869 m2); the footprint is that lot shrunk to about 1,500 m2. Shoring permits exist, so work may have begun; not confirmed.",
+  "batch": 2,
+  "groundElevationM": 6
+}

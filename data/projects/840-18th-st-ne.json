@@ -1,0 +1,156 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "840-18th-st-ne",
+  "sourceIds": [
+    "B2110855"
+  ],
+  "name": "840 18th St NE apartments",
+  "caseNumbers": [
+    "B2110855"
+  ],
+  "address": "840 18th St NE",
+  "neighborhood": "Trinidad",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-10-11",
+      "note": "Building permit B2110855 issued"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-03-01",
+      "note": "Excavation in the 2025 aerial photo (date approximate)"
+    }
+  ],
+  "dates": {
+    "approved": "2022-10-11"
+  },
+  "program": {
+    "residentialUnits": 38
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.977618,
+              38.901064
+            ],
+            [
+              -76.977595,
+              38.901064
+            ],
+            [
+              -76.977595,
+              38.901307
+            ],
+            [
+              -76.977789,
+              38.901228
+            ],
+            [
+              -76.97787,
+              38.901105
+            ],
+            [
+              -76.97787,
+              38.901064
+            ],
+            [
+              -76.977618,
+              38.901064
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.86,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.977618,
+            38.901055
+          ],
+          [
+            -76.97759,
+            38.901056
+          ],
+          [
+            -76.977583,
+            38.901064
+          ],
+          [
+            -76.977583,
+            38.901307
+          ],
+          [
+            -76.977591,
+            38.901315
+          ],
+          [
+            -76.9776,
+            38.901315
+          ],
+          [
+            -76.977797,
+            38.901235
+          ],
+          [
+            -76.977882,
+            38.901107
+          ],
+          [
+            -76.977882,
+            38.901062
+          ],
+          [
+            -76.977873,
+            38.901055
+          ],
+          [
+            -76.977618,
+            38.901055
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2110855: new 7-story, 38-unit apartment building (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/14/query?where=PERMIT_ID%3D%27B2110855%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "notes": "Unreviewed draft. Rests on one permit; a second source is still needed. Status rests on excavation seen in one photo, and the permit is from 2022, so check that work is continuing. Height is an estimate.",
+  "batch": 7,
+  "groundElevationM": -10
+}

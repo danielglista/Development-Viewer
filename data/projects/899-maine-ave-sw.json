@@ -1,0 +1,254 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2023-02-09"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM",
+      "status"
+    ]
+  },
+  "credits": {
+    "developer": "Jair Lynch Real Estate Partners"
+  },
+  "id": "899-maine-ave-sw",
+  "sourceIds": [
+    "22-06"
+  ],
+  "name": "899 Maine Ave SW (Southwest Waterfront, apartments over retail)",
+  "caseNumbers": [
+    "ZC 22-06",
+    "ZC 22-06A",
+    "ZC 22-06B"
+  ],
+  "address": "800 9th St SW",
+  "neighborhood": "Southwest Waterfront",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-02-09",
+      "note": "ZC 22-06 consolidated PUD and map amendment MU-12 to MU-9A, final action 2023-02-09; modified and extended (22-06A, 22-06B, approved 2025-09-23). No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 498,
+    "retailSqFt": 24169
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "structures": [
+    {
+      "name": "Maine Ave side",
+      "heightFt": 130
+    },
+    {
+      "name": "G St side",
+      "heightFt": 90
+    }
+  ],
+  "masses": [
+    {
+      "name": "Maine Ave side (130 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024532,
+              38.880404
+            ],
+            [
+              -77.023857,
+              38.879873
+            ],
+            [
+              -77.023857,
+              38.880373
+            ],
+            [
+              -77.023864,
+              38.880382
+            ],
+            [
+              -77.023868,
+              38.880395
+            ],
+            [
+              -77.023868,
+              38.880494
+            ],
+            [
+              -77.024444,
+              38.880494
+            ],
+            [
+              -77.024532,
+              38.880404
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "G St side (90 ft)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.024444,
+              38.880494
+            ],
+            [
+              -77.023868,
+              38.880494
+            ],
+            [
+              -77.023868,
+              38.881014
+            ],
+            [
+              -77.023861,
+              38.881032
+            ],
+            [
+              -77.02379,
+              38.881115
+            ],
+            [
+              -77.023885,
+              38.881115
+            ],
+            [
+              -77.024158,
+              38.88079
+            ],
+            [
+              -77.024223,
+              38.88072
+            ],
+            [
+              -77.024444,
+              38.880494
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.023812,
+            38.880647
+          ],
+          [
+            -77.023812,
+            38.881011
+          ],
+          [
+            -77.023699,
+            38.881144
+          ],
+          [
+            -77.023697,
+            38.881153
+          ],
+          [
+            -77.023706,
+            38.881158
+          ],
+          [
+            -77.023909,
+            38.881158
+          ],
+          [
+            -77.023917,
+            38.881156
+          ],
+          [
+            -77.024204,
+            38.880814
+          ],
+          [
+            -77.024601,
+            38.880402
+          ],
+          [
+            -77.024598,
+            38.880395
+          ],
+          [
+            -77.023821,
+            38.879783
+          ],
+          [
+            -77.023813,
+            38.879781
+          ],
+          [
+            -77.023805,
+            38.879783
+          ],
+          [
+            -77.023802,
+            38.87979
+          ],
+          [
+            -77.023802,
+            38.880395
+          ],
+          [
+            -77.023805,
+            38.880402
+          ],
+          [
+            -77.023812,
+            38.880404
+          ],
+          [
+            -77.023812,
+            38.880647
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-06: Z.C. Order 22-06 (498 units, 24,169 sf retail, 458,644 sf, 130 ft on Maine Ave stepping down to 90 ft on G St; lot 53,363 sf)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-06",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: a new application paints a better picture of 498-unit development near the Wharf",
+      "url": "https://dc.urbanturf.com/articles/blog/a-new-application-filed-for-498-unit-development-near-the-wharf/19278",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. Replaces a four-story office building. The order sets 130 ft along Maine Ave stepping down to 90 ft along G St; the split is modeled as a south half at 130 ft and a north half at 90 ft, assuming Maine Ave is on the south side of the lot, which should be checked against the plans. The story count (12) is an estimate from the height. The lot (53,363 sf) is current lot 0390 0053; the footprint is that lot shrunk to about 4,000 m2, cut in two, not the plan outline. Press (UrbanTurf, at filing) said 100 to 120 ft, 244 parking spaces and a rooftop pool; no permit or construction news found.",
+  "groundElevationM": -26
+}

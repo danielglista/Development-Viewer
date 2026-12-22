@@ -1,0 +1,360 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-10-13"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "reed-street-pud-ne",
+  "sourceIds": [
+    "22-04"
+  ],
+  "name": "Reed Street PUD (Reed and Franklin Streets NE, Brookland)",
+  "caseNumbers": [
+    "ZC 22-04",
+    "ZC 22-04A",
+    "ZC 22-04B"
+  ],
+  "address": "Reed Street NE and Franklin Street NE",
+  "neighborhood": "Brookland",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-10-13",
+      "note": "ZC 22-04 final action; later modification and extension cases"
+    }
+  ],
+  "program": {
+    "residentialUnits": 683
+  },
+  "heightFt": 84,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "West Building (two phases)",
+      "heightFt": 84,
+      "stories": 7
+    },
+    {
+      "name": "Phase II-A Building",
+      "heightFt": 65,
+      "stories": 6
+    }
+  ],
+  "masses": [
+    {
+      "name": "West Building, 84 ft (west of Reed Street)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.994711,
+              38.923502
+            ],
+            [
+              -76.994436,
+              38.923467
+            ],
+            [
+              -76.994419,
+              38.923464
+            ],
+            [
+              -76.994396,
+              38.923453
+            ],
+            [
+              -76.994148,
+              38.923423
+            ],
+            [
+              -76.994121,
+              38.923427
+            ],
+            [
+              -76.994104,
+              38.923426
+            ],
+            [
+              -76.994027,
+              38.923417
+            ],
+            [
+              -76.994034,
+              38.923529
+            ],
+            [
+              -76.994033,
+              38.923617
+            ],
+            [
+              -76.994028,
+              38.923697
+            ],
+            [
+              -76.993902,
+              38.924588
+            ],
+            [
+              -76.994202,
+              38.924588
+            ],
+            [
+              -76.994262,
+              38.924381
+            ],
+            [
+              -76.994276,
+              38.924357
+            ],
+            [
+              -76.994287,
+              38.924347
+            ],
+            [
+              -76.994316,
+              38.924332
+            ],
+            [
+              -76.994349,
+              38.924327
+            ],
+            [
+              -76.994393,
+              38.924327
+            ],
+            [
+              -76.99452,
+              38.924018
+            ],
+            [
+              -76.994512,
+              38.923993
+            ],
+            [
+              -76.994516,
+              38.923967
+            ],
+            [
+              -76.994711,
+              38.923502
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.6,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Phase II-A Building, 65 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.993979,
+              38.925049
+            ],
+            [
+              -76.993903,
+              38.925049
+            ],
+            [
+              -76.993871,
+              38.925075
+            ],
+            [
+              -76.993841,
+              38.925089
+            ],
+            [
+              -76.993809,
+              38.925098
+            ],
+            [
+              -76.993774,
+              38.925102
+            ],
+            [
+              -76.993739,
+              38.925101
+            ],
+            [
+              -76.993578,
+              38.925082
+            ],
+            [
+              -76.993137,
+              38.925082
+            ],
+            [
+              -76.993137,
+              38.92533
+            ],
+            [
+              -76.993897,
+              38.92533
+            ],
+            [
+              -76.993979,
+              38.925049
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.81,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.994829,
+            38.923448
+          ],
+          [
+            -76.99445,
+            38.923399
+          ],
+          [
+            -76.994452,
+            38.923391
+          ],
+          [
+            -76.99412,
+            38.923349
+          ],
+          [
+            -76.994118,
+            38.923358
+          ],
+          [
+            -76.99393,
+            38.923335
+          ],
+          [
+            -76.993945,
+            38.923504
+          ],
+          [
+            -76.993945,
+            38.923615
+          ],
+          [
+            -76.99394,
+            38.923692
+          ],
+          [
+            -76.993805,
+            38.924657
+          ],
+          [
+            -76.994273,
+            38.924657
+          ],
+          [
+            -76.994349,
+            38.924396
+          ],
+          [
+            -76.994458,
+            38.924396
+          ],
+          [
+            -76.994624,
+            38.923991
+          ],
+          [
+            -76.9946,
+            38.923988
+          ],
+          [
+            -76.994725,
+            38.923686
+          ],
+          [
+            -76.994829,
+            38.923448
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.994198,
+            38.924913
+          ],
+          [
+            -76.993773,
+            38.924913
+          ],
+          [
+            -76.993765,
+            38.924966
+          ],
+          [
+            -76.993591,
+            38.924945
+          ],
+          [
+            -76.992961,
+            38.924945
+          ],
+          [
+            -76.992961,
+            38.925467
+          ],
+          [
+            -76.994038,
+            38.925467
+          ],
+          [
+            -76.994198,
+            38.924913
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-04: Z.C. Order 22-04 (about 683 units; West Building 84 ft, Phase II-A 65 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-04",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning map: PUD outline for ZC 22-04",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/63",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. No plans read. Story counts are estimates. The order puts one building east of Reed Street and one west; which part of the outline each takes is assumed (south and north).",
+  "batch": 3,
+  "groundElevationM": 9.1
+}

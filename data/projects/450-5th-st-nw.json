@@ -1,0 +1,154 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "batch": 1,
+  "dates": {
+    "approved": "2026-03-23"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "masses.topM",
+      "heightFt",
+      "groundElevationM",
+      "status",
+      "program"
+    ]
+  },
+  "credits": {
+    "developer": "The Georgetown Company",
+    "architect": "Eric Colbert & Associates"
+  },
+  "id": "450-5th-st-nw",
+  "sourceIds": [
+    "78-17A"
+  ],
+  "name": "450 5th St NW (Judiciary Plaza office-to-residential conversion)",
+  "caseNumbers": [
+    "ZC 78-17A"
+  ],
+  "address": "450 5th St NW",
+  "neighborhood": "Judiciary Square",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-03-23",
+      "note": "ZC 78-17A PUD modification to change the building from office to residential, final action 2026-03-23. No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 500
+  },
+  "heightFt": 120,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Existing 11-story Brutalist office building (kept)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.019211,
+              38.895176
+            ],
+            [
+              -77.019214,
+              38.896012
+            ],
+            [
+              -77.019724,
+              38.896011
+            ],
+            [
+              -77.019721,
+              38.895175
+            ],
+            [
+              -77.019211,
+              38.895176
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.58,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.019211,
+            38.895167
+          ],
+          [
+            -77.019203,
+            38.89517
+          ],
+          [
+            -77.0192,
+            38.895176
+          ],
+          [
+            -77.019204,
+            38.896015
+          ],
+          [
+            -77.019214,
+            38.896021
+          ],
+          [
+            -77.01973,
+            38.896018
+          ],
+          [
+            -77.019736,
+            38.896011
+          ],
+          [
+            -77.019732,
+            38.895171
+          ],
+          [
+            -77.019721,
+            38.895166
+          ],
+          [
+            -77.019211,
+            38.895167
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 78-17A: Z.C. Order 78-17A (office to residential in the existing building, about 500 units, 424,566 sf, about 120 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=78-17A",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "Bisnow: developer pitches 500-unit conversion near Judiciary Square",
+      "url": "https://bisnow.com/washington-dc/news/multifamily/developer-pitches-500-unit-conversion-near-judiciary-square-128126",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 450 5th Street NW (planned)",
+      "url": "https://dc.urbanturf.com/pipeline/1251/450_5th_Street_NW",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. The 1981 Judiciary Plaza office building (the Justice Department was the tenant) is converted to about 500 apartments with the Brutalist exterior kept, new windows and a rooftop pool; the order cuts a new court into the floor plate, which is not shown here. The outline is the city footprint of the main building; the 120 ft top is from the order (city lidar reads 142 ft including rooftop equipment). Press lists it as planned and no permit was found, so it stays approved.",
+  "groundElevationM": -19.1
+}

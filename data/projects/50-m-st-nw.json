@@ -1,0 +1,169 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2022-10-17"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {
+    "developer": "TBSC Master Owner I, LLC",
+    "architect": "CookFox"
+  },
+  "id": "50-m-st-nw",
+  "sourceIds": [
+    "15-20",
+    "15-20D",
+    "15-20F"
+  ],
+  "name": "Sursum Corda North Parcel (50 and 90 M St NW)",
+  "caseNumbers": [
+    "ZC 15-20",
+    "ZC 15-20D",
+    "ZC 15-20F"
+  ],
+  "address": "50 M St NW",
+  "neighborhood": "NoMa",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-10-17",
+      "note": "ZC 15-20D second-stage approval; extended by 15-20E and 15-20F (2026-10-07)"
+    }
+  ],
+  "program": {
+    "residentialUnits": 715
+  },
+  "heightFt": 110,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Northwest building (90 M St NW, 7 to 11 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011982,
+              38.904768
+            ],
+            [
+              -77.011348,
+              38.904768
+            ],
+            [
+              -77.011348,
+              38.905486
+            ],
+            [
+              -77.011982,
+              38.905486
+            ],
+            [
+              -77.011982,
+              38.904768
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Northeast building (50 M St NW, 7 to 10 stories)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.011048,
+              38.904768
+            ],
+            [
+              -77.010402,
+              38.904768
+            ],
+            [
+              -77.010402,
+              38.905486
+            ],
+            [
+              -77.011048,
+              38.905486
+            ],
+            [
+              -77.011048,
+              38.904768
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.011293,
+            38.904735
+          ],
+          [
+            -77.010391,
+            38.904735
+          ],
+          [
+            -77.010391,
+            38.90552
+          ],
+          [
+            -77.012,
+            38.90552
+          ],
+          [
+            -77.012,
+            38.904735
+          ],
+          [
+            -77.011293,
+            38.904735
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 15-20D order: second-stage planned unit development for the north parcel, about 715 units",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-20D",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "ZC 15-20D updated architectural plans, site plan (CookFox)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=15-20D",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Each building is one block at the 110 ft maximum; the courtyards and step-downs are not shown. The south parcel is built. No building permit for the north parcel was checked.",
+  "batch": 4,
+  "groundElevationM": -12.2
+}

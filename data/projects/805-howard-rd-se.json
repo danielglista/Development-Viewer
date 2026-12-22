@@ -1,0 +1,139 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "id": "805-howard-rd-se",
+  "sourceIds": [
+    "26-07"
+  ],
+  "name": "805 Howard Rd SE hotel (Bridge District Parcel 7)",
+  "caseNumbers": [
+    "26-07"
+  ],
+  "address": "805 Howard Rd SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-06-01",
+      "note": "Design review application ZC 26-07 filed in 2026 (day approximate)"
+    }
+  ],
+  "dates": {
+    "filed": "2026-06-01"
+  },
+  "program": {
+    "hotelRooms": 160
+  },
+  "heightFt": 99,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Hotel",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997131,
+              38.864452
+            ],
+            [
+              -76.996768,
+              38.86423
+            ],
+            [
+              -76.996569,
+              38.864428
+            ],
+            [
+              -76.996932,
+              38.86465
+            ],
+            [
+              -76.997131,
+              38.864452
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 30.18,
+      "use": "hotel",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.99714,
+            38.864457
+          ],
+          [
+            -76.997143,
+            38.86445
+          ],
+          [
+            -76.997138,
+            38.864444
+          ],
+          [
+            -76.996768,
+            38.864221
+          ],
+          [
+            -76.996759,
+            38.864225
+          ],
+          [
+            -76.996557,
+            38.864428
+          ],
+          [
+            -76.996562,
+            38.864436
+          ],
+          [
+            -76.996932,
+            38.864659
+          ],
+          [
+            -76.996941,
+            38.864655
+          ],
+          [
+            -76.99714,
+            38.864457
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DC Office of Zoning case 26-07: proposed hotel (Office of Planning report 2026-09-04)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=26-07",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {},
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "dates.filed",
+      "groundElevationM",
+      "masses.footprint",
+      "masses.topM",
+      "program.hotelRooms"
+    ]
+  },
+  "notes": "Unreviewed draft. Not yet approved when drafted. The filing date is approximate and the footprint is a placeholder rectangle on the parcel.",
+  "batch": 6,
+  "groundElevationM": -25.5
+}

@@ -1,0 +1,126 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2025-07-16"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2200-40th-pl-nw",
+  "sourceIds": [
+    "21312",
+    "B2506131"
+  ],
+  "name": "2200 40th Pl NW (Glover Park, 29 apartments)",
+  "caseNumbers": [
+    "BZA 21312",
+    "B2506131"
+  ],
+  "address": "2200 40th Pl NW",
+  "neighborhood": "Glover Park",
+  "kind": "conversion",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-07-16",
+      "note": "BZA 21312; permit B2506131 issued 2026-01-21"
+    }
+  ],
+  "program": {
+    "residentialUnits": 29
+  },
+  "heightFt": 40,
+  "stories": 3,
+  "masses": [
+    {
+      "name": "Four existing apartment houses joined by a three-story addition",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.080108,
+              38.919311
+            ],
+            [
+              -77.079912,
+              38.919311
+            ],
+            [
+              -77.079912,
+              38.919769
+            ],
+            [
+              -77.080108,
+              38.919769
+            ],
+            [
+              -77.080108,
+              38.919311
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.19,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.08012,
+            38.919302
+          ],
+          [
+            -77.0799,
+            38.919302
+          ],
+          [
+            -77.0799,
+            38.919778
+          ],
+          [
+            -77.08012,
+            38.919778
+          ],
+          [
+            -77.08012,
+            38.919302
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "BZA 21312: connect four four-unit apartment houses and add 13 units",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=21312",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2506131: partial facade demolition and 29 new residential units behind a new facade (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2506131%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Modeled as one block over the four houses. Height (40 ft) is from the plans' stated maximum.",
+  "batch": 4,
+  "groundElevationM": 58.5
+}

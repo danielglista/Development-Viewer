@@ -1,0 +1,193 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-06-29"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "stories",
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1250-u-st-nw",
+  "sourceIds": [
+    "22-29"
+  ],
+  "name": "1250 U St NW (U Street, apartments over retail)",
+  "caseNumbers": [
+    "ZC 22-29"
+  ],
+  "address": "1250 U St NW",
+  "neighborhood": "U Street",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-06-29",
+      "note": "ZC 22-29 consolidated PUD and map amendment, final action 2023-06-29. No building permit found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 131
+  },
+  "heightFt": 96.8,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Apartment building on the U Street parcel (96.8 ft; the stories are an estimate; the townhouse parcel is not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.028716,
+              38.916866
+            ],
+            [
+              -77.029418,
+              38.916865
+            ],
+            [
+              -77.029418,
+              38.916735
+            ],
+            [
+              -77.029229,
+              38.916735
+            ],
+            [
+              -77.029217,
+              38.916732
+            ],
+            [
+              -77.029211,
+              38.916727
+            ],
+            [
+              -77.029207,
+              38.916718
+            ],
+            [
+              -77.029207,
+              38.916625
+            ],
+            [
+              -77.028716,
+              38.916625
+            ],
+            [
+              -77.028716,
+              38.916866
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 29.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.028683,
+            38.916883
+          ],
+          [
+            -77.028686,
+            38.916889
+          ],
+          [
+            -77.028694,
+            38.916892
+          ],
+          [
+            -77.029442,
+            38.916891
+          ],
+          [
+            -77.029448,
+            38.916889
+          ],
+          [
+            -77.029451,
+            38.916883
+          ],
+          [
+            -77.029451,
+            38.916716
+          ],
+          [
+            -77.029448,
+            38.916711
+          ],
+          [
+            -77.02944,
+            38.916709
+          ],
+          [
+            -77.02924,
+            38.916709
+          ],
+          [
+            -77.02924,
+            38.916608
+          ],
+          [
+            -77.029238,
+            38.916603
+          ],
+          [
+            -77.029231,
+            38.916599
+          ],
+          [
+            -77.028692,
+            38.916599
+          ],
+          [
+            -77.028685,
+            38.916603
+          ],
+          [
+            -77.028683,
+            38.916608
+          ],
+          [
+            -77.028683,
+            38.916883
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-29: Z.C. Order 22-29 (about 131 units, U Street parcel maximum height 96.8 ft, townhouse parcel 30 to 40 ft)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-29",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1250 U Street NW, 146 units, Pipeline (zoning case 22-29) (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "notes": "Unreviewed draft, no plans read. Replaces a four-story office building on the U Street parcel; a separate townhouse parcel in the same case is not modeled. Units: about 131 in the order, 146 in the city list. Nine stories is an estimate from 96.8 ft. The footprint is current lot 0274 0133 (1,747 m2) shrunk to about 1,400 m2; the case covers several lots that were renumbered, so check that this is the main building.",
+  "batch": 2,
+  "groundElevationM": -2.9
+}

@@ -1,0 +1,173 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-07-22"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-20",
+    "lowConfidenceFields": [
+      "stories",
+      "heightFt",
+      "masses.footprint",
+      "status",
+      "groundElevationM",
+      "masses.topM"
+    ]
+  },
+  "credits": {},
+  "id": "1731-rhode-island-ave-ne",
+  "sourceIds": [
+    "B2308125"
+  ],
+  "name": "1731 Rhode Island Ave NE (Woodridge, apartments)",
+  "caseNumbers": [
+    "B2308125"
+  ],
+  "address": "1731 Rhode Island Ave NE",
+  "neighborhood": "Woodridge",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-07-22",
+      "note": "Building permit B2308125 (new 58 market-rate unit building, construction type IIIA) issued 2024-07-22"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-04-02",
+      "note": "Under construction confirmed by the 2025 aerial photo (framing) and the building's leasing site, which gives move-ins from February 2027. Listing and database summaries say four stories, not the five estimated here; not yet changed."
+    }
+  ],
+  "program": {
+    "residentialUnits": 58
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Apartment building (stories and height are estimates)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.979169,
+              38.927169
+            ],
+            [
+              -76.979128,
+              38.927172
+            ],
+            [
+              -76.979128,
+              38.927418
+            ],
+            [
+              -76.979602,
+              38.92719
+            ],
+            [
+              -76.979471,
+              38.927024
+            ],
+            [
+              -76.979169,
+              38.927169
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.979153,
+            38.927144
+          ],
+          [
+            -76.979101,
+            38.927144
+          ],
+          [
+            -76.979092,
+            38.927151
+          ],
+          [
+            -76.979092,
+            38.927452
+          ],
+          [
+            -76.979095,
+            38.927459
+          ],
+          [
+            -76.979101,
+            38.927461
+          ],
+          [
+            -76.979109,
+            38.92746
+          ],
+          [
+            -76.979642,
+            38.927204
+          ],
+          [
+            -76.979648,
+            38.927196
+          ],
+          [
+            -76.979489,
+            38.926993
+          ],
+          [
+            -76.979482,
+            38.926989
+          ],
+          [
+            -76.979473,
+            38.92699
+          ],
+          [
+            -76.979153,
+            38.927144
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2308125, issued 2024-07-22, new 58-unit market-rate building, construction type IIIA (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/16/query?where=PERMIT_ID%3D%27B2308125%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: 1731 Rhode Island Avenue NE, 58 units, Under Construction (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "kind": "news",
+      "title": "Kata DC (the building's leasing site): pre-leasing, move-ins from February 2027",
+      "url": "https://katadc.com/",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft, the weakest of this group. The permit text gives no stories or height; five stories and 60 ft are estimates for a wood-frame building. The lot is current lot 4133 0026 (1,204 m2); the footprint is that lot shrunk to about 900 m2. Under construction confirmed by the 2025 aerial photo (framing) and the building's leasing site, which gives move-ins from February 2027. Listing and database summaries say four stories, not the five estimated here; not yet changed.",
+  "batch": 2,
+  "groundElevationM": 14.4
+}

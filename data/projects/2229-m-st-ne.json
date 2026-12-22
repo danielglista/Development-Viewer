@@ -1,0 +1,151 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-03-13"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "extractedAt": "2026-12-19",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "dates"
+    ]
+  },
+  "credits": {},
+  "id": "2229-m-st-ne",
+  "sourceIds": [
+    "22-21",
+    "B2505855"
+  ],
+  "name": "2229 M St NE (senior affordable apartments, Carver-Langston)",
+  "caseNumbers": [
+    "ZC 22-21",
+    "ZC 22-21A",
+    "ZC 22-21B",
+    "B2505855"
+  ],
+  "address": "2229 M St NE",
+  "neighborhood": "Carver-Langston",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-03-13",
+      "note": "ZC 22-21 consolidated PUD and map amendment RA-2 to RA-4 (date from the order file, confirm); modified by 22-21A and extended by 22-21B. Building permit B2505855 issued 2026-09-22; no sign of work found"
+    }
+  ],
+  "program": {
+    "residentialUnits": 92
+  },
+  "heightFt": 71.5,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story senior apartment building (penthouse not modeled)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.972229,
+              38.90548
+            ],
+            [
+              -76.972229,
+              38.905262
+            ],
+            [
+              -76.971822,
+              38.905188
+            ],
+            [
+              -76.971822,
+              38.90548
+            ],
+            [
+              -76.972229,
+              38.90548
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.79,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.972262,
+            38.905515
+          ],
+          [
+            -76.97227,
+            38.905512
+          ],
+          [
+            -76.972273,
+            38.905506
+          ],
+          [
+            -76.972273,
+            38.905241
+          ],
+          [
+            -76.97227,
+            38.905235
+          ],
+          [
+            -76.971792,
+            38.905146
+          ],
+          [
+            -76.97178,
+            38.90515
+          ],
+          [
+            -76.971777,
+            38.905506
+          ],
+          [
+            -76.971781,
+            38.905512
+          ],
+          [
+            -76.971789,
+            38.905515
+          ],
+          [
+            -76.972262,
+            38.905515
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-21: Z.C. Order 22-21 (seven stories, about 71.5 ft, about 92 units, 66,687 sf, lot 15,068 sf), architectural plans Ex. 47B1-47B5",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-21",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2505855, issued 2026-09-22, 7 stories with cellar and penthouse, 92 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2505855%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-19"
+    }
+  ],
+  "notes": "Unreviewed draft. All-affordable senior (55+) building replacing a former child-development centre and a two-story building. Height 71.5 ft and 7 stories from the order (reduced from 8 stories and 87.5 ft during review); 92 units from the order and permit. The lot (15,068 sf) matches current lot 4465 0040 exactly; the footprint is that lot shrunk to about 1,000 m2 (66,687 sf over 7 floors), not the plan outline. The press search found no article for this project, so the second source is the order itself and the status stays approved.",
+  "groundElevationM": -14.7
+}

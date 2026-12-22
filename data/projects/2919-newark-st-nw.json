@@ -1,0 +1,193 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2023-06-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "2919-newark-st-nw",
+  "sourceIds": [
+    "B2111107",
+    "B2507695"
+  ],
+  "name": "2919 Newark St NW (Cleveland Park, 23 apartments)",
+  "caseNumbers": [
+    "B2111107",
+    "B2507695"
+  ],
+  "address": "2919 Newark St NW",
+  "neighborhood": "Cleveland Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-06-27",
+      "note": "Building permit B2111107 issued (28 units)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-03-01",
+      "note": "Building stands in the 2025 aerial photo; permit revision B2507695 (2026-09-18) lowers the count to 23 units"
+    }
+  ],
+  "program": {
+    "residentialUnits": 23
+  },
+  "heightFt": 46,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building (height estimated)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.058568,
+              38.934343
+            ],
+            [
+              -77.058558,
+              38.934342
+            ],
+            [
+              -77.05851,
+              38.934522
+            ],
+            [
+              -77.058605,
+              38.93467
+            ],
+            [
+              -77.058778,
+              38.934699
+            ],
+            [
+              -77.058786,
+              38.934695
+            ],
+            [
+              -77.058786,
+              38.934647
+            ],
+            [
+              -77.058763,
+              38.934642
+            ],
+            [
+              -77.058744,
+              38.934346
+            ],
+            [
+              -77.058623,
+              38.93435
+            ],
+            [
+              -77.058568,
+              38.934343
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.02,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.05857,
+            38.934334
+          ],
+          [
+            -77.058555,
+            38.934333
+          ],
+          [
+            -77.058547,
+            38.93434
+          ],
+          [
+            -77.058498,
+            38.93452
+          ],
+          [
+            -77.058499,
+            38.934526
+          ],
+          [
+            -77.058597,
+            38.934677
+          ],
+          [
+            -77.058776,
+            38.934707
+          ],
+          [
+            -77.058792,
+            38.934702
+          ],
+          [
+            -77.058797,
+            38.934695
+          ],
+          [
+            -77.058797,
+            38.934647
+          ],
+          [
+            -77.058793,
+            38.93464
+          ],
+          [
+            -77.058774,
+            38.934635
+          ],
+          [
+            -77.058754,
+            38.934342
+          ],
+          [
+            -77.058744,
+            38.934337
+          ],
+          [
+            -77.058624,
+            38.934341
+          ],
+          [
+            -77.05857,
+            38.934334
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2111107: new residential building, four levels above grade, 28 units (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/15/query?where=PERMIT_ID%3D%27B2111107%27&outFields=PERMIT_ID,PERMIT_TYPE_NAME,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The outline is the city's building footprint. The building looks complete, but no certificate of occupancy was found, so it is not marked complete. Height is an estimate for four floors.",
+  "batch": 4,
+  "groundElevationM": 36.9
+}

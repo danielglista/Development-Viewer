@@ -1,0 +1,247 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "approved": "2024-01-11"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "groundElevationM",
+      "masses.topM",
+      "heightFt"
+    ]
+  },
+  "credits": {},
+  "id": "1329-4th-st-ne",
+  "sourceIds": [
+    "22-35"
+  ],
+  "name": "1329-1345 4th St NE (Union Market, two buildings)",
+  "caseNumbers": [
+    "ZC 22-35",
+    "ZC 22-35A",
+    "ZC 22-35B"
+  ],
+  "address": "1329 4th St NE",
+  "neighborhood": "Union Market",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-01-11",
+      "note": "ZC 22-35 approval (vote); later time-extension cases pending"
+    }
+  ],
+  "program": {
+    "residentialUnits": 350
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "structures": [
+    {
+      "name": "West building (4th Street)",
+      "heightFt": 130,
+      "stories": 13
+    },
+    {
+      "name": "East building (5th Street)",
+      "heightFt": 90,
+      "stories": 9
+    }
+  ],
+  "masses": [
+    {
+      "name": "West building, 130 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.998233,
+              38.910112
+            ],
+            [
+              -76.99795,
+              38.909992
+            ],
+            [
+              -76.997791,
+              38.91022
+            ],
+            [
+              -76.997791,
+              38.910362
+            ],
+            [
+              -76.997998,
+              38.91045
+            ],
+            [
+              -76.998233,
+              38.910112
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "East building, 90 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997693,
+              38.909883
+            ],
+            [
+              -76.997487,
+              38.909795
+            ],
+            [
+              -76.997251,
+              38.910134
+            ],
+            [
+              -76.997637,
+              38.910298
+            ],
+            [
+              -76.997693,
+              38.910218
+            ],
+            [
+              -76.997693,
+              38.909883
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.998243,
+            38.910116
+          ],
+          [
+            -76.998244,
+            38.910109
+          ],
+          [
+            -76.998239,
+            38.910104
+          ],
+          [
+            -76.997956,
+            38.909984
+          ],
+          [
+            -76.997943,
+            38.909985
+          ],
+          [
+            -76.99778,
+            38.910217
+          ],
+          [
+            -76.997781,
+            38.910365
+          ],
+          [
+            -76.997992,
+            38.910457
+          ],
+          [
+            -76.998005,
+            38.910457
+          ],
+          [
+            -76.998243,
+            38.910116
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.997704,
+            38.909883
+          ],
+          [
+            -76.997698,
+            38.909875
+          ],
+          [
+            -76.997493,
+            38.909787
+          ],
+          [
+            -76.99748,
+            38.909788
+          ],
+          [
+            -76.997241,
+            38.91013
+          ],
+          [
+            -76.997241,
+            38.910138
+          ],
+          [
+            -76.997631,
+            38.910306
+          ],
+          [
+            -76.997644,
+            38.910305
+          ],
+          [
+            -76.997704,
+            38.910219
+          ],
+          [
+            -76.997704,
+            38.909883
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 22-35: Z.C. Order 22-35 (about 350 units, 130 ft West building, 90 ft East building)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=22-35",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC affordable housing layer: Union Market 1329-1345 4th Street NE, 350 units, Pipeline (layer updated 2026-12-14)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/62",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. The order allows about 375 units without the lodging use. Stories are from the Office of Planning setdown report. Footprints are the two parcels of the PUD outline; setbacks are not shown.",
+  "batch": 3,
+  "groundElevationM": 1.5
+}

@@ -1,0 +1,206 @@
+{
+  "jurisdiction": "dc",
+  "draft": true,
+  "dates": {
+    "filed": "2026-05-14",
+    "approved": "2026-07-27"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "status",
+      "program.officeSqFt",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "credits": {},
+  "id": "2100-m-st-nw",
+  "sourceIds": [
+    "26-05"
+  ],
+  "name": "2100 M St NW (West End, new office building)",
+  "caseNumbers": [
+    "ZC 26-05"
+  ],
+  "address": "2100 M St NW",
+  "neighborhood": "West End",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-07-27",
+      "note": "ZC 26-05 voluntary design review; the zoning case layer records it approved, decision date 2026-07-27"
+    }
+  ],
+  "program": {
+    "officeSqFt": 323000,
+    "retailSqFt": 8742
+  },
+  "heightFt": 130,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Ten-story office building, 130 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.046795,
+              38.904461
+            ],
+            [
+              -77.046795,
+              38.905436
+            ],
+            [
+              -77.047308,
+              38.905241
+            ],
+            [
+              -77.047406,
+              38.905136
+            ],
+            [
+              -77.047146,
+              38.904988
+            ],
+            [
+              -77.047146,
+              38.904823
+            ],
+            [
+              -77.047216,
+              38.904823
+            ],
+            [
+              -77.047216,
+              38.904631
+            ],
+            [
+              -77.047258,
+              38.904631
+            ],
+            [
+              -77.047258,
+              38.90446
+            ],
+            [
+              -77.046795,
+              38.904461
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "office",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.046795,
+            38.904452
+          ],
+          [
+            -77.046787,
+            38.904454
+          ],
+          [
+            -77.046783,
+            38.904461
+          ],
+          [
+            -77.046784,
+            38.905436
+          ],
+          [
+            -77.046787,
+            38.905442
+          ],
+          [
+            -77.046796,
+            38.905445
+          ],
+          [
+            -77.047313,
+            38.905249
+          ],
+          [
+            -77.047417,
+            38.905136
+          ],
+          [
+            -77.047413,
+            38.905129
+          ],
+          [
+            -77.047157,
+            38.904983
+          ],
+          [
+            -77.047157,
+            38.904832
+          ],
+          [
+            -77.047218,
+            38.904832
+          ],
+          [
+            -77.047226,
+            38.904826
+          ],
+          [
+            -77.047227,
+            38.90464
+          ],
+          [
+            -77.04726,
+            38.90464
+          ],
+          [
+            -77.047269,
+            38.904632
+          ],
+          [
+            -77.047267,
+            38.904455
+          ],
+          [
+            -77.047258,
+            38.904452
+          ],
+          [
+            -77.046795,
+            38.904452
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 26-05: Office of Planning report (new 10-story office building, 130 ft, 8.0 FAR, about 8,742 sf of ground-floor retail)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=26-05",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "gis",
+      "title": "DC zoning cases since 2020 (layer 46): ZC 26-05, approved",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCOZ/Zone_Mapservice/MapServer/46",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "notes": "Unreviewed draft. Replaces a vacant office building. No final order was among the exhibits, so approval rests on the zoning case layer. Office floor area is 8.0 FAR on the 41,496 sf lot, less the retail. The footprint is the whole record lot; setbacks and courts are not shown. Plans are filed but were not read.",
+  "batch": 3,
+  "groundElevationM": -15.3
+}
