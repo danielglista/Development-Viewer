@@ -1,0 +1,378 @@
+{
+  "id": "quinn-homestretch",
+  "jurisdiction": "falls-church",
+  "batch": 9,
+  "draft": true,
+  "name": "Quinn-Homestretch senior living and mixed use",
+  "caseNumbers": [
+    "MUNIS 2023-0129"
+  ],
+  "address": "350-360 S Washington St and 303 S Maple Ave",
+  "neighborhood": "Downtown / South Washington Street",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-02-26",
+      "note": "City Council approved the special exception, 5-2"
+    },
+    {
+      "status": "approved",
+      "date": "2025-03-19",
+      "note": "Planning Commission approved the site plan, 6-0"
+    },
+    {
+      "status": "approved",
+      "date": "2026-12-14",
+      "note": "Developer asked to extend the approval from 2027-02-26 to 2030-02-26. Falls Church Pulse reports a referral to the Planning Commission with a final hearing on 2027-01-25; a council member wrote that it was extended (checked 2026-12-22)"
+    }
+  ],
+  "dates": {
+    "approved": "2024-02-26"
+  },
+  "program": {
+    "residentialUnits": 233,
+    "officeSqFt": 36856,
+    "retailSqFt": 18863,
+    "parkingSpaces": 307
+  },
+  "heightFt": 114,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Ground floors",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.174737,
+              38.88099
+            ],
+            [
+              -77.174458,
+              38.881052
+            ],
+            [
+              -77.174208,
+              38.881037
+            ],
+            [
+              -77.173896,
+              38.880958
+            ],
+            [
+              -77.17425,
+              38.880535
+            ],
+            [
+              -77.175025,
+              38.88049
+            ],
+            [
+              -77.175089,
+              38.880902
+            ],
+            [
+              -77.174737,
+              38.88099
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 7.6,
+      "use": "mixed"
+    },
+    {
+      "name": "Floors 3 to 7",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.174458,
+              38.881052
+            ],
+            [
+              -77.174208,
+              38.881037
+            ],
+            [
+              -77.173896,
+              38.880958
+            ],
+            [
+              -77.17425,
+              38.880535
+            ],
+            [
+              -77.175025,
+              38.88049
+            ],
+            [
+              -77.175046,
+              38.880624
+            ],
+            [
+              -77.174515,
+              38.88064
+            ],
+            [
+              -77.174535,
+              38.880787
+            ],
+            [
+              -77.175067,
+              38.88076
+            ],
+            [
+              -77.175089,
+              38.880902
+            ],
+            [
+              -77.174737,
+              38.88099
+            ],
+            [
+              -77.174458,
+              38.881052
+            ]
+          ]
+        ]
+      },
+      "baseM": 7.6,
+      "topM": 25.6,
+      "use": "residential"
+    },
+    {
+      "name": "Floors 8 to 10 (stepped back from S Maple Ave)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.17425,
+              38.880535
+            ],
+            [
+              -77.175025,
+              38.88049
+            ],
+            [
+              -77.175041,
+              38.880596
+            ],
+            [
+              -77.174515,
+              38.880612
+            ],
+            [
+              -77.174519,
+              38.88064
+            ],
+            [
+              -77.174515,
+              38.88064
+            ],
+            [
+              -77.174535,
+              38.880787
+            ],
+            [
+              -77.175067,
+              38.88076
+            ],
+            [
+              -77.175084,
+              38.880875
+            ],
+            [
+              -77.174737,
+              38.880963
+            ],
+            [
+              -77.174458,
+              38.881024
+            ],
+            [
+              -77.174208,
+              38.881009
+            ],
+            [
+              -77.173915,
+              38.880935
+            ],
+            [
+              -77.17425,
+              38.880535
+            ]
+          ]
+        ]
+      },
+      "baseM": 25.6,
+      "topM": 34.75,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.173704,
+            38.880987
+          ],
+          [
+            -77.173698,
+            38.880982
+          ],
+          [
+            -77.1737,
+            38.880973
+          ],
+          [
+            -77.174467,
+            38.880234
+          ],
+          [
+            -77.174673,
+            38.880186
+          ],
+          [
+            -77.174684,
+            38.880188
+          ],
+          [
+            -77.174688,
+            38.880193
+          ],
+          [
+            -77.174735,
+            38.880441
+          ],
+          [
+            -77.175056,
+            38.880368
+          ],
+          [
+            -77.175063,
+            38.880369
+          ],
+          [
+            -77.175069,
+            38.880373
+          ],
+          [
+            -77.17516,
+            38.880935
+          ],
+          [
+            -77.175154,
+            38.880944
+          ],
+          [
+            -77.17483,
+            38.88102
+          ],
+          [
+            -77.17475,
+            38.881045
+          ],
+          [
+            -77.174482,
+            38.881161
+          ],
+          [
+            -77.174475,
+            38.88116
+          ],
+          [
+            -77.174454,
+            38.881142
+          ],
+          [
+            -77.174397,
+            38.881108
+          ],
+          [
+            -77.174328,
+            38.881098
+          ],
+          [
+            -77.174187,
+            38.881091
+          ],
+          [
+            -77.174049,
+            38.881071
+          ],
+          [
+            -77.173957,
+            38.881053
+          ],
+          [
+            -77.173798,
+            38.881017
+          ],
+          [
+            -77.173704,
+            38.880987
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 58.3,
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Planning Commission staff report, site plan, 2025-02-05 (height 114 ft 3/8 in, step-back at floor 8, setbacks)",
+      "url": "https://fallschurch-va.granicus.com/MetaViewer.php?view_id=2&clip_id=2918&meta_id=140437",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "rendering",
+      "title": "Quinn/Homestretch architectural renderings, 2024-11-04",
+      "url": "https://fallschurch-va.granicus.com/MetaViewer.php?view_id=2&clip_id=2834&meta_id=137446",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "City of Falls Church: Quinn Enterprises proposal (233 units, commercial space, parking)",
+      "url": "https://www.fallschurchva.gov/2190/Quinn-Enterprises-LLC-Proposal",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Falls Church Pulse: Quinn requests three-year extension (2026-12-19)",
+      "url": "https://fallschurchpulse.org/quinn-groundbreaking-delay/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Letty Hardi (council member blog): extension and early 2027 groundbreaking expected (2026-12-21)",
+      "url": "https://www.lettyhardi.org/updates-from-letty-december-21-2026/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Quinn Enterprises, LLC",
+    "architect": "SK+I"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "demolition",
+      "program.parkingSpaces",
+      "program.retailSqFt",
+      "credits.architect"
+    ]
+  },
+  "notes": "233 senior units: 145 independent living, 56 assisted living, 32 memory care. Retail figure is 15,234 sq ft of retail plus 3,629 sq ft of restaurant. Parking is 307 on the city page and 292 in 2024 press. The footprint and courtyard are estimates from small plan diagrams and renderings, not traced from the site plan. Construction has not started; the developer is reported to expect early 2027."
+}

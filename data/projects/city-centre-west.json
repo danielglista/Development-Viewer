@@ -1,0 +1,192 @@
+{
+  "jurisdiction": "fairfax-city",
+  "draft": true,
+  "id": "city-centre-west",
+  "name": "City Centre West",
+  "caseNumbers": [],
+  "address": "10501-10523 Main St",
+  "neighborhood": "Old Town Fairfax",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-12-09",
+      "note": "Amendment to the earlier 79-unit approval filed"
+    }
+  ],
+  "dates": {
+    "filed": "2026-12-09"
+  },
+  "program": {
+    "residentialUnits": 88
+  },
+  "heightFt": 95,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Ground floors: retail, restaurant, bank office and parking",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.309664,
+              38.847008
+            ],
+            [
+              -77.308867,
+              38.846733
+            ],
+            [
+              -77.308882,
+              38.846708
+            ],
+            [
+              -77.308728,
+              38.846655
+            ],
+            [
+              -77.30872,
+              38.846669
+            ],
+            [
+              -77.308302,
+              38.846525
+            ],
+            [
+              -77.308415,
+              38.846327
+            ],
+            [
+              -77.308847,
+              38.846476
+            ],
+            [
+              -77.308905,
+              38.846375
+            ],
+            [
+              -77.309841,
+              38.846698
+            ],
+            [
+              -77.309664,
+              38.847008
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 10.79,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Condominium floors",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.309662,
+              38.847004
+            ],
+            [
+              -77.308869,
+              38.84673
+            ],
+            [
+              -77.308882,
+              38.846708
+            ],
+            [
+              -77.308315,
+              38.846513
+            ],
+            [
+              -77.308413,
+              38.846339
+            ],
+            [
+              -77.309773,
+              38.846808
+            ],
+            [
+              -77.309662,
+              38.847004
+            ]
+          ]
+        ]
+      },
+      "baseM": 10.79,
+      "topM": 28.96,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.309857,
+            38.847114
+          ],
+          [
+            -77.308263,
+            38.846566
+          ],
+          [
+            -77.308469,
+            38.846174
+          ],
+          [
+            -77.310054,
+            38.846676
+          ],
+          [
+            -77.309857,
+            38.847114
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "City of Fairfax project page: City Centre West Amendment",
+      "url": "https://www.fairfaxva.gov/Property-Business/Development/Projects/City-Centre-West-Amendment-2026",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "General Development Plan Amendment, December 2026 (plans and elevations)",
+      "url": "https://www.fairfaxva.gov/files/content/city/v/3/property-business/development/projects/city-centre-west-amendment-2026/2026-12-08-city-centre-west-gdp-amendment.pdf",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "other",
+      "title": "Statement of Justification, December 9, 2026",
+      "url": "https://www.fairfaxva.gov/files/content/city/v/3/property-business/development/projects/city-centre-west-amendment-2026/statement-of-justification-12-9-26.pdf",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "Ox Hill Realty",
+    "architect": "Davis Carter Scott"
+  },
+  "notes": "Unreviewed draft. The December 2026 filing says 88 units and 8 stories; the city project page still says up to 85 units. The earlier approval (79 units) had a site plan that expired. 95 ft is from average grade to the roof on the elevations. The depth of the upper floors is estimated from the floor plans.",
+  "batch": 8,
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6), drafted from City of Fairfax project pages, submitted plans and news reports",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint"
+    ]
+  },
+  "groundElevationM": 95.1
+}

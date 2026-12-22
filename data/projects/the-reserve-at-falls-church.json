@@ -1,0 +1,304 @@
+{
+  "id": "the-reserve-at-falls-church",
+  "jurisdiction": "falls-church",
+  "sourceIds": [
+    "building-7360"
+  ],
+  "batch": 9,
+  "draft": true,
+  "name": "The Reserve at Falls Church (West Falls senior living)",
+  "caseNumbers": [],
+  "address": "246 West Falls Station Blvd",
+  "neighborhood": "West Falls",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "under_construction",
+      "date": "2024-12-10",
+      "note": "NexCore announced the start of construction; the city project page lists a January 2025 start (checked 2026-12-22)"
+    }
+  ],
+  "dates": {
+    "constructionStart": "2024-12",
+    "expectedCompletion": "2027"
+  },
+  "program": {
+    "residentialUnits": 215
+  },
+  "heightFt": 199,
+  "stories": 15,
+  "masses": [
+    {
+      "name": "Podium (about four floors)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.190588,
+              38.896248
+            ],
+            [
+              -77.190458,
+              38.896373
+            ],
+            [
+              -77.190455,
+              38.896371
+            ],
+            [
+              -77.190274,
+              38.896545
+            ],
+            [
+              -77.190277,
+              38.896547
+            ],
+            [
+              -77.190147,
+              38.896672
+            ],
+            [
+              -77.189866,
+              38.896493
+            ],
+            [
+              -77.190307,
+              38.896069
+            ],
+            [
+              -77.190588,
+              38.896248
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15,
+      "use": "mixed"
+    },
+    {
+      "name": "Northeast wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.190274,
+              38.896545
+            ],
+            [
+              -77.190277,
+              38.896547
+            ],
+            [
+              -77.190147,
+              38.896672
+            ],
+            [
+              -77.189866,
+              38.896493
+            ],
+            [
+              -77.190016,
+              38.89635
+            ],
+            [
+              -77.190295,
+              38.896525
+            ],
+            [
+              -77.190274,
+              38.896545
+            ]
+          ]
+        ]
+      },
+      "baseM": 15,
+      "topM": 55,
+      "use": "residential"
+    },
+    {
+      "name": "Southwest wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.190458,
+              38.896373
+            ],
+            [
+              -77.190455,
+              38.896371
+            ],
+            [
+              -77.190425,
+              38.8964
+            ],
+            [
+              -77.190146,
+              38.896224
+            ],
+            [
+              -77.190307,
+              38.896069
+            ],
+            [
+              -77.190588,
+              38.896248
+            ],
+            [
+              -77.190458,
+              38.896373
+            ]
+          ]
+        ]
+      },
+      "baseM": 15,
+      "topM": 55,
+      "use": "residential"
+    },
+    {
+      "name": "Center link and top floor",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.190146,
+              38.896224
+            ],
+            [
+              -77.19032,
+              38.896334
+            ],
+            [
+              -77.19019,
+              38.896459
+            ],
+            [
+              -77.190016,
+              38.89635
+            ],
+            [
+              -77.190146,
+              38.896224
+            ]
+          ]
+        ]
+      },
+      "baseM": 15,
+      "topM": 60.6,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.190596,
+            38.896241
+          ],
+          [
+            -77.1906,
+            38.896247
+          ],
+          [
+            -77.190597,
+            38.896254
+          ],
+          [
+            -77.190467,
+            38.896379
+          ],
+          [
+            -77.190458,
+            38.896382
+          ],
+          [
+            -77.190289,
+            38.896545
+          ],
+          [
+            -77.190286,
+            38.896553
+          ],
+          [
+            -77.190152,
+            38.89668
+          ],
+          [
+            -77.19014,
+            38.896679
+          ],
+          [
+            -77.189855,
+            38.896497
+          ],
+          [
+            -77.189857,
+            38.896488
+          ],
+          [
+            -77.190303,
+            38.896061
+          ],
+          [
+            -77.190314,
+            38.896062
+          ],
+          [
+            -77.190596,
+            38.896241
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 89.1,
+  "sources": [
+    {
+      "kind": "news",
+      "title": "NexCore Group: ground broken on The Reserve at Falls Church (15 stories, 215 homes)",
+      "url": "https://nexcoregroup.com/nexcore-experience-senior-living-break-ground-luxury-senior-living-falls-church/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "City of Falls Church: West Falls Development Project (Building D1 senior living, construction started January 2025)",
+      "url": "https://www.fallschurchva.gov/1599/West-Falls-Church-Project",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Falls Church building layer: Reserve at West Falls outline, 198.67 ft, 16 stories",
+      "url": "https://services1.arcgis.com/2hmXRAz4ofcdQP6p/arcgis/rest/services/Buildings_public/FeatureServer/0/query?where=OBJECTID%3D7360&outFields=*&outSR=4326&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "The Reserve at Falls Church: community page (opening early 2027)",
+      "url": "https://reservesrliving.com/communities/the-reserve-at-falls-church/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "NexCore Group (operator: Experience Senior Living)"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "address",
+      "heightFt",
+      "stories",
+      "masses"
+    ]
+  },
+  "notes": "Senior living: independent living, assisted living and memory care. Height is the city building layer figure (198.67 ft); the developer gives 15 stories and the city layer 16. The outline is the city footprint; the split into podium, wings and link, and their heights, are read from one rendering."
+}

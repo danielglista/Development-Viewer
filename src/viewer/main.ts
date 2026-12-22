@@ -67,7 +67,7 @@ function flyTo(lon: number, lat: number, height: number, range: number, duration
   viewer.camera.flyToBoundingSphere(sphere, { offset, duration });
 }
 
-async function loadBasemap(projects: Project[]): Promise<Basemap> {
+async function loadBasemap(): Promise<Basemap> {
   const key = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
   if (import.meta.env.VITE_BASEMAP === 'google') {
     try {
@@ -87,7 +87,7 @@ async function loadBasemap(projects: Project[]): Promise<Basemap> {
       ),
     }),
   );
-  return fallbackBasemap(viewer, projects, banner);
+  return fallbackBasemap(viewer, banner);
 }
 
 async function start() {
@@ -96,12 +96,14 @@ async function start() {
   const projects: Project[] = await response.json();
 
   flyTo(HOME.lon, HOME.lat, 0, HOME.range, 0);
-  const basemap = await loadBasemap(projects);
+  const basemap = await loadBasemap();
 
   let selected: Project | null = null;
   const enabled = new Set<Status>((Object.keys(STATUS) as Status[]).filter((s) => s !== 'expired')); // off by default: not expected to be built
   const enabledKinds = new Set<Kind>(Object.keys(KIND) as Kind[]);
   const enabledAreas = new Set<Jurisdiction>(AREA_IDS);
+  const latestBatch = Math.max(0, ...projects.map((p) => p.batch ?? 0));
+  let latestOnly = false;
   const entities = new Map<string, Cesium.Entity[]>();
   const owner = new Map<Cesium.Entity, Project>();
 
@@ -128,7 +130,7 @@ async function start() {
     );
   }
 
-  const visible = () => projects.filter((p) => p.status !== 'complete' && enabled.has(p.status) && enabledKinds.has(p.kind) && enabledAreas.has(p.jurisdiction));
+  const visible = () => projects.filter((p) => p.status !== 'complete' && enabled.has(p.status) && enabledKinds.has(p.kind) && enabledAreas.has(p.jurisdiction) && (!latestOnly || p.batch === latestBatch));
 
   function center(p: Project) {
     const ring = p.demolition[0].coordinates[0];
@@ -304,6 +306,20 @@ async function start() {
     const row = el('label');
     row.append(box, label);
     $('kinds').append(row);
+  }
+
+  // Only offered once at least one project carries a batch number.
+  if (latestBatch) {
+    const count = projects.filter((p) => p.batch === latestBatch).length;
+    const box = el('input', '', { type: 'checkbox', checked: false });
+    box.onchange = () => {
+      latestOnly = box.checked;
+      apply();
+    };
+    const row = el('label');
+    row.append(box, `Latest batch only (${count})`);
+    $('batches').append(row);
+    $('batches').hidden = false;
   }
 
   const setPanel = (open: boolean) => {

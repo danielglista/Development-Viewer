@@ -1,0 +1,523 @@
+{
+  "jurisdiction": "fairfax-city",
+  "draft": true,
+  "id": "the-botanist",
+  "name": "The Botanist",
+  "caseNumbers": [],
+  "address": "10350 Eaton Place",
+  "neighborhood": "Northfax",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-07-09",
+      "note": "City Council approval"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-08-19",
+      "note": "Start of construction announced; topped out by October 2026"
+    }
+  ],
+  "dates": {
+    "approved": "2024-07-09",
+    "constructionStart": "2025-08",
+    "expectedCompletion": "2027-Q3"
+  },
+  "program": {
+    "residentialUnits": 260,
+    "retailSqFt": 5000
+  },
+  "heightFt": 81,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.304493,
+              38.862041
+            ],
+            [
+              -77.303949,
+              38.862002
+            ],
+            [
+              -77.304028,
+              38.861232
+            ],
+            [
+              -77.304232,
+              38.861245
+            ],
+            [
+              -77.304375,
+              38.861258
+            ],
+            [
+              -77.304435,
+              38.861262
+            ],
+            [
+              -77.30471,
+              38.861289
+            ],
+            [
+              -77.304797,
+              38.861306
+            ],
+            [
+              -77.304762,
+              38.861482
+            ],
+            [
+              -77.304729,
+              38.861612
+            ],
+            [
+              -77.304695,
+              38.861696
+            ],
+            [
+              -77.304645,
+              38.861778
+            ],
+            [
+              -77.304602,
+              38.861846
+            ],
+            [
+              -77.304532,
+              38.861968
+            ],
+            [
+              -77.304493,
+              38.862041
+            ]
+          ],
+          [
+            [
+              -77.304291,
+              38.861925
+            ],
+            [
+              -77.304105,
+              38.861913
+            ],
+            [
+              -77.304155,
+              38.861428
+            ],
+            [
+              -77.304489,
+              38.861449
+            ],
+            [
+              -77.304474,
+              38.861589
+            ],
+            [
+              -77.304291,
+              38.861925
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.69,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Parking garage (height assumed)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.304327,
+              38.862359
+            ],
+            [
+              -77.303654,
+              38.862317
+            ],
+            [
+              -77.303688,
+              38.861986
+            ],
+            [
+              -77.304407,
+              38.862031
+            ],
+            [
+              -77.304388,
+              38.862213
+            ],
+            [
+              -77.304343,
+              38.86221
+            ],
+            [
+              -77.304327,
+              38.862359
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.81,
+      "use": "parking",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.304491,
+            38.862059
+          ],
+          [
+            -77.304496,
+            38.862059
+          ],
+          [
+            -77.304501,
+            38.862058
+          ],
+          [
+            -77.304505,
+            38.862056
+          ],
+          [
+            -77.304509,
+            38.862054
+          ],
+          [
+            -77.304512,
+            38.862051
+          ],
+          [
+            -77.304514,
+            38.862048
+          ],
+          [
+            -77.304553,
+            38.861975
+          ],
+          [
+            -77.304623,
+            38.861854
+          ],
+          [
+            -77.304716,
+            38.861704
+          ],
+          [
+            -77.304717,
+            38.8617
+          ],
+          [
+            -77.304784,
+            38.861486
+          ],
+          [
+            -77.304785,
+            38.861485
+          ],
+          [
+            -77.30482,
+            38.861309
+          ],
+          [
+            -77.30482,
+            38.861305
+          ],
+          [
+            -77.304819,
+            38.861302
+          ],
+          [
+            -77.304818,
+            38.861298
+          ],
+          [
+            -77.304816,
+            38.861295
+          ],
+          [
+            -77.304813,
+            38.861293
+          ],
+          [
+            -77.304809,
+            38.861291
+          ],
+          [
+            -77.304805,
+            38.861289
+          ],
+          [
+            -77.3048,
+            38.861288
+          ],
+          [
+            -77.304378,
+            38.86124
+          ],
+          [
+            -77.304377,
+            38.86124
+          ],
+          [
+            -77.30403,
+            38.861214
+          ],
+          [
+            -77.304026,
+            38.861214
+          ],
+          [
+            -77.304021,
+            38.861215
+          ],
+          [
+            -77.304017,
+            38.861216
+          ],
+          [
+            -77.304013,
+            38.861218
+          ],
+          [
+            -77.30401,
+            38.861221
+          ],
+          [
+            -77.304007,
+            38.861224
+          ],
+          [
+            -77.304006,
+            38.861227
+          ],
+          [
+            -77.304005,
+            38.861231
+          ],
+          [
+            -77.303928,
+            38.861983
+          ],
+          [
+            -77.30369,
+            38.861968
+          ],
+          [
+            -77.303685,
+            38.861968
+          ],
+          [
+            -77.303681,
+            38.861969
+          ],
+          [
+            -77.303677,
+            38.86197
+          ],
+          [
+            -77.303673,
+            38.861972
+          ],
+          [
+            -77.30367,
+            38.861975
+          ],
+          [
+            -77.303667,
+            38.861978
+          ],
+          [
+            -77.303666,
+            38.861981
+          ],
+          [
+            -77.303665,
+            38.861985
+          ],
+          [
+            -77.303631,
+            38.862316
+          ],
+          [
+            -77.303631,
+            38.862319
+          ],
+          [
+            -77.303632,
+            38.862323
+          ],
+          [
+            -77.303634,
+            38.862326
+          ],
+          [
+            -77.303636,
+            38.862329
+          ],
+          [
+            -77.30364,
+            38.862331
+          ],
+          [
+            -77.303643,
+            38.862333
+          ],
+          [
+            -77.303648,
+            38.862334
+          ],
+          [
+            -77.303652,
+            38.862335
+          ],
+          [
+            -77.304325,
+            38.862377
+          ],
+          [
+            -77.30433,
+            38.862377
+          ],
+          [
+            -77.304334,
+            38.862376
+          ],
+          [
+            -77.304338,
+            38.862375
+          ],
+          [
+            -77.304342,
+            38.862373
+          ],
+          [
+            -77.304345,
+            38.86237
+          ],
+          [
+            -77.304348,
+            38.862367
+          ],
+          [
+            -77.304349,
+            38.862364
+          ],
+          [
+            -77.30435,
+            38.86236
+          ],
+          [
+            -77.304364,
+            38.862229
+          ],
+          [
+            -77.304386,
+            38.862231
+          ],
+          [
+            -77.304391,
+            38.862231
+          ],
+          [
+            -77.304395,
+            38.86223
+          ],
+          [
+            -77.304399,
+            38.862229
+          ],
+          [
+            -77.304403,
+            38.862227
+          ],
+          [
+            -77.304406,
+            38.862224
+          ],
+          [
+            -77.304409,
+            38.862221
+          ],
+          [
+            -77.30441,
+            38.862218
+          ],
+          [
+            -77.304411,
+            38.862214
+          ],
+          [
+            -77.304427,
+            38.862055
+          ],
+          [
+            -77.304491,
+            38.862059
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "City of Fairfax project page: The Botanist",
+      "url": "https://www.fairfaxva.gov/Property-Business/Development/Projects/N29-WillowWood-Plaza-Residential-Phase-I",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "General Development Plan, June 2024",
+      "url": "https://www.fairfaxva.gov/files/assets/city/v/1/development/documents/projects/n29-willowwood-phase-i/june-21-2024-general-development-plan.pdf",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: construction to begin on The Botanist",
+      "url": "https://www.ffxnow.com/2025/08/19/construction-to-begin-on-new-botanist-apartment-building-in-fairfax-city/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: The Botanist on track to open in 2027",
+      "url": "https://www.ffxnow.com/2026/10/23/seven-story-apartment-building-in-fairfax-city-on-track-to-open-in-2027-developer-says/",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "Middleburg Communities and Capital City Real Estate",
+    "architect": "Hickok Cole"
+  },
+  "notes": "Unreviewed draft. The developer and news give 260 units; the city page still lists the earlier 278 plus 3 live-work units. 81 ft is the plan maximum for both buildings; the garage is drawn lower, at an assumed 65 ft.",
+  "batch": 8,
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6), drafted from City of Fairfax project pages, submitted plans and news reports",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "heightFt",
+      "masses.topM",
+      "program.residentialUnits"
+    ]
+  },
+  "groundElevationM": 75.1
+}

@@ -1,0 +1,270 @@
+{
+  "jurisdiction": "fairfax-city",
+  "draft": true,
+  "id": "davies-property",
+  "name": "Davies Property",
+  "caseNumbers": [],
+  "address": "4131 Chain Bridge Rd",
+  "neighborhood": "Old Town Fairfax",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-02-02",
+      "note": "Land use application filed"
+    },
+    {
+      "status": "approved",
+      "date": "2025-07-22",
+      "note": "City Council approval, 4-3"
+    }
+  ],
+  "dates": {
+    "filed": "2023-02-02",
+    "approved": "2025-07-22"
+  },
+  "program": {
+    "residentialUnits": 276,
+    "officeSqFt": 4188,
+    "retailSqFt": 6608,
+    "parkingSpaces": 424
+  },
+  "heightFt": 61.1,
+  "stories": 5,
+  "structures": [
+    {
+      "name": "Building A (Chain Bridge Rd)",
+      "heightFt": 61.1,
+      "stories": 5
+    },
+    {
+      "name": "Building B (University Dr)",
+      "heightFt": 58.1,
+      "stories": 5
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building A",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.308445,
+              38.843026
+            ],
+            [
+              -77.308286,
+              38.842968
+            ],
+            [
+              -77.30845,
+              38.842697
+            ],
+            [
+              -77.308212,
+              38.84261
+            ],
+            [
+              -77.308046,
+              38.842884
+            ],
+            [
+              -77.307821,
+              38.842801
+            ],
+            [
+              -77.30789,
+              38.842687
+            ],
+            [
+              -77.307876,
+              38.842682
+            ],
+            [
+              -77.308021,
+              38.842444
+            ],
+            [
+              -77.308033,
+              38.842448
+            ],
+            [
+              -77.308084,
+              38.842364
+            ],
+            [
+              -77.308758,
+              38.84261
+            ],
+            [
+              -77.30853,
+              38.842985
+            ],
+            [
+              -77.308481,
+              38.842967
+            ],
+            [
+              -77.308445,
+              38.843026
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.62,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Building B",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.307675,
+              38.842747
+            ],
+            [
+              -77.307174,
+              38.842562
+            ],
+            [
+              -77.307193,
+              38.842531
+            ],
+            [
+              -77.307073,
+              38.842487
+            ],
+            [
+              -77.307048,
+              38.842528
+            ],
+            [
+              -77.306752,
+              38.842422
+            ],
+            [
+              -77.306792,
+              38.842215
+            ],
+            [
+              -77.306928,
+              38.84194
+            ],
+            [
+              -77.307939,
+              38.842313
+            ],
+            [
+              -77.307675,
+              38.842747
+            ]
+          ],
+          [
+            [
+              -77.307564,
+              38.842509
+            ],
+            [
+              -77.30727,
+              38.8424
+            ],
+            [
+              -77.30722,
+              38.842483
+            ],
+            [
+              -77.306987,
+              38.842397
+            ],
+            [
+              -77.307067,
+              38.842198
+            ],
+            [
+              -77.307631,
+              38.842374
+            ],
+            [
+              -77.307564,
+              38.842509
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 17.71,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.306662,
+            38.842488
+          ],
+          [
+            -77.306891,
+            38.8419
+          ],
+          [
+            -77.30874,
+            38.842569
+          ],
+          [
+            -77.308465,
+            38.843135
+          ],
+          [
+            -77.306662,
+            38.842488
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "City of Fairfax project page: Davies Property",
+      "url": "https://www.fairfaxva.gov/Property-Business/Development/Projects/Davies-Property",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "General Development Plan, July 2025",
+      "url": "https://www.fairfaxva.gov/files/assets/city/v/1/development/documents/projects/davies-property/jul-2025-general-development-plan.pdf",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: council approves apartment plan for the Davies property",
+      "url": "https://www.ffxnow.com/2025/07/28/split-fairfax-city-council-approves-apartment-development-plan-for-old-house/",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "TDC Acquisitions"
+  },
+  "notes": "Unreviewed draft. Heights and story counts are from the July 2025 development plan. No construction start was found.",
+  "batch": 8,
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6), drafted from City of Fairfax project pages, submitted plans and news reports",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint"
+    ]
+  },
+  "groundElevationM": 99.8
+}

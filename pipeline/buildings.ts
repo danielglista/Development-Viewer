@@ -1,5 +1,6 @@
 // Downloads every building footprint (with estimated height) for each area from its GIS and writes one compact
-// file per area, public/buildings-<area>.json, for the fallback base map.
+// file per area, public/buildings-<area>.json, which pipeline/tiles.ts turns into
+// the tiles the fallback base map loads.
 // `npm run data:buildings` fetches all areas (or name some: `node pipeline/buildings.ts alexandria`);
 // `npm run data` fetches only the files that are missing (pipeline/ensure-buildings.ts).
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -9,6 +10,12 @@ import { loadDcFootprints } from './dc/footprints.ts';
 
 const SCALE = 1e6; // coordinates are stored as integer micro-degrees, delta-encoded
 const FT_PER_STORY = 3.2 / 0.3048; // Alexandria: 3.2 m per story
+
+const FAIRFAX_CITY_STORIES: Record<string, number> = {
+  'SINGLE FAMILY': 2, DUPLEX: 2, TOWNHOUSE: 3, APARTMENT: 3, 'RESIDENTIAL CONDOMINIUM': 3, 'RETIREMENT HOME': 4,
+  HOTEL: 4, 'OFFICE BUILDING': 3, COMMERCIAL: 1, 'SELF STORAGE': 2, CHURCH: 2, SCHOOL: 2, 'CITY HALL': 3,
+  'COUNTY GOVERNMENT': 3, 'POST OFFICE': 2, 'URGENT CARE': 1, 'DAY CARE': 1, 'FRATERNAL ORGANIZATION': 1,
+};
 
 interface Source {
   url: string;
@@ -37,6 +44,31 @@ export const SOURCES: Record<Jurisdiction, Source> = {
     feet(a) {
       if (a.BTYPE === 'Garage or shed' || a.BTYPE === 'Bus shelter') return 0;
       const stories = Number(a.STORIES);
+      return (stories > 0 ? stories : 1) * FT_PER_STORY;
+    },
+  },
+  'fairfax-city': {
+    url: 'https://services2.arcgis.com/DANcyjLcCCpGk8Ri/arcgis/rest/services/Buildings/FeatureServer/0/query',
+    page: 2000,
+    fields: 'TYPE,LEVELS',
+    // The city layer has no height, and LEVELS is blank for most buildings: assume stories from the building type.
+    // Types not listed (sheds, garages, gazebos and the like) are dropped.
+    feet(a) {
+      const usual = FAIRFAX_CITY_STORIES[String(a.TYPE)];
+      if (!usual) return 0;
+      const stories = Number(a.LEVELS);
+      return (stories > 0 ? stories : usual) * FT_PER_STORY;
+    },
+  },
+  'falls-church': {
+    url: 'https://services1.arcgis.com/2hmXRAz4ofcdQP6p/arcgis/rest/services/Buildings_public/FeatureServer/0/query',
+    page: 1000,
+    fields: 'BLDGHEIGHT,NUMSTORIES',
+    // The city layer has a height in feet for about 70% of buildings: use stories, then one story, for the rest.
+    feet(a) {
+      const height = Number(a.BLDGHEIGHT);
+      if (height > 0) return height;
+      const stories = Number(a.NUMSTORIES);
       return (stories > 0 ? stories : 1) * FT_PER_STORY;
     },
   },
@@ -149,4 +181,6 @@ if (basename(process.argv[1] ?? '') === 'buildings.ts') {
   const requested = process.argv.slice(2);
   for (const id of requested) if (!(id in SOURCES)) throw new Error(`Unknown area "${id}"`);
   await downloadBuildings((requested.length ? requested : Object.keys(SOURCES)) as Jurisdiction[]);
+  const { buildTiles } = await import('./tiles.ts');
+  await buildTiles();
 }

@@ -1,0 +1,452 @@
+{
+  "jurisdiction": "fairfax-city",
+  "draft": true,
+  "id": "fairfax-square",
+  "name": "Fairfax Square (two apartment buildings)",
+  "caseNumbers": [],
+  "address": "9840-9946 Main St",
+  "neighborhood": "Fairfax Square",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-06-23",
+      "note": "Land use application filed"
+    }
+  ],
+  "dates": {
+    "filed": "2026-06-23"
+  },
+  "program": {
+    "residentialUnits": 90
+  },
+  "heightFt": 50,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Building R4 (50 units)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.289568,
+              38.844782
+            ],
+            [
+              -77.289514,
+              38.844775
+            ],
+            [
+              -77.28951,
+              38.844797
+            ],
+            [
+              -77.289316,
+              38.844771
+            ],
+            [
+              -77.28942,
+              38.844293
+            ],
+            [
+              -77.289668,
+              38.844326
+            ],
+            [
+              -77.289568,
+              38.844782
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building R1 (40 units)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.286831,
+              38.844343
+            ],
+            [
+              -77.286586,
+              38.844311
+            ],
+            [
+              -77.286673,
+              38.843891
+            ],
+            [
+              -77.286914,
+              38.843922
+            ],
+            [
+              -77.286831,
+              38.844343
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.289587,
+            38.844807
+          ],
+          [
+            -77.289691,
+            38.844329
+          ],
+          [
+            -77.289691,
+            38.844325
+          ],
+          [
+            -77.289691,
+            38.844322
+          ],
+          [
+            -77.289689,
+            38.844319
+          ],
+          [
+            -77.289687,
+            38.844316
+          ],
+          [
+            -77.289684,
+            38.844313
+          ],
+          [
+            -77.28968,
+            38.844311
+          ],
+          [
+            -77.289676,
+            38.844309
+          ],
+          [
+            -77.289672,
+            38.844308
+          ],
+          [
+            -77.289424,
+            38.844275
+          ],
+          [
+            -77.289419,
+            38.844275
+          ],
+          [
+            -77.289415,
+            38.844275
+          ],
+          [
+            -77.289411,
+            38.844277
+          ],
+          [
+            -77.289407,
+            38.844278
+          ],
+          [
+            -77.289403,
+            38.844281
+          ],
+          [
+            -77.2894,
+            38.844283
+          ],
+          [
+            -77.289398,
+            38.844287
+          ],
+          [
+            -77.289397,
+            38.84429
+          ],
+          [
+            -77.289293,
+            38.844768
+          ],
+          [
+            -77.289293,
+            38.844772
+          ],
+          [
+            -77.289293,
+            38.844775
+          ],
+          [
+            -77.289295,
+            38.844778
+          ],
+          [
+            -77.289297,
+            38.844781
+          ],
+          [
+            -77.2893,
+            38.844784
+          ],
+          [
+            -77.289304,
+            38.844786
+          ],
+          [
+            -77.289308,
+            38.844788
+          ],
+          [
+            -77.289312,
+            38.844789
+          ],
+          [
+            -77.28956,
+            38.844822
+          ],
+          [
+            -77.289565,
+            38.844822
+          ],
+          [
+            -77.289569,
+            38.844822
+          ],
+          [
+            -77.289573,
+            38.84482
+          ],
+          [
+            -77.289577,
+            38.844819
+          ],
+          [
+            -77.289581,
+            38.844816
+          ],
+          [
+            -77.289584,
+            38.844814
+          ],
+          [
+            -77.289586,
+            38.84481
+          ],
+          [
+            -77.289587,
+            38.844807
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.286854,
+            38.844346
+          ],
+          [
+            -77.286946,
+            38.843927
+          ],
+          [
+            -77.286946,
+            38.843924
+          ],
+          [
+            -77.286946,
+            38.84392
+          ],
+          [
+            -77.286944,
+            38.843917
+          ],
+          [
+            -77.286942,
+            38.843914
+          ],
+          [
+            -77.286939,
+            38.843911
+          ],
+          [
+            -77.286935,
+            38.843909
+          ],
+          [
+            -77.286931,
+            38.843907
+          ],
+          [
+            -77.286927,
+            38.843906
+          ],
+          [
+            -77.286677,
+            38.843873
+          ],
+          [
+            -77.286672,
+            38.843873
+          ],
+          [
+            -77.286668,
+            38.843873
+          ],
+          [
+            -77.286664,
+            38.843875
+          ],
+          [
+            -77.28666,
+            38.843876
+          ],
+          [
+            -77.286656,
+            38.843879
+          ],
+          [
+            -77.286653,
+            38.843881
+          ],
+          [
+            -77.286651,
+            38.843885
+          ],
+          [
+            -77.28665,
+            38.843888
+          ],
+          [
+            -77.286558,
+            38.844307
+          ],
+          [
+            -77.286558,
+            38.84431
+          ],
+          [
+            -77.286558,
+            38.844314
+          ],
+          [
+            -77.28656,
+            38.844317
+          ],
+          [
+            -77.286562,
+            38.84432
+          ],
+          [
+            -77.286565,
+            38.844323
+          ],
+          [
+            -77.286569,
+            38.844325
+          ],
+          [
+            -77.286573,
+            38.844327
+          ],
+          [
+            -77.286577,
+            38.844328
+          ],
+          [
+            -77.286827,
+            38.844361
+          ],
+          [
+            -77.286832,
+            38.844361
+          ],
+          [
+            -77.286836,
+            38.844361
+          ],
+          [
+            -77.28684,
+            38.844359
+          ],
+          [
+            -77.286844,
+            38.844358
+          ],
+          [
+            -77.286848,
+            38.844355
+          ],
+          [
+            -77.286851,
+            38.844353
+          ],
+          [
+            -77.286853,
+            38.844349
+          ],
+          [
+            -77.286854,
+            38.844346
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "City of Fairfax project page: Fairfax Square",
+      "url": "https://www.fairfaxva.gov/Property-Business/Development/Projects/Fairfax-Square",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "Master Development Plan, June 2026",
+      "url": "https://www.fairfaxva.gov/files/content/city/v/5/property-business/development/projects/fairfax-square/master-development-plan.pdf",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "other",
+      "title": "Statement of Support, June 2026",
+      "url": "https://www.fairfaxva.gov/files/content/city/v/5/property-business/development/projects/fairfax-square/statement-of-support.pdf",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "Van Metre Companies"
+  },
+  "notes": "Unreviewed draft. Only the two apartment buildings are drawn. The filed plan also has 48 townhouses and new commercial buildings, which are under the size cutoff or are not homes. 50 ft is the plan maximum; the 4-story count is assumed. An earlier concept for this site had about 300 apartments.",
+  "batch": 8,
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6), drafted from City of Fairfax project pages, submitted plans and news reports",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint",
+      "heightFt",
+      "stories"
+    ]
+  },
+  "groundElevationM": 95.3
+}

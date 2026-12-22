@@ -1,9 +1,7 @@
 // Two base maps: Google photorealistic tiles (opt-in) or a keyless fallback built from
-// OpenStreetMap imagery and each area's building polygons (heights estimated).
+// OpenStreetMap imagery and each area's buildings (heights estimated; see pipeline/tiles.ts).
 import * as Cesium from 'cesium';
-import * as turf from '@turf/turf';
 import type { Project, Polygon } from '../shared/schema.ts';
-import { AREAS } from '../shared/areas.ts';
 
 export interface Basemap {
   /** Height that "grade" sits at on this base map. */
@@ -53,40 +51,16 @@ export async function googleBasemap(viewer: Cesium.Viewer, key: string): Promise
   };
 }
 
-// Footprints for every area, downloaded by `npm run data:buildings` (see pipeline/buildings.ts).
+// The buildings on project sites, by project id, written by pipeline/tiles.ts.
 interface Footprint {
   height: number; // metres
   ring: [number, number][]; // [lon, lat]
 }
 
-async function loadArea(area: string): Promise<Footprint[]> {
-  const response = await fetch(`/buildings-${area}.json`);
-  if (!response.ok) throw new Error(`buildings-${area}.json is missing. Run "npm run data:buildings".`);
-  const data: { scale: number; heights: number[]; rings: number[][] } = await response.json();
-  return data.rings.map((deltas, i) => {
-    const ring: [number, number][] = [];
-    let x = 0;
-    let y = 0;
-    for (let j = 0; j < deltas.length; j += 2) {
-      x += deltas[j];
-      y += deltas[j + 1];
-      ring.push([x / data.scale, y / data.scale]);
-    }
-    return { height: data.heights[i] * 0.3048, ring };
-  });
-}
-
-async function loadBuildings(): Promise<Footprint[]> {
-  return (await Promise.all(Object.keys(AREAS).map(loadArea))).flat();
-}
-
-const CHUNK = 6000;
-
-function extrude(features: Footprint[]): Cesium.Primitive[] {
+function extrude(features: Footprint[]): Cesium.Primitive {
   const color = Cesium.ColorGeometryInstanceAttribute.fromColor(Cesium.Color.fromCssColorString('#c9ced4'));
-  const primitives: Cesium.Primitive[] = [];
-  for (let start = 0; start < features.length; start += CHUNK) {
-    const instances = features.slice(start, start + CHUNK).map(
+  return new Cesium.Primitive({
+    geometryInstances: features.map(
       (f) =>
         new Cesium.GeometryInstance({
           geometry: new Cesium.PolygonGeometry({
@@ -99,68 +73,46 @@ function extrude(features: Footprint[]): Cesium.Primitive[] {
           }),
           attributes: { color },
         }),
-    );
-    primitives.push(
-      new Cesium.Primitive({
-        geometryInstances: instances,
-        appearance: new Cesium.PerInstanceColorAppearance({ translucent: false, closed: true }),
-      }),
-    );
-  }
-  return primitives;
+    ),
+    appearance: new Cesium.PerInstanceColorAppearance({ translucent: false, closed: true }),
+  });
 }
 
-export async function fallbackBasemap(
-  viewer: Cesium.Viewer,
-  projects: Project[],
-  onError: (message: string) => void,
-): Promise<Basemap> {
-  let buildings: Footprint[] = [];
-  try {
-    buildings = await loadBuildings();
-  } catch (error) {
-    console.error(error);
-    onError('Existing buildings could not be loaded. Run "npm run data:buildings".');
-  }
+/** Returns at once; the existing buildings stream in afterwards, so they never hold up the projects. */
+export function fallbackBasemap(viewer: Cesium.Viewer, onError: (message: string) => void): Basemap {
+  // Multisampling halves the frame rate on integrated graphics once tiles are drawn; FXAA smooths edges for far less.
+  viewer.scene.msaaSamples = 1;
+  viewer.scene.postProcessStages.fxaa.enabled = true;
 
-  // Cheap bounding-box test first; the exact polygon test only runs for buildings near a site.
-  const sites = projects.map((p) => ({
-    project: p,
-    boxes: p.demolition.map((d) => ({ d, box: turf.bbox(d) })),
-  }));
-  const onSite = new Map<string, Footprint[]>(projects.map((p) => [p.id, []]));
-  const rest: Footprint[] = [];
-  for (const building of buildings) {
-    let lon = 0;
-    let lat = 0;
-    for (const [x, y] of building.ring) {
-      lon += x;
-      lat += y;
+  let cleared = new Set<string>();
+  const sitePrimitives = new Map<string, Cesium.Primitive>();
+  const update = () => {
+    for (const [id, primitive] of sitePrimitives) primitive.show = !cleared.has(id);
+  };
+
+  async function loadTiles() {
+    const tileset = await Cesium.Cesium3DTileset.fromUrl('/tiles/tileset.json', { maximumScreenSpaceError: 8 });
+    viewer.scene.primitives.add(tileset);
+  }
+  async function loadSites() {
+    const response = await fetch('/site-buildings.json');
+    if (!response.ok) throw new Error('site-buildings.json is missing.');
+    const sites: Record<string, Footprint[]> = await response.json();
+    for (const [id, features] of Object.entries(sites)) {
+      sitePrimitives.set(id, viewer.scene.primitives.add(extrude(features)));
     }
-    const center: [number, number] = [lon / building.ring.length, lat / building.ring.length];
-    const site = sites.find((s) =>
-      s.boxes.some(
-        ({ d, box }) =>
-          center[0] >= box[0] &&
-          center[0] <= box[2] &&
-          center[1] >= box[1] &&
-          center[1] <= box[3] &&
-          turf.booleanPointInPolygon(center, d),
-      ),
-    );
-    (site ? onSite.get(site.project.id)! : rest).push(building);
+    update();
   }
-  for (const primitive of extrude(rest)) viewer.scene.primitives.add(primitive);
-  const sitePrimitives = new Map<string, Cesium.Primitive[]>();
-  for (const [id, features] of onSite) {
-    if (features.length) sitePrimitives.set(id, extrude(features).map((p) => viewer.scene.primitives.add(p)));
-  }
+  Promise.all([loadTiles(), loadSites()]).catch((error) => {
+    console.error(error);
+    onError('Existing buildings could not be loaded. Run "npm run data".');
+  });
 
   return {
     groundFor: () => 0,
-    clear(cleared) {
-      const ids = new Set(cleared.map((p) => p.id));
-      for (const [id, primitives] of sitePrimitives) for (const p of primitives) p.show = !ids.has(id);
+    clear(projects) {
+      cleared = new Set(projects.map((p) => p.id));
+      update();
     },
   };
 }

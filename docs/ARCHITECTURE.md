@@ -72,11 +72,14 @@ There is no backend server. The deployed site is static files plus API calls fro
   /shared                zod schema
 /pipeline
   build.ts               validate + merge → public/projects.json (+ GLBs in Phase 3)
+  tiles.ts               building footprints → public/tiles, public/site-buildings.json
 /data
   /pdfs                  local staff reports (gitignored)
   /projects              reviewed source-of-truth JSON, one file per project
 /public
   projects.json          generated; what the viewer loads
+  /tiles                 generated 3D Tiles of existing buildings, for the fallback base map
+  site-buildings.json    generated; existing buildings on project sites, hidden and shown by the filters
   /models                generated GLBs (Phase 3)
   /images                licensed or credited thumbnails, if any
 ```
@@ -151,6 +154,7 @@ For Alexandria, scripts will find the cases and fetch the PDFs, and records are 
 - **Phases 1–2:** draw masses at runtime as Cesium extruded polygon primitives, read straight from `projects.json`. No model files and no build tooling for geometry. Batch them by status color for speed.
 - **Phase 3:** load GLBs with `Cesium.Model.fromGltfAsync` for projects that have them; otherwise fall back to the extrusions.
 - **Clipping:** in Future mode, put every visible project's `demolition` polygons into a `ClippingPolygonCollection` on the Google tileset. Toggling to Today clears it. If performance drops, limit clipping to projects near the camera.
+- **Existing buildings (fallback base map):** about 400,000 across the three areas, far too many to extrude in the browser, so `pipeline/tiles.ts` prebuilds them as 3D Tiles: ~1 km cells, each with three detail levels (large, medium, small buildings). Projects never wait for them. Multisampling is off on this map (FXAA instead) because it halved the frame rate on integrated graphics.
 - **Shadows and lighting (later):** Cesium `shadows` plus `JulianDate` time of day, to show how much sun streets lose.
 
 ## 9. Cost and quota controls

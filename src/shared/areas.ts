@@ -20,6 +20,16 @@ export const AREAS: Record<Jurisdiction, Area> = {
     home: { lon: -77.07, lat: 38.81, range: 9000 },
     buildingsCredit: 'City of Alexandria GIS',
   },
+  'fairfax-city': {
+    label: 'Fairfax City',
+    home: { lon: -77.3, lat: 38.852, range: 7000 },
+    buildingsCredit: 'City of Fairfax GIS',
+  },
+  'falls-church': {
+    label: 'Falls Church',
+    home: { lon: -77.175, lat: 38.886, range: 5000 },
+    buildingsCredit: 'City of Falls Church GIS',
+  },
   dc: {
     label: 'Washington, DC',
     home: { lon: -77.015, lat: 38.9, range: 12000 },

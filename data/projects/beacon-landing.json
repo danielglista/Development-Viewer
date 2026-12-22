@@ -1,0 +1,166 @@
+{
+  "jurisdiction": "fairfax-city",
+  "draft": true,
+  "id": "beacon-landing",
+  "name": "Beacon Landing",
+  "caseNumbers": [],
+  "address": "9640 Fairfax Blvd",
+  "neighborhood": "Fairfax Boulevard",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-12-13",
+      "note": "City Council approval of the special use permit"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-10",
+      "note": "Construction began; topped out June 2026"
+    }
+  ],
+  "dates": {
+    "approved": "2022-12-13",
+    "constructionStart": "2025-10"
+  },
+  "program": {
+    "residentialUnits": 54,
+    "officeSqFt": 1400
+  },
+  "heightFt": 54,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Ground floor: parking, lobby and office",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.277773,
+              38.864961
+            ],
+            [
+              -77.277511,
+              38.86499
+            ],
+            [
+              -77.277439,
+              38.8646
+            ],
+            [
+              -77.277703,
+              38.864571
+            ],
+            [
+              -77.277773,
+              38.864961
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 3.58,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Apartment floors",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.277775,
+              38.864961
+            ],
+            [
+              -77.277565,
+              38.864984
+            ],
+            [
+              -77.277492,
+              38.864594
+            ],
+            [
+              -77.277703,
+              38.864571
+            ],
+            [
+              -77.277775,
+              38.864961
+            ]
+          ]
+        ]
+      },
+      "baseM": 3.58,
+      "topM": 16.46,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.27785,
+            38.864953
+          ],
+          [
+            -77.277512,
+            38.864992
+          ],
+          [
+            -77.277429,
+            38.864544
+          ],
+          [
+            -77.277772,
+            38.864506
+          ],
+          [
+            -77.27785,
+            38.864953
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "City of Fairfax project page: Lamb Center/Wesley Housing",
+      "url": "https://www.fairfaxva.gov/Property-Business/Development/Projects/Lamb-Center-Wesley-Housing",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "rendering",
+      "title": "Special Use Permit plan, November 2022 (site plan and sections)",
+      "url": "https://www.fairfaxva.gov/files/assets/city/v/1/development/documents/projects/november-9-2022-special-use-permit-plan.pdf",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "kind": "news",
+      "title": "Fairfax Connection: Beacon Landing topping off, June 2026",
+      "url": "https://www.fairfaxconnection.com/news/2026/jun/17/beacon-landing-a-real-home-for-unhoused-disabled-people-through-the-lamb-center/",
+      "retrieved": "2026-12-21"
+    }
+  ],
+  "credits": {
+    "developer": "The Lamb Center and Wesley Housing"
+  },
+  "notes": "Unreviewed draft. Permanent supportive housing. 54 ft is from average grade to the roof on the 2022 section. No report of opening was found as of December 21, 2026.",
+  "batch": 8,
+  "extraction": {
+    "model": "Claude Sonnet 5.6 (claude-sonnet-5-6), drafted from City of Fairfax project pages, submitted plans and news reports",
+    "extractedAt": "2026-12-21",
+    "lowConfidenceFields": [
+      "groundElevationM",
+      "masses.footprint"
+    ]
+  },
+  "groundElevationM": 64.9
+}
