@@ -1,11 +1,11 @@
-// Existing buildings for Bethesda and Silver Spring. The county's footprints have no heights, so each one gets a height
+// Existing buildings for the lower county (Bethesda to Silver Spring, north to Twinbrook and Wheaton). The county's footprints have no heights, so each one gets a height
 // from OpenStreetMap (data/montgomery-heights.json) where one falls inside it, or else a typical height for its use.
 // Tall OpenStreetMap buildings that the county layer lacks (newer than its mapping) are added with their own outlines.
 import { readFileSync } from 'node:fs';
 import * as turf from '@turf/turf';
 
 const LAYER = 'https://mcmaps.org/server11/rest/services/Overlays/Building_Landuse/MapServer/0/query';
-const BOX = '-77.14,38.93,-76.98,39.03';
+const BOX = '-77.16,38.93,-76.96,39.07';
 const TYPICAL_FT: Record<string, number> = {
   'Single Family Detached': 24, 'Single Family Attached': 30, 'Multi-Family': 45, Retail: 22, Office: 40,
   Industrial: 22, Institutional: 30, 'Parking and Transportation': 30, Shed: 10,

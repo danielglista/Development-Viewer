@@ -1,0 +1,411 @@
+{
+  "id": "bond-bread-2112-georgia-ave-nw",
+  "jurisdiction": "dc",
+  "batch": 30,
+  "draft": true,
+  "name": "Bond Bread and WRECO",
+  "caseNumbers": [
+    "HPA 22-444"
+  ],
+  "address": "2112-2146 Georgia Ave NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-09-29",
+      "note": "Historic Preservation Review Board approved the concept design. No building permit found (checked 2026-12-22)"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 469,
+    "hotelRooms": 180,
+    "retailSqFt": 50100
+  },
+  "heightFt": 100,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Bond Bread factory, retained",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022031,
+              38.91854
+            ],
+            [
+              -77.022032,
+              38.918987
+            ],
+            [
+              -77.022863,
+              38.918987
+            ],
+            [
+              -77.022862,
+              38.918539
+            ],
+            [
+              -77.022031,
+              38.91854
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "WRECO garage, retained",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022862,
+              38.918539
+            ],
+            [
+              -77.022859,
+              38.917878
+            ],
+            [
+              -77.022028,
+              38.91788
+            ],
+            [
+              -77.022031,
+              38.91854
+            ],
+            [
+              -77.022862,
+              38.918539
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 8,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Bond Bread addition, 8th Street bar",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022847,
+              38.918557
+            ],
+            [
+              -77.02263,
+              38.918557
+            ],
+            [
+              -77.02263,
+              38.918969
+            ],
+            [
+              -77.022847,
+              38.918969
+            ],
+            [
+              -77.022847,
+              38.918557
+            ]
+          ]
+        ]
+      },
+      "baseM": 14,
+      "topM": 30.48,
+      "use": "hotel",
+      "roof": "flat"
+    },
+    {
+      "name": "Bond Bread addition, stem",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02263,
+              38.9187
+            ],
+            [
+              -77.02228,
+              38.9187
+            ],
+            [
+              -77.02228,
+              38.918853
+            ],
+            [
+              -77.02263,
+              38.918853
+            ],
+            [
+              -77.02263,
+              38.9187
+            ]
+          ]
+        ]
+      },
+      "baseM": 14,
+      "topM": 30.48,
+      "use": "hotel",
+      "roof": "flat"
+    },
+    {
+      "name": "WRECO addition, 8th Street bar",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02282,
+              38.917912
+            ],
+            [
+              -77.022612,
+              38.917912
+            ],
+            [
+              -77.022612,
+              38.918506
+            ],
+            [
+              -77.02282,
+              38.918506
+            ],
+            [
+              -77.02282,
+              38.917912
+            ]
+          ]
+        ]
+      },
+      "baseM": 8,
+      "topM": 30.48,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "WRECO addition, Georgia Avenue bar",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022295,
+              38.917913
+            ],
+            [
+              -77.022078,
+              38.917913
+            ],
+            [
+              -77.022078,
+              38.918507
+            ],
+            [
+              -77.022295,
+              38.918507
+            ],
+            [
+              -77.022295,
+              38.917913
+            ]
+          ]
+        ]
+      },
+      "baseM": 8,
+      "topM": 30.48,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "WRECO addition, connector",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.022612,
+              38.918143
+            ],
+            [
+              -77.022295,
+              38.918143
+            ],
+            [
+              -77.022295,
+              38.918275
+            ],
+            [
+              -77.022612,
+              38.918275
+            ],
+            [
+              -77.022612,
+              38.918143
+            ]
+          ]
+        ]
+      },
+      "baseM": 8,
+      "topM": 30.48,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.02203,
+            38.918531
+          ],
+          [
+            -77.022022,
+            38.918534
+          ],
+          [
+            -77.022019,
+            38.91854
+          ],
+          [
+            -77.022021,
+            38.918987
+          ],
+          [
+            -77.022026,
+            38.918995
+          ],
+          [
+            -77.022863,
+            38.918996
+          ],
+          [
+            -77.022874,
+            38.918991
+          ],
+          [
+            -77.022873,
+            38.918539
+          ],
+          [
+            -77.022868,
+            38.918531
+          ],
+          [
+            -77.02203,
+            38.918531
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.022862,
+            38.918548
+          ],
+          [
+            -77.02287,
+            38.918545
+          ],
+          [
+            -77.022873,
+            38.918539
+          ],
+          [
+            -77.022871,
+            38.917878
+          ],
+          [
+            -77.022868,
+            38.917872
+          ],
+          [
+            -77.022859,
+            38.917869
+          ],
+          [
+            -77.022028,
+            38.917871
+          ],
+          [
+            -77.022019,
+            38.917875
+          ],
+          [
+            -77.022019,
+            38.91854
+          ],
+          [
+            -77.022022,
+            38.918547
+          ],
+          [
+            -77.022031,
+            38.918549
+          ],
+          [
+            -77.022862,
+            38.918548
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "HPRB staff report HPA 22-444: Bond Bread and WRECO concept review",
+      "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/Historic%20Landmark%20WRECOBond%20Bread%202112%2021146%20Georgia%20Avenue%20NW%20HPA%2022-444.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Menkiti Group: Bond Bread project approved by the Historic Preservation Review Board",
+      "url": "https://www.menkitigroup.com/post/bond-bread-project-received-approval-by-historic-preservation-review-board",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: Bond Bread Redevelopment",
+      "url": "https://dc.urbanturf.com/pipeline/1005/Bond_Bread_Redevelopment",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "The Menkiti Group, Fivesquares Development and EDENS (ground lease from Howard University)",
+    "architect": "STUDIOS Architecture"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "stories",
+      "masses.footprint",
+      "masses.topM",
+      "masses.use",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Only the concept design was approved (historic review, 2022); no permit. The addition shapes follow the staff report's written description (an H over the garage, a T over the factory), not drawings. Nine-story height, taken as 100 ft, and the retained buildings' heights are estimates. The open courtyard inside the garage is drawn solid. Which tower holds the hotel is assumed.",
+  "groundElevationM": -2.2
+}

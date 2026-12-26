@@ -159,7 +159,7 @@
   "batch": 12,
   "draft": true,
   "id": "eastgate-annandale",
-  "name": "East Gate apartments",
+  "name": "East Gate",
   "caseNumbers": [
    "RGP-2025-00006"
   ],
@@ -500,7 +500,7 @@
   "batch": 12,
   "draft": true,
   "id": "cavalier-club-addition",
-  "name": "Cavalier Club, new apartment building",
+  "name": "Cavalier Club",
   "caseNumbers": [
    "RZ-2024-MA-00013",
    "FDP-2024-MA-00013"
@@ -615,7 +615,7 @@
   "batch": 12,
   "draft": true,
   "id": "1950-old-gallows-road",
-  "name": "1950 Old Gallows Road apartments",
+  "name": "1950 Old Gallows Road",
   "caseNumbers": [
    "RZ-2025-PR-00014",
    "FDP-2025-PR-00014"

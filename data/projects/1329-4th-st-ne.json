@@ -5,7 +5,7 @@
     "approved": "2024-01-11"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -19,7 +19,7 @@
   "sourceIds": [
     "22-35"
   ],
-  "name": "1329-1345 4th St NE (Union Market, two buildings)",
+  "name": "1329-1345 4th St NE",
   "caseNumbers": [
     "ZC 22-35",
     "ZC 22-35A",
@@ -55,80 +55,240 @@
   ],
   "masses": [
     {
-      "name": "West building, 130 ft",
-      "footprint": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              -76.998233,
-              38.910112
-            ],
-            [
-              -76.99795,
-              38.909992
-            ],
-            [
-              -76.997791,
-              38.91022
-            ],
-            [
-              -76.997791,
-              38.910362
-            ],
-            [
-              -76.997998,
-              38.91045
-            ],
-            [
-              -76.998233,
-              38.910112
-            ]
-          ]
-        ]
-      },
+      "name": "West building (4th Street), 130 ft",
       "baseM": 0,
       "topM": 39.62,
       "use": "mixed",
-      "roof": "mechanical_penthouse"
-    },
-    {
-      "name": "East building, 90 ft",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.997693,
-              38.909883
+              -76.997972,
+              38.910432
             ],
             [
-              -76.997487,
-              38.909795
+              -76.997848,
+              38.91039
             ],
             [
-              -76.997251,
-              38.910134
+              -76.997865,
+              38.910368
             ],
             [
-              -76.997637,
-              38.910298
+              -76.99773,
+              38.910309
             ],
             [
-              -76.997693,
-              38.910218
+              -76.997853,
+              38.91014
             ],
             [
-              -76.997693,
-              38.909883
+              -76.997897,
+              38.91016
+            ],
+            [
+              -76.998133,
+              38.909836
+            ],
+            [
+              -76.998089,
+              38.909817
+            ],
+            [
+              -76.998212,
+              38.909648
+            ],
+            [
+              -76.998347,
+              38.909708
+            ],
+            [
+              -76.998366,
+              38.909682
+            ],
+            [
+              -76.998496,
+              38.909739
+            ],
+            [
+              -76.99832,
+              38.90998
+            ],
+            [
+              -76.998223,
+              38.910079
+            ],
+            [
+              -76.998188,
+              38.910152
+            ],
+            [
+              -76.998136,
+              38.910254
+            ],
+            [
+              -76.997972,
+              38.910432
             ]
           ]
         ]
-      },
+      }
+    },
+    {
+      "name": "East building (5th Street), 90 ft",
       "baseM": 0,
       "topM": 27.43,
       "use": "mixed",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997599,
+              38.910286
+            ],
+            [
+              -76.997367,
+              38.910184
+            ],
+            [
+              -76.997379,
+              38.910168
+            ],
+            [
+              -76.997244,
+              38.910127
+            ],
+            [
+              -76.997367,
+              38.909958
+            ],
+            [
+              -76.99749,
+              38.910013
+            ],
+            [
+              -76.997605,
+              38.909856
+            ],
+            [
+              -76.997838,
+              38.909959
+            ],
+            [
+              -76.997599,
+              38.910286
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "West building penthouse, 20 ft",
+      "baseM": 39.62,
+      "topM": 45.72,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997969,
+              38.910371
+            ],
+            [
+              -76.997798,
+              38.910296
+            ],
+            [
+              -76.998205,
+              38.909738
+            ],
+            [
+              -76.998383,
+              38.909817
+            ],
+            [
+              -76.998288,
+              38.909948
+            ],
+            [
+              -76.998183,
+              38.910055
+            ],
+            [
+              -76.998158,
+              38.910126
+            ],
+            [
+              -76.99809,
+              38.910236
+            ],
+            [
+              -76.998004,
+              38.910323
+            ],
+            [
+              -76.997969,
+              38.910371
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East building penthouse (height estimated)",
+      "baseM": 27.43,
+      "topM": 32.6,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.997609,
+              38.910245
+            ],
+            [
+              -76.997504,
+              38.910199
+            ],
+            [
+              -76.997525,
+              38.91017
+            ],
+            [
+              -76.997332,
+              38.910085
+            ],
+            [
+              -76.997399,
+              38.909992
+            ],
+            [
+              -76.997574,
+              38.910069
+            ],
+            [
+              -76.997657,
+              38.909956
+            ],
+            [
+              -76.997781,
+              38.91001
+            ],
+            [
+              -76.997609,
+              38.910245
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -137,44 +297,24 @@
       "coordinates": [
         [
           [
-            -76.998243,
-            38.910116
+            -76.997993,
+            38.910461
           ],
           [
-            -76.998244,
-            38.910109
+            -76.99771,
+            38.910336
           ],
           [
-            -76.998239,
-            38.910104
+            -76.998231,
+            38.909621
           ],
           [
-            -76.997956,
-            38.909984
+            -76.998515,
+            38.909746
           ],
           [
-            -76.997943,
-            38.909985
-          ],
-          [
-            -76.99778,
-            38.910217
-          ],
-          [
-            -76.997781,
-            38.910365
-          ],
-          [
-            -76.997992,
-            38.910457
-          ],
-          [
-            -76.998005,
-            38.910457
-          ],
-          [
-            -76.998243,
-            38.910116
+            -76.997993,
+            38.910461
           ]
         ]
       ]
@@ -184,44 +324,24 @@
       "coordinates": [
         [
           [
-            -76.997704,
-            38.909883
+            -76.997631,
+            38.910301
           ],
           [
-            -76.997698,
-            38.909875
+            -76.997242,
+            38.910129
           ],
           [
-            -76.997493,
-            38.909787
+            -76.99749,
+            38.909789
           ],
           [
-            -76.99748,
-            38.909788
-          ],
-          [
-            -76.997241,
-            38.91013
-          ],
-          [
-            -76.997241,
-            38.910138
+            -76.997879,
+            38.909961
           ],
           [
             -76.997631,
-            38.910306
-          ],
-          [
-            -76.997644,
-            38.910305
-          ],
-          [
-            -76.997704,
-            38.910219
-          ],
-          [
-            -76.997704,
-            38.909883
+            38.910301
           ]
         ]
       ]
@@ -241,7 +361,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. The order allows about 375 units without the lodging use. Stories are from the Office of Planning setdown report. Footprints are the two parcels of the PUD outline; setbacks are not shown.",
+  "notes": "Unreviewed draft. The order allows about 375 units without the lodging use. Stories are from the Office of Planning setdown report. Shape traced from the final plans (ZC 22-35, Exhibit 40A): a long 130 ft building with a folded 4th Street front and a 90 ft building on 5th Street. The east penthouse is approximate.",
   "batch": 3,
   "groundElevationM": 1.5
 }

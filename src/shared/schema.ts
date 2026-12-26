@@ -1,6 +1,6 @@
 import { z } from 'zod';
 
-const lonLat = z.tuple([z.number().min(-77.55).max(-76.9), z.number().min(38.6).max(39.07)]);
+const lonLat = z.tuple([z.number().min(-77.55).max(-76.65), z.number().min(38.5).max(39.15)]);
 
 export const Polygon = z.object({
   type: z.literal('Polygon'),
@@ -10,7 +10,7 @@ export const Polygon = z.object({
 /** `expired`: the approval lapsed or was discontinued, so nothing is expected to be built as shown. */
 export const Status = z.enum(['proposed', 'approved', 'under_construction', 'complete', 'expired']);
 
-export const Jurisdiction = z.enum(['arlington', 'alexandria', 'dc', 'fairfax-city', 'falls-church', 'fairfax-county', 'montgomery']);
+export const Jurisdiction = z.enum(['arlington', 'alexandria', 'dc', 'fairfax-city', 'falls-church', 'fairfax-county', 'montgomery', 'prince-georges']);
 
 /** `conversion`: an existing building is reused (adaptive reuse); its masses start from the existing outlines, at the existing height or, where the project adds floors (e.g. 2051 Jamieson Ave), the new height. */
 export const Kind = z.enum(['new', 'conversion']);
@@ -40,7 +40,7 @@ export const Project = z.object({
   sourceIds: z.array(z.string()).optional(),
   /** Fields the owner has set by hand; automated updates must not change them. */
   ownerSet: z.array(z.string()).optional(),
-  /** Which batch of projects added this one, counting up across all areas (1 is the first tagged batch). The viewer's "Latest batch only" filter shows the highest number. Untagged projects were added before batches were numbered. */
+  /** Which batch of projects added this one, counting up across all areas (1 is the first tagged batch).. Untagged projects were added before batches were numbered. */
   batch: z.number().int().positive().optional(),
   /** Written by the automated process and not reviewed yet; the viewer labels it. */
   draft: z.boolean().optional(),

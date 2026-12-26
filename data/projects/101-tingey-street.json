@@ -1,0 +1,264 @@
+{
+  "id": "101-tingey-street",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "101 Tingey Street SE",
+  "caseNumbers": [
+    "ZC 03-05A"
+  ],
+  "address": "101 Tingey St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-07-25",
+      "note": "ZC 03-05A PUD modification approved (effective 2025-03-07). No construction permit found"
+    }
+  ],
+  "dates": {
+    "approved": "2024-07-25"
+  },
+  "program": {
+    "residentialUnits": 127,
+    "retailSqFt": 2653
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Ground floors",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.003485,
+              38.875276
+            ],
+            [
+              -77.00323,
+              38.875276
+            ],
+            [
+              -77.00323,
+              38.875304
+            ],
+            [
+              -77.00307,
+              38.875304
+            ],
+            [
+              -77.00307,
+              38.875011
+            ],
+            [
+              -77.003392,
+              38.875011
+            ],
+            [
+              -77.003485,
+              38.875276
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 7.92,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Apartment floors 3-12",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00349,
+              38.875276
+            ],
+            [
+              -77.003037,
+              38.875276
+            ],
+            [
+              -77.003037,
+              38.875081
+            ],
+            [
+              -77.003106,
+              38.875081
+            ],
+            [
+              -77.003106,
+              38.875106
+            ],
+            [
+              -77.003176,
+              38.875106
+            ],
+            [
+              -77.003176,
+              38.875011
+            ],
+            [
+              -77.003377,
+              38.875011
+            ],
+            [
+              -77.003377,
+              38.875002
+            ],
+            [
+              -77.003413,
+              38.875002
+            ],
+            [
+              -77.003444,
+              38.875094
+            ],
+            [
+              -77.003468,
+              38.875159
+            ],
+            [
+              -77.003465,
+              38.875168
+            ],
+            [
+              -77.003487,
+              38.875206
+            ],
+            [
+              -77.0035,
+              38.875244
+            ],
+            [
+              -77.003488,
+              38.875247
+            ],
+            [
+              -77.00349,
+              38.875276
+            ]
+          ]
+        ]
+      },
+      "baseM": 7.92,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.003413,
+              38.875244
+            ],
+            [
+              -77.003107,
+              38.875244
+            ],
+            [
+              -77.003107,
+              38.875126
+            ],
+            [
+              -77.003204,
+              38.875126
+            ],
+            [
+              -77.003204,
+              38.875044
+            ],
+            [
+              -77.003368,
+              38.875044
+            ],
+            [
+              -77.003413,
+              38.875244
+            ]
+          ]
+        ]
+      },
+      "baseM": 39.62,
+      "topM": 43.3,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.003485,
+            38.875276
+          ],
+          [
+            -77.00323,
+            38.875276
+          ],
+          [
+            -77.00323,
+            38.875304
+          ],
+          [
+            -77.00307,
+            38.875304
+          ],
+          [
+            -77.00307,
+            38.875011
+          ],
+          [
+            -77.003392,
+            38.875011
+          ],
+          [
+            -77.003485,
+            38.875276
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 03-05A: order and updated architectural plans (Exhibits 28A and 38)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=03-05A",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 101 Tingey Street (listed as under construction)",
+      "url": "https://dc.urbanturf.com/pipeline/1247/101_Tingey_Street",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "NRP Group and Marshall Heights Community Development Organization",
+    "architect": "Michael Graves Architecture"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. UrbanTurf lists this as under construction, but no construction permit was found and temporary event tents were permitted at this address as late as October 2026. Shape is traced from the approved floor plans; the penthouse outline is approximate.",
+  "groundElevationM": -27.8
+}

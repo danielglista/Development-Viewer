@@ -1,0 +1,314 @@
+{
+  "id": "chevy-chase-civic-core",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "Chevy Chase Civic Core",
+  "caseNumbers": [
+    "B26-0801"
+  ],
+  "address": "5601 Connecticut Ave NW",
+  "neighborhood": "Chevy Chase",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-01-16",
+      "note": "Mayor selected Rift Valley Partners; surplus and disposition bill B26-0801 was before the Council in September 2026"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 177
+  },
+  "heightFt": 65,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Library, community center and apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.075631,
+              38.965708
+            ],
+            [
+              -77.075069,
+              38.965708
+            ],
+            [
+              -77.07482,
+              38.965295
+            ],
+            [
+              -77.07482,
+              38.965012
+            ],
+            [
+              -77.075398,
+              38.965012
+            ],
+            [
+              -77.075398,
+              38.965295
+            ],
+            [
+              -77.075527,
+              38.965441
+            ],
+            [
+              -77.075631,
+              38.965441
+            ],
+            [
+              -77.075631,
+              38.965708
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.81,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.075411,
+            38.965438
+          ],
+          [
+            -77.075305,
+            38.965438
+          ],
+          [
+            -77.075298,
+            38.965447
+          ],
+          [
+            -77.075298,
+            38.965501
+          ],
+          [
+            -77.075191,
+            38.965501
+          ],
+          [
+            -77.075181,
+            38.965505
+          ],
+          [
+            -77.075181,
+            38.965695
+          ],
+          [
+            -77.075191,
+            38.965699
+          ],
+          [
+            -77.075297,
+            38.9657
+          ],
+          [
+            -77.075299,
+            38.965712
+          ],
+          [
+            -77.075309,
+            38.965716
+          ],
+          [
+            -77.075642,
+            38.965716
+          ],
+          [
+            -77.075651,
+            38.965713
+          ],
+          [
+            -77.075654,
+            38.965707
+          ],
+          [
+            -77.075652,
+            38.965442
+          ],
+          [
+            -77.075643,
+            38.965438
+          ],
+          [
+            -77.075411,
+            38.965438
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.074816,
+            38.965137
+          ],
+          [
+            -77.074817,
+            38.965194
+          ],
+          [
+            -77.074826,
+            38.9652
+          ],
+          [
+            -77.074842,
+            38.9652
+          ],
+          [
+            -77.074843,
+            38.965287
+          ],
+          [
+            -77.07485,
+            38.965295
+          ],
+          [
+            -77.075124,
+            38.965295
+          ],
+          [
+            -77.075126,
+            38.965303
+          ],
+          [
+            -77.075132,
+            38.965307
+          ],
+          [
+            -77.075178,
+            38.965307
+          ],
+          [
+            -77.075188,
+            38.965303
+          ],
+          [
+            -77.07519,
+            38.965296
+          ],
+          [
+            -77.075396,
+            38.965295
+          ],
+          [
+            -77.075403,
+            38.965294
+          ],
+          [
+            -77.075408,
+            38.965288
+          ],
+          [
+            -77.075407,
+            38.965035
+          ],
+          [
+            -77.0754,
+            38.965027
+          ],
+          [
+            -77.075208,
+            38.965027
+          ],
+          [
+            -77.075207,
+            38.96501
+          ],
+          [
+            -77.075198,
+            38.965005
+          ],
+          [
+            -77.075114,
+            38.965004
+          ],
+          [
+            -77.075103,
+            38.965009
+          ],
+          [
+            -77.075102,
+            38.965026
+          ],
+          [
+            -77.074852,
+            38.965027
+          ],
+          [
+            -77.074845,
+            38.965031
+          ],
+          [
+            -77.074843,
+            38.965036
+          ],
+          [
+            -77.074843,
+            38.96512
+          ],
+          [
+            -77.074821,
+            38.965122
+          ],
+          [
+            -77.074816,
+            38.965127
+          ],
+          [
+            -77.074816,
+            38.965137
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "Mayor Bowser: proposal selected for the Chevy Chase civic site",
+      "url": "https://mayor.dc.gov/release/mayor-bowser-selects-proposal-deliver-new-community-center-library-and-housing-chevy-chase",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: DC picks team (with rendering)",
+      "url": "https://dc.urbanturf.com/articles/blog/dc_picks_team_to_redevelop_chevy_chase_library_and_community_center/24227",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Rift Valley Partners",
+    "architect": "Studios Architecture"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Five stories is read from a rendering; height and shape are estimates, placed over the existing library and community center. The advisory neighborhood commission opposed it in October 2026.",
+  "groundElevationM": 70.7
+}

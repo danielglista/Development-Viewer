@@ -5,7 +5,7 @@
     "expectedCompletion": "2028"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -21,7 +21,7 @@
   "sourceIds": [
     "B2605912"
   ],
-  "name": "2121 Virginia Ave NW (former Pan American Health Organization office, Foggy Bottom)",
+  "name": "2121 Virginia Ave NW",
   "caseNumbers": [
     "B2605912",
     "D2600067"
@@ -44,82 +44,410 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Apartment building on the kept underground garage (9 floors; penthouse to 108.5 ft not modeled; outline is a guess)",
+      "name": "Nine floors of apartments",
+      "baseM": 0,
+      "topM": 27.34,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.048211,
-              38.896677
+              -77.04865,
+              38.896623
             ],
             [
-              -77.048231,
-              38.896655
+              -77.048638,
+              38.896616
             ],
             [
-              -77.048253,
-              38.896648
+              -77.048631,
+              38.896623
             ],
             [
-              -77.04827,
-              38.896653
+              -77.048596,
+              38.89662
             ],
             [
-              -77.048303,
-              38.89667
+              -77.048531,
+              38.896623
             ],
             [
-              -77.048396,
-              38.89667
+              -77.048474,
+              38.89662
             ],
             [
-              -77.048452,
-              38.896607
+              -77.048425,
+              38.896675
             ],
             [
-              -77.048465,
-              38.896599
+              -77.048224,
+              38.896566
             ],
             [
-              -77.048647,
-              38.896597
+              -77.048242,
+              38.896546
             ],
             [
-              -77.048647,
-              38.896587
+              -77.048206,
+              38.896527
             ],
             [
-              -77.047886,
-              38.896173
+              -77.048165,
+              38.896573
             ],
             [
-              -77.047842,
-              38.896173
+              -77.048181,
+              38.896582
             ],
             [
-              -77.047842,
-              38.896664
+              -77.048132,
+              38.896636
             ],
             [
-              -77.048183,
-              38.896663
+              -77.048116,
+              38.896627
             ],
             [
-              -77.048201,
-              38.896667
+              -77.048111,
+              38.896632
             ],
             [
-              -77.048211,
-              38.896677
+              -77.048109,
+              38.896684
+            ],
+            [
+              -77.04803,
+              38.896685
+            ],
+            [
+              -77.047985,
+              38.896672
+            ],
+            [
+              -77.047947,
+              38.896674
+            ],
+            [
+              -77.047955,
+              38.896688
+            ],
+            [
+              -77.047812,
+              38.896684
+            ],
+            [
+              -77.047811,
+              38.896634
+            ],
+            [
+              -77.047832,
+              38.896634
+            ],
+            [
+              -77.047844,
+              38.89661
+            ],
+            [
+              -77.047836,
+              38.896606
+            ],
+            [
+              -77.047866,
+              38.896588
+            ],
+            [
+              -77.0479,
+              38.89655
+            ],
+            [
+              -77.047892,
+              38.896543
+            ],
+            [
+              -77.047994,
+              38.896431
+            ],
+            [
+              -77.04802,
+              38.896441
+            ],
+            [
+              -77.048029,
+              38.896431
+            ],
+            [
+              -77.047977,
+              38.896403
+            ],
+            [
+              -77.047959,
+              38.896422
+            ],
+            [
+              -77.047823,
+              38.896347
+            ],
+            [
+              -77.047815,
+              38.896272
+            ],
+            [
+              -77.047839,
+              38.896275
+            ],
+            [
+              -77.047828,
+              38.8962
+            ],
+            [
+              -77.047812,
+              38.89615
+            ],
+            [
+              -77.047856,
+              38.89615
+            ],
+            [
+              -77.047858,
+              38.896159
+            ],
+            [
+              -77.047909,
+              38.896159
+            ],
+            [
+              -77.047925,
+              38.896168
+            ],
+            [
+              -77.047935,
+              38.896157
+            ],
+            [
+              -77.047974,
+              38.896178
+            ],
+            [
+              -77.047966,
+              38.896188
+            ],
+            [
+              -77.048067,
+              38.896243
+            ],
+            [
+              -77.048076,
+              38.896233
+            ],
+            [
+              -77.048115,
+              38.896254
+            ],
+            [
+              -77.048106,
+              38.896264
+            ],
+            [
+              -77.048132,
+              38.896278
+            ],
+            [
+              -77.048141,
+              38.896268
+            ],
+            [
+              -77.04818,
+              38.89629
+            ],
+            [
+              -77.048172,
+              38.896299
+            ],
+            [
+              -77.048198,
+              38.896314
+            ],
+            [
+              -77.048206,
+              38.896304
+            ],
+            [
+              -77.048252,
+              38.896329
+            ],
+            [
+              -77.048243,
+              38.896338
+            ],
+            [
+              -77.048551,
+              38.896505
+            ],
+            [
+              -77.048559,
+              38.896496
+            ],
+            [
+              -77.048605,
+              38.896521
+            ],
+            [
+              -77.048596,
+              38.89653
+            ],
+            [
+              -77.04861,
+              38.896537
+            ],
+            [
+              -77.048618,
+              38.896528
+            ],
+            [
+              -77.048697,
+              38.89657
+            ],
+            [
+              -77.04865,
+              38.896623
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 27.43,
+      }
+    },
+    {
+      "name": "Penthouse floor (apartments and amenity, pool deck to the east)",
+      "baseM": 27.34,
+      "topM": 30.48,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.048595,
+              38.89657
+            ],
+            [
+              -77.04858,
+              38.896586
+            ],
+            [
+              -77.048524,
+              38.896598
+            ],
+            [
+              -77.04847,
+              38.896576
+            ],
+            [
+              -77.048418,
+              38.896633
+            ],
+            [
+              -77.048192,
+              38.89651
+            ],
+            [
+              -77.048093,
+              38.89662
+            ],
+            [
+              -77.048064,
+              38.896654
+            ],
+            [
+              -77.047999,
+              38.896657
+            ],
+            [
+              -77.047965,
+              38.896638
+            ],
+            [
+              -77.047951,
+              38.896653
+            ],
+            [
+              -77.047848,
+              38.896654
+            ],
+            [
+              -77.04782,
+              38.896639
+            ],
+            [
+              -77.047923,
+              38.896521
+            ],
+            [
+              -77.047917,
+              38.896516
+            ],
+            [
+              -77.047987,
+              38.896438
+            ],
+            [
+              -77.047867,
+              38.896373
+            ],
+            [
+              -77.04797,
+              38.896259
+            ],
+            [
+              -77.048107,
+              38.896333
+            ],
+            [
+              -77.048124,
+              38.896314
+            ],
+            [
+              -77.048595,
+              38.89657
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Roof mechanical screen (extent estimated)",
+      "baseM": 30.48,
+      "topM": 32.98,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.048041,
+              38.896645
+            ],
+            [
+              -77.047966,
+              38.896605
+            ],
+            [
+              -77.048089,
+              38.896467
+            ],
+            [
+              -77.048164,
+              38.896508
+            ],
+            [
+              -77.048041,
+              38.896645
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -251,6 +579,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft. Early press (Multihousing News 2025, UrbanTurf, still showing a conversion and 314 units) called this a conversion of the former 8-story Pan American Health Organization office building. The CFA submission and later reporting say the above-ground structure is being demolished (permit D2600067) and a new nine-floor residential building is built on the kept 2-level underground garage, so it is recorded as a new building. Height 90 ft plus an 18 ft 6 in penthouse, up to 299 units and 210,239 gsf are from the CFA submission; the permit says 209,735 sf. The footprint is the lot (29,792 sf) shrunk to about 2,150 m2 (GFA over 9 floors), not the plan outline. Reviewer: decide whether the viewer should call this a conversion.",
+  "notes": "Unreviewed draft. Early press (Multihousing News 2025, UrbanTurf, still showing a conversion and 314 units) called this a conversion of the former 8-story Pan American Health Organization office building. The CFA submission and later reporting say the above-ground structure is being demolished (permit D2600067) and a new nine-floor residential building is built on the kept 2-level underground garage, so it is recorded as a new building. Up to 299 units and 210,239 gsf are from the CFA submission; the permit says 209,735 sf. Shape traced from the typical floor and penthouse plans of the July 2026 CFA package, with heights from its east elevation (roof 100 ft above the measuring point, penthouse parapet 108 ft). Ground-floor differences and balconies are simplified.",
   "groundElevationM": -13
 }

@@ -1,0 +1,612 @@
+{
+  "id": "canopy-row-at-walter-reed",
+  "jurisdiction": "dc",
+  "batch": 35,
+  "draft": true,
+  "name": "Canopy Row at Walter Reed",
+  "sourceIds": [
+    "B2509032",
+    "B2605336",
+    "B2607684"
+  ],
+  "caseNumbers": [],
+  "address": "Fern St NW at Georgia Ave NW",
+  "neighborhood": "Walter Reed",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "under_construction",
+      "date": "2026-06-08",
+      "note": "Mayor's office groundbreaking announcement"
+    }
+  ],
+  "dates": {
+    "constructionStart": "2026-06-08",
+    "expectedCompletion": "2028"
+  },
+  "program": {
+    "residentialUnits": 141
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "East block, Fern Street townhomes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027765,
+              38.977797
+            ],
+            [
+              -77.026845,
+              38.977797
+            ],
+            [
+              -77.026845,
+              38.977907
+            ],
+            [
+              -77.027765,
+              38.977907
+            ],
+            [
+              -77.027765,
+              38.977797
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East block, 12th Street stacked homes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.027771,
+              38.977403
+            ],
+            [
+              -77.027555,
+              38.977403
+            ],
+            [
+              -77.027555,
+              38.977715
+            ],
+            [
+              -77.027771,
+              38.977715
+            ],
+            [
+              -77.027771,
+              38.977403
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East block, Georgia Avenue stacked homes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.026819,
+              38.977408
+            ],
+            [
+              -77.026627,
+              38.977408
+            ],
+            [
+              -77.026627,
+              38.97789
+            ],
+            [
+              -77.026819,
+              38.97789
+            ],
+            [
+              -77.026819,
+              38.977408
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East block, Elder Street stacked homes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02742,
+              38.977408
+            ],
+            [
+              -77.02694,
+              38.977408
+            ],
+            [
+              -77.02694,
+              38.977518
+            ],
+            [
+              -77.02742,
+              38.977518
+            ],
+            [
+              -77.02742,
+              38.977408
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "East block, inner stacked homes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02742,
+              38.977608
+            ],
+            [
+              -77.02694,
+              38.977608
+            ],
+            [
+              -77.02694,
+              38.977718
+            ],
+            [
+              -77.02742,
+              38.977718
+            ],
+            [
+              -77.02742,
+              38.977608
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Middle block, Fern Street townhomes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.029463,
+              38.977791
+            ],
+            [
+              -77.028043,
+              38.977791
+            ],
+            [
+              -77.028043,
+              38.977901
+            ],
+            [
+              -77.029463,
+              38.977901
+            ],
+            [
+              -77.029463,
+              38.977791
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Middle block, Elder Street stacked homes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.029463,
+              38.97741
+            ],
+            [
+              -77.028279,
+              38.97741
+            ],
+            [
+              -77.028279,
+              38.977518
+            ],
+            [
+              -77.029463,
+              38.977518
+            ],
+            [
+              -77.029463,
+              38.97741
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Middle block, 13th Street townhomes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.029486,
+              38.97755
+            ],
+            [
+              -77.029344,
+              38.97755
+            ],
+            [
+              -77.029344,
+              38.977738
+            ],
+            [
+              -77.029486,
+              38.977738
+            ],
+            [
+              -77.029486,
+              38.97755
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Middle block, 12th Street townhomes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.028186,
+              38.977412
+            ],
+            [
+              -77.028044,
+              38.977412
+            ],
+            [
+              -77.028044,
+              38.977712
+            ],
+            [
+              -77.028186,
+              38.977712
+            ],
+            [
+              -77.028186,
+              38.977412
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "West block, 13th Street townhomes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.030035,
+              38.977411
+            ],
+            [
+              -77.029877,
+              38.977411
+            ],
+            [
+              -77.029877,
+              38.977901
+            ],
+            [
+              -77.030035,
+              38.977901
+            ],
+            [
+              -77.030035,
+              38.977411
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "West block, Elder Street stacked homes",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.030525,
+              38.97741
+            ],
+            [
+              -77.030103,
+              38.97741
+            ],
+            [
+              -77.030103,
+              38.977518
+            ],
+            [
+              -77.030525,
+              38.977518
+            ],
+            [
+              -77.030525,
+              38.97741
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.027502,
+            38.977923
+          ],
+          [
+            -77.027741,
+            38.977923
+          ],
+          [
+            -77.027751,
+            38.977918
+          ],
+          [
+            -77.027751,
+            38.977397
+          ],
+          [
+            -77.027746,
+            38.97739
+          ],
+          [
+            -77.026635,
+            38.977388
+          ],
+          [
+            -77.026625,
+            38.977393
+          ],
+          [
+            -77.026568,
+            38.977914
+          ],
+          [
+            -77.026573,
+            38.977922
+          ],
+          [
+            -77.027502,
+            38.977923
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.02949,
+            38.977923
+          ],
+          [
+            -77.029526,
+            38.977923
+          ],
+          [
+            -77.029532,
+            38.97792
+          ],
+          [
+            -77.029536,
+            38.977914
+          ],
+          [
+            -77.029535,
+            38.977398
+          ],
+          [
+            -77.029528,
+            38.977389
+          ],
+          [
+            -77.028003,
+            38.977389
+          ],
+          [
+            -77.027995,
+            38.977391
+          ],
+          [
+            -77.027992,
+            38.977396
+          ],
+          [
+            -77.027993,
+            38.977914
+          ],
+          [
+            -77.028,
+            38.977923
+          ],
+          [
+            -77.02949,
+            38.977923
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.030299,
+            38.977923
+          ],
+          [
+            -77.03057,
+            38.977923
+          ],
+          [
+            -77.030581,
+            38.977917
+          ],
+          [
+            -77.030579,
+            38.97739
+          ],
+          [
+            -77.03057,
+            38.977386
+          ],
+          [
+            -77.029828,
+            38.977386
+          ],
+          [
+            -77.02982,
+            38.977389
+          ],
+          [
+            -77.029817,
+            38.977395
+          ],
+          [
+            -77.029819,
+            38.977919
+          ],
+          [
+            -77.029829,
+            38.977923
+          ],
+          [
+            -77.030299,
+            38.977923
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "Mayor Bowser breaks ground on Canopy Row at Walter Reed (2026-06-08)",
+      "url": "https://mayor.dc.gov/release/mayor-bowser-breaks-ground-canopy-row-walter-reed-continuing-transformation-campus-vibrant",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 47 townhomes and 96 condos back on the boards at Walter Reed (2025-04-22)",
+      "url": "https://dc.urbanturf.com/articles/blog/47_townhomes__96_condos_big_residential_plans_back_on_the_boards_at_walter_/23432",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2509032: new 4-story townhome, 7202 12th St NW",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2509032%27&outFields=*&f=html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2605336: new 4-story townhome, 7201 12th St NW",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2605336%27&outFields=*&f=html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2607684: new 4-story townhome, 1118 Fern St NW",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2607684%27&outFields=*&f=html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "credits": {
+    "developer": "Urban Atlantic, NV Homes and Triden Development Group",
+    "architect": "EHT Traceries (design revisions)"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-23",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. 141 homes: 47 townhomes and 94 stacked two-over-two homes. No site plan was read. Row positions follow permit address points (22 of the homes), the street grid and the written description; the rest are assumed, especially the west block. Height of 45 ft is an estimate for four stories.",
+  "groundElevationM": 60.1
+}

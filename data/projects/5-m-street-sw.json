@@ -1,0 +1,287 @@
+{
+  "id": "5-m-street-sw",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "5 M Street SW (Phase A)",
+  "caseNumbers": [
+    "ZC 20-14",
+    "ZC 20-14A"
+  ],
+  "address": "5 M St SW",
+  "neighborhood": "Capitol Riverfront",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-01-28",
+      "note": "ZC 20-14 design review approved (effective 2021-11-05). ZC 20-14A extended Phase A: building permit filing by 2025-11-05, construction start by 2026-11-05. No new-building, foundation or shoring permit found; the approval may have lapsed"
+    }
+  ],
+  "dates": {
+    "approved": "2021-01-28"
+  },
+  "program": {
+    "residentialUnits": 371
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Phase A, levels 1-11",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.01052,
+              38.876847
+            ],
+            [
+              -77.010131,
+              38.876847
+            ],
+            [
+              -77.010131,
+              38.876857
+            ],
+            [
+              -77.00966,
+              38.876857
+            ],
+            [
+              -77.00966,
+              38.87703
+            ],
+            [
+              -77.009384,
+              38.87703
+            ],
+            [
+              -77.009384,
+              38.876632
+            ],
+            [
+              -77.01052,
+              38.876632
+            ],
+            [
+              -77.01052,
+              38.876847
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.4,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Levels 12-13, set back",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010083,
+              38.876864
+            ],
+            [
+              -77.010042,
+              38.876864
+            ],
+            [
+              -77.010042,
+              38.87685
+            ],
+            [
+              -77.009645,
+              38.87685
+            ],
+            [
+              -77.009645,
+              38.87702
+            ],
+            [
+              -77.009466,
+              38.87702
+            ],
+            [
+              -77.009466,
+              38.876662
+            ],
+            [
+              -77.010083,
+              38.876662
+            ],
+            [
+              -77.010083,
+              38.876864
+            ]
+          ]
+        ]
+      },
+      "baseM": 33.4,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.010012,
+              38.876814
+            ],
+            [
+              -77.009608,
+              38.876814
+            ],
+            [
+              -77.009608,
+              38.876996
+            ],
+            [
+              -77.009514,
+              38.876996
+            ],
+            [
+              -77.009514,
+              38.876701
+            ],
+            [
+              -77.009985,
+              38.876701
+            ],
+            [
+              -77.009985,
+              38.876746
+            ],
+            [
+              -77.010012,
+              38.876746
+            ],
+            [
+              -77.010012,
+              38.876814
+            ]
+          ]
+        ]
+      },
+      "baseM": 39.62,
+      "topM": 44.2,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.009808,
+            38.877433
+          ],
+          [
+            -77.009812,
+            38.877439
+          ],
+          [
+            -77.00982,
+            38.877442
+          ],
+          [
+            -77.010502,
+            38.877442
+          ],
+          [
+            -77.010511,
+            38.877439
+          ],
+          [
+            -77.010532,
+            38.877423
+          ],
+          [
+            -77.010534,
+            38.876637
+          ],
+          [
+            -77.01053,
+            38.876631
+          ],
+          [
+            -77.010522,
+            38.876628
+          ],
+          [
+            -77.00939,
+            38.876628
+          ],
+          [
+            -77.009381,
+            38.876632
+          ],
+          [
+            -77.00938,
+            38.877039
+          ],
+          [
+            -77.00939,
+            38.877044
+          ],
+          [
+            -77.009808,
+            38.877044
+          ],
+          [
+            -77.009808,
+            38.877433
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-14: order and architectural plans (Exhibits 61A and 71)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-14",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-14A: two-year time extension order",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-14A",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: 5 M Street SW (371 units, listed as under construction)",
+      "url": "https://dc.urbanturf.com/pipeline/1191/5_M_Street",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "WC Smith (approval obtained by JBG Smith)",
+    "architect": "Gensler"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "program.residentialUnits",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. UrbanTurf lists this as under construction, but the spring 2025 aerial photo shows a parking lot and the permit feed (checked 2026-12-22) has no building permit. Shape is Phase A from the approved JBG Smith plans; WC Smith may have redesigned it. Phase B (north and west, about 615 units in both phases) is not drawn. 371 units is from UrbanTurf.",
+  "groundElevationM": -26.1
+}

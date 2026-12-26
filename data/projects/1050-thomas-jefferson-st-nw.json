@@ -5,7 +5,7 @@
     "approved": "2026-08-04"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data and press reports",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-19",
     "lowConfidenceFields": [
       "heightFt",
@@ -23,7 +23,7 @@
     "B2506014",
     "B2506013"
   ],
-  "name": "1000 and 1050 Thomas Jefferson St NW (Georgetown office-to-residential conversion, two buildings)",
+  "name": "1000 and 1050 Thomas Jefferson St NW",
   "caseNumbers": [
     "B2506014",
     "B2505444",
@@ -49,128 +49,298 @@
   "stories": 10,
   "masses": [
     {
-      "name": "1050 Thomas Jefferson building as converted (existing outline, height estimated)",
+      "name": "1050 Thomas Jefferson, lower floors (existing outline)",
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
               -77.060545,
-              38.903949
+              38.903958
             ],
             [
-              -77.06054,
-              38.903781
+              -77.060552,
+              38.903784
             ],
             [
-              -77.060608,
+              -77.06062,
               38.903703
             ],
             [
-              -77.060591,
-              38.903054
+              -77.060603,
+              38.903052
             ],
             [
-              -77.060223,
-              38.90305
+              -77.060219,
+              38.903042
             ],
             [
-              -77.060228,
+              -77.060216,
               38.903215
             ],
             [
-              -77.060239,
-              38.903222
-            ],
-            [
-              -77.06024,
-              38.90329
+              -77.060229,
+              38.903282
             ],
             [
               -77.060229,
-              38.903291
-            ],
-            [
-              -77.06024,
               38.90371
             ],
             [
-              -77.060251,
-              38.903709
+              -77.060239,
+              38.903773
             ],
             [
-              -77.060252,
-              38.903777
-            ],
-            [
-              -77.060242,
-              38.903785
-            ],
-            [
-              -77.060245,
-              38.903953
+              -77.060234,
+              38.903955
             ],
             [
               -77.060545,
-              38.903949
+              38.903958
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 30.5,
-      "use": "residential",
-      "roof": "mechanical_penthouse"
+      }
     },
     {
-      "name": "1000 Thomas Jefferson building as converted (existing outline, height estimated)",
+      "name": "1050 Thomas Jefferson, first setback",
+      "baseM": 21.34,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.060223,
+              -77.060538,
+              38.903852
+            ],
+            [
+              -77.060256,
+              38.903852
+            ],
+            [
+              -77.060256,
+              38.903071
+            ],
+            [
+              -77.06058,
+              38.903071
+            ],
+            [
+              -77.060596,
+              38.903691
+            ],
+            [
+              -77.060538,
+              38.90378
+            ],
+            [
+              -77.060538,
+              38.903852
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "1050 Thomas Jefferson, top floor (10 stories, height estimated)",
+      "baseM": 27.43,
+      "topM": 30.5,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.060527,
+              38.903726
+            ],
+            [
+              -77.060285,
+              38.903726
+            ],
+            [
+              -77.060285,
+              38.903098
+            ],
+            [
+              -77.06055,
+              38.903098
+            ],
+            [
+              -77.06055,
+              38.903691
+            ],
+            [
+              -77.060527,
+              38.903726
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "1050 penthouse (estimated)",
+      "baseM": 30.5,
+      "topM": 35,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.060492,
+              38.903493
+            ],
+            [
+              -77.060331,
+              38.903493
+            ],
+            [
+              -77.060331,
+              38.903205
+            ],
+            [
+              -77.060492,
+              38.903205
+            ],
+            [
+              -77.060492,
+              38.903493
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "1000 Thomas Jefferson, lower floors (existing outline)",
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.060211,
               38.903014
             ],
             [
-              -77.060223,
-              38.903019
-            ],
-            [
               -77.060767,
-              38.903027
+              38.903036
             ],
             [
-              -77.060769,
-              38.902971
+              -77.06078,
+              38.90298
             ],
             [
-              -77.060979,
-              38.902974
+              -77.060985,
+              38.902982
             ],
             [
-              -77.06102,
-              38.902945
+              -77.061031,
+              38.902947
             ],
             [
-              -77.061026,
-              38.902689
+              -77.061037,
+              38.902686
             ],
             [
-              -77.060232,
-              38.902677
+              -77.060224,
+              38.902669
             ],
             [
-              -77.060223,
+              -77.060211,
               38.903014
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 27.4,
+      }
+    },
+    {
+      "name": "1000 Thomas Jefferson, upper floors (9 stories, height estimated)",
+      "baseM": 21.34,
+      "topM": 27.43,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.06025,
+              38.90299
+            ],
+            [
+              -77.060746,
+              38.903003
+            ],
+            [
+              -77.060781,
+              38.902954
+            ],
+            [
+              -77.060994,
+              38.902945
+            ],
+            [
+              -77.061,
+              38.902711
+            ],
+            [
+              -77.060261,
+              38.902698
+            ],
+            [
+              -77.06025,
+              38.90299
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "1000 penthouse (estimated)",
+      "baseM": 27.43,
+      "topM": 31.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.060689,
+              38.902927
+            ],
+            [
+              -77.060435,
+              38.902927
+            ],
+            [
+              -77.060435,
+              38.902756
+            ],
+            [
+              -77.060689,
+              38.902756
+            ],
+            [
+              -77.060689,
+              38.902927
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -373,7 +543,7 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": "Unreviewed draft, no drawings read. A two-building conversion by Rockpoint, LCOR and Potomac Investment Properties, as UrbanTurf describes it: 1050 Thomas Jefferson (10 stories, 179 apartments, permit B2506014) and the building directly south, 1000 Thomas Jefferson (9 stories, 120 apartments, permit B2506013), about 299 apartments and 18,100 sf of retail in all, with the 282-space garage kept. The outlines are the city footprints at each permit's point (80689 and 64244); the city lidar shows the existing roofs at about 91 ft and 81 ft. The press gives 10 and 9 stories after the work, so 100 ft and 90 ft are used, both estimates. Facade and structural demolition permits are active at both addresses, so the status may move to under construction once confirmed.",
+  "notes": "Unreviewed draft. A two-building conversion by Rockpoint, LCOR and Potomac Investment Properties, as UrbanTurf describes it: 1050 Thomas Jefferson (10 stories, 179 apartments, permit B2506014) and the building directly south, 1000 Thomas Jefferson (9 stories, 120 apartments, permit B2506013), about 299 apartments and 18,100 sf of retail in all, with the 282-space garage kept. The lower floors are the city outlines of the existing buildings. The setbacks, the stepped north end and the penthouses are judged by eye from the 2024 rendering UrbanTurf published; no plans or elevations were read, so every upper dimension is an estimate.",
   "batch": 1,
   "structures": [
     {

@@ -1,0 +1,332 @@
+{
+  "id": "1737-king-street",
+  "jurisdiction": "alexandria",
+  "batch": 28,
+  "draft": true,
+  "sourceIds": [
+    "19660"
+  ],
+  "name": "1737 King Street",
+  "caseNumbers": [
+    "SUP2026-00052"
+  ],
+  "address": "1737 King St",
+  "neighborhood": "Old Town",
+  "kind": "conversion",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11-12",
+      "note": "Special use permit filed; Planning Commission hearing set for 2027-01-05"
+    }
+  ],
+  "dates": {
+    "filed": "2026-11-12"
+  },
+  "program": {
+    "residentialUnits": 136
+  },
+  "heightFt": 72,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Existing six-story building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.058707,
+              38.807064
+            ],
+            [
+              -77.058873,
+              38.807086
+            ],
+            [
+              -77.058899,
+              38.806965
+            ],
+            [
+              -77.058892,
+              38.806964
+            ],
+            [
+              -77.058922,
+              38.806825
+            ],
+            [
+              -77.058929,
+              38.806826
+            ],
+            [
+              -77.058955,
+              38.806701
+            ],
+            [
+              -77.058564,
+              38.80665
+            ],
+            [
+              -77.058563,
+              38.806655
+            ],
+            [
+              -77.058429,
+              38.806638
+            ],
+            [
+              -77.05843,
+              38.806633
+            ],
+            [
+              -77.058272,
+              38.806613
+            ],
+            [
+              -77.058271,
+              38.806619
+            ],
+            [
+              -77.058134,
+              38.806601
+            ],
+            [
+              -77.058077,
+              38.806867
+            ],
+            [
+              -77.058192,
+              38.806881
+            ],
+            [
+              -77.058183,
+              38.806923
+            ],
+            [
+              -77.058292,
+              38.806937
+            ],
+            [
+              -77.0583,
+              38.806901
+            ],
+            [
+              -77.058372,
+              38.80691
+            ],
+            [
+              -77.058373,
+              38.806905
+            ],
+            [
+              -77.058507,
+              38.806922
+            ],
+            [
+              -77.058482,
+              38.807039
+            ],
+            [
+              -77.058707,
+              38.807064
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.95,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.058932,
+            38.806835
+          ],
+          [
+            -77.05894,
+            38.806828
+          ],
+          [
+            -77.058967,
+            38.806702
+          ],
+          [
+            -77.058966,
+            38.806697
+          ],
+          [
+            -77.058959,
+            38.806692
+          ],
+          [
+            -77.058566,
+            38.806641
+          ],
+          [
+            -77.058554,
+            38.806645
+          ],
+          [
+            -77.058441,
+            38.806631
+          ],
+          [
+            -77.058432,
+            38.806624
+          ],
+          [
+            -77.058274,
+            38.806604
+          ],
+          [
+            -77.058262,
+            38.806608
+          ],
+          [
+            -77.058134,
+            38.806592
+          ],
+          [
+            -77.058125,
+            38.806595
+          ],
+          [
+            -77.058122,
+            38.806599
+          ],
+          [
+            -77.058066,
+            38.806867
+          ],
+          [
+            -77.05807,
+            38.806873
+          ],
+          [
+            -77.058076,
+            38.806875
+          ],
+          [
+            -77.058178,
+            38.806889
+          ],
+          [
+            -77.058171,
+            38.806924
+          ],
+          [
+            -77.058175,
+            38.80693
+          ],
+          [
+            -77.058181,
+            38.806932
+          ],
+          [
+            -77.058295,
+            38.806946
+          ],
+          [
+            -77.058303,
+            38.806941
+          ],
+          [
+            -77.058309,
+            38.806911
+          ],
+          [
+            -77.05837,
+            38.806919
+          ],
+          [
+            -77.058382,
+            38.806915
+          ],
+          [
+            -77.058494,
+            38.80693
+          ],
+          [
+            -77.058471,
+            38.807037
+          ],
+          [
+            -77.058473,
+            38.807044
+          ],
+          [
+            -77.058478,
+            38.807047
+          ],
+          [
+            -77.058874,
+            38.807095
+          ],
+          [
+            -77.05888,
+            38.807093
+          ],
+          [
+            -77.058885,
+            38.807088
+          ],
+          [
+            -77.05891,
+            38.806966
+          ],
+          [
+            -77.058905,
+            38.806957
+          ],
+          [
+            -77.058932,
+            38.806835
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "SUP2026-00052 application materials",
+      "url": "https://legistar.granicus.com/alexandria/attachments/d489549c-5aff-4de6-b5d6-a5c46301fc0a.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 1737 King Street pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/1408/1737_King_Street",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "City of Alexandria building layer",
+      "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxBuildingsWm/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "1737 King Street LLC",
+    "architect": "Lessard Design"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Apartments on floors two through six, ground-floor retail and the shared garage stay. The building footprint does not change. Height in feet is an estimate for six stories; an optional rooftop amenity is not drawn.",
+  "groundElevationM": -27.2
+}

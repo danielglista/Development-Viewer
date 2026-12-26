@@ -1,0 +1,352 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 32,
+  "draft": true,
+  "id": "addison-park-senior-residences",
+  "name": "Addison Park Senior Residences",
+  "caseNumbers": [
+    "DET-2023-011"
+  ],
+  "address": "6181 Old Central Avenue",
+  "neighborhood": "Capitol Heights",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-01-09",
+      "note": "Planning Board adopted its approval after the December 12 meeting"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-06-25",
+      "note": "Groundbreaking; completion expected late 2027"
+    }
+  ],
+  "dates": {
+    "filed": "2024-06-28",
+    "approved": "2025-01-09"
+  },
+  "program": {
+    "residentialUnits": 293
+  },
+  "heightFt": 47,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.903497,
+              38.885941
+            ],
+            [
+              -76.902535,
+              38.886072
+            ],
+            [
+              -76.902529,
+              38.886088
+            ],
+            [
+              -76.902338,
+              38.886092
+            ],
+            [
+              -76.902278,
+              38.88572
+            ],
+            [
+              -76.902514,
+              38.885689
+            ],
+            [
+              -76.902537,
+              38.885847
+            ],
+            [
+              -76.903224,
+              38.885798
+            ],
+            [
+              -76.903158,
+              38.885605
+            ],
+            [
+              -76.903386,
+              38.885568
+            ],
+            [
+              -76.903497,
+              38.885941
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.3,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.901146,
+              38.886285
+            ],
+            [
+              -76.900446,
+              38.886399
+            ],
+            [
+              -76.900307,
+              38.885867
+            ],
+            [
+              -76.900562,
+              38.885848
+            ],
+            [
+              -76.90061,
+              38.886179
+            ],
+            [
+              -76.900939,
+              38.886148
+            ],
+            [
+              -76.900855,
+              38.885819
+            ],
+            [
+              -76.901103,
+              38.885785
+            ],
+            [
+              -76.901146,
+              38.886285
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.903382,
+            38.885541
+          ],
+          [
+            -76.901099,
+            38.885758
+          ],
+          [
+            -76.901098,
+            38.885758
+          ],
+          [
+            -76.900302,
+            38.88584
+          ],
+          [
+            -76.900296,
+            38.885842
+          ],
+          [
+            -76.900289,
+            38.885844
+          ],
+          [
+            -76.900283,
+            38.885847
+          ],
+          [
+            -76.900279,
+            38.885851
+          ],
+          [
+            -76.900275,
+            38.885856
+          ],
+          [
+            -76.900273,
+            38.885861
+          ],
+          [
+            -76.900272,
+            38.885867
+          ],
+          [
+            -76.900273,
+            38.885872
+          ],
+          [
+            -76.900412,
+            38.886404
+          ],
+          [
+            -76.900414,
+            38.886409
+          ],
+          [
+            -76.900417,
+            38.886414
+          ],
+          [
+            -76.900421,
+            38.886418
+          ],
+          [
+            -76.900427,
+            38.886421
+          ],
+          [
+            -76.900433,
+            38.886424
+          ],
+          [
+            -76.900439,
+            38.886425
+          ],
+          [
+            -76.900446,
+            38.886426
+          ],
+          [
+            -76.900453,
+            38.886425
+          ],
+          [
+            -76.902536,
+            38.886114
+          ],
+          [
+            -76.902536,
+            38.886114
+          ],
+          [
+            -76.903504,
+            38.885967
+          ],
+          [
+            -76.90351,
+            38.885966
+          ],
+          [
+            -76.903516,
+            38.885963
+          ],
+          [
+            -76.903522,
+            38.88596
+          ],
+          [
+            -76.903526,
+            38.885956
+          ],
+          [
+            -76.903529,
+            38.885951
+          ],
+          [
+            -76.903531,
+            38.885946
+          ],
+          [
+            -76.903532,
+            38.88594
+          ],
+          [
+            -76.903531,
+            38.885935
+          ],
+          [
+            -76.90342,
+            38.885562
+          ],
+          [
+            -76.903417,
+            38.885557
+          ],
+          [
+            -76.903414,
+            38.885552
+          ],
+          [
+            -76.903409,
+            38.885548
+          ],
+          [
+            -76.903403,
+            38.885544
+          ],
+          [
+            -76.903396,
+            38.885542
+          ],
+          [
+            -76.903389,
+            38.885541
+          ],
+          [
+            -76.903382,
+            38.885541
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DET-2023-011 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/26cabb10-aa4f-41e1-8f31-8259155c0a81.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DET-2023-011 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/aca2cc70-8c4a-4fd1-8faf-d94f0d823cec.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Governor of Maryland: Addison Park groundbreaking",
+      "url": "https://governor.maryland.gov/news/press-releases/governor-moore-breaks-ground-addison-park-bringing-high-quality-affordable-housing-seniors",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Atlantic Pacific Companies"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses"
+    ]
+  },
+  "notes": "Two four-story senior buildings, 141 and 152 units. Height is 47 ft.",
+  "groundElevationM": 12.5
+}

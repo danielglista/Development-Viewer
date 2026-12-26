@@ -1,0 +1,194 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "farm-womens-market",
+  "name": "Farm Women's Market (7121 Wisconsin)",
+  "caseNumbers": [
+    "320190030"
+  ],
+  "address": "7155 Wisconsin Avenue",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2019-12-16",
+      "note": "Planning Board resolution approving the sketch plan (MCPB 19-123); no site plan found"
+    }
+  ],
+  "dates": {
+    "filed": "2018-10-03"
+  },
+  "program": {
+    "residentialUnits": 325,
+    "retailSqFt": 32000
+  },
+  "heightFt": 175,
+  "stories": 17,
+  "structures": [
+    {
+      "name": "Tower",
+      "heightFt": 175,
+      "stories": 17
+    },
+    {
+      "name": "Lower wings",
+      "heightFt": 90,
+      "stories": 8
+    }
+  ],
+  "masses": [
+    {
+      "name": "Tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092209,
+              38.980825
+            ],
+            [
+              -77.09165,
+              38.980963
+            ],
+            [
+              -77.091569,
+              38.980767
+            ],
+            [
+              -77.092129,
+              38.980629
+            ],
+            [
+              -77.092209,
+              38.980825
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 53.34,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Podium",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09165,
+              38.980963
+            ],
+            [
+              -77.091356,
+              38.981036
+            ],
+            [
+              -77.091078,
+              38.980356
+            ],
+            [
+              -77.091258,
+              38.980311
+            ],
+            [
+              -77.091305,
+              38.980428
+            ],
+            [
+              -77.091508,
+              38.980701
+            ],
+            [
+              -77.092101,
+              38.980561
+            ],
+            [
+              -77.092129,
+              38.980629
+            ],
+            [
+              -77.091569,
+              38.980767
+            ],
+            [
+              -77.09165,
+              38.980963
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.092318,
+            38.98084
+          ],
+          [
+            -77.091922,
+            38.980953
+          ],
+          [
+            -77.091822,
+            38.980925
+          ],
+          [
+            -77.091741,
+            38.980727
+          ],
+          [
+            -77.092222,
+            38.980621
+          ],
+          [
+            -77.092318,
+            38.98084
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Bethesda Market sketch plan staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2019/10/320190030-Bethesda-Market-FINAL.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "Bethesda Market sketch plan resolution MCPB 19-123",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/02/Attachment-E-Prior-Approval-320190030-MCPB-No.-19-123.pdf",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "EYA and Bernstein Management"
+  },
+  "notes": "East side of the sketch plan only; the west side is 7126 Wisconsin Ave, drafted separately. 325 units is the 585 total less up to 260 on the west side. The historic market stays, moved slightly north (not modelled). The sketch plan is old and may have lapsed or changed.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "stories",
+      "program.residentialUnits"
+    ]
+  },
+  "groundElevationM": 73.2
+}

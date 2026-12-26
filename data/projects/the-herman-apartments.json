@@ -1,0 +1,339 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 33,
+  "draft": true,
+  "id": "the-herman-apartments",
+  "name": "The Herman Apartments",
+  "caseNumbers": [
+    "DSP-22017"
+  ],
+  "address": "6203 Ager Road",
+  "neighborhood": "Hyattsville",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-10-09",
+      "note": "Planning Board adopted its approval after the September 18 meeting"
+    }
+  ],
+  "dates": {
+    "filed": "2025-06-02",
+    "approved": "2025-10-09"
+  },
+  "program": {
+    "residentialUnits": 145
+  },
+  "heightFt": 54,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.97391,
+              38.966974
+            ],
+            [
+              -76.973479,
+              38.96694
+            ],
+            [
+              -76.97327,
+              38.966752
+            ],
+            [
+              -76.973259,
+              38.96676
+            ],
+            [
+              -76.973029,
+              38.966553
+            ],
+            [
+              -76.97304,
+              38.966545
+            ],
+            [
+              -76.972814,
+              38.966343
+            ],
+            [
+              -76.972871,
+              38.966304
+            ],
+            [
+              -76.972893,
+              38.966315
+            ],
+            [
+              -76.973285,
+              38.96605
+            ],
+            [
+              -76.973458,
+              38.966206
+            ],
+            [
+              -76.973184,
+              38.966391
+            ],
+            [
+              -76.973598,
+              38.966762
+            ],
+            [
+              -76.973969,
+              38.966803
+            ],
+            [
+              -76.97394,
+              38.966845
+            ],
+            [
+              -76.97397,
+              38.966873
+            ],
+            [
+              -76.97391,
+              38.966974
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.5,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.973998,
+            38.966788
+          ],
+          [
+            -76.973487,
+            38.966191
+          ],
+          [
+            -76.973484,
+            38.966188
+          ],
+          [
+            -76.973311,
+            38.966032
+          ],
+          [
+            -76.973307,
+            38.966029
+          ],
+          [
+            -76.973301,
+            38.966026
+          ],
+          [
+            -76.973295,
+            38.966024
+          ],
+          [
+            -76.973288,
+            38.966023
+          ],
+          [
+            -76.973282,
+            38.966023
+          ],
+          [
+            -76.973275,
+            38.966024
+          ],
+          [
+            -76.973269,
+            38.966026
+          ],
+          [
+            -76.973264,
+            38.966029
+          ],
+          [
+            -76.97285,
+            38.966283
+          ],
+          [
+            -76.972848,
+            38.966284
+          ],
+          [
+            -76.972791,
+            38.966323
+          ],
+          [
+            -76.972787,
+            38.966326
+          ],
+          [
+            -76.972783,
+            38.966331
+          ],
+          [
+            -76.972781,
+            38.966336
+          ],
+          [
+            -76.972779,
+            38.966341
+          ],
+          [
+            -76.972779,
+            38.966346
+          ],
+          [
+            -76.972781,
+            38.966351
+          ],
+          [
+            -76.972783,
+            38.966356
+          ],
+          [
+            -76.972787,
+            38.96636
+          ],
+          [
+            -76.973002,
+            38.96657
+          ],
+          [
+            -76.973003,
+            38.966571
+          ],
+          [
+            -76.973233,
+            38.966778
+          ],
+          [
+            -76.973234,
+            38.966779
+          ],
+          [
+            -76.973454,
+            38.966959
+          ],
+          [
+            -76.973458,
+            38.966962
+          ],
+          [
+            -76.973464,
+            38.966964
+          ],
+          [
+            -76.973469,
+            38.966966
+          ],
+          [
+            -76.973475,
+            38.966967
+          ],
+          [
+            -76.973906,
+            38.967001
+          ],
+          [
+            -76.973914,
+            38.967001
+          ],
+          [
+            -76.973921,
+            38.967
+          ],
+          [
+            -76.973927,
+            38.966997
+          ],
+          [
+            -76.973933,
+            38.966994
+          ],
+          [
+            -76.973938,
+            38.96699
+          ],
+          [
+            -76.973942,
+            38.966985
+          ],
+          [
+            -76.974002,
+            38.966884
+          ],
+          [
+            -76.974004,
+            38.966879
+          ],
+          [
+            -76.974005,
+            38.966873
+          ],
+          [
+            -76.974004,
+            38.966803
+          ],
+          [
+            -76.974003,
+            38.966798
+          ],
+          [
+            -76.974001,
+            38.966793
+          ],
+          [
+            -76.973998,
+            38.966788
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-22017 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/fc4716b2-d23b-4fc1-98bc-c940aa37bbae.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-22017 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/a4c45850-b563-494f-9a20-c4a76be83da0.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Community Housing Initiative Inc."
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses"
+    ]
+  },
+  "notes": "One five-story affordable building. The site was still vacant on the March 2026 county aerial.",
+  "groundElevationM": -16.4
+}

@@ -1,0 +1,323 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "chevy-chase-lake-block-a",
+  "name": "Chevy Chase Lake Block A",
+  "caseNumbers": [
+    "120230110"
+  ],
+  "address": "8550 Connecticut Avenue",
+  "neighborhood": "Chevy Chase Lake",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-08-09",
+      "note": "Preliminary plan accepted"
+    },
+    {
+      "status": "approved",
+      "date": "2023-12-07",
+      "note": "Planning Board approved the preliminary plan (MCPB 23-125)"
+    }
+  ],
+  "dates": {
+    "filed": "2023-08-09",
+    "approved": "2023-12-07"
+  },
+  "program": {
+    "residentialUnits": 220,
+    "retailSqFt": 19000
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Connecticut Avenue side",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.077694,
+              38.994961
+            ],
+            [
+              -77.077699,
+              38.996017
+            ],
+            [
+              -77.07738,
+              38.996018
+            ],
+            [
+              -77.077379,
+              38.995805
+            ],
+            [
+              -77.077431,
+              38.995804
+            ],
+            [
+              -77.077429,
+              38.995254
+            ],
+            [
+              -77.077376,
+              38.995254
+            ],
+            [
+              -77.077375,
+              38.994962
+            ],
+            [
+              -77.077694,
+              38.994961
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Loughborough Place side",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.078011,
+              38.994974
+            ],
+            [
+              -77.078016,
+              38.996038
+            ],
+            [
+              -77.077706,
+              38.996014
+            ],
+            [
+              -77.077701,
+              38.994975
+            ],
+            [
+              -77.078011,
+              38.994974
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.19,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.078013,
+            38.994947
+          ],
+          [
+            -77.077696,
+            38.994934
+          ],
+          [
+            -77.077694,
+            38.994934
+          ],
+          [
+            -77.077375,
+            38.994935
+          ],
+          [
+            -77.077368,
+            38.994936
+          ],
+          [
+            -77.077362,
+            38.994937
+          ],
+          [
+            -77.077356,
+            38.99494
+          ],
+          [
+            -77.07735,
+            38.994943
+          ],
+          [
+            -77.077346,
+            38.994947
+          ],
+          [
+            -77.077343,
+            38.994952
+          ],
+          [
+            -77.077341,
+            38.994957
+          ],
+          [
+            -77.07734,
+            38.994962
+          ],
+          [
+            -77.077341,
+            38.995254
+          ],
+          [
+            -77.077341,
+            38.995254
+          ],
+          [
+            -77.077345,
+            38.996018
+          ],
+          [
+            -77.077346,
+            38.996023
+          ],
+          [
+            -77.077348,
+            38.996028
+          ],
+          [
+            -77.077351,
+            38.996033
+          ],
+          [
+            -77.077355,
+            38.996037
+          ],
+          [
+            -77.07736,
+            38.99604
+          ],
+          [
+            -77.077366,
+            38.996043
+          ],
+          [
+            -77.077372,
+            38.996044
+          ],
+          [
+            -77.077379,
+            38.996045
+          ],
+          [
+            -77.078015,
+            38.996065
+          ],
+          [
+            -77.078022,
+            38.996065
+          ],
+          [
+            -77.078028,
+            38.996063
+          ],
+          [
+            -77.078035,
+            38.996061
+          ],
+          [
+            -77.07804,
+            38.996057
+          ],
+          [
+            -77.078045,
+            38.996053
+          ],
+          [
+            -77.078048,
+            38.996049
+          ],
+          [
+            -77.07805,
+            38.996043
+          ],
+          [
+            -77.078051,
+            38.996038
+          ],
+          [
+            -77.078046,
+            38.994974
+          ],
+          [
+            -77.078045,
+            38.994969
+          ],
+          [
+            -77.078043,
+            38.994964
+          ],
+          [
+            -77.07804,
+            38.994959
+          ],
+          [
+            -77.078036,
+            38.994955
+          ],
+          [
+            -77.078031,
+            38.994952
+          ],
+          [
+            -77.078026,
+            38.994949
+          ],
+          [
+            -77.078019,
+            38.994948
+          ],
+          [
+            -77.078013,
+            38.994947
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Chevy Chase Lake Block A staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/11/Chevy-Chase-Lake-Block-A-120230110-Final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development pipeline",
+      "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "The Chevy Chase Land Company and Bozzuto"
+  },
+  "notes": "Replaces a low shopping strip and its parking lot. Only a preliminary plan is approved, so the outline is schematic: the height limits are 70 ft along Connecticut Avenue and 40 ft along Loughborough Place. No site plan was found.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "stories"
+    ]
+  },
+  "groundElevationM": 47.6
+}

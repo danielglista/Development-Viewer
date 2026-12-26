@@ -1,0 +1,2693 @@
+[
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "the-promise-southern-avenue",
+    "name": "The Promise",
+    "caseNumbers": [
+      "DSP-25006"
+    ],
+    "address": "South side of Southern Avenue, about 2,100 ft north of Wheeler Road",
+    "neighborhood": "Oxon Hill",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-11-20",
+        "note": "Planning Board adopted its approval after the October 30 meeting"
+      }
+    ],
+    "dates": {
+      "filed": "2025-08-27",
+      "approved": "2025-11-20"
+    },
+    "program": {
+      "residentialUnits": 844
+    },
+    "heightFt": 75,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Building 1 residential",
+        "footprint": {
+          "$trace": [
+            [
+              -76.980599,
+              38.836268
+            ],
+            [
+              -76.979881,
+              38.835767
+            ],
+            [
+              -76.98033,
+              38.835355
+            ],
+            [
+              -76.980973,
+              38.835784
+            ],
+            [
+              -76.980953,
+              38.835802
+            ],
+            [
+              -76.981043,
+              38.835861
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.980538,
+                38.835999
+              ],
+              [
+                -76.980196,
+                38.835771
+              ],
+              [
+                -76.980196,
+                38.835704
+              ],
+              [
+                -76.980289,
+                38.835618
+              ],
+              [
+                -76.980372,
+                38.835611
+              ],
+              [
+                -76.980713,
+                38.835838
+              ],
+              [
+                -76.98072,
+                38.835906
+              ],
+              [
+                -76.980627,
+                38.835991
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 22.9,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 1 grocery and garage",
+        "footprint": {
+          "$trace": [
+            [
+              -76.981354,
+              38.83652
+            ],
+            [
+              -76.980732,
+              38.836178
+            ],
+            [
+              -76.980712,
+              38.836164
+            ],
+            [
+              -76.981032,
+              38.835872
+            ],
+            [
+              -76.981628,
+              38.836269
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 12.2,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 2",
+        "footprint": {
+          "$trace": [
+            [
+              -76.979714,
+              38.835678
+            ],
+            [
+              -76.978928,
+              38.835155
+            ],
+            [
+              -76.979392,
+              38.83473
+            ],
+            [
+              -76.979551,
+              38.834836
+            ],
+            [
+              -76.979302,
+              38.835064
+            ],
+            [
+              -76.97931,
+              38.835168
+            ],
+            [
+              -76.979867,
+              38.835538
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 21.9,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 3",
+        "footprint": {
+          "$trace": [
+            [
+              -76.97915,
+              38.836242
+            ],
+            [
+              -76.979134,
+              38.836231
+            ],
+            [
+              -76.978984,
+              38.836337
+            ],
+            [
+              -76.978872,
+              38.836182
+            ],
+            [
+              -76.978958,
+              38.836114
+            ],
+            [
+              -76.978288,
+              38.835668
+            ],
+            [
+              -76.978424,
+              38.835544
+            ],
+            [
+              -76.97847,
+              38.835575
+            ],
+            [
+              -76.978711,
+              38.835354
+            ],
+            [
+              -76.97887,
+              38.83546
+            ],
+            [
+              -76.978638,
+              38.835673
+            ],
+            [
+              -76.978784,
+              38.83577
+            ],
+            [
+              -76.978962,
+              38.835607
+            ],
+            [
+              -76.979121,
+              38.835713
+            ],
+            [
+              -76.97894,
+              38.835879
+            ],
+            [
+              -76.979099,
+              38.835985
+            ],
+            [
+              -76.979224,
+              38.835871
+            ],
+            [
+              -76.979383,
+              38.835977
+            ],
+            [
+              -76.979253,
+              38.836096
+            ],
+            [
+              -76.979286,
+              38.836118
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 22.9,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 4",
+        "footprint": {
+          "$trace": [
+            [
+              -76.979504,
+              38.836773
+            ],
+            [
+              -76.979227,
+              38.836723
+            ],
+            [
+              -76.979071,
+              38.836619
+            ],
+            [
+              -76.97921,
+              38.836492
+            ],
+            [
+              -76.979384,
+              38.836595
+            ],
+            [
+              -76.979603,
+              38.836405
+            ],
+            [
+              -76.979846,
+              38.836187
+            ],
+            [
+              -76.98,
+              38.836298
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 22.9,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-25006 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/8763a23f-7205-4de3-8b30-923e9aff90ea.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-25006 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/452445d9-36d5-4e08-96ff-09feb3060bb3.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "A Determined Seed I LLC"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "heightFt",
+        "stories"
+      ]
+    },
+    "notes": "Units are 448 multifamily plus 396 for the elderly or assisted living. The plan also has 27,128 sq ft of retail and 9,453 sq ft of daycare. Residential buildings are five stories over two garage levels; the drawn heights and the 75 ft figure are estimates."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "metro-grove-suitland",
+    "name": "Metro Grove",
+    "caseNumbers": [
+      "DET-2024-017"
+    ],
+    "address": "4315 and 4319 Silver Hill Road",
+    "neighborhood": "Suitland",
+    "kind": "new",
+    "status": "proposed",
+    "statusHistory": [
+      {
+        "status": "proposed",
+        "date": "2026-05-11",
+        "note": "Filed. The Planning Board adopted its approval on September 3, 2026; District Council review is pending, with oral argument set for January 25, 2027"
+      }
+    ],
+    "dates": {
+      "filed": "2026-05-11"
+    },
+    "program": {
+      "residentialUnits": 250
+    },
+    "heightFt": 56,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "Building 1",
+        "footprint": {
+          "$trace": [
+            [
+              -76.93333,
+              38.842267
+            ],
+            [
+              -76.933308,
+              38.842274
+            ],
+            [
+              -76.933317,
+              38.842296
+            ],
+            [
+              -76.933001,
+              38.842355
+            ],
+            [
+              -76.932976,
+              38.84235
+            ],
+            [
+              -76.932963,
+              38.84232
+            ],
+            [
+              -76.932804,
+              38.842335
+            ],
+            [
+              -76.932775,
+              38.842249
+            ],
+            [
+              -76.932741,
+              38.842242
+            ],
+            [
+              -76.932563,
+              38.842041
+            ],
+            [
+              -76.932697,
+              38.841963
+            ],
+            [
+              -76.932722,
+              38.841966
+            ],
+            [
+              -76.932932,
+              38.842181
+            ],
+            [
+              -76.932967,
+              38.842193
+            ],
+            [
+              -76.933267,
+              38.842137
+            ],
+            [
+              -76.933286,
+              38.842171
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 2",
+        "footprint": {
+          "$trace": [
+            [
+              -76.93282,
+              38.841672
+            ],
+            [
+              -76.932362,
+              38.841831
+            ],
+            [
+              -76.9323,
+              38.841716
+            ],
+            [
+              -76.932316,
+              38.841708
+            ],
+            [
+              -76.932203,
+              38.84151
+            ],
+            [
+              -76.932222,
+              38.841503
+            ],
+            [
+              -76.93214,
+              38.841346
+            ],
+            [
+              -76.932175,
+              38.841334
+            ],
+            [
+              -76.932084,
+              38.841065
+            ],
+            [
+              -76.932442,
+              38.84095
+            ],
+            [
+              -76.932513,
+              38.841114
+            ],
+            [
+              -76.9323,
+              38.84118
+            ],
+            [
+              -76.932397,
+              38.841346
+            ],
+            [
+              -76.932475,
+              38.84154
+            ],
+            [
+              -76.932519,
+              38.841618
+            ],
+            [
+              -76.932776,
+              38.84155
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 3",
+        "footprint": {
+          "$trace": [
+            [
+              -76.932013,
+              38.840825
+            ],
+            [
+              -76.931859,
+              38.840849
+            ],
+            [
+              -76.931622,
+              38.840323
+            ],
+            [
+              -76.931838,
+              38.840287
+            ],
+            [
+              -76.931878,
+              38.840375
+            ],
+            [
+              -76.931853,
+              38.840385
+            ],
+            [
+              -76.931978,
+              38.840673
+            ],
+            [
+              -76.931959,
+              38.840681
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 17.1,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DET-2024-017 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/70b7222b-45d9-4fb7-a03e-8e67b56e0e5a.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DET-2024-017 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/50a319e5-9215-4f7d-b631-5a6f502cd849.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DET-2024-017 District Council notice of oral argument, December 18, 2026",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/23151442-82de-495d-9bf4-d016aa6f5e12.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Silver Hill 9, LLC; Silver Hill 4, LLC; Silver Hill Land Owner, LLC",
+      "architect": "Architecture by Design"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "status"
+      ]
+    },
+    "notes": "250 affordable units in three buildings (65, 135 and 50); Building 3 is phase 2. The report gives a maximum height of 61 ft; the drawn heights are 53.4 ft and 56 ft. The District Council elected to review the Planning Board approval and set oral argument for January 25, 2027, so it is marked proposed."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "allora-brandywine",
+    "name": "Allora Brandywine",
+    "caseNumbers": [
+      "DET-2022-003"
+    ],
+    "address": "East side of Matapeake Business Drive, about 1,280 ft north of Timothy Branch Drive",
+    "neighborhood": "Brandywine",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2023-07-13",
+        "note": "Planning Board adopted its approval after the June 22 meeting"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-03-31",
+        "note": "Construction visible on March 2026 county aerial imagery; exact start date not found"
+      }
+    ],
+    "dates": {
+      "filed": "2023-04-04",
+      "approved": "2023-07-13"
+    },
+    "program": {
+      "residentialUnits": 221
+    },
+    "heightFt": 55,
+    "stories": 4,
+    "masses": [
+      {
+        "name": "Building 1000",
+        "footprint": {
+          "$trace": [
+            [
+              -76.870433,
+              38.678916
+            ],
+            [
+              -76.87038,
+              38.67905
+            ],
+            [
+              -76.870335,
+              38.679039
+            ],
+            [
+              -76.870263,
+              38.679219
+            ],
+            [
+              -76.8703,
+              38.679228
+            ],
+            [
+              -76.870261,
+              38.679327
+            ],
+            [
+              -76.870144,
+              38.679298
+            ],
+            [
+              -76.870131,
+              38.679329
+            ],
+            [
+              -76.869965,
+              38.679289
+            ],
+            [
+              -76.870142,
+              38.678845
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.1,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 2000",
+        "footprint": {
+          "$trace": [
+            [
+              -76.870702,
+              38.678329
+            ],
+            [
+              -76.87053,
+              38.678763
+            ],
+            [
+              -76.870283,
+              38.678703
+            ],
+            [
+              -76.870335,
+              38.678573
+            ],
+            [
+              -76.870365,
+              38.67858
+            ],
+            [
+              -76.870429,
+              38.678419
+            ],
+            [
+              -76.870399,
+              38.678412
+            ],
+            [
+              -76.870456,
+              38.678269
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.9,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 3000",
+        "footprint": {
+          "$trace": [
+            [
+              -76.869836,
+              38.678883
+            ],
+            [
+              -76.869712,
+              38.679195
+            ],
+            [
+              -76.869597,
+              38.679167
+            ],
+            [
+              -76.869608,
+              38.67914
+            ],
+            [
+              -76.869274,
+              38.679058
+            ],
+            [
+              -76.869359,
+              38.678843
+            ],
+            [
+              -76.869573,
+              38.678895
+            ],
+            [
+              -76.869563,
+              38.67892
+            ],
+            [
+              -76.86963,
+              38.678936
+            ],
+            [
+              -76.869711,
+              38.678853
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 4000",
+        "footprint": {
+          "$trace": [
+            [
+              -76.870046,
+              38.678356
+            ],
+            [
+              -76.869939,
+              38.678626
+            ],
+            [
+              -76.869706,
+              38.678569
+            ],
+            [
+              -76.869735,
+              38.678496
+            ],
+            [
+              -76.869502,
+              38.678439
+            ],
+            [
+              -76.869581,
+              38.678242
+            ],
+            [
+              -76.869706,
+              38.678273
+            ],
+            [
+              -76.869716,
+              38.678248
+            ],
+            [
+              -76.86993,
+              38.6783
+            ],
+            [
+              -76.86992,
+              38.678325
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.9,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Clubhouse",
+        "footprint": {
+          "$trace": [
+            [
+              -76.869939,
+              38.678626
+            ],
+            [
+              -76.869836,
+              38.678883
+            ],
+            [
+              -76.869668,
+              38.678842
+            ],
+            [
+              -76.869655,
+              38.67877
+            ],
+            [
+              -76.869586,
+              38.678753
+            ],
+            [
+              -76.869636,
+              38.678628
+            ],
+            [
+              -76.869705,
+              38.678645
+            ],
+            [
+              -76.86977,
+              38.678585
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 8.2,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 5000",
+        "footprint": {
+          "$trace": [
+            [
+              -76.868843,
+              38.678437
+            ],
+            [
+              -76.868649,
+              38.678925
+            ],
+            [
+              -76.868481,
+              38.678884
+            ],
+            [
+              -76.868492,
+              38.678854
+            ],
+            [
+              -76.86842,
+              38.678837
+            ],
+            [
+              -76.868603,
+              38.678378
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.6,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DET-2022-003 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/371e9474-dcca-4914-8d5c-4baea407176c.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DET-2022-003 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/10e11321-1fde-45c3-9718-14c544ffff35.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Brandywine Crossing Apartments Phase II, LLC"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "status"
+      ]
+    },
+    "notes": "Five apartment buildings and a clubhouse. Buildings were under construction on the March 2026 county aerial; no dated report of the start or of completion was found."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "the-herman-apartments",
+    "name": "The Herman Apartments",
+    "caseNumbers": [
+      "DSP-22017"
+    ],
+    "address": "6203 Ager Road",
+    "neighborhood": "Hyattsville",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-10-09",
+        "note": "Planning Board adopted its approval after the September 18 meeting"
+      }
+    ],
+    "dates": {
+      "filed": "2025-06-02",
+      "approved": "2025-10-09"
+    },
+    "program": {
+      "residentialUnits": 145
+    },
+    "heightFt": 54,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -76.97391,
+              38.966974
+            ],
+            [
+              -76.973479,
+              38.96694
+            ],
+            [
+              -76.97327,
+              38.966752
+            ],
+            [
+              -76.973259,
+              38.96676
+            ],
+            [
+              -76.973029,
+              38.966553
+            ],
+            [
+              -76.97304,
+              38.966545
+            ],
+            [
+              -76.972814,
+              38.966343
+            ],
+            [
+              -76.972871,
+              38.966304
+            ],
+            [
+              -76.972893,
+              38.966315
+            ],
+            [
+              -76.973285,
+              38.96605
+            ],
+            [
+              -76.973458,
+              38.966206
+            ],
+            [
+              -76.973184,
+              38.966391
+            ],
+            [
+              -76.973598,
+              38.966762
+            ],
+            [
+              -76.973969,
+              38.966803
+            ],
+            [
+              -76.97394,
+              38.966845
+            ],
+            [
+              -76.97397,
+              38.966873
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.5,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-22017 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/fc4716b2-d23b-4fc1-98bc-c940aa37bbae.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-22017 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/a4c45850-b563-494f-9a20-c4a76be83da0.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Community Housing Initiative Inc."
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses"
+      ]
+    },
+    "notes": "One five-story affordable building. The site was still vacant on the March 2026 county aerial."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "hampton-park-capitol-heights",
+    "name": "Hampton Park",
+    "caseNumbers": [
+      "DSP-16052-03"
+    ],
+    "address": "Southwest corner of Central Avenue and I-495",
+    "neighborhood": "Capitol Heights",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2021-07-08",
+        "note": "Planning Board adopted its approval after the June 17 meeting"
+      }
+    ],
+    "dates": {
+      "filed": "2021-04-01",
+      "approved": "2021-07-08"
+    },
+    "program": {
+      "residentialUnits": 200
+    },
+    "heightFt": 56,
+    "stories": 4,
+    "masses": [
+      {
+        "name": "Apartments",
+        "footprint": {
+          "$trace": [
+            [
+              -76.848709,
+              38.888784
+            ],
+            [
+              -76.848545,
+              38.889015
+            ],
+            [
+              -76.847579,
+              38.889287
+            ],
+            [
+              -76.847539,
+              38.889357
+            ],
+            [
+              -76.847215,
+              38.889421
+            ],
+            [
+              -76.846944,
+              38.888757
+            ],
+            [
+              -76.847197,
+              38.888693
+            ],
+            [
+              -76.847379,
+              38.889164
+            ],
+            [
+              -76.847535,
+              38.88913
+            ],
+            [
+              -76.847717,
+              38.889075
+            ],
+            [
+              -76.847667,
+              38.888838
+            ],
+            [
+              -76.847894,
+              38.888779
+            ],
+            [
+              -76.847976,
+              38.888971
+            ],
+            [
+              -76.848333,
+              38.888867
+            ],
+            [
+              -76.848425,
+              38.888777
+            ],
+            [
+              -76.848235,
+              38.888362
+            ],
+            [
+              -76.848494,
+              38.888303
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 17.0,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Garage",
+        "footprint": {
+          "$trace": [
+            [
+              -76.8482,
+              38.888609
+            ],
+            [
+              -76.847382,
+              38.888912
+            ],
+            [
+              -76.847191,
+              38.888608
+            ],
+            [
+              -76.848009,
+              38.8883
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 4.4,
+        "use": "parking",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-16052-03 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/35481452-7cb7-4f44-84a9-b96e8b62f308.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-16052-03 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/b70cde49-14a3-4f3a-bd76-d36495be25b0.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Velocity Capital, LLC"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "status"
+      ]
+    },
+    "notes": "Four stories with a two-level garage. The pad was still vacant on the March 2026 county aerial; whether the 2021 approval is still valid was not checked."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "east-pines-riverdale",
+    "name": "East Pines",
+    "caseNumbers": [
+      "DSP-19041"
+    ],
+    "address": "East side of Riverdale Road at 67th Avenue, about 660 ft west of Veterans Parkway",
+    "neighborhood": "East Riverdale",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2021-05-20",
+        "note": "Planning Board adopted its approval after the April 29 meeting"
+      }
+    ],
+    "dates": {
+      "filed": "2021-02-22",
+      "approved": "2021-05-20"
+    },
+    "program": {
+      "residentialUnits": 224
+    },
+    "heightFt": 85,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Building",
+        "footprint": {
+          "$trace": [
+            [
+              -76.902022,
+              38.961772
+            ],
+            [
+              -76.901425,
+              38.962295
+            ],
+            [
+              -76.901404,
+              38.962286
+            ],
+            [
+              -76.901059,
+              38.962566
+            ],
+            [
+              -76.900735,
+              38.962335
+            ],
+            [
+              -76.901015,
+              38.9621
+            ],
+            [
+              -76.900954,
+              38.962031
+            ],
+            [
+              -76.900936,
+              38.962017
+            ],
+            [
+              -76.900856,
+              38.961852
+            ],
+            [
+              -76.901452,
+              38.961353
+            ],
+            [
+              -76.901482,
+              38.961369
+            ],
+            [
+              -76.901898,
+              38.961667
+            ],
+            [
+              -76.901891,
+              38.961677
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.901721,
+                38.961772
+              ],
+              [
+                -76.901331,
+                38.962098
+              ],
+              [
+                -76.901089,
+                38.961922
+              ],
+              [
+                -76.901407,
+                38.961656
+              ],
+              [
+                -76.901481,
+                38.96171
+              ],
+              [
+                -76.901663,
+                38.961729
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 26.0,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-19041 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/53b31a1f-bed0-4720-8866-4c8971a0da87.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-19041 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/19e55344-3f9d-4c58-b310-002bf5c564f7.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "DGV Apartments, LLC",
+      "architect": "GTM Architects"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "status"
+      ]
+    },
+    "notes": "224 units and 13,960 sq ft of retail next to a Purple Line station. The existing garden apartments were still standing on the March 2026 county aerial; whether the project is still going ahead was not checked. The outline is fitted on only two control points."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "highland-park-senior-landover",
+    "name": "Highland Park Senior Housing",
+    "caseNumbers": [
+      "DSP-91071-03"
+    ],
+    "address": "South side of Sheriff Road, about 150 ft east of MD 704",
+    "neighborhood": "Landover",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2023-07-27",
+        "note": "Planning Board adopted its approval after the July 6 meeting"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-03-31",
+        "note": "Footings visible on March 2026 county aerial imagery; exact start date not found"
+      }
+    ],
+    "dates": {
+      "filed": "2023-05-03",
+      "approved": "2023-07-27"
+    },
+    "program": {
+      "residentialUnits": 137
+    },
+    "heightFt": 60,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "Apartment building",
+        "footprint": {
+          "$trace": [
+            [
+              -76.887265,
+              38.910753
+            ],
+            [
+              -76.886795,
+              38.910734
+            ],
+            [
+              -76.886685,
+              38.910715
+            ],
+            [
+              -76.886697,
+              38.910595
+            ],
+            [
+              -76.886844,
+              38.910605
+            ],
+            [
+              -76.887115,
+              38.910624
+            ],
+            [
+              -76.887167,
+              38.910371
+            ],
+            [
+              -76.887082,
+              38.910347
+            ],
+            [
+              -76.887131,
+              38.910171
+            ],
+            [
+              -76.887183,
+              38.909968
+            ],
+            [
+              -76.887302,
+              38.909961
+            ],
+            [
+              -76.887387,
+              38.909708
+            ],
+            [
+              -76.88751,
+              38.909723
+            ],
+            [
+              -76.887464,
+              38.909921
+            ],
+            [
+              -76.88743,
+              38.910028
+            ],
+            [
+              -76.887412,
+              38.910171
+            ],
+            [
+              -76.887363,
+              38.910314
+            ],
+            [
+              -76.887323,
+              38.910457
+            ],
+            [
+              -76.887228,
+              38.9106
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 18.3,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-91071-03 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/97c3a18c-4ee5-48f6-9b2a-29e9c41335cc.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-91071-03 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/4ccc04f5-0a87-441c-a037-986dbb84fb00.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "Connect CRE: Community Housing Initiative to build affordable senior housing on Landover church parking lot",
+        "url": "https://www.connectcre.com/stories/community-housing-initiative-to-build-affordable-senior-housing-on-landover-church-parking-lot/",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Highland Senior Living LLLP (Community Housing Initiative and First Baptist Church of Highland Park)"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "heightFt",
+        "status"
+      ]
+    },
+    "notes": "137 affordable senior units. The outline is traced from footings on the March 2026 county aerial, not from the site plan, and the height is approximate. No dated report of construction starting was found."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "the-cassidy-capitol-heights",
+    "name": "The Cassidy",
+    "caseNumbers": [
+      "DSP-21045"
+    ],
+    "address": "1200 Karen Boulevard",
+    "neighborhood": "Capitol Heights",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2022-10-06",
+        "note": "Planning Board adopted its approval after the September 15 meeting"
+      },
+      {
+        "status": "under_construction",
+        "date": "2024-12-20",
+        "note": "County housing department announced the start of construction"
+      }
+    ],
+    "dates": {
+      "filed": "2022-06-07",
+      "approved": "2022-10-06",
+      "constructionStart": "2024-12-20",
+      "expectedCompletion": "2027-04"
+    },
+    "program": {
+      "residentialUnits": 175
+    },
+    "heightFt": 51,
+    "stories": 4,
+    "masses": [
+      {
+        "name": "Building 1",
+        "footprint": {
+          "$trace": [
+            [
+              -76.889018,
+              38.872933
+            ],
+            [
+              -76.887899,
+              38.87367
+            ],
+            [
+              -76.887797,
+              38.873549
+            ],
+            [
+              -76.888916,
+              38.872821
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.5,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 2",
+        "footprint": {
+          "$trace": [
+            [
+              -76.887434,
+              38.87432
+            ],
+            [
+              -76.887285,
+              38.874393
+            ],
+            [
+              -76.886592,
+              38.873529
+            ],
+            [
+              -76.886741,
+              38.873452
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.5,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 3",
+        "footprint": {
+          "$trace": [
+            [
+              -76.888611,
+              38.87407
+            ],
+            [
+              -76.888048,
+              38.87447
+            ],
+            [
+              -76.887924,
+              38.874346
+            ],
+            [
+              -76.888508,
+              38.873963
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.5,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Clubhouse",
+        "footprint": {
+          "$trace": [
+            [
+              -76.887842,
+              38.874381
+            ],
+            [
+              -76.88754,
+              38.87438
+            ],
+            [
+              -76.88754,
+              38.87425
+            ],
+            [
+              -76.887843,
+              38.874251
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 6.0,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-21045 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/9640fc39-f43e-4ce2-81be-a1f6ea606e8f.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-21045 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/ca6348e1-a4f5-4266-8f51-b76c336d20ed.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "Prince George's County DHCD: New affordable housing project in Capitol Heights begins construction",
+        "url": "https://content.govdelivery.com/accounts/MDPGC/bulletins/3c881ed",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "KCG SSP Capitol Heights GP, LLC"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses"
+      ]
+    },
+    "notes": "175 affordable units in three four-story buildings with a one-story community building. The county projected completion by April 2027."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "beltway-plaza-phase-1",
+    "name": "Beltway Plaza phase 1",
+    "caseNumbers": [
+      "DSP-20020"
+    ],
+    "address": "South side of Breezewood Drive, about 195 ft east of Cherrywood Lane",
+    "neighborhood": "Greenbelt",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2021-09-30",
+        "note": "Planning Board adopted its approval after the September 9 meeting"
+      }
+    ],
+    "dates": {
+      "filed": "2021-04-29",
+      "approved": "2021-09-30"
+    },
+    "program": {
+      "residentialUnits": 750
+    },
+    "heightFt": 60,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "Building 1C",
+        "footprint": {
+          "$trace": [
+            [
+              -76.908828,
+              39.001066
+            ],
+            [
+              -76.907687,
+              39.000856
+            ],
+            [
+              -76.907804,
+              39.000463
+            ],
+            [
+              -76.909247,
+              39.000693
+            ],
+            [
+              -76.909203,
+              39.000895
+            ],
+            [
+              -76.908872,
+              39.000844
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.908587,
+                39.000992
+              ],
+              [
+                -76.908385,
+                39.000958
+              ],
+              [
+                -76.908441,
+                39.000766
+              ],
+              [
+                -76.908665,
+                39.000804
+              ]
+            ],
+            [
+              [
+                -76.908139,
+                39.000917
+              ],
+              [
+                -76.907924,
+                39.000883
+              ],
+              [
+                -76.907976,
+                39.000695
+              ],
+              [
+                -76.908191,
+                39.000729
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 18.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Garage 3",
+        "footprint": {
+          "$trace": [
+            [
+              -76.909586,
+              39.001161
+            ],
+            [
+              -76.909177,
+              39.0011
+            ],
+            [
+              -76.909316,
+              39.000532
+            ],
+            [
+              -76.909725,
+              39.000593
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 14.0,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 1B",
+        "footprint": {
+          "$trace": [
+            [
+              -76.906976,
+              39.000983
+            ],
+            [
+              -76.905843,
+              39.000777
+            ],
+            [
+              -76.905865,
+              39.000693
+            ],
+            [
+              -76.906278,
+              39.000754
+            ],
+            [
+              -76.906426,
+              39.000237
+            ],
+            [
+              -76.907546,
+              39.000399
+            ],
+            [
+              -76.907442,
+              39.000792
+            ],
+            [
+              -76.907054,
+              39.000738
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.907213,
+                39.000799
+              ],
+              [
+                -76.906895,
+                39.000748
+              ],
+              [
+                -76.906968,
+                39.000493
+              ],
+              [
+                -76.907278,
+                39.000543
+              ]
+            ],
+            [
+              [
+                -76.906679,
+                39.000751
+              ],
+              [
+                -76.906408,
+                39.000707
+              ],
+              [
+                -76.906469,
+                39.000435
+              ],
+              [
+                -76.906744,
+                39.000479
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 18.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Garage 2",
+        "footprint": {
+          "$trace": [
+            [
+              -76.906278,
+              39.000754
+            ],
+            [
+              -76.905878,
+              39.000686
+            ],
+            [
+              -76.906017,
+              39.000166
+            ],
+            [
+              -76.906413,
+              39.000224
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 14.0,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Building 1A",
+        "footprint": {
+          "$trace": [
+            [
+              -76.905606,
+              39.000891
+            ],
+            [
+              -76.904125,
+              39.000567
+            ],
+            [
+              -76.904155,
+              39.000493
+            ],
+            [
+              -76.904801,
+              39.000554
+            ],
+            [
+              -76.904862,
+              39.0005
+            ],
+            [
+              -76.904988,
+              38.99993
+            ],
+            [
+              -76.904505,
+              38.999852
+            ],
+            [
+              -76.904579,
+              38.999751
+            ],
+            [
+              -76.904665,
+              38.999758
+            ],
+            [
+              -76.904747,
+              38.999483
+            ],
+            [
+              -76.904971,
+              38.999517
+            ],
+            [
+              -76.904932,
+              38.999695
+            ],
+            [
+              -76.905087,
+              38.999806
+            ],
+            [
+              -76.905091,
+              38.999923
+            ],
+            [
+              -76.904988,
+              38.99993
+            ],
+            [
+              -76.904979,
+              39.000044
+            ],
+            [
+              -76.9051,
+              39.000021
+            ],
+            [
+              -76.905091,
+              39.000098
+            ],
+            [
+              -76.90575,
+              39.00029
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.905421,
+                39.000655
+              ],
+              [
+                -76.904952,
+                39.000568
+              ],
+              [
+                -76.905013,
+                39.000282
+              ],
+              [
+                -76.905491,
+                39.000367
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 18.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Garage 1",
+        "footprint": {
+          "$trace": [
+            [
+              -76.904801,
+              39.000547
+            ],
+            [
+              -76.904388,
+              39.000486
+            ],
+            [
+              -76.904523,
+              38.999892
+            ],
+            [
+              -76.904983,
+              38.99994
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 14.0,
+        "use": "parking",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-20020 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/a1cd91bd-ef21-46e8-9df3-85badbe289b0.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-20020 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/8cdc6a4c-f6ee-45cb-bbc9-12c7d111de25.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-20020 District Council notice of final decision",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/02e02601-8765-4a54-8544-3028f7ee9943.pdf",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "GB Mall Limited Partnership"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "heightFt",
+        "status"
+      ]
+    },
+    "notes": "Buildings 1A, 1B and 1C with three garages, the first of five phases; the phase's hotel and recreation space are not drawn. Traced from the illustrative site plan, and the 60 ft height is an estimate. The District Council affirmed the approval on appeal on January 24, 2022. The site was still parking lot on the March 2026 county aerial."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 33,
+    "draft": true,
+    "id": "national-view-phase-1",
+    "name": "National View phase 1",
+    "caseNumbers": [
+      "DSP-24012"
+    ],
+    "address": "North side of I-95/495, about 1,100 ft west of MD 210",
+    "neighborhood": "Oxon Hill",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-12-11",
+        "note": "Planning Board adopted its approval after the November 20 meeting"
+      }
+    ],
+    "dates": {
+      "filed": "2025-03-31",
+      "approved": "2025-12-11"
+    },
+    "program": {
+      "residentialUnits": 1495
+    },
+    "heightFt": 245,
+    "stories": 23,
+    "masses": [
+      {
+        "name": "Building A",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003394,
+              38.804508
+            ],
+            [
+              -77.003425,
+              38.804184
+            ],
+            [
+              -77.003067,
+              38.804157
+            ],
+            [
+              -77.003081,
+              38.804001
+            ],
+            [
+              -77.003624,
+              38.804034
+            ],
+            [
+              -77.003656,
+              38.804105
+            ],
+            [
+              -77.003614,
+              38.804525
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 42.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building A garage",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003042,
+              38.804558
+            ],
+            [
+              -77.003067,
+              38.804157
+            ],
+            [
+              -77.003425,
+              38.804184
+            ],
+            [
+              -77.003394,
+              38.804508
+            ],
+            [
+              -77.003385,
+              38.804584
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 18.0,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Building B tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003477,
+              38.805369
+            ],
+            [
+              -77.00353,
+              38.80466
+            ],
+            [
+              -77.003664,
+              38.804662
+            ],
+            [
+              -77.003665,
+              38.804694
+            ],
+            [
+              -77.003768,
+              38.804694
+            ],
+            [
+              -77.003692,
+              38.805382
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 68.6,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building B garage",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003081,
+              38.805399
+            ],
+            [
+              -77.003142,
+              38.80467
+            ],
+            [
+              -77.00353,
+              38.80466
+            ],
+            [
+              -77.003477,
+              38.805369
+            ],
+            [
+              -77.00347,
+              38.805425
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 13.0,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Building B retail",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003692,
+              38.805382
+            ],
+            [
+              -77.003768,
+              38.804694
+            ],
+            [
+              -77.003878,
+              38.804679
+            ],
+            [
+              -77.003909,
+              38.804842
+            ],
+            [
+              -77.003883,
+              38.804844
+            ],
+            [
+              -77.003828,
+              38.80536
+            ],
+            [
+              -77.003762,
+              38.805355
+            ],
+            [
+              -77.003758,
+              38.805387
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 6.0,
+        "use": "retail",
+        "roof": "flat"
+      },
+      {
+        "name": "Building C tower",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003394,
+              38.806189
+            ],
+            [
+              -77.003449,
+              38.805508
+            ],
+            [
+              -77.003664,
+              38.805517
+            ],
+            [
+              -77.003609,
+              38.806036
+            ],
+            [
+              -77.003756,
+              38.806056
+            ],
+            [
+              -77.003736,
+              38.806175
+            ],
+            [
+              -77.00371,
+              38.806181
+            ],
+            [
+              -77.003699,
+              38.806225
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 74.9,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building C garage",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003027,
+              38.806157
+            ],
+            [
+              -77.003083,
+              38.805424
+            ],
+            [
+              -77.003458,
+              38.805436
+            ],
+            [
+              -77.003394,
+              38.806189
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 17.0,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Building D",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003085,
+              38.806596
+            ],
+            [
+              -77.002907,
+              38.806494
+            ],
+            [
+              -77.00304,
+              38.806379
+            ],
+            [
+              -77.003587,
+              38.806421
+            ],
+            [
+              -77.003568,
+              38.806569
+            ],
+            [
+              -77.003143,
+              38.806545
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 46.3,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building E",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003744,
+              38.807792
+            ],
+            [
+              -77.003638,
+              38.807614
+            ],
+            [
+              -77.003702,
+              38.807591
+            ],
+            [
+              -77.003591,
+              38.807413
+            ],
+            [
+              -77.003645,
+              38.807393
+            ],
+            [
+              -77.003619,
+              38.807351
+            ],
+            [
+              -77.003289,
+              38.807434
+            ],
+            [
+              -77.003211,
+              38.807279
+            ],
+            [
+              -77.00378,
+              38.807057
+            ],
+            [
+              -77.004188,
+              38.807709
+            ],
+            [
+              -77.004085,
+              38.807749
+            ],
+            [
+              -77.004055,
+              38.807703
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 13.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Building F",
+        "footprint": {
+          "$trace": [
+            [
+              -77.004329,
+              38.808228
+            ],
+            [
+              -77.004205,
+              38.808025
+            ],
+            [
+              -77.004146,
+              38.808044
+            ],
+            [
+              -77.004047,
+              38.807888
+            ],
+            [
+              -77.004117,
+              38.807861
+            ],
+            [
+              -77.0041,
+              38.807831
+            ],
+            [
+              -77.004188,
+              38.807709
+            ],
+            [
+              -77.004495,
+              38.80814
+            ],
+            [
+              -77.004468,
+              38.80819
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Parking garage",
+        "footprint": {
+          "$trace": [
+            [
+              -77.003151,
+              38.807222
+            ],
+            [
+              -77.002552,
+              38.806773
+            ],
+            [
+              -77.002823,
+              38.806548
+            ],
+            [
+              -77.003431,
+              38.807002
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 12.0,
+        "use": "parking",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-24012 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/13e5e3e7-7a89-4c6a-970f-f760af672f94.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "DSP-24012 Planning Board resolution",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/783c9af6-0964-4d6e-8234-e74b86d65537.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "developer": "Harbor View Development LLC",
+      "architect": "DBI"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses"
+      ]
+    },
+    "notes": "1,495 units including 485 for seniors, in buildings of 5 to 23 stories. Approval is split into phases 1A to 6. Heights are measured from points on a sloping site. The site was still wooded on the March 2026 county aerial."
+  }
+]

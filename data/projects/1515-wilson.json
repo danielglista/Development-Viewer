@@ -1,0 +1,398 @@
+{
+  "id": "1515-wilson",
+  "jurisdiction": "arlington",
+  "batch": 26,
+  "draft": true,
+  "sourceIds": [
+    "1244"
+  ],
+  "name": "1515 Wilson Boulevard",
+  "caseNumbers": [],
+  "address": "1515 Wilson Blvd",
+  "neighborhood": "Rosslyn",
+  "kind": "conversion",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11-23",
+      "note": "Adaptive reuse application (Washington Business Journal)"
+    }
+  ],
+  "dates": {
+    "filed": "2026-11-23"
+  },
+  "program": {
+    "residentialUnits": 156,
+    "officeSqFt": 14200,
+    "retailSqFt": 10800,
+    "parkingSpaces": 114
+  },
+  "heightFt": 135,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Existing building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.074912,
+              38.895412
+            ],
+            [
+              -77.074879,
+              38.895155
+            ],
+            [
+              -77.074873,
+              38.895111
+            ],
+            [
+              -77.074834,
+              38.894803
+            ],
+            [
+              -77.074763,
+              38.894813
+            ],
+            [
+              -77.074767,
+              38.894839
+            ],
+            [
+              -77.074534,
+              38.894859
+            ],
+            [
+              -77.074533,
+              38.894844
+            ],
+            [
+              -77.074446,
+              38.894854
+            ],
+            [
+              -77.074446,
+              38.894857
+            ],
+            [
+              -77.074387,
+              38.894863
+            ],
+            [
+              -77.074387,
+              38.894864
+            ],
+            [
+              -77.074392,
+              38.8949
+            ],
+            [
+              -77.0744,
+              38.894968
+            ],
+            [
+              -77.074409,
+              38.895037
+            ],
+            [
+              -77.074417,
+              38.895105
+            ],
+            [
+              -77.074426,
+              38.895173
+            ],
+            [
+              -77.074434,
+              38.895242
+            ],
+            [
+              -77.074442,
+              38.89531
+            ],
+            [
+              -77.074451,
+              38.895378
+            ],
+            [
+              -77.074459,
+              38.895447
+            ],
+            [
+              -77.074463,
+              38.895476
+            ],
+            [
+              -77.074555,
+              38.895469
+            ],
+            [
+              -77.074555,
+              38.895472
+            ],
+            [
+              -77.074854,
+              38.895447
+            ],
+            [
+              -77.07485,
+              38.895417
+            ],
+            [
+              -77.074912,
+              38.895412
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 8.1,
+      "use": "mixed"
+    },
+    {
+      "name": "Existing building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.074844,
+              38.89535
+            ],
+            [
+              -77.074785,
+              38.894901
+            ],
+            [
+              -77.074531,
+              38.894921
+            ],
+            [
+              -77.074591,
+              38.895371
+            ],
+            [
+              -77.074844,
+              38.89535
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 41,
+      "use": "mixed"
+    }
+  ],
+  "credits": {
+    "developer": "Douglas Development",
+    "architect": "Fillat Architecture"
+  },
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.074755,
+            38.894774
+          ],
+          [
+            -77.074755,
+            38.894774
+          ],
+          [
+            -77.074674,
+            38.894784
+          ],
+          [
+            -77.074592,
+            38.894794
+          ],
+          [
+            -77.074592,
+            38.894794
+          ],
+          [
+            -77.074515,
+            38.894804
+          ],
+          [
+            -77.074431,
+            38.894814
+          ],
+          [
+            -77.074381,
+            38.894819
+          ],
+          [
+            -77.074374,
+            38.894822
+          ],
+          [
+            -77.074371,
+            38.894828
+          ],
+          [
+            -77.074376,
+            38.894865
+          ],
+          [
+            -77.07438,
+            38.894901
+          ],
+          [
+            -77.074389,
+            38.894969
+          ],
+          [
+            -77.074397,
+            38.895038
+          ],
+          [
+            -77.074406,
+            38.895106
+          ],
+          [
+            -77.074414,
+            38.895174
+          ],
+          [
+            -77.074423,
+            38.895243
+          ],
+          [
+            -77.074431,
+            38.895311
+          ],
+          [
+            -77.074439,
+            38.895379
+          ],
+          [
+            -77.074448,
+            38.895448
+          ],
+          [
+            -77.074453,
+            38.895486
+          ],
+          [
+            -77.074456,
+            38.895516
+          ],
+          [
+            -77.07446,
+            38.895522
+          ],
+          [
+            -77.074469,
+            38.895524
+          ],
+          [
+            -77.074518,
+            38.895519
+          ],
+          [
+            -77.074599,
+            38.895515
+          ],
+          [
+            -77.074599,
+            38.895514
+          ],
+          [
+            -77.07468,
+            38.895507
+          ],
+          [
+            -77.074761,
+            38.895503
+          ],
+          [
+            -77.074761,
+            38.895503
+          ],
+          [
+            -77.074842,
+            38.895496
+          ],
+          [
+            -77.074922,
+            38.895491
+          ],
+          [
+            -77.07493,
+            38.895488
+          ],
+          [
+            -77.074933,
+            38.895481
+          ],
+          [
+            -77.07489,
+            38.895154
+          ],
+          [
+            -77.07489,
+            38.895154
+          ],
+          [
+            -77.074884,
+            38.89511
+          ],
+          [
+            -77.074842,
+            38.894774
+          ],
+          [
+            -77.074837,
+            38.894768
+          ],
+          [
+            -77.074829,
+            38.894766
+          ],
+          [
+            -77.074755,
+            38.894774
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 15.5,
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf: Douglas Development's Rosslyn conversion plans",
+      "url": "https://dc.urbanturf.com/articles/blog/230_hotel_rooms_156_apartments_douglas_developments_new_rosslyn_conversi/25220",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County Development Tracking (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Development_Tracking_Points/MapServer/0",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County building height polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_Building_Height_Polygons/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "extraction": {
+    "model": "drafted by Claude from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "heightFt",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Office-to-residential conversion of a 12-story building. The same filing turns 1501 Wilson next door into a 230-room hotel, which is not included here. No county page or case number was found yet. Masses are the existing county building outlines."
+}

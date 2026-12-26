@@ -297,7 +297,7 @@
   "batch": 19,
   "draft": true,
   "id": "lake-fairfax-business-center",
-  "name": "Lake Fairfax Business Center redevelopment",
+  "name": "Lake Fairfax Business Center",
   "caseNumbers": [
    "RZ-2025-HM-00002",
    "PCA-79-C-090-03",
@@ -1377,7 +1377,7 @@
   "batch": 19,
   "draft": true,
   "id": "parkway-woods-fair-lakes",
-  "name": "Parkway Woods apartments (Fair Lakes)",
+  "name": "Parkway Woods",
   "caseNumbers": [
    "PCA-82-P-069-26"
   ],
@@ -1549,7 +1549,7 @@
   "batch": 19,
   "draft": true,
   "id": "worldgate-drive-redevelopment",
-  "name": "Worldgate Drive redevelopment",
+  "name": "Worldgate Drive",
   "caseNumbers": [],
   "address": "13100 & 13150 Worldgate Dr",
   "neighborhood": "Town of Herndon",
@@ -1923,7 +1923,7 @@
   "batch": 19,
   "draft": true,
   "id": "8221-old-courthouse-road",
-  "name": "8221 Old Courthouse Road office conversion",
+  "name": "8221 Old Courthouse Road",
   "caseNumbers": [
    "RZ-2023-PR-00005"
   ],

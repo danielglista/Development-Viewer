@@ -1,0 +1,371 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 32,
+  "draft": true,
+  "id": "largo-station-apartments",
+  "name": "Largo Station",
+  "caseNumbers": [
+    "DSP-2026-0009"
+  ],
+  "address": "Southeast corner of Harry S Truman Drive and Largo Drive West",
+  "neighborhood": "Largo",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-18",
+      "note": "Planning Board adopted its approval after the June 11 meeting"
+    }
+  ],
+  "dates": {
+    "filed": "2026-04-06",
+    "approved": "2026-06-18"
+  },
+  "program": {
+    "residentialUnits": 269
+  },
+  "heightFt": 65,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.844448,
+              38.897801
+            ],
+            [
+              -76.844662,
+              38.897271
+            ],
+            [
+              -76.845498,
+              38.897064
+            ],
+            [
+              -76.84548,
+              38.897012
+            ],
+            [
+              -76.845565,
+              38.896991
+            ],
+            [
+              -76.845878,
+              38.897755
+            ],
+            [
+              -76.845821,
+              38.897769
+            ],
+            [
+              -76.845841,
+              38.897825
+            ],
+            [
+              -76.845816,
+              38.897886
+            ],
+            [
+              -76.845701,
+              38.897915
+            ],
+            [
+              -76.845586,
+              38.897602
+            ],
+            [
+              -76.845536,
+              38.897598
+            ],
+            [
+              -76.845195,
+              38.897688
+            ],
+            [
+              -76.845213,
+              38.897725
+            ],
+            [
+              -76.845184,
+              38.897807
+            ],
+            [
+              -76.845559,
+              38.897894
+            ],
+            [
+              -76.845537,
+              38.897958
+            ],
+            [
+              -76.845583,
+              38.89798
+            ],
+            [
+              -76.84556,
+              38.898045
+            ],
+            [
+              -76.845447,
+              38.898036
+            ],
+            [
+              -76.84543,
+              38.898052
+            ],
+            [
+              -76.844841,
+              38.89791
+            ],
+            [
+              -76.844899,
+              38.897759
+            ],
+            [
+              -76.844965,
+              38.897621
+            ],
+            [
+              -76.844867,
+              38.897383
+            ],
+            [
+              -76.844686,
+              38.897824
+            ],
+            [
+              -76.844678,
+              38.897855
+            ],
+            [
+              -76.844448,
+              38.897801
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.9,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.845555,
+            38.896965
+          ],
+          [
+            -76.84547,
+            38.896986
+          ],
+          [
+            -76.845467,
+            38.896987
+          ],
+          [
+            -76.844649,
+            38.897246
+          ],
+          [
+            -76.844642,
+            38.897249
+          ],
+          [
+            -76.844637,
+            38.897253
+          ],
+          [
+            -76.844632,
+            38.897257
+          ],
+          [
+            -76.844629,
+            38.897263
+          ],
+          [
+            -76.844415,
+            38.897793
+          ],
+          [
+            -76.844414,
+            38.897798
+          ],
+          [
+            -76.844413,
+            38.897803
+          ],
+          [
+            -76.844415,
+            38.897808
+          ],
+          [
+            -76.844417,
+            38.897813
+          ],
+          [
+            -76.84442,
+            38.897817
+          ],
+          [
+            -76.844425,
+            38.897821
+          ],
+          [
+            -76.84443,
+            38.897824
+          ],
+          [
+            -76.844436,
+            38.897826
+          ],
+          [
+            -76.844829,
+            38.897935
+          ],
+          [
+            -76.844831,
+            38.897936
+          ],
+          [
+            -76.84542,
+            38.898078
+          ],
+          [
+            -76.845426,
+            38.898079
+          ],
+          [
+            -76.845432,
+            38.898079
+          ],
+          [
+            -76.845562,
+            38.898072
+          ],
+          [
+            -76.845569,
+            38.898071
+          ],
+          [
+            -76.845576,
+            38.898069
+          ],
+          [
+            -76.845582,
+            38.898066
+          ],
+          [
+            -76.845838,
+            38.897907
+          ],
+          [
+            -76.845842,
+            38.897904
+          ],
+          [
+            -76.845846,
+            38.8979
+          ],
+          [
+            -76.845849,
+            38.897895
+          ],
+          [
+            -76.845911,
+            38.897764
+          ],
+          [
+            -76.845912,
+            38.897759
+          ],
+          [
+            -76.845913,
+            38.897753
+          ],
+          [
+            -76.845911,
+            38.897747
+          ],
+          [
+            -76.845598,
+            38.896983
+          ],
+          [
+            -76.845595,
+            38.896978
+          ],
+          [
+            -76.845591,
+            38.896974
+          ],
+          [
+            -76.845587,
+            38.89697
+          ],
+          [
+            -76.845581,
+            38.896967
+          ],
+          [
+            -76.845575,
+            38.896965
+          ],
+          [
+            -76.845568,
+            38.896964
+          ],
+          [
+            -76.845561,
+            38.896964
+          ],
+          [
+            -76.845555,
+            38.896965
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-2026-0009 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/39c24efc-1239-4d50-a5c6-195cc9906d4f.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-2026-0009 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/2608e297-25b0-4a09-9078-7e1d6986b353.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "architect": "Niles Bolton Associates"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses"
+    ]
+  },
+  "notes": "Most of the building is six stories. It is drawn as one mass at 65 ft 4 in above the second floor, so the lower wings and the taller entrance side are not separated.",
+  "groundElevationM": 11.5
+}

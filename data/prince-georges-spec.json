@@ -1,0 +1,1820 @@
+[
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 31,
+    "draft": true,
+    "id": "riverfront-west-hyattsville-phase-2",
+    "name": "Riverfront at West Hyattsville, Phase 2",
+    "caseNumbers": [
+      "DSP-20053-02"
+    ],
+    "address": "East side of Little Branch Run, west of Ager Road",
+    "neighborhood": "West Hyattsville",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-02-26",
+        "note": "Planning Board adopted its approval (PGCPB 2026-011) after the February 19 hearing"
+      },
+      {
+        "status": "approved",
+        "date": "2026-04-30",
+        "note": "District Council action recorded as final"
+      }
+    ],
+    "dates": {
+      "filed": "2025-11-03",
+      "approved": "2026-02-26"
+    },
+    "program": {
+      "residentialUnits": 342
+    },
+    "heightFt": 58,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "South wing",
+        "footprint": {
+          "$trace": [
+            [
+              -76.970875,
+              38.955443
+            ],
+            [
+              -76.970807,
+              38.955541
+            ],
+            [
+              -76.97078,
+              38.955532
+            ],
+            [
+              -76.970638,
+              38.955765
+            ],
+            [
+              -76.970547,
+              38.955733
+            ],
+            [
+              -76.97052,
+              38.955779
+            ],
+            [
+              -76.970396,
+              38.955735
+            ],
+            [
+              -76.970421,
+              38.955691
+            ],
+            [
+              -76.969875,
+              38.955498
+            ],
+            [
+              -76.970088,
+              38.95514
+            ],
+            [
+              -76.970163,
+              38.955166
+            ],
+            [
+              -76.970178,
+              38.955141
+            ],
+            [
+              -76.970445,
+              38.955235
+            ],
+            [
+              -76.970409,
+              38.955296
+            ],
+            [
+              -76.970788,
+              38.95543
+            ],
+            [
+              -76.970796,
+              38.955416
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.970543,
+                38.955493
+              ],
+              [
+                -76.970489,
+                38.955586
+              ],
+              [
+                -76.970453,
+                38.955597
+              ],
+              [
+                -76.970142,
+                38.955488
+              ],
+              [
+                -76.970128,
+                38.955459
+              ],
+              [
+                -76.970188,
+                38.955355
+              ],
+              [
+                -76.970224,
+                38.955347
+              ],
+              [
+                -76.970535,
+                38.955457
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 17.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Entrance link",
+        "footprint": {
+          "$trace": [
+            [
+              -76.970595,
+              38.955805
+            ],
+            [
+              -76.970422,
+              38.956066
+            ],
+            [
+              -76.970241,
+              38.956002
+            ],
+            [
+              -76.970396,
+              38.955735
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 17.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "North wing",
+        "footprint": {
+          "$trace": [
+            [
+              -76.970422,
+              38.956066
+            ],
+            [
+              -76.970386,
+              38.95613
+            ],
+            [
+              -76.970375,
+              38.956126
+            ],
+            [
+              -76.970291,
+              38.956264
+            ],
+            [
+              -76.969756,
+              38.95642
+            ],
+            [
+              -76.969616,
+              38.956371
+            ],
+            [
+              -76.969592,
+              38.956413
+            ],
+            [
+              -76.969537,
+              38.956394
+            ],
+            [
+              -76.969463,
+              38.956501
+            ],
+            [
+              -76.969356,
+              38.956535
+            ],
+            [
+              -76.969294,
+              38.956487
+            ],
+            [
+              -76.969696,
+              38.955805
+            ],
+            [
+              -76.969775,
+              38.955833
+            ],
+            [
+              -76.969766,
+              38.955847
+            ],
+            [
+              -76.970235,
+              38.956012
+            ],
+            [
+              -76.970241,
+              38.956002
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.970113,
+                38.956068
+              ],
+              [
+                -76.97009,
+                38.956107
+              ],
+              [
+                -76.969674,
+                38.956271
+              ],
+              [
+                -76.969668,
+                38.956232
+              ],
+              [
+                -76.969822,
+                38.955965
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 17.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Parking garage",
+        "footprint": {
+          "$trace": [
+            [
+              -76.970421,
+              38.955691
+            ],
+            [
+              -76.970245,
+              38.955995
+            ],
+            [
+              -76.969699,
+              38.955803
+            ],
+            [
+              -76.969875,
+              38.955498
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.2,
+        "use": "parking",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-20053-02 Planning Board staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/f683ee13-dc69-4e39-8cf1-c1ba619d66bf.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "PGCPB Resolution 2026-011",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/ba92da42-951a-4a8d-875b-6e340f425977.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "Gilbane: Sovren, the first apartment phase",
+        "url": "https://www.gilbaneco.com/projects/sovren-apartments/",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "architect": "DCS Design",
+      "developer": "Gilbane Development Company"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "developer",
+        "status"
+      ]
+    },
+    "notes": "Height is the top of the parapet, 58 ft (roof 54 ft). The garage height is an estimate. The pad was still empty on the March 2026 county aerial."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 31,
+    "draft": true,
+    "id": "rambler-college-park",
+    "name": "Rambler College Park (8133 Baltimore Avenue)",
+    "caseNumbers": [
+      "DSP-23009",
+      "4-23002"
+    ],
+    "address": "8133 Baltimore Avenue",
+    "neighborhood": "Lakeland, College Park",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2024-07-18",
+        "note": "Planning Board adopted its approval (PGCPB 2024-069) after the June 27 hearing"
+      },
+      {
+        "status": "under_construction",
+        "date": "2026-03-31",
+        "note": "Framing visible on March 2026 county aerial imagery; exact start date not found"
+      }
+    ],
+    "dates": {
+      "filed": "2024-04-22",
+      "approved": "2024-07-18"
+    },
+    "program": {
+      "residentialUnits": 299,
+      "retailSqFt": 15903,
+      "parkingSpaces": 284
+    },
+    "heightFt": 80,
+    "stories": 7,
+    "masses": [
+      {
+        "name": "Main building",
+        "footprint": {
+          "$trace": [
+            [
+              -76.933341,
+              38.991802
+            ],
+            [
+              -76.933233,
+              38.991776
+            ],
+            [
+              -76.933235,
+              38.99176
+            ],
+            [
+              -76.932419,
+              38.991299
+            ],
+            [
+              -76.932399,
+              38.991305
+            ],
+            [
+              -76.932278,
+              38.99123
+            ],
+            [
+              -76.932414,
+              38.991095
+            ],
+            [
+              -76.932542,
+              38.990973
+            ],
+            [
+              -76.932627,
+              38.990803
+            ],
+            [
+              -76.932752,
+              38.99058
+            ],
+            [
+              -76.932971,
+              38.990647
+            ],
+            [
+              -76.933691,
+              38.990894
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.933225,
+                38.991554
+              ],
+              [
+                -76.933152,
+                38.99149
+              ],
+              [
+                -76.932934,
+                38.991381
+              ],
+              [
+                -76.932943,
+                38.991365
+              ],
+              [
+                -76.932982,
+                38.991375
+              ],
+              [
+                -76.933203,
+                38.99092
+              ],
+              [
+                -76.933225,
+                38.990918
+              ],
+              [
+                -76.933288,
+                38.990928
+              ],
+              [
+                -76.933471,
+                38.990984
+              ],
+              [
+                -76.933347,
+                38.991228
+              ],
+              [
+                -76.933246,
+                38.991486
+              ],
+              [
+                -76.933271,
+                38.991506
+              ]
+            ],
+            [
+              [
+                -76.932795,
+                38.991322
+              ],
+              [
+                -76.932577,
+                38.991178
+              ],
+              [
+                -76.932603,
+                38.991155
+              ],
+              [
+                -76.932648,
+                38.991166
+              ],
+              [
+                -76.932765,
+                38.991027
+              ],
+              [
+                -76.932826,
+                38.990827
+              ],
+              [
+                -76.932846,
+                38.990789
+              ],
+              [
+                -76.933052,
+                38.99085
+              ],
+              [
+                -76.93304,
+                38.990881
+              ],
+              [
+                -76.933017,
+                38.990877
+              ],
+              [
+                -76.932848,
+                38.991204
+              ],
+              [
+                -76.932833,
+                38.991268
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 24.4,
+        "use": "mixed",
+        "roof": "flat"
+      },
+      {
+        "name": "Townhouse units",
+        "footprint": {
+          "$trace": [
+            [
+              -76.932278,
+              38.99123
+            ],
+            [
+              -76.932219,
+              38.991211
+            ],
+            [
+              -76.932466,
+              38.990965
+            ],
+            [
+              -76.932542,
+              38.990859
+            ],
+            [
+              -76.932694,
+              38.990542
+            ],
+            [
+              -76.932873,
+              38.990599
+            ],
+            [
+              -76.932865,
+              38.990617
+            ],
+            [
+              -76.932752,
+              38.99058
+            ],
+            [
+              -76.932627,
+              38.990803
+            ],
+            [
+              -76.932542,
+              38.990973
+            ],
+            [
+              -76.932414,
+              38.991095
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 8.5,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-23009 Project Turtle staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/2eac8590-dd40-424b-baa5-c40584b6d37d.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "PGCPB Resolution 2024-069",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/48cd0347-5315-4230-8c03-6b7a529be6d7.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "Student Housing Business: Harrison Street and LV Collective to break ground near University of Maryland",
+        "url": "https://studenthousingbusiness.com/harrison-street-lv-collective-to-break-ground-on-1003-bed-mixed-use-development-near-university-of-maryland/",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "architect": "WDG Architecture",
+      "developer": "LV Collective and Harrison Street"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "status",
+        "dates.constructionStart",
+        "name"
+      ]
+    },
+    "notes": "Filed as Project Turtle. The approved plan has 299 units; 2025 press coverage says 288. Delivery was announced for fall 2027. The townhouse height is an estimate."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 31,
+    "draft": true,
+    "id": "rst-new-carrollton",
+    "name": "RST New Carrollton",
+    "caseNumbers": [
+      "DSP-2026-0021"
+    ],
+    "address": "7591 Annapolis Road",
+    "neighborhood": "New Carrollton",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-11-05",
+        "note": "Planning Board adopted its approval (PGCPB 2026-076) after the October 22 hearing"
+      }
+    ],
+    "dates": {
+      "filed": "2026-05-13",
+      "approved": "2026-11-05"
+    },
+    "program": {
+      "residentialUnits": 282,
+      "officeSqFt": 3639,
+      "parkingSpaces": 391
+    },
+    "heightFt": 66,
+    "stories": 6,
+    "masses": [
+      {
+        "name": "North block",
+        "footprint": {
+          "$trace": [
+            [
+              -76.883491,
+              38.952127
+            ],
+            [
+              -76.883368,
+              38.952152
+            ],
+            [
+              -76.88336,
+              38.95213
+            ],
+            [
+              -76.883273,
+              38.952136
+            ],
+            [
+              -76.883265,
+              38.952118
+            ],
+            [
+              -76.882913,
+              38.952131
+            ],
+            [
+              -76.88291,
+              38.952165
+            ],
+            [
+              -76.882882,
+              38.952205
+            ],
+            [
+              -76.882677,
+              38.952191
+            ],
+            [
+              -76.882688,
+              38.951886
+            ],
+            [
+              -76.8827,
+              38.951879
+            ],
+            [
+              -76.882679,
+              38.951762
+            ],
+            [
+              -76.882536,
+              38.951652
+            ],
+            [
+              -76.882607,
+              38.951625
+            ],
+            [
+              -76.882726,
+              38.951639
+            ],
+            [
+              -76.88286,
+              38.951737
+            ],
+            [
+              -76.882885,
+              38.951836
+            ],
+            [
+              -76.883192,
+              38.951835
+            ],
+            [
+              -76.883243,
+              38.951841
+            ],
+            [
+              -76.883191,
+              38.95165
+            ],
+            [
+              -76.883183,
+              38.951566
+            ],
+            [
+              -76.88338,
+              38.951508
+            ],
+            [
+              -76.883451,
+              38.951544
+            ],
+            [
+              -76.883429,
+              38.95176
+            ],
+            [
+              -76.883461,
+              38.951883
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.883185,
+                38.951896
+              ],
+              [
+                -76.882932,
+                38.951934
+              ],
+              [
+                -76.882892,
+                38.951737
+              ],
+              [
+                -76.883144,
+                38.951706
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 20.1,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "West wing",
+        "footprint": {
+          "$trace": [
+            [
+              -76.883866,
+              38.951451
+            ],
+            [
+              -76.88338,
+              38.951508
+            ],
+            [
+              -76.883427,
+              38.951465
+            ],
+            [
+              -76.883378,
+              38.951182
+            ],
+            [
+              -76.883559,
+              38.951138
+            ],
+            [
+              -76.883552,
+              38.951206
+            ],
+            [
+              -76.883608,
+              38.951341
+            ],
+            [
+              -76.883789,
+              38.951303
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.8,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Parking garage",
+        "footprint": {
+          "$trace": [
+            [
+              -76.88338,
+              38.951508
+            ],
+            [
+              -76.883183,
+              38.951566
+            ],
+            [
+              -76.883191,
+              38.951638
+            ],
+            [
+              -76.882884,
+              38.951737
+            ],
+            [
+              -76.882726,
+              38.951639
+            ],
+            [
+              -76.882606,
+              38.951424
+            ],
+            [
+              -76.883378,
+              38.951182
+            ],
+            [
+              -76.883427,
+              38.951465
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 15.2,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "East wing",
+        "footprint": {
+          "$trace": [
+            [
+              -76.882726,
+              38.951639
+            ],
+            [
+              -76.882607,
+              38.951625
+            ],
+            [
+              -76.882512,
+              38.951529
+            ],
+            [
+              -76.882429,
+              38.951443
+            ],
+            [
+              -76.882424,
+              38.951394
+            ],
+            [
+              -76.882535,
+              38.951394
+            ],
+            [
+              -76.882535,
+              38.951424
+            ],
+            [
+              -76.882606,
+              38.951424
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 20.1,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "South wing, six stories",
+        "footprint": {
+          "$trace": [
+            [
+              -76.883559,
+              38.951138
+            ],
+            [
+              -76.883137,
+              38.951253
+            ],
+            [
+              -76.883078,
+              38.951125
+            ],
+            [
+              -76.883503,
+              38.951015
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 20.1,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "South wing, four stories",
+        "footprint": {
+          "$trace": [
+            [
+              -76.883137,
+              38.951253
+            ],
+            [
+              -76.88282,
+              38.951339
+            ],
+            [
+              -76.882759,
+              38.951207
+            ],
+            [
+              -76.883078,
+              38.951125
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "South wing, three stories",
+        "footprint": {
+          "$trace": [
+            [
+              -76.88282,
+              38.951339
+            ],
+            [
+              -76.882504,
+              38.951425
+            ],
+            [
+              -76.88244,
+              38.951289
+            ],
+            [
+              -76.882759,
+              38.951207
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 10.7,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-2026-0021 RST New Carrollton staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/821b0346-28a7-4bf5-93c9-e2d4186f8ee9.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "PGCPB Resolution 2026-076",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/d24f4255-e765-4402-89b2-8067f6edbba7.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "architect": "Niles Bolton Associates",
+      "developer": "RST Development"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses"
+      ]
+    },
+    "notes": "The building steps from six stories down to three at the back; where each step falls is read from the south elevation."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 31,
+    "draft": true,
+    "id": "the-mark-college-park",
+    "name": "The Mark at College Park",
+    "caseNumbers": [
+      "DET-2024-009"
+    ],
+    "address": "4313 Knox Road and 4330 Hartwick Road",
+    "neighborhood": "Downtown College Park",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2026-07-02",
+        "note": "Planning Board adopted its approval (PGCPB 2026-038) after the June 11 hearing"
+      }
+    ],
+    "dates": {
+      "filed": "2026-03-30",
+      "approved": "2026-07-02"
+    },
+    "program": {
+      "residentialUnits": 589
+    },
+    "heightFt": 97,
+    "stories": 10,
+    "structures": [
+      {
+        "name": "West building",
+        "heightFt": 97,
+        "stories": 10
+      },
+      {
+        "name": "East building",
+        "heightFt": 89,
+        "stories": 9
+      }
+    ],
+    "masses": [
+      {
+        "name": "West building",
+        "footprint": {
+          "$trace": [
+            [
+              -76.941324,
+              38.980984
+            ],
+            [
+              -76.940828,
+              38.98101
+            ],
+            [
+              -76.940231,
+              38.981011
+            ],
+            [
+              -76.940222,
+              38.98052
+            ],
+            [
+              -76.940268,
+              38.980053
+            ],
+            [
+              -76.940658,
+              38.980115
+            ],
+            [
+              -76.940832,
+              38.980153
+            ],
+            [
+              -76.941266,
+              38.980151
+            ],
+            [
+              -76.941267,
+              38.980247
+            ],
+            [
+              -76.94082,
+              38.980257
+            ],
+            [
+              -76.940876,
+              38.980896
+            ],
+            [
+              -76.941319,
+              38.980893
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.940769,
+                38.980871
+              ],
+              [
+                -76.940726,
+                38.980869
+              ],
+              [
+                -76.940722,
+                38.980852
+              ],
+              [
+                -76.940592,
+                38.980852
+              ],
+              [
+                -76.940592,
+                38.980842
+              ],
+              [
+                -76.940471,
+                38.980843
+              ],
+              [
+                -76.940471,
+                38.980871
+              ],
+              [
+                -76.940435,
+                38.980871
+              ],
+              [
+                -76.94043,
+                38.980785
+              ],
+              [
+                -76.940448,
+                38.980782
+              ],
+              [
+                -76.940431,
+                38.980519
+              ],
+              [
+                -76.940455,
+                38.980218
+              ],
+              [
+                -76.940503,
+                38.980226
+              ],
+              [
+                -76.940498,
+                38.980241
+              ],
+              [
+                -76.940657,
+                38.980275
+              ],
+              [
+                -76.940662,
+                38.980258
+              ],
+              [
+                -76.940709,
+                38.980266
+              ],
+              [
+                -76.940716,
+                38.980339
+              ],
+              [
+                -76.940698,
+                38.980345
+              ],
+              [
+                -76.940712,
+                38.980433
+              ],
+              [
+                -76.940728,
+                38.980435
+              ],
+              [
+                -76.940754,
+                38.9806
+              ],
+              [
+                -76.940743,
+                38.980603
+              ],
+              [
+                -76.940761,
+                38.980747
+              ],
+              [
+                -76.940786,
+                38.980867
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 29.6,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Parking garage",
+        "footprint": {
+          "$trace": [
+            [
+              -76.941068,
+              38.980894
+            ],
+            [
+              -76.940876,
+              38.980896
+            ],
+            [
+              -76.94082,
+              38.980257
+            ],
+            [
+              -76.941267,
+              38.980247
+            ],
+            [
+              -76.941277,
+              38.980386
+            ],
+            [
+              -76.941049,
+              38.980379
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 20.4,
+        "use": "parking",
+        "roof": "flat"
+      },
+      {
+        "name": "Pool deck wing",
+        "footprint": {
+          "$trace": [
+            [
+              -76.941319,
+              38.980893
+            ],
+            [
+              -76.941068,
+              38.980894
+            ],
+            [
+              -76.941049,
+              38.980379
+            ],
+            [
+              -76.941277,
+              38.980386
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 20.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East building",
+        "footprint": {
+          "$trace": [
+            [
+              -76.939943,
+              38.981026
+            ],
+            [
+              -76.939742,
+              38.980999
+            ],
+            [
+              -76.939816,
+              38.980636
+            ],
+            [
+              -76.939752,
+              38.980651
+            ],
+            [
+              -76.939302,
+              38.980589
+            ],
+            [
+              -76.939446,
+              38.979924
+            ],
+            [
+              -76.940047,
+              38.980011
+            ],
+            [
+              -76.940048,
+              38.980521
+            ],
+            [
+              -76.939982,
+              38.980851
+            ]
+          ],
+          "$holes": [
+            [
+              [
+                -76.939847,
+                38.980525
+              ],
+              [
+                -76.939777,
+                38.980515
+              ],
+              [
+                -76.939779,
+                38.980494
+              ],
+              [
+                -76.939582,
+                38.980467
+              ],
+              [
+                -76.939576,
+                38.980486
+              ],
+              [
+                -76.939533,
+                38.980481
+              ],
+              [
+                -76.939616,
+                38.980085
+              ],
+              [
+                -76.939663,
+                38.980092
+              ],
+              [
+                -76.939659,
+                38.980111
+              ],
+              [
+                -76.939843,
+                38.980136
+              ]
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 27.1,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Bridge",
+        "footprint": {
+          "$trace": [
+            [
+              -76.940258,
+              38.980133
+            ],
+            [
+              -76.940048,
+              38.980105
+            ],
+            [
+              -76.940047,
+              38.980087
+            ],
+            [
+              -76.940261,
+              38.980117
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 9.1,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 3,
+      "hull": true
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DET-2024-009 The Mark at College Park staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/579d731f-5f33-494d-a031-9eaf2e3049c5.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "PGCPB Resolution 2026-038",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/96ba85ee-923e-4f99-904d-7f83f669ca8e.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "REBusinessOnline: Landmark Properties unveils plans for 2,079-bed student housing in College Park",
+        "url": "https://rebusinessonline.com/landmark-properties-unveils-plans-for-2079-bed-student-housing-project-in-college-park-maryland/",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "architect": "WDG Architecture",
+      "developer": "Landmark Properties"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "masses",
+        "status"
+      ]
+    },
+    "notes": "Roof 97 ft on the west building and 89 ft on the east, measured from level 1. Garage and pool-deck heights are estimates. The two existing College Park Towers buildings were still standing on the March 2026 county aerial."
+  },
+  {
+    "jurisdiction": "prince-georges",
+    "batch": 31,
+    "draft": true,
+    "id": "flats-at-glenridge-station",
+    "name": "The Flats at Glenridge Station",
+    "caseNumbers": [
+      "DSP-23008"
+    ],
+    "address": "7011 Chesapeake Road",
+    "neighborhood": "Glenridge",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2025-04-03",
+        "note": "Planning Board adopted its approval (PGCPB 2025-021) after the March 13 hearing"
+      }
+    ],
+    "dates": {
+      "filed": "2025-01-02",
+      "approved": "2025-04-03"
+    },
+    "program": {
+      "residentialUnits": 245,
+      "officeSqFt": 1380,
+      "parkingSpaces": 337
+    },
+    "heightFt": 53,
+    "stories": 5,
+    "masses": [
+      {
+        "name": "Apartment building",
+        "footprint": {
+          "$trace": [
+            [
+              -76.885709,
+              38.949611
+            ],
+            [
+              -76.88564,
+              38.94965
+            ],
+            [
+              -76.885634,
+              38.949643
+            ],
+            [
+              -76.8853,
+              38.949832
+            ],
+            [
+              -76.885308,
+              38.94984
+            ],
+            [
+              -76.885235,
+              38.949881
+            ],
+            [
+              -76.885227,
+              38.949873
+            ],
+            [
+              -76.884968,
+              38.950019
+            ],
+            [
+              -76.88498,
+              38.950032
+            ],
+            [
+              -76.884574,
+              38.950262
+            ],
+            [
+              -76.884525,
+              38.950209
+            ],
+            [
+              -76.884549,
+              38.950196
+            ],
+            [
+              -76.884308,
+              38.949935
+            ],
+            [
+              -76.884293,
+              38.949944
+            ],
+            [
+              -76.884236,
+              38.949883
+            ],
+            [
+              -76.884251,
+              38.949874
+            ],
+            [
+              -76.884065,
+              38.949674
+            ],
+            [
+              -76.884046,
+              38.949684
+            ],
+            [
+              -76.883721,
+              38.949334
+            ],
+            [
+              -76.883713,
+              38.949338
+            ],
+            [
+              -76.883666,
+              38.949287
+            ],
+            [
+              -76.883878,
+              38.949167
+            ],
+            [
+              -76.883926,
+              38.949218
+            ],
+            [
+              -76.883914,
+              38.949224
+            ],
+            [
+              -76.883963,
+              38.949276
+            ],
+            [
+              -76.88398,
+              38.949267
+            ],
+            [
+              -76.884019,
+              38.949309
+            ],
+            [
+              -76.884002,
+              38.949319
+            ],
+            [
+              -76.884118,
+              38.949444
+            ],
+            [
+              -76.884208,
+              38.949393
+            ],
+            [
+              -76.884196,
+              38.94938
+            ],
+            [
+              -76.884248,
+              38.949351
+            ],
+            [
+              -76.88426,
+              38.949364
+            ],
+            [
+              -76.884299,
+              38.949342
+            ],
+            [
+              -76.884292,
+              38.949334
+            ],
+            [
+              -76.88436,
+              38.949296
+            ],
+            [
+              -76.884512,
+              38.949461
+            ],
+            [
+              -76.884445,
+              38.949499
+            ],
+            [
+              -76.884438,
+              38.949491
+            ],
+            [
+              -76.884289,
+              38.949576
+            ],
+            [
+              -76.884263,
+              38.949597
+            ],
+            [
+              -76.884289,
+              38.949624
+            ],
+            [
+              -76.884304,
+              38.949616
+            ],
+            [
+              -76.884443,
+              38.949766
+            ],
+            [
+              -76.884458,
+              38.949757
+            ],
+            [
+              -76.884515,
+              38.949818
+            ],
+            [
+              -76.8845,
+              38.949827
+            ],
+            [
+              -76.884636,
+              38.949974
+            ],
+            [
+              -76.884619,
+              38.949983
+            ],
+            [
+              -76.884665,
+              38.949995
+            ],
+            [
+              -76.884706,
+              38.949972
+            ],
+            [
+              -76.884696,
+              38.949962
+            ],
+            [
+              -76.884773,
+              38.949919
+            ],
+            [
+              -76.884762,
+              38.949907
+            ],
+            [
+              -76.885375,
+              38.949561
+            ],
+            [
+              -76.885363,
+              38.949548
+            ],
+            [
+              -76.885415,
+              38.949518
+            ],
+            [
+              -76.885428,
+              38.949531
+            ],
+            [
+              -76.885495,
+              38.949493
+            ],
+            [
+              -76.885488,
+              38.949486
+            ],
+            [
+              -76.885557,
+              38.949447
+            ]
+          ]
+        },
+        "baseM": 0,
+        "topM": 16.3,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": {
+      "buffer": 2,
+      "hull": false
+    },
+    "sources": [
+      {
+        "kind": "staff_report",
+        "title": "DSP-23008 Flats at Glenridge Station staff report",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/4dd1f56c-e254-4265-ac6c-11d583e458c5.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "other",
+        "title": "PGCPB Resolution 2025-021",
+        "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/7085e949-f031-4f26-a0b0-7db816e516a8.pdf",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "news",
+        "title": "Bisnow: developer buys Prince George's County site planned for 245 units",
+        "url": "https://www.bisnow.com/washington-dc/news/multifamily/developer-buys-prince-georges-county-site-planned-for-245-units-127656",
+        "retrieved": "2026-12-22"
+      },
+      {
+        "kind": "gis",
+        "title": "Prince George's County detailed site plan layer",
+        "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+        "retrieved": "2026-12-22"
+      }
+    ],
+    "credits": {
+      "architect": "BKV Group",
+      "developer": "Dominium"
+    },
+    "extraction": {
+      "model": "claude-sonnet-5-6",
+      "extractedAt": "2026-12-22",
+      "lowConfidenceFields": [
+        "groundElevationM",
+        "status"
+      ]
+    },
+    "notes": "Income-restricted apartments. Height is from level 1 (elevation 181 ft); garage levels step down the slope below it and are not drawn. The site was still wooded on the March 2026 county aerial. Level 1 is about 9 ft above the drawn base."
+  }
+]

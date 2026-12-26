@@ -1,0 +1,1096 @@
+[
+ {
+  "id": "5-m-street-sw",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "5 M Street SW (Phase A)",
+  "caseNumbers": [
+   "ZC 20-14",
+   "ZC 20-14A"
+  ],
+  "address": "5 M St SW",
+  "neighborhood": "Capitol Riverfront",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2021-01-28",
+    "note": "ZC 20-14 design review approved (effective 2021-11-05). ZC 20-14A extended Phase A: building permit filing by 2025-11-05, construction start by 2026-11-05. No new-building, foundation or shoring permit found; the approval may have lapsed"
+   }
+  ],
+  "dates": {
+   "approved": "2021-01-28"
+  },
+  "program": {
+   "residentialUnits": 371
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "Phase A, levels 1-11",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.01052,
+        38.876847
+       ],
+       [
+        -77.010131,
+        38.876847
+       ],
+       [
+        -77.010131,
+        38.876857
+       ],
+       [
+        -77.00966,
+        38.876857
+       ],
+       [
+        -77.00966,
+        38.87703
+       ],
+       [
+        -77.009384,
+        38.87703
+       ],
+       [
+        -77.009384,
+        38.876632
+       ],
+       [
+        -77.01052,
+        38.876632
+       ],
+       [
+        -77.01052,
+        38.876847
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 33.4,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Levels 12-13, set back",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.010083,
+        38.876864
+       ],
+       [
+        -77.010042,
+        38.876864
+       ],
+       [
+        -77.010042,
+        38.87685
+       ],
+       [
+        -77.009645,
+        38.87685
+       ],
+       [
+        -77.009645,
+        38.87702
+       ],
+       [
+        -77.009466,
+        38.87702
+       ],
+       [
+        -77.009466,
+        38.876662
+       ],
+       [
+        -77.010083,
+        38.876662
+       ],
+       [
+        -77.010083,
+        38.876864
+       ]
+      ]
+     ]
+    },
+    "baseM": 33.4,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.010012,
+        38.876814
+       ],
+       [
+        -77.009608,
+        38.876814
+       ],
+       [
+        -77.009608,
+        38.876996
+       ],
+       [
+        -77.009514,
+        38.876996
+       ],
+       [
+        -77.009514,
+        38.876701
+       ],
+       [
+        -77.009985,
+        38.876701
+       ],
+       [
+        -77.009985,
+        38.876746
+       ],
+       [
+        -77.010012,
+        38.876746
+       ],
+       [
+        -77.010012,
+        38.876814
+       ]
+      ]
+     ]
+    },
+    "baseM": 39.62,
+    "topM": 44.2,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5126198
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 20-14: order and architectural plans (Exhibits 61A and 71)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-14",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "staff_report",
+    "title": "ZC 20-14A: two-year time extension order",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-14A",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: 5 M Street SW (371 units, listed as under construction)",
+    "url": "https://dc.urbanturf.com/pipeline/1191/5_M_Street",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "WC Smith (approval obtained by JBG Smith)",
+   "architect": "Gensler"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status",
+    "program.residentialUnits",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. UrbanTurf lists this as under construction, but the spring 2025 aerial photo shows a parking lot and the permit feed (checked 2026-12-22) has no building permit. Shape is Phase A from the approved JBG Smith plans; WC Smith may have redesigned it. Phase B (north and west, about 615 units in both phases) is not drawn. 371 units is from UrbanTurf.",
+  "groundFrom": [
+   5126198
+  ]
+ },
+ {
+  "id": "the-albert-1133-19th",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "The Albert (1133 19th Street NW)",
+  "caseNumbers": [
+   "B2507353"
+  ],
+  "address": "1133 19th St NW",
+  "neighborhood": "Golden Triangle",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-06-15",
+    "note": "Building permit B2507353 issued for conversion to 209 apartments"
+   },
+   {
+    "status": "under_construction",
+    "date": "2026-09",
+    "note": "Construction start announced by Tower Companies; demolition permit D2500382 and concrete-pour after-hours permits through December 2026"
+   }
+  ],
+  "dates": {
+   "approved": "2026-06-15",
+   "constructionStart": "2026-09"
+  },
+  "program": {
+   "residentialUnits": 209,
+   "retailSqFt": 4600
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "masses": [
+   {
+    "name": "Existing 12-story office building",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       80916
+      ],
+      "steps": []
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       80916
+      ],
+      "steps": [
+       {
+        "inset": 6
+       }
+      ]
+     }
+    },
+    "baseM": 39.62,
+    "topM": 45.7,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      80916
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2507353: 209 units, 12 above-grade levels (permit feed record)",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2507353%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: Former Verizon HQ in Dupont breaks ground on its path to 209 apartments",
+    "url": "https://dc.urbanturf.com/articles/blog/209-unit_office-to-residential_conversion_near_dupont_circle/24994",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "The Tower Companies",
+   "architect": "WDG Architecture"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "stories",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Outline is the city footprint of the existing building. The 130 ft roof is an estimate (lidar reads 156 ft including rooftop structures). UrbanTurf says a 13th floor is added; the permit describes 12 levels plus roof and penthouse, used here.",
+  "groundFrom": [
+   {
+    "bldg": 80916
+   }
+  ]
+ },
+ {
+  "id": "101-tingey-street",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "101 Tingey Street SE",
+  "caseNumbers": [
+   "ZC 03-05A"
+  ],
+  "address": "101 Tingey St SE",
+  "neighborhood": "Navy Yard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2024-07-25",
+    "note": "ZC 03-05A PUD modification approved (effective 2025-03-07). No construction permit found"
+   }
+  ],
+  "dates": {
+   "approved": "2024-07-25"
+  },
+  "program": {
+   "residentialUnits": 127,
+   "retailSqFt": 2653
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "masses": [
+   {
+    "name": "Ground floors",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.003485,
+        38.875276
+       ],
+       [
+        -77.00323,
+        38.875276
+       ],
+       [
+        -77.00323,
+        38.875304
+       ],
+       [
+        -77.00307,
+        38.875304
+       ],
+       [
+        -77.00307,
+        38.875011
+       ],
+       [
+        -77.003392,
+        38.875011
+       ],
+       [
+        -77.003485,
+        38.875276
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 7.92,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Apartment floors 3-12",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.00349,
+        38.875276
+       ],
+       [
+        -77.003037,
+        38.875276
+       ],
+       [
+        -77.003037,
+        38.875081
+       ],
+       [
+        -77.003106,
+        38.875081
+       ],
+       [
+        -77.003106,
+        38.875106
+       ],
+       [
+        -77.003176,
+        38.875106
+       ],
+       [
+        -77.003176,
+        38.875011
+       ],
+       [
+        -77.003377,
+        38.875011
+       ],
+       [
+        -77.003377,
+        38.875002
+       ],
+       [
+        -77.003413,
+        38.875002
+       ],
+       [
+        -77.003444,
+        38.875094
+       ],
+       [
+        -77.003468,
+        38.875159
+       ],
+       [
+        -77.003465,
+        38.875168
+       ],
+       [
+        -77.003487,
+        38.875206
+       ],
+       [
+        -77.0035,
+        38.875244
+       ],
+       [
+        -77.003488,
+        38.875247
+       ],
+       [
+        -77.00349,
+        38.875276
+       ]
+      ]
+     ]
+    },
+    "baseM": 7.92,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.003413,
+        38.875244
+       ],
+       [
+        -77.003107,
+        38.875244
+       ],
+       [
+        -77.003107,
+        38.875126
+       ],
+       [
+        -77.003204,
+        38.875126
+       ],
+       [
+        -77.003204,
+        38.875044
+       ],
+       [
+        -77.003368,
+        38.875044
+       ],
+       [
+        -77.003413,
+        38.875244
+       ]
+      ]
+     ]
+    },
+    "baseM": 39.62,
+    "topM": 43.3,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.003485,
+       38.875276
+      ],
+      [
+       -77.00323,
+       38.875276
+      ],
+      [
+       -77.00323,
+       38.875304
+      ],
+      [
+       -77.00307,
+       38.875304
+      ],
+      [
+       -77.00307,
+       38.875011
+      ],
+      [
+       -77.003392,
+       38.875011
+      ],
+      [
+       -77.003485,
+       38.875276
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 03-05A: order and updated architectural plans (Exhibits 28A and 38)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=03-05A",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: 101 Tingey Street (listed as under construction)",
+    "url": "https://dc.urbanturf.com/pipeline/1247/101_Tingey_Street",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "NRP Group and Marshall Heights Community Development Organization",
+   "architect": "Michael Graves Architecture"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. UrbanTurf lists this as under construction, but no construction permit was found and temporary event tents were permitted at this address as late as October 2026. Shape is traced from the approved floor plans; the penthouse outline is approximate.",
+  "groundFrom": [
+   {
+    "bldg": 83084
+   }
+  ]
+ },
+ {
+  "id": "s-street-village",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "S Street Village (Manna)",
+  "caseNumbers": [
+   "B2300466"
+  ],
+  "address": "614 S St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2025-03-24",
+    "note": "Building permit B2300466 issued (basement, 7 stories and penthouse)"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-07",
+    "note": "Tower crane permit TC2500011; new-elevator permits followed in May 2026"
+   }
+  ],
+  "dates": {
+   "approved": "2025-03-24",
+   "constructionStart": "2025-07"
+  },
+  "program": {
+   "residentialUnits": 90,
+   "parkingSpaces": 30
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Seven-story building around the retained church",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.020994,
+        38.913974
+       ],
+       [
+        -77.020745,
+        38.913974
+       ],
+       [
+        -77.020745,
+        38.91375
+       ],
+       [
+        -77.020545,
+        38.91375
+       ],
+       [
+        -77.020545,
+        38.913519
+       ],
+       [
+        -77.020994,
+        38.913519
+       ],
+       [
+        -77.020994,
+        38.913974
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 22.86,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.020955,
+        38.913686
+       ],
+       [
+        -77.020587,
+        38.913686
+       ],
+       [
+        -77.020587,
+        38.913557
+       ],
+       [
+        -77.020955,
+        38.913557
+       ],
+       [
+        -77.020955,
+        38.913686
+       ]
+      ]
+     ]
+    },
+    "baseM": 22.86,
+    "topM": 26,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.020994,
+       38.913974
+      ],
+      [
+       -77.020745,
+       38.913974
+      ],
+      [
+       -77.020745,
+       38.91375
+      ],
+      [
+       -77.020545,
+       38.91375
+      ],
+      [
+       -77.020545,
+       38.913519
+      ],
+      [
+       -77.020994,
+       38.913519
+      ],
+      [
+       -77.020994,
+       38.913974
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "gis",
+    "title": "DC building permit B2300466: S Street Village, 90 units, 30 parking spaces",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2300466%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC permit TC2500011: tower crane at 614 S Street NW",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27TC2500011%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "McCullough Construction: S Street Village",
+    "url": "https://www.mccullough-construction.com/portfolio-item/s-street-village/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: Manna mixed-use",
+    "url": "https://dc.urbanturf.com/pipeline/1150/Manna_MixedUse",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "MANNA",
+   "architect": "Michael Graves"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. No drawings read. The footprint is the lot less the retained church buildings, placed by eye; the courtyard is not shown, and the kept rowhouse facades are not separated. Height is an estimate for seven stories.",
+  "groundFrom": [
+   5144215
+  ]
+ },
+ {
+  "id": "new-bethany-apartments",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "New Bethany Apartments",
+  "caseNumbers": [],
+  "address": "1301 11th St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2025-12-12",
+    "note": "Concept filed with the Historic Preservation Review Board in 2021. UrbanTurf (December 2025) and a DHCD listing say under construction, but no issued building permit was found"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 44,
+   "parkingSpaces": 9
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Four-story apartment building",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.026842,
+        38.907372
+       ],
+       [
+        -77.026545,
+        38.907372
+       ],
+       [
+        -77.026545,
+        38.907622
+       ],
+       [
+        -77.026842,
+        38.907622
+       ],
+       [
+        -77.026842,
+        38.907372
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 13.72,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5208405
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: New Bethany Apartments",
+    "url": "https://dc.urbanturf.com/pipeline/1153/New_Bethany_Apartments",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: A church-led residential development in Shaw",
+    "url": "https://dc.urbanturf.com/articles/blog/a-church-led-residential-development-in-shaw/17918",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Gragg Cardona Partners and EHT Traceries",
+   "architect": "Eric Colbert & Associates"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status",
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Construction is reported but not confirmed: the spring 2025 aerial photo shows the church parking lot and no permit was found. No drawings read; shape and height are estimates, leaving room for parking beside the church.",
+  "groundFrom": [
+   5208405
+  ]
+ },
+ {
+  "id": "skyland-condominiums",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "Skyland Town Center",
+  "caseNumbers": [
+   "ZC 09-03I"
+  ],
+  "address": "2704 Marion Barry Ave SE",
+  "neighborhood": "Skyland",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-03-02",
+    "note": "ZC 09-03I replaced the approved senior building with a 24-unit condominium building (order effective 2026-07-24). No building permit found for it"
+   }
+  ],
+  "dates": {
+   "approved": "2026-03-02"
+  },
+  "program": {
+   "residentialUnits": 24
+  },
+  "heightFt": 54,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Condominium building, walls to eaves",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -76.968089,
+        38.862123
+       ],
+       [
+        -76.967987,
+        38.861937
+       ],
+       [
+        -76.967526,
+        38.862093
+       ],
+       [
+        -76.967629,
+        38.862278
+       ],
+       [
+        -76.968089,
+        38.862123
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 12.3,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Pitched roof (drawn as a block)",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -76.967992,
+        38.862106
+       ],
+       [
+        -76.967936,
+        38.862004
+       ],
+       [
+        -76.967623,
+        38.862109
+       ],
+       [
+        -76.96768,
+        38.862212
+       ],
+       [
+        -76.967992,
+        38.862106
+       ]
+      ]
+     ]
+    },
+    "baseM": 12.3,
+    "topM": 16.46,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.968089,
+       38.862123
+      ],
+      [
+       -76.967987,
+       38.861937
+      ],
+      [
+       -76.967526,
+       38.862093
+      ],
+      [
+       -76.967629,
+       38.862278
+      ],
+      [
+       -76.968089,
+       38.862123
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 09-03I: order and architectural plans (Exhibits 3A3, 3A4 and 30)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=09-03I",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline: Skyland condominium final phase (listed as under construction)",
+    "url": "https://dc.urbanturf.com/pipeline/1289/Skyland_Town_Center_Condominium_Final_Phase",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "WC Smith: Skyland Town Center",
+    "url": "https://wcsmith.com/development/skyland-town-center/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "WC Smith",
+   "architect": "NVR (building model)"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "groundElevationM",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Plans show four floors and a 54 ft pitched roof; UrbanTurf says five stories. UrbanTurf lists it as under construction, but no building permit was found. Placed from the site plan against the townhouse lots. The address is the one UrbanTurf gives.",
+  "groundFrom": [
+   {
+    "bldg": 37880
+   }
+  ]
+ }
+]

@@ -1,0 +1,154 @@
+{
+  "id": "1605-marion-barry-ave-se",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1605-1607 Marion Barry Avenue SE",
+  "caseNumbers": [],
+  "address": "1605 Marion Barry Ave SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11",
+      "note": "Site offered for sale as fully permitted; no new-building permit was found in the city permit feed"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 82
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.981099,
+              38.865939
+            ],
+            [
+              -76.981543,
+              38.86602
+            ],
+            [
+              -76.981629,
+              38.865731
+            ],
+            [
+              -76.981185,
+              38.865651
+            ],
+            [
+              -76.981099,
+              38.865939
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.981058,
+            38.865952
+          ],
+          [
+            -76.981059,
+            38.865959
+          ],
+          [
+            -76.981066,
+            38.865963
+          ],
+          [
+            -76.981559,
+            38.866052
+          ],
+          [
+            -76.981568,
+            38.866051
+          ],
+          [
+            -76.981573,
+            38.866045
+          ],
+          [
+            -76.981669,
+            38.865714
+          ],
+          [
+            -76.981661,
+            38.865708
+          ],
+          [
+            -76.981169,
+            38.865619
+          ],
+          [
+            -76.98116,
+            38.86562
+          ],
+          [
+            -76.981155,
+            38.865625
+          ],
+          [
+            -76.981058,
+            38.865952
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 1605-1607 Marion Barry Avenue SE pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/1402/16051607_Marion_Barry_Avenue_SE",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Sale listing: 1605 Marion Barry Avenue SE",
+      "url": "https://1605marionbarryavenuese.sharplaunch.com",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC record lots",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Helin Investment (earlier proposal)",
+    "architect": "Teass/Warren Architects"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Five stories was the earlier 87-unit proposal by Helin Investment; the site is now for sale with plans for 82 units. Height is an estimate and the footprint is the lot shrunk.",
+  "groundElevationM": -13.9
+}

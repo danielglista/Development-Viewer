@@ -1,0 +1,417 @@
+{
+  "id": "howard-fusion-building",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "Howard University Fusion Building",
+  "caseNumbers": [
+    "ZC 20-08D"
+  ],
+  "address": "2301 Georgia Ave NW",
+  "neighborhood": "Pleasant Plains",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-02-09",
+      "note": "ZC 20-08D: further processing of the campus plan approved 5-0 (order effective 2026-04-24). Erosion-control permit EX2600025 (2026-10-01) and raze permit R2600025 (2026-11-06) followed"
+    }
+  ],
+  "dates": {
+    "approved": "2026-02-09"
+  },
+  "program": {
+    "residentialUnits": 282,
+    "retailSqFt": 11159,
+    "parkingSpaces": 158
+  },
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Podium (ground floors and courtyard base)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021275,
+              38.921186
+            ],
+            [
+              -77.021226,
+              38.920841
+            ],
+            [
+              -77.021245,
+              38.92084
+            ],
+            [
+              -77.021218,
+              38.920649
+            ],
+            [
+              -77.021383,
+              38.920635
+            ],
+            [
+              -77.021315,
+              38.920155
+            ],
+            [
+              -77.021799,
+              38.920114
+            ],
+            [
+              -77.021944,
+              38.921139
+            ],
+            [
+              -77.021714,
+              38.921159
+            ],
+            [
+              -77.021712,
+              38.921149
+            ],
+            [
+              -77.021486,
+              38.921168
+            ],
+            [
+              -77.021275,
+              38.921186
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 6.25,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Main eight-story wings, 90 ft",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021275,
+              38.921186
+            ],
+            [
+              -77.021226,
+              38.920841
+            ],
+            [
+              -77.021245,
+              38.92084
+            ],
+            [
+              -77.021218,
+              38.920649
+            ],
+            [
+              -77.021383,
+              38.920635
+            ],
+            [
+              -77.021315,
+              38.920155
+            ],
+            [
+              -77.021777,
+              38.920115
+            ],
+            [
+              -77.0218,
+              38.92028
+            ],
+            [
+              -77.02155,
+              38.920301
+            ],
+            [
+              -77.021619,
+              38.920789
+            ],
+            [
+              -77.021435,
+              38.920804
+            ],
+            [
+              -77.021486,
+              38.921168
+            ],
+            [
+              -77.021275,
+              38.921186
+            ]
+          ]
+        ]
+      },
+      "baseM": 6.25,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse floor and screen",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021312,
+              38.921145
+            ],
+            [
+              -77.021267,
+              38.920829
+            ],
+            [
+              -77.021284,
+              38.920828
+            ],
+            [
+              -77.021263,
+              38.920679
+            ],
+            [
+              -77.021424,
+              38.920665
+            ],
+            [
+              -77.021357,
+              38.920191
+            ],
+            [
+              -77.021749,
+              38.920157
+            ],
+            [
+              -77.021764,
+              38.920261
+            ],
+            [
+              -77.021506,
+              38.920283
+            ],
+            [
+              -77.021574,
+              38.920766
+            ],
+            [
+              -77.021395,
+              38.920782
+            ],
+            [
+              -77.021444,
+              38.921134
+            ],
+            [
+              -77.021312,
+              38.921145
+            ]
+          ]
+        ]
+      },
+      "baseM": 27.43,
+      "topM": 33.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    },
+    {
+      "name": "Georgia Avenue wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021714,
+              38.921159
+            ],
+            [
+              -77.021628,
+              38.920555
+            ],
+            [
+              -77.021855,
+              38.920535
+            ],
+            [
+              -77.021941,
+              38.92114
+            ],
+            [
+              -77.021714,
+              38.921159
+            ]
+          ]
+        ]
+      },
+      "baseM": 6.25,
+      "topM": 18,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Georgia Avenue wing penthouse and screen",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02175,
+              38.921096
+            ],
+            [
+              -77.021685,
+              38.920638
+            ],
+            [
+              -77.021837,
+              38.920625
+            ],
+            [
+              -77.021902,
+              38.921083
+            ],
+            [
+              -77.02175,
+              38.921096
+            ]
+          ]
+        ]
+      },
+      "baseM": 18,
+      "topM": 21.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.021177,
+            38.920706
+          ],
+          [
+            -77.02115,
+            38.92071
+          ],
+          [
+            -77.021144,
+            38.920718
+          ],
+          [
+            -77.021205,
+            38.921205
+          ],
+          [
+            -77.02121,
+            38.921211
+          ],
+          [
+            -77.021218,
+            38.921213
+          ],
+          [
+            -77.021949,
+            38.921153
+          ],
+          [
+            -77.021958,
+            38.921148
+          ],
+          [
+            -77.021806,
+            38.920087
+          ],
+          [
+            -77.021802,
+            38.920081
+          ],
+          [
+            -77.021793,
+            38.920079
+          ],
+          [
+            -77.021288,
+            38.920128
+          ],
+          [
+            -77.02128,
+            38.920131
+          ],
+          [
+            -77.021278,
+            38.920138
+          ],
+          [
+            -77.021351,
+            38.9206
+          ],
+          [
+            -77.021322,
+            38.920602
+          ],
+          [
+            -77.021313,
+            38.920551
+          ],
+          [
+            -77.021305,
+            38.920543
+          ],
+          [
+            -77.021165,
+            38.920557
+          ],
+          [
+            -77.021161,
+            38.920565
+          ],
+          [
+            -77.021177,
+            38.920706
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 20-08D: order and architectural plans (Exhibits 16A1, 16A2 and 27)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-08D",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC record lots",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Howard University and Greystar",
+    "architect": "WDG Architecture"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. 282 student units (595 beds), dining, retail and a wellness center; parts of the old Corby Baking Company brick facades are to be kept (not drawn). The plans show eight floors to 90 ft plus a penthouse level. Shape is traced from the roof and floor plans and tied to the lot corners; podium and lower-wing heights are read from the elevation.",
+  "groundElevationM": 2.3
+}

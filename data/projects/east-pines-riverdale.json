@@ -1,0 +1,343 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 33,
+  "draft": true,
+  "id": "east-pines-riverdale",
+  "name": "East Pines",
+  "caseNumbers": [
+    "DSP-19041"
+  ],
+  "address": "East side of Riverdale Road at 67th Avenue, about 660 ft west of Veterans Parkway",
+  "neighborhood": "East Riverdale",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-05-20",
+      "note": "Planning Board adopted its approval after the April 29 meeting"
+    }
+  ],
+  "dates": {
+    "filed": "2021-02-22",
+    "approved": "2021-05-20"
+  },
+  "program": {
+    "residentialUnits": 224
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.902022,
+              38.961772
+            ],
+            [
+              -76.901425,
+              38.962295
+            ],
+            [
+              -76.901404,
+              38.962286
+            ],
+            [
+              -76.901059,
+              38.962566
+            ],
+            [
+              -76.900735,
+              38.962335
+            ],
+            [
+              -76.901015,
+              38.9621
+            ],
+            [
+              -76.900954,
+              38.962031
+            ],
+            [
+              -76.900936,
+              38.962017
+            ],
+            [
+              -76.900856,
+              38.961852
+            ],
+            [
+              -76.901452,
+              38.961353
+            ],
+            [
+              -76.901482,
+              38.961369
+            ],
+            [
+              -76.901898,
+              38.961667
+            ],
+            [
+              -76.901891,
+              38.961677
+            ],
+            [
+              -76.902022,
+              38.961772
+            ]
+          ],
+          [
+            [
+              -76.901721,
+              38.961772
+            ],
+            [
+              -76.901331,
+              38.962098
+            ],
+            [
+              -76.901089,
+              38.961922
+            ],
+            [
+              -76.901407,
+              38.961656
+            ],
+            [
+              -76.901481,
+              38.96171
+            ],
+            [
+              -76.901663,
+              38.961729
+            ],
+            [
+              -76.901721,
+              38.961772
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 26,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.901922,
+            38.961647
+          ],
+          [
+            -76.901506,
+            38.961349
+          ],
+          [
+            -76.901502,
+            38.961347
+          ],
+          [
+            -76.901472,
+            38.961331
+          ],
+          [
+            -76.901465,
+            38.961328
+          ],
+          [
+            -76.901459,
+            38.961327
+          ],
+          [
+            -76.901452,
+            38.961326
+          ],
+          [
+            -76.901445,
+            38.961327
+          ],
+          [
+            -76.901438,
+            38.961328
+          ],
+          [
+            -76.901432,
+            38.961331
+          ],
+          [
+            -76.901427,
+            38.961335
+          ],
+          [
+            -76.900831,
+            38.961834
+          ],
+          [
+            -76.900827,
+            38.961838
+          ],
+          [
+            -76.900824,
+            38.961842
+          ],
+          [
+            -76.900822,
+            38.961847
+          ],
+          [
+            -76.900701,
+            38.96233
+          ],
+          [
+            -76.9007,
+            38.962335
+          ],
+          [
+            -76.900701,
+            38.962341
+          ],
+          [
+            -76.900703,
+            38.962346
+          ],
+          [
+            -76.900707,
+            38.962351
+          ],
+          [
+            -76.900712,
+            38.962355
+          ],
+          [
+            -76.901036,
+            38.962586
+          ],
+          [
+            -76.901041,
+            38.962589
+          ],
+          [
+            -76.901047,
+            38.962591
+          ],
+          [
+            -76.901053,
+            38.962593
+          ],
+          [
+            -76.901059,
+            38.962593
+          ],
+          [
+            -76.901066,
+            38.962592
+          ],
+          [
+            -76.901072,
+            38.962591
+          ],
+          [
+            -76.901078,
+            38.962589
+          ],
+          [
+            -76.901083,
+            38.962586
+          ],
+          [
+            -76.901449,
+            38.962315
+          ],
+          [
+            -76.901451,
+            38.962313
+          ],
+          [
+            -76.902048,
+            38.96179
+          ],
+          [
+            -76.902052,
+            38.961785
+          ],
+          [
+            -76.902055,
+            38.96178
+          ],
+          [
+            -76.902057,
+            38.961775
+          ],
+          [
+            -76.902056,
+            38.961769
+          ],
+          [
+            -76.902055,
+            38.961763
+          ],
+          [
+            -76.902052,
+            38.961758
+          ],
+          [
+            -76.902048,
+            38.961754
+          ],
+          [
+            -76.901924,
+            38.961649
+          ],
+          [
+            -76.901922,
+            38.961647
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-19041 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/53b31a1f-bed0-4720-8866-4c8971a0da87.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-19041 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/19e55344-3f9d-4c58-b310-002bf5c564f7.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "DGV Apartments, LLC",
+    "architect": "GTM Architects"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "status"
+    ]
+  },
+  "notes": "224 units and 13,960 sq ft of retail next to a Purple Line station. The existing garden apartments were still standing on the March 2026 county aerial; whether the project is still going ahead was not checked. The outline is fitted on only two control points.",
+  "groundElevationM": 8.4
+}

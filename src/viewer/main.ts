@@ -5,17 +5,28 @@ import type { Jurisdiction, Kind, Polygon, Project, Status } from '../shared/sch
 import { AREAS } from '../shared/areas.ts';
 import { fallbackBasemap, googleBasemap, type Basemap } from './basemap.ts';
 
-const STATUS: Record<Exclude<Status, 'complete'>, { label: string; color: string }> = {
+// Finished and expired projects are never shown: one is already on the map, the other is not expected to be built.
+type Hidden = 'complete' | 'expired';
+const STATUS: Record<Exclude<Status, Hidden>, { label: string; color: string }> = {
   proposed: { label: 'Proposed', color: '#f2c200' },
   approved: { label: 'Approved', color: '#2f7de1' },
   under_construction: { label: 'Under construction', color: '#e8590c' },
-  expired: { label: 'Expired', color: '#7d848c' },
 };
+const isHidden = (status: Status): status is Hidden => !(status in STATUS);
 const KIND: Record<Kind, string> = { new: 'New building', conversion: 'Conversion (office to residential)' };
 const DRAFT = 'Unreviewed draft';
-const HOME = { ...AREAS.arlington.home, heading: 0, pitch: -42 };
+const HOME = { ...AREAS.dc.home, heading: 0, pitch: -42 };
 const AREA_IDS = Object.keys(AREAS) as Jurisdiction[];
 const ALL_AREAS_VIEW = { lon: -77.05, lat: 38.875, range: 26000 };
+
+// Metres from the camera. Far away, buildings are too small to read, so each project is drawn as a dot instead.
+const DOT_FADE = { start: 6000, end: 8000 }; // dots fade in over this range; buildings stop at its end
+// Black edges stay one pixel wide, so on a small building they would hide its color: lighter at mid range, then none.
+// Fixed bands rather than a per-frame fade, because Cesium switches them on the GPU at no cost per frame.
+const OUTLINE_BANDS = [
+  { from: 0, to: 1500, alpha: 0.6 },
+  { from: 1500, to: 3500, alpha: 0.25 },
+];
 
 // Rings after the first are holes (courtyards).
 const positions = (ring: number[][]) => ring.map(([lon, lat]) => Cesium.Cartesian3.fromDegrees(lon, lat));
@@ -24,6 +35,18 @@ const hierarchyOf = (polygon: Polygon) =>
     positions(polygon.coordinates[0]),
     polygon.coordinates.slice(1).map((hole) => new Cesium.PolygonHierarchy(positions(hole))),
   );
+
+/** The middle of everything the project builds, at grade. */
+function middleOf(p: Project, ground: number) {
+  const points = p.masses.flatMap((m) => m.footprint.coordinates[0]);
+  const mid = (i: 0 | 1) => (Math.min(...points.map((c) => c[i])) + Math.max(...points.map((c) => c[i]))) / 2;
+  return Cesium.Cartesian3.fromDegrees(mid(0), mid(1), ground);
+}
+
+const DOT_STYLE = {
+  normal: { pixelSize: 10, outlineColor: Cesium.Color.WHITE, outlineWidth: 1.5 },
+  selected: { pixelSize: 14, outlineColor: Cesium.Color.fromCssColorString('#16202a'), outlineWidth: 3 },
+};
 
 const $ = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 
@@ -54,7 +77,7 @@ const viewer = new Cesium.Viewer('map', {
   baseLayer: false,
 });
 viewer.screenSpaceEventHandler.removeInputAction(Cesium.ScreenSpaceEventType.LEFT_DOUBLE_CLICK);
-viewer.scene.screenSpaceCameraController.maximumZoomDistance = 20000;
+viewer.scene.screenSpaceCameraController.maximumZoomDistance = 40000;
 viewer.scene.screenSpaceCameraController.minimumZoomDistance = 5;
 
 function flyTo(lon: number, lat: number, height: number, range: number, duration = 1.2, pitch = HOME.pitch) {
@@ -78,7 +101,7 @@ async function loadBasemap(): Promise<Basemap> {
       banner('Photorealistic view unavailable right now. Showing the simplified map.');
     }
   }
-  viewer.imageryLayers.addImageryProvider(
+  const streets = viewer.imageryLayers.addImageryProvider(
     new Cesium.OpenStreetMapImageryProvider({
       url: 'https://tile.openstreetmap.org/',
       credit: new Cesium.Credit(
@@ -87,6 +110,10 @@ async function loadBasemap(): Promise<Basemap> {
       ),
     }),
   );
+  // Pale and mostly gray, so the status colors are the strongest thing on the map.
+  viewer.scene.globe.baseColor = Cesium.Color.WHITE;
+  streets.saturation = 0.4;
+  streets.alpha = 0.65;
   return fallbackBasemap(viewer, banner);
 }
 
@@ -99,38 +126,66 @@ async function start() {
   const basemap = await loadBasemap();
 
   let selected: Project | null = null;
-  const enabled = new Set<Status>((Object.keys(STATUS) as Status[]).filter((s) => s !== 'expired')); // off by default: not expected to be built
+  const enabled = new Set<Status>(Object.keys(STATUS) as Status[]);
   const enabledKinds = new Set<Kind>(Object.keys(KIND) as Kind[]);
   const enabledAreas = new Set<Jurisdiction>(AREA_IDS);
-  const latestBatch = Math.max(0, ...projects.map((p) => p.batch ?? 0));
-  let latestOnly = false;
   const entities = new Map<string, Cesium.Entity[]>();
+  const dots = new Map<string, Cesium.Entity>();
+  const outlines = new Map<string, { entity: Cesium.Entity; alpha: number }[]>();
   const owner = new Map<Cesium.Entity, Project>();
 
   for (const p of projects) {
-    if (p.status === 'complete') continue;
+    if (isHidden(p.status)) continue;
     const ground = basemap.groundFor(p);
     const color = Cesium.Color.fromCssColorString(STATUS[p.status].color);
-    entities.set(
-      p.id,
-      p.masses.map((mass) => {
-        const entity = viewer.entities.add({
-          polygon: {
-            hierarchy: hierarchyOf(mass.footprint),
-            height: ground + mass.baseM,
-            extrudedHeight: ground + mass.topM,
-            material: color.withAlpha(0.88),
-            outline: mass.outline !== false,
-            outlineColor: Cesium.Color.BLACK.withAlpha(0.6),
-          },
-        });
-        owner.set(entity, p);
-        return entity;
-      }),
-    );
+    const middle = middleOf(p, ground);
+    const dot = viewer.entities.add({
+      position: middle,
+      point: {
+        color,
+        ...DOT_STYLE.normal,
+        translucencyByDistance: new Cesium.NearFarScalar(DOT_FADE.start, 0, DOT_FADE.end, 1),
+        distanceDisplayCondition: new Cesium.DistanceDisplayCondition(DOT_FADE.start),
+        disableDepthTestDistance: Number.POSITIVE_INFINITY,
+      },
+    });
+    dots.set(p.id, dot);
+    owner.set(dot, p);
+    const edges: { entity: Cesium.Entity; alpha: number }[] = [];
+    const fills = p.masses.map((mass) => {
+      const shape = {
+        hierarchy: hierarchyOf(mass.footprint),
+        height: ground + mass.baseM,
+        extrudedHeight: ground + mass.topM,
+      };
+      if (mass.outline !== false) {
+        for (const { from, to, alpha } of OUTLINE_BANDS) {
+          const entity = viewer.entities.add({
+            polygon: {
+              ...shape,
+              fill: false,
+              outline: true,
+              outlineColor: Cesium.Color.BLACK.withAlpha(alpha),
+              distanceDisplayCondition: new Cesium.DistanceDisplayCondition(from, to),
+            },
+          });
+          edges.push({ entity, alpha });
+        }
+      }
+      return viewer.entities.add({
+        polygon: {
+          ...shape,
+          material: color.withAlpha(0.88),
+          distanceDisplayCondition: new Cesium.DistanceDisplayCondition(0, DOT_FADE.end),
+        },
+      });
+    });
+    outlines.set(p.id, edges);
+    entities.set(p.id, [...fills, ...edges.map((e) => e.entity)]);
+    for (const entity of entities.get(p.id)!) owner.set(entity, p);
   }
 
-  const visible = () => projects.filter((p) => p.status !== 'complete' && enabled.has(p.status) && enabledKinds.has(p.kind) && enabledAreas.has(p.jurisdiction) && (!latestOnly || p.batch === latestBatch));
+  const visible = () => projects.filter((p) => !isHidden(p.status) && enabled.has(p.status) && enabledKinds.has(p.kind) && enabledAreas.has(p.jurisdiction));
 
   function center(p: Project) {
     const ring = p.demolition[0].coordinates[0];
@@ -156,16 +211,25 @@ async function start() {
     return { ft: span(parts.map((s) => Math.round(s.heightFt)), 'ft'), stories };
   }
 
+  function highlight(p: Project, on: boolean) {
+    for (const { entity, alpha } of outlines.get(p.id) ?? []) {
+      entity.polygon!.outlineColor = new Cesium.ConstantProperty(on ? Cesium.Color.WHITE : Cesium.Color.BLACK.withAlpha(alpha));
+    }
+    const point = dots.get(p.id)?.point;
+    if (!point) return;
+    const style = on ? DOT_STYLE.selected : DOT_STYLE.normal;
+    point.pixelSize = new Cesium.ConstantProperty(style.pixelSize);
+    point.outlineColor = new Cesium.ConstantProperty(style.outlineColor);
+    point.outlineWidth = new Cesium.ConstantProperty(style.outlineWidth);
+  }
+
   function select(p: Project | null, fly = false) {
+    const previous = selected;
     selected = p;
     if (fly) cardVisible = !isMobile();
-    for (const [id, list] of entities) {
-      for (const entity of list) {
-        const on = id === p?.id;
-        entity.polygon!.outlineColor = new Cesium.ConstantProperty(
-          on ? Cesium.Color.WHITE : Cesium.Color.BLACK.withAlpha(0.6),
-        );
-      }
+    if (previous !== p) {
+      if (previous) highlight(previous, false);
+      if (p) highlight(p, true);
     }
     if (p && fly) {
       const [lon, lat] = center(p);
@@ -179,7 +243,7 @@ async function start() {
     const card = $('card');
     const p = selected;
     card.hidden = !p || !cardVisible;
-    if (!p || p.status === 'complete') return;
+    if (!p || isHidden(p.status)) return;
 
     const close = el('button', '×', { type: 'button', className: 'close', ariaLabel: 'Close' });
     close.onclick = () => select(null);
@@ -259,6 +323,7 @@ async function start() {
   function apply() {
     const shown = new Set(visible().map((p) => p.id));
     for (const [id, list] of entities) for (const entity of list) entity.show = shown.has(id);
+    for (const [id, dot] of dots) dot.show = shown.has(id);
     basemap.clear(visible());
     if (selected && !shown.has(selected.id)) select(null);
     else renderList();
@@ -306,20 +371,6 @@ async function start() {
     const row = el('label');
     row.append(box, label);
     $('kinds').append(row);
-  }
-
-  // Only offered once at least one project carries a batch number.
-  if (latestBatch) {
-    const count = projects.filter((p) => p.batch === latestBatch).length;
-    const box = el('input', '', { type: 'checkbox', checked: false });
-    box.onchange = () => {
-      latestOnly = box.checked;
-      apply();
-    };
-    const row = el('label');
-    row.append(box, `Latest batch only (${count})`);
-    $('batches').append(row);
-    $('batches').hidden = false;
   }
 
   const setPanel = (open: boolean) => {

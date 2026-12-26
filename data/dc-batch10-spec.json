@@ -1,0 +1,2031 @@
+[
+ {
+  "id": "howard-fusion-building",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "Howard University Fusion Building",
+  "caseNumbers": [
+   "ZC 20-08D"
+  ],
+  "address": "2301 Georgia Ave NW",
+  "neighborhood": "Pleasant Plains",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-02-09",
+    "note": "ZC 20-08D: further processing of the campus plan approved 5-0 (order effective 2026-04-24). Erosion-control permit EX2600025 (2026-10-01) and raze permit R2600025 (2026-11-06) followed"
+   }
+  ],
+  "dates": {
+   "approved": "2026-02-09"
+  },
+  "program": {
+   "residentialUnits": 282,
+   "retailSqFt": 11159,
+   "parkingSpaces": 158
+  },
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Podium (ground floors and courtyard base)",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.021275,
+        38.921186
+       ],
+       [
+        -77.021226,
+        38.920841
+       ],
+       [
+        -77.021245,
+        38.92084
+       ],
+       [
+        -77.021218,
+        38.920649
+       ],
+       [
+        -77.021383,
+        38.920635
+       ],
+       [
+        -77.021315,
+        38.920155
+       ],
+       [
+        -77.021799,
+        38.920114
+       ],
+       [
+        -77.021944,
+        38.921139
+       ],
+       [
+        -77.021714,
+        38.921159
+       ],
+       [
+        -77.021712,
+        38.921149
+       ],
+       [
+        -77.021486,
+        38.921168
+       ],
+       [
+        -77.021275,
+        38.921186
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 6.25,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Main eight-story wings, 90 ft",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.021275,
+        38.921186
+       ],
+       [
+        -77.021226,
+        38.920841
+       ],
+       [
+        -77.021245,
+        38.92084
+       ],
+       [
+        -77.021218,
+        38.920649
+       ],
+       [
+        -77.021383,
+        38.920635
+       ],
+       [
+        -77.021315,
+        38.920155
+       ],
+       [
+        -77.021777,
+        38.920115
+       ],
+       [
+        -77.0218,
+        38.92028
+       ],
+       [
+        -77.02155,
+        38.920301
+       ],
+       [
+        -77.021619,
+        38.920789
+       ],
+       [
+        -77.021435,
+        38.920804
+       ],
+       [
+        -77.021486,
+        38.921168
+       ],
+       [
+        -77.021275,
+        38.921186
+       ]
+      ]
+     ]
+    },
+    "baseM": 6.25,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse floor and screen",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.021312,
+        38.921145
+       ],
+       [
+        -77.021267,
+        38.920829
+       ],
+       [
+        -77.021284,
+        38.920828
+       ],
+       [
+        -77.021263,
+        38.920679
+       ],
+       [
+        -77.021424,
+        38.920665
+       ],
+       [
+        -77.021357,
+        38.920191
+       ],
+       [
+        -77.021749,
+        38.920157
+       ],
+       [
+        -77.021764,
+        38.920261
+       ],
+       [
+        -77.021506,
+        38.920283
+       ],
+       [
+        -77.021574,
+        38.920766
+       ],
+       [
+        -77.021395,
+        38.920782
+       ],
+       [
+        -77.021444,
+        38.921134
+       ],
+       [
+        -77.021312,
+        38.921145
+       ]
+      ]
+     ]
+    },
+    "baseM": 27.43,
+    "topM": 33.5,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   },
+   {
+    "name": "Georgia Avenue wing",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.021714,
+        38.921159
+       ],
+       [
+        -77.021628,
+        38.920555
+       ],
+       [
+        -77.021855,
+        38.920535
+       ],
+       [
+        -77.021941,
+        38.92114
+       ],
+       [
+        -77.021714,
+        38.921159
+       ]
+      ]
+     ]
+    },
+    "baseM": 6.25,
+    "topM": 18,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Georgia Avenue wing penthouse and screen",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.02175,
+        38.921096
+       ],
+       [
+        -77.021685,
+        38.920638
+       ],
+       [
+        -77.021837,
+        38.920625
+       ],
+       [
+        -77.021902,
+        38.921083
+       ],
+       [
+        -77.02175,
+        38.921096
+       ]
+      ]
+     ]
+    },
+    "baseM": 18,
+    "topM": 21.5,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5098052
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 20-08D: order and architectural plans (Exhibits 16A1, 16A2 and 27)",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=20-08D",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Howard University and Greystar",
+   "architect": "WDG Architecture"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "masses.topM",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. 282 student units (595 beds), dining, retail and a wellness center; parts of the old Corby Baking Company brick facades are to be kept (not drawn). The plans show eight floors to 90 ft plus a penthouse level. Shape is traced from the roof and floor plans and tied to the lot corners; podium and lower-wing heights are read from the elevation.",
+  "groundFrom": [
+   5098052
+  ]
+ },
+ {
+  "id": "2-patterson-street",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "2 Patterson Street",
+  "caseNumbers": [],
+  "address": "2 Patterson St NE",
+  "neighborhood": "NoMa",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-07",
+    "note": "City-selected development team (2019; disposition approved by the Council). Listed as planned by UrbanTurf; no building permit or zoning case found"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 577,
+   "retailSqFt": 12000
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+   {
+    "name": "Thirteen-story apartment building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5093439
+      ],
+      "steps": [
+       {
+        "insetToArea": 3000
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 39.62,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5093439
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "other",
+    "title": "DMPED: 2 Patterson Street",
+    "url": "https://dmped.dc.gov/page/2-patterson-street",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 2 Patterson Street pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/932/2_Patterson_Street",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Monument Realty, Morningstar Community Development and Community Housing Partners",
+   "architect": "KGD Architecture"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Thirteen stories and 577 units from the city selection and UrbanTurf; the height in feet is an estimate. The city inventory says 660 units. The site is a surface parking lot; the footprint is the one-acre lot shrunk to leave room for the planned park.",
+  "groundFrom": [
+   5093439
+  ]
+ },
+ {
+  "id": "st-elizabeths-east-parcel-6",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "The Martin and The Malcolm",
+  "caseNumbers": [
+   "B26-0530"
+  ],
+  "address": "2700 Martin Luther King Jr Ave SE",
+  "neighborhood": "Congress Heights",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2025-12-05",
+    "note": "Surplus and disposition bill B26-0530 sent to the Council; developer selected 2024-09-04. Council action not confirmed"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 516,
+   "retailSqFt": 17700,
+   "parkingSpaces": 185
+  },
+  "heightFt": 72,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "The Martin (Building 2, 221 apartments)",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -76.992099,
+        38.849288
+       ],
+       [
+        -76.991985,
+        38.849288
+       ],
+       [
+        -76.991985,
+        38.849251
+       ],
+       [
+        -76.991487,
+        38.849251
+       ],
+       [
+        -76.991487,
+        38.849288
+       ],
+       [
+        -76.991373,
+        38.849288
+       ],
+       [
+        -76.991373,
+        38.848984
+       ],
+       [
+        -76.991487,
+        38.848984
+       ],
+       [
+        -76.991487,
+        38.849067
+       ],
+       [
+        -76.991774,
+        38.849067
+       ],
+       [
+        -76.991774,
+        38.848984
+       ],
+       [
+        -76.991753,
+        38.848984
+       ],
+       [
+        -76.991753,
+        38.848852
+       ],
+       [
+        -76.991778,
+        38.848852
+       ],
+       [
+        -76.991778,
+        38.848754
+       ],
+       [
+        -76.991825,
+        38.848737
+       ],
+       [
+        -76.991732,
+        38.848737
+       ],
+       [
+        -76.991732,
+        38.848786
+       ],
+       [
+        -76.991614,
+        38.848826
+       ],
+       [
+        -76.991571,
+        38.848803
+       ],
+       [
+        -76.991571,
+        38.848932
+       ],
+       [
+        -76.991373,
+        38.848932
+       ],
+       [
+        -76.991344,
+        38.84873
+       ],
+       [
+        -76.991943,
+        38.84849
+       ],
+       [
+        -76.992053,
+        38.848615
+       ],
+       [
+        -76.992053,
+        38.848714
+       ],
+       [
+        -76.991998,
+        38.848737
+       ],
+       [
+        -76.992002,
+        38.84905
+       ],
+       [
+        -76.991993,
+        38.8491
+       ],
+       [
+        -76.992099,
+        38.849077
+       ],
+       [
+        -76.992099,
+        38.849288
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 21.95,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "The Malcolm (Building 3, 286 apartments)",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -76.992103,
+        38.85026
+       ],
+       [
+        -76.991993,
+        38.85026
+       ],
+       [
+        -76.991993,
+        38.85025
+       ],
+       [
+        -76.991487,
+        38.85025
+       ],
+       [
+        -76.991487,
+        38.850267
+       ],
+       [
+        -76.991382,
+        38.850267
+       ],
+       [
+        -76.991382,
+        38.849983
+       ],
+       [
+        -76.991495,
+        38.849983
+       ],
+       [
+        -76.991495,
+        38.850066
+       ],
+       [
+        -76.991778,
+        38.850066
+       ],
+       [
+        -76.991778,
+        38.849924
+       ],
+       [
+        -76.991382,
+        38.849924
+       ],
+       [
+        -76.991382,
+        38.849749
+       ],
+       [
+        -76.991778,
+        38.849749
+       ],
+       [
+        -76.991778,
+        38.849601
+       ],
+       [
+        -76.991744,
+        38.849601
+       ],
+       [
+        -76.991744,
+        38.849621
+       ],
+       [
+        -76.991495,
+        38.849621
+       ],
+       [
+        -76.991495,
+        38.849703
+       ],
+       [
+        -76.991382,
+        38.849703
+       ],
+       [
+        -76.991382,
+        38.849403
+       ],
+       [
+        -76.991495,
+        38.849403
+       ],
+       [
+        -76.991495,
+        38.849436
+       ],
+       [
+        -76.991993,
+        38.849436
+       ],
+       [
+        -76.991993,
+        38.84941
+       ],
+       [
+        -76.992103,
+        38.84941
+       ],
+       [
+        -76.992103,
+        38.849611
+       ],
+       [
+        -76.991934,
+        38.849611
+       ],
+       [
+        -76.991934,
+        38.849749
+       ],
+       [
+        -76.992103,
+        38.849749
+       ],
+       [
+        -76.992103,
+        38.84993
+       ],
+       [
+        -76.991934,
+        38.84993
+       ],
+       [
+        -76.991934,
+        38.850066
+       ],
+       [
+        -76.992103,
+        38.850066
+       ],
+       [
+        -76.992103,
+        38.85026
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 21.95,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Live/work townhouses (Building 1)",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -76.99169,
+        38.848078
+       ],
+       [
+        -76.991626,
+        38.848127
+       ],
+       [
+        -76.991162,
+        38.847804
+       ],
+       [
+        -76.991225,
+        38.847738
+       ],
+       [
+        -76.99169,
+        38.848078
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 12,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.99212,
+       38.850287
+      ],
+      [
+       -76.991352,
+       38.850287
+      ],
+      [
+       -76.991344,
+       38.848655
+      ],
+      [
+       -76.991901,
+       38.848424
+      ],
+      [
+       -76.992133,
+       38.848688
+      ],
+      [
+       -76.99212,
+       38.850287
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.99169,
+       38.848078
+      ],
+      [
+       -76.991626,
+       38.848127
+      ],
+      [
+       -76.991162,
+       38.847804
+      ],
+      [
+       -76.991225,
+       38.847738
+      ],
+      [
+       -76.99169,
+       38.848078
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "other",
+    "title": "DC Council B26-0530: St. Elizabeths East Parcel 6 surplus and disposition (with the approved Parcel 6 plan)",
+    "url": "https://lims.dccouncil.gov/downloads/LIMS/60951/Introduction/B26-0530-Introduction.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 500 apartments, live/work units and a park",
+    "url": "https://dc.urbanturf.com/articles/blog/500_apartments_livework_units_and_a_park_the_new_plans_coming_to_st_elizabe/22672",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Parcel 6 Community Partners (led by Banneker Communities)",
+   "architect": "Torti Gallas Urban"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. 507 apartments (221 and 286) plus nine townhouses in the plan (the bill text also says eight). Outlines are traced from the phasing diagram and placed on the vacant parcel by the surrounding streets and buildings. Six stories is read from a rendering; heights in feet are estimates. UrbanTurf gives 2724 Martin Luther King Jr Ave.",
+  "groundFrom": [
+   5081896
+  ]
+ },
+ {
+  "id": "801-r-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "801-811 R Street NW",
+  "caseNumbers": [
+   "ZC 26-01"
+  ],
+  "address": "801 R St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-05-14",
+    "note": "ZC 26-01 rezoning to MU-10 set down for hearing; the zoning layer now lists the case as approved. No building plans filed"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 220
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Apartment building at the 90 ft limit",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5173049
+      ],
+      "steps": [
+       {
+        "insetToArea": 4300
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5173049
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 26-01: Office of Planning reports",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=26-01",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 801-811 R Street NW pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1335/801811_R_Street_NW",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Lincoln-Westmoreland Housing and KeyUrban",
+   "architect": "GTM Architects"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM",
+    "stories",
+    "program.residentialUnits"
+   ]
+  },
+  "notes": "Unreviewed draft. Replaces six three-story buildings (71 units) with 210 to 230 units, six to nine stories, at most 90 ft. No massing drawings were read, so the whole building is drawn at the maximum and reads bigger than it will be.",
+  "groundFrom": [
+   5173049
+  ]
+ },
+ {
+  "id": "chevy-chase-civic-core",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "Chevy Chase Civic Core",
+  "caseNumbers": [
+   "B26-0801"
+  ],
+  "address": "5601 Connecticut Ave NW",
+  "neighborhood": "Chevy Chase",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-01-16",
+    "note": "Mayor selected Rift Valley Partners; surplus and disposition bill B26-0801 was before the Council in September 2026"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 177
+  },
+  "heightFt": 65,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Library, community center and apartments",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.075631,
+        38.965708
+       ],
+       [
+        -77.075069,
+        38.965708
+       ],
+       [
+        -77.07482,
+        38.965295
+       ],
+       [
+        -77.07482,
+        38.965012
+       ],
+       [
+        -77.075398,
+        38.965012
+       ],
+       [
+        -77.075398,
+        38.965295
+       ],
+       [
+        -77.075527,
+        38.965441
+       ],
+       [
+        -77.075631,
+        38.965441
+       ],
+       [
+        -77.075631,
+        38.965708
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 19.81,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      118548
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   },
+   {
+    "$geom": {
+     "bldg": [
+      134009
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "other",
+    "title": "Mayor Bowser: proposal selected for the Chevy Chase civic site",
+    "url": "https://mayor.dc.gov/release/mayor-bowser-selects-proposal-deliver-new-community-center-library-and-housing-chevy-chase",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: DC picks team (with rendering)",
+    "url": "https://dc.urbanturf.com/articles/blog/dc_picks_team_to_redevelop_chevy_chase_library_and_community_center/24227",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Rift Valley Partners",
+   "architect": "Studios Architecture"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. Five stories is read from a rendering; height and shape are estimates, placed over the existing library and community center. The advisory neighborhood commission opposed it in October 2026.",
+  "groundFrom": [
+   5113900,
+   5140590
+  ]
+ },
+ {
+  "id": "profish-1900-fenwick",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1900 Fenwick Street NE",
+  "caseNumbers": [],
+  "address": "1900 Fenwick St NE",
+  "neighborhood": "Ivy City",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2023-07",
+    "note": "Announced plan; needs a PUD that does not appear in the zoning data. Possibly dormant"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 123,
+   "parkingSpaces": 80
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Residential building over retail and makerspace",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       3891
+      ],
+      "steps": []
+     }
+    },
+    "baseM": 0,
+    "topM": 24.38,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      3891
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf: ProFish redevelopment pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1158/ProFish_Redevelopment",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "OceanPro Properties",
+   "architect": "PGN Architects"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM",
+    "stories",
+    "status"
+   ]
+  },
+  "notes": "Unreviewed draft. 80 ft from UrbanTurf; story count assumed. Footprint is the existing warehouse outline. No news since 2023 and no zoning case found, so it may be dead.",
+  "groundFrom": [
+   {
+    "bldg": 3891
+   }
+  ]
+ },
+ {
+  "id": "3224-16th-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "3224 16th Street NW",
+  "caseNumbers": [
+   "HPA 26-84"
+  ],
+  "address": "3224 16th St NW",
+  "neighborhood": "Mount Pleasant",
+  "kind": "conversion",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-04-23",
+    "note": "HPRB found the massing compatible (7-0, concept review); revised concept HPA 26-84 was noticed in October 2026"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 87
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Historic mansion (21 condos)",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.036891,
+        38.931663
+       ],
+       [
+        -77.036745,
+        38.931656
+       ],
+       [
+        -77.036745,
+        38.931449
+       ],
+       [
+        -77.036988,
+        38.931449
+       ],
+       [
+        -77.036996,
+        38.931493
+       ],
+       [
+        -77.036934,
+        38.931587
+       ],
+       [
+        -77.036891,
+        38.931606
+       ],
+       [
+        -77.036891,
+        38.931663
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 15,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Addition over the school wing",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.037069,
+        38.93144
+       ],
+       [
+        -77.036748,
+        38.93144
+       ],
+       [
+        -77.036748,
+        38.931178
+       ],
+       [
+        -77.037106,
+        38.931317
+       ],
+       [
+        -77.037069,
+        38.93144
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 23,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Addition at 1604 Park Road",
+    "footprint": {
+     "type": "Polygon",
+     "coordinates": [
+      [
+       [
+        -77.03698,
+        38.931665
+       ],
+       [
+        -77.036915,
+        38.931644
+       ],
+       [
+        -77.037069,
+        38.931405
+       ],
+       [
+        -77.037154,
+        38.931386
+       ],
+       [
+        -77.03698,
+        38.931665
+       ]
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 20,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      157225
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf: New renderings show condos planned for historic 16th Street mansion",
+    "url": "https://dc.urbanturf.com/articles/blog/new_renderings_show_90_condos_planned_for_historic_16th_street_mansion/24726",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 3224 16th Street NW pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1346/3224_16th_Street_NW",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Dila Development",
+   "architect": "2Plys"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM",
+    "stories",
+    "program.residentialUnits"
+   ]
+  },
+  "notes": "Unreviewed draft. Unit count is 87 in the current listing and 90 in earlier stories. The mansion stays; the other parts are rough blocks placed over the existing building, with five levels added to the two-story school wing. All heights are estimates.",
+  "groundFrom": [
+   5182836
+  ]
+ },
+ {
+  "id": "1605-marion-barry-ave-se",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1605-1607 Marion Barry Avenue SE",
+  "caseNumbers": [],
+  "address": "1605 Marion Barry Ave SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-11",
+    "note": "Site offered for sale as fully permitted; no new-building permit was found in the city permit feed"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 82
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Five-story mixed-use building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5198754
+      ],
+      "steps": [
+       {
+        "insetToArea": 1300
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 18.29,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5198754
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 1605-1607 Marion Barry Avenue SE pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1402/16051607_Marion_Barry_Avenue_SE",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Sale listing: 1605 Marion Barry Avenue SE",
+    "url": "https://1605marionbarryavenuese.sharplaunch.com",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Helin Investment (earlier proposal)",
+   "architect": "Teass/Warren Architects"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Five stories was the earlier 87-unit proposal by Helin Investment; the site is now for sale with plans for 82 units. Height is an estimate and the footprint is the lot shrunk.",
+  "groundFrom": [
+   5198754
+  ]
+ },
+ {
+  "id": "1603-marion-barry-ave-se",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1603 Marion Barry Avenue SE",
+  "caseNumbers": [
+   "ZC 24-03"
+  ],
+  "address": "1603 Marion Barry Ave SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-11",
+    "note": "Listed as planned with no timeline; ZC 24-03 rezoned the lot to MU-7A"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 60
+  },
+  "heightFt": 65,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Residential building over retail",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5167546
+      ],
+      "steps": [
+       {
+        "insetToArea": 780
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 19.81,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5167546
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf: A new 60-unit apartment project planned for Good Hope Road",
+    "url": "https://dc.urbanturf.com/articles/blog/a_new_60-unit_apartment_project_planned_for_good_hope_road_in_anacostia/20718",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "staff_report",
+    "title": "ZC 24-03: map amendment for 1603 Marion Barry Avenue SE",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=24-03",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Hundred Fund",
+   "architect": "Square 134 Architects"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM",
+    "stories"
+   ]
+  },
+  "notes": "Unreviewed draft. 65 ft from the 2023 filing; story count assumed. Footprint is the lot shrunk. The former laundromat still stands.",
+  "groundFrom": [
+   5167546
+  ]
+ },
+ {
+  "id": "1610-columbia-rd-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1610 Columbia Road NW",
+  "caseNumbers": [],
+  "address": "1610 Columbia Rd NW",
+  "neighborhood": "Columbia Heights",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2025-09",
+    "note": "Revised plans filed with the Historic Preservation Review Board; no decision found"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 34
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Six-story condominium building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5124041
+      ],
+      "steps": [
+       {
+        "inset": 0.5
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 21.34,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5124041
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf: Plans for condo project next to 16th Street church",
+    "url": "https://dc.urbanturf.com/articles/blog/32-unit-condo-project-now-planned-next-to-16th-street-church/23431",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 1610 Columbia Road NW pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1233/1610_Columbia_Road_NW",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Dila Development",
+   "architect": "2Plys Architecture and Development"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. 34 units in the current listing, 32 in the April 2025 story. The footprint is the parking lot south of the church; height is an estimate.",
+  "groundFrom": [
+   5124041
+  ]
+ },
+ {
+  "id": "2009-18th-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "2009 18th Street NW",
+  "caseNumbers": [],
+  "address": "2009 18th St NW",
+  "neighborhood": "Adams Morgan",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2025-09",
+    "note": "Concept before the Historic Preservation Review Board; outcome not confirmed"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 31
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Five-story residential building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5111727
+      ],
+      "steps": [
+       {
+        "insetToArea": 780
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 16.76,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5111727
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 31-unit development looks for final approval",
+    "url": "https://dc.urbanturf.com/articles/blog/31-unit_development_pitched_for_18th_street_in_adams_morgan_looks_for_final/23890",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 2009 18th Street NW pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1276/2009_18th_Street_NW",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Premier Homes Group",
+   "architect": "Teass/Warren Architects"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. The one-story restaurant building would be razed. Height is an estimate and the footprint is the lot shrunk.",
+  "groundFrom": [
+   5111727
+  ]
+ },
+ {
+  "id": "1327-girard-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1327 Girard Street NW",
+  "caseNumbers": [
+   "ZC 26-13"
+  ],
+  "address": "1327 Girard St NW",
+  "neighborhood": "Columbia Heights",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-11-04",
+    "note": "ZC 26-13 map amendment to RA-4 filed; rezoning only, no building application"
+   }
+  ],
+  "dates": {
+   "filed": "2026-11-04"
+  },
+  "program": {
+   "residentialUnits": 30
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+   {
+    "name": "Nine-story apartment building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5139214
+      ],
+      "steps": [
+       {
+        "band": {
+         "axis": "lat",
+         "from": 0,
+         "to": 0.8
+        }
+       },
+       {
+        "inset": 0.5
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5139214
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ZC 26-13: map amendment application",
+    "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=26-13",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 1327 Girard Street NW pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1378/1327_Girard_Street_NW",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Andy and Debbie Wilson LLC"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM",
+    "program.residentialUnits"
+   ]
+  },
+  "notes": "Unreviewed draft. Nine stories and more than 30 units from UrbanTurf; 90 ft is the RA-4 limit, not a design. An earlier rezoning request (ZC 26-08) was withdrawn. The footprint is the front of the vacant lot.",
+  "groundFrom": [
+   5139214
+  ]
+ },
+ {
+  "id": "3601-m-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "Hillside Residences (3601-3607 M Street NW)",
+  "caseNumbers": [],
+  "address": "3601 M St NW",
+  "neighborhood": "Georgetown",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2025-02-18",
+    "note": "Application resubmitted to the Old Georgetown Board; the concept was approved by the Commission of Fine Arts in 2018"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 21,
+   "parkingSpaces": 47
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Five-story condominium building",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5106573
+      ],
+      "steps": [
+       {
+        "insetToArea": 1200
+       }
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 18.29,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Penthouse",
+    "footprint": {
+     "$geom": {
+      "parcels": [
+       5106573
+      ],
+      "steps": [
+       {
+        "insetToArea": 550
+       }
+      ]
+     }
+    },
+    "baseM": 18.29,
+    "topM": 21.34,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "parcels": [
+      5106573
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf: A 21-unit development is back on the table",
+    "url": "https://dc.urbanturf.com/articles/blog/a_21-unit_development_is_back_on_the_table_for_georgetown_exxon_site/23201",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: Hillside Residences pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/71/Hillside_Residences",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "DC record lots",
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Altus Realty Partners",
+   "architect": "Handel Architects"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "masses.footprint",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Five stories plus penthouse on the former Exxon site. Height in feet is an estimate and the footprint is the lot shrunk; the real building steps up the slope toward Prospect Street.",
+  "groundFrom": [
+   5106573
+  ]
+ }
+]

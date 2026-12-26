@@ -1,0 +1,185 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "2101-e-jefferson",
+  "name": "2101 East Jefferson",
+  "caseNumbers": [],
+  "address": "2101 East Jefferson Street",
+  "neighborhood": "North Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11-03",
+      "note": "UrbanTurf reports plans filed under the commercial-to-residential process"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 300
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.128094,
+              39.050139
+            ],
+            [
+              -77.128094,
+              39.050532
+            ],
+            [
+              -77.127781,
+              39.050532
+            ],
+            [
+              -77.127781,
+              39.050289
+            ],
+            [
+              -77.127469,
+              39.050289
+            ],
+            [
+              -77.127469,
+              39.050486
+            ],
+            [
+              -77.127142,
+              39.050486
+            ],
+            [
+              -77.127142,
+              39.050289
+            ],
+            [
+              -77.126725,
+              39.050289
+            ],
+            [
+              -77.126725,
+              39.050555
+            ],
+            [
+              -77.126398,
+              39.050555
+            ],
+            [
+              -77.126398,
+              39.049943
+            ],
+            [
+              -77.127261,
+              39.049943
+            ],
+            [
+              -77.127261,
+              39.050012
+            ],
+            [
+              -77.128094,
+              39.050012
+            ],
+            [
+              -77.128094,
+              39.050139
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.128177,
+            39.050197
+          ],
+          [
+            -77.128138,
+            39.050266
+          ],
+          [
+            -77.128034,
+            39.050289
+          ],
+          [
+            -77.126711,
+            39.050352
+          ],
+          [
+            -77.126607,
+            39.050301
+          ],
+          [
+            -77.126592,
+            39.050197
+          ],
+          [
+            -77.126651,
+            39.050128
+          ],
+          [
+            -77.126785,
+            39.050105
+          ],
+          [
+            -77.127261,
+            39.050081
+          ],
+          [
+            -77.128034,
+            39.050058
+          ],
+          [
+            -77.128153,
+            39.050116
+          ],
+          [
+            -77.128177,
+            39.050197
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf on the 300-unit proposal",
+      "url": "https://dc.urbanturf.com/articles/blog/six_story_300-unit_apartment_building_planned/25158",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Network Realty Partners",
+    "architect": "MV+A Architects"
+  },
+  "notes": "Six storeys of apartments replacing the vacant office, reusing its garage. No plan drawing read: the E shape is placed by eye from a perspective rendering, and 70 ft is an estimate.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "heightFt",
+      "dates"
+    ]
+  },
+  "groundElevationM": 74.3
+}

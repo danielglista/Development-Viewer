@@ -1,0 +1,320 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 32,
+  "draft": true,
+  "id": "ecograds-college-park",
+  "name": "EcoGrads",
+  "caseNumbers": [
+    "DSP-21024"
+  ],
+  "address": "8421 Baltimore Avenue",
+  "neighborhood": "College Park",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-10-06",
+      "note": "Planning Board adopted its approval after the September 29 meeting"
+    }
+  ],
+  "dates": {
+    "filed": "2022-06-16",
+    "approved": "2022-10-06"
+  },
+  "program": {
+    "residentialUnits": 123
+  },
+  "heightFt": 81,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.931716,
+              38.994549
+            ],
+            [
+              -76.931728,
+              38.994464
+            ],
+            [
+              -76.931743,
+              38.994464
+            ],
+            [
+              -76.931744,
+              38.994191
+            ],
+            [
+              -76.931748,
+              38.994176
+            ],
+            [
+              -76.931946,
+              38.994187
+            ],
+            [
+              -76.931946,
+              38.994501
+            ],
+            [
+              -76.932011,
+              38.994501
+            ],
+            [
+              -76.932011,
+              38.994355
+            ],
+            [
+              -76.932032,
+              38.994355
+            ],
+            [
+              -76.932032,
+              38.994286
+            ],
+            [
+              -76.932089,
+              38.994286
+            ],
+            [
+              -76.932089,
+              38.994194
+            ],
+            [
+              -76.932287,
+              38.994204
+            ],
+            [
+              -76.932138,
+              38.994579
+            ],
+            [
+              -76.932005,
+              38.994573
+            ],
+            [
+              -76.931961,
+              38.994571
+            ],
+            [
+              -76.931782,
+              38.994565
+            ],
+            [
+              -76.931716,
+              38.994549
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.931714,
+            38.994171
+          ],
+          [
+            -76.93171,
+            38.994186
+          ],
+          [
+            -76.931709,
+            38.994189
+          ],
+          [
+            -76.931681,
+            38.994547
+          ],
+          [
+            -76.931682,
+            38.994552
+          ],
+          [
+            -76.931683,
+            38.994557
+          ],
+          [
+            -76.931686,
+            38.994562
+          ],
+          [
+            -76.931689,
+            38.994566
+          ],
+          [
+            -76.931694,
+            38.99457
+          ],
+          [
+            -76.9317,
+            38.994573
+          ],
+          [
+            -76.931706,
+            38.994575
+          ],
+          [
+            -76.931772,
+            38.994591
+          ],
+          [
+            -76.93178,
+            38.994592
+          ],
+          [
+            -76.932136,
+            38.994606
+          ],
+          [
+            -76.932143,
+            38.994606
+          ],
+          [
+            -76.932149,
+            38.994605
+          ],
+          [
+            -76.932155,
+            38.994602
+          ],
+          [
+            -76.93216,
+            38.9946
+          ],
+          [
+            -76.932165,
+            38.994596
+          ],
+          [
+            -76.932169,
+            38.994592
+          ],
+          [
+            -76.932171,
+            38.994587
+          ],
+          [
+            -76.93232,
+            38.994212
+          ],
+          [
+            -76.932322,
+            38.994207
+          ],
+          [
+            -76.932322,
+            38.994201
+          ],
+          [
+            -76.93232,
+            38.994196
+          ],
+          [
+            -76.932317,
+            38.994191
+          ],
+          [
+            -76.932313,
+            38.994187
+          ],
+          [
+            -76.932309,
+            38.994183
+          ],
+          [
+            -76.932303,
+            38.99418
+          ],
+          [
+            -76.932296,
+            38.994178
+          ],
+          [
+            -76.932289,
+            38.994177
+          ],
+          [
+            -76.93175,
+            38.994149
+          ],
+          [
+            -76.931743,
+            38.994149
+          ],
+          [
+            -76.931736,
+            38.994151
+          ],
+          [
+            -76.93173,
+            38.994153
+          ],
+          [
+            -76.931724,
+            38.994156
+          ],
+          [
+            -76.93172,
+            38.99416
+          ],
+          [
+            -76.931716,
+            38.994165
+          ],
+          [
+            -76.931714,
+            38.994171
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-21024 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/47fdba36-eb9e-487a-849f-c66febe3f3a7.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-21024 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/ea9957e7-ed8e-4e3c-8fdb-1fdf15cf3d27.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Manzo Development"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "status"
+    ]
+  },
+  "notes": "Seven levels, 80 ft 9 in, with ground-floor retail. The lot was still empty on the March 2026 county aerial; no later news was found, and whether the approval is still valid was not checked.",
+  "groundElevationM": -8.9
+}

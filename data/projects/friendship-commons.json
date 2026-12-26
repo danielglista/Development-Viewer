@@ -1,0 +1,1436 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "friendship-commons",
+  "name": "Friendship Commons",
+  "caseNumbers": [
+    "320260030",
+    "120260140",
+    "820260120"
+  ],
+  "address": "5260 Western Avenue",
+  "neighborhood": "Friendship Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-03-09",
+      "note": "Sketch, preliminary and site plans filed"
+    },
+    {
+      "status": "approved",
+      "date": "2026-07-30",
+      "note": "Planning Board approved the plans; neighbours appealed (press)"
+    }
+  ],
+  "dates": {
+    "filed": "2026-03-09",
+    "approved": "2026-07-30"
+  },
+  "program": {
+    "residentialUnits": 536,
+    "retailSqFt": 5000
+  },
+  "heightFt": 90,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "Eastern apartment building",
+      "heightFt": 90,
+      "stories": 7
+    },
+    {
+      "name": "Two condominium buildings",
+      "heightFt": 80,
+      "stories": 6
+    },
+    {
+      "name": "Townhouses",
+      "heightFt": 50,
+      "stories": 4
+    }
+  ],
+  "masses": [
+    {
+      "name": "CD-1 condominiums",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.093191,
+              38.96266
+            ],
+            [
+              -77.092332,
+              38.962537
+            ],
+            [
+              -77.092393,
+              38.962314
+            ],
+            [
+              -77.093239,
+              38.962437
+            ],
+            [
+              -77.093191,
+              38.96266
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.38,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "CD-2 condominiums",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092026,
+              38.962464
+            ],
+            [
+              -77.091199,
+              38.962321
+            ],
+            [
+              -77.09126,
+              38.962098
+            ],
+            [
+              -77.092087,
+              38.962247
+            ],
+            [
+              -77.092026,
+              38.962464
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.38,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "MF-1 west",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090931,
+              38.962263
+            ],
+            [
+              -77.090209,
+              38.962149
+            ],
+            [
+              -77.090333,
+              38.961774
+            ],
+            [
+              -77.090482,
+              38.961798
+            ],
+            [
+              -77.090426,
+              38.961955
+            ],
+            [
+              -77.090609,
+              38.961989
+            ],
+            [
+              -77.090629,
+              38.962059
+            ],
+            [
+              -77.090714,
+              38.962073
+            ],
+            [
+              -77.090739,
+              38.961987
+            ],
+            [
+              -77.090569,
+              38.961954
+            ],
+            [
+              -77.0906,
+              38.961878
+            ],
+            [
+              -77.09103,
+              38.961949
+            ],
+            [
+              -77.090931,
+              38.962263
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "MF-1 east",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090208,
+              38.962129
+            ],
+            [
+              -77.089486,
+              38.96202
+            ],
+            [
+              -77.089603,
+              38.961615
+            ],
+            [
+              -77.089851,
+              38.961688
+            ],
+            [
+              -77.089782,
+              38.961886
+            ],
+            [
+              -77.090258,
+              38.961957
+            ],
+            [
+              -77.090208,
+              38.962129
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094111,
+              38.962652
+            ],
+            [
+              -77.09397,
+              38.962669
+            ],
+            [
+              -77.093944,
+              38.96254
+            ],
+            [
+              -77.094085,
+              38.962523
+            ],
+            [
+              -77.094111,
+              38.962652
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09384,
+              38.962675
+            ],
+            [
+              -77.093699,
+              38.962692
+            ],
+            [
+              -77.093656,
+              38.962472
+            ],
+            [
+              -77.093797,
+              38.962455
+            ],
+            [
+              -77.09384,
+              38.962675
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 3",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.094106,
+              38.962468
+            ],
+            [
+              -77.093926,
+              38.96249
+            ],
+            [
+              -77.093891,
+              38.96231
+            ],
+            [
+              -77.09407,
+              38.962289
+            ],
+            [
+              -77.094106,
+              38.962468
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 4",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.093651,
+              38.962458
+            ],
+            [
+              -77.09341,
+              38.962304
+            ],
+            [
+              -77.0935,
+              38.962218
+            ],
+            [
+              -77.093741,
+              38.962372
+            ],
+            [
+              -77.093651,
+              38.962458
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 5",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.093304,
+              38.962266
+            ],
+            [
+              -77.092771,
+              38.962176
+            ],
+            [
+              -77.092802,
+              38.962067
+            ],
+            [
+              -77.093335,
+              38.962157
+            ],
+            [
+              -77.093304,
+              38.962266
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 6",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092793,
+              38.962176
+            ],
+            [
+              -77.092314,
+              38.962082
+            ],
+            [
+              -77.09235,
+              38.961974
+            ],
+            [
+              -77.092828,
+              38.962069
+            ],
+            [
+              -77.092793,
+              38.962176
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 7",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092248,
+              38.962082
+            ],
+            [
+              -77.091812,
+              38.961983
+            ],
+            [
+              -77.091852,
+              38.961877
+            ],
+            [
+              -77.092288,
+              38.961976
+            ],
+            [
+              -77.092248,
+              38.962082
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 8",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.09173,
+              38.961955
+            ],
+            [
+              -77.091344,
+              38.961867
+            ],
+            [
+              -77.091391,
+              38.961741
+            ],
+            [
+              -77.091778,
+              38.961829
+            ],
+            [
+              -77.09173,
+              38.961955
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 9",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092874,
+              38.962003
+            ],
+            [
+              -77.092662,
+              38.961955
+            ],
+            [
+              -77.092804,
+              38.961577
+            ],
+            [
+              -77.093016,
+              38.961625
+            ],
+            [
+              -77.092874,
+              38.962003
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 10",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092621,
+              38.961933
+            ],
+            [
+              -77.092434,
+              38.96189
+            ],
+            [
+              -77.092562,
+              38.961551
+            ],
+            [
+              -77.092749,
+              38.961593
+            ],
+            [
+              -77.092621,
+              38.961933
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 11",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092373,
+              38.961879
+            ],
+            [
+              -77.092149,
+              38.961828
+            ],
+            [
+              -77.092276,
+              38.961489
+            ],
+            [
+              -77.0925,
+              38.96154
+            ],
+            [
+              -77.092373,
+              38.961879
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 12",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.092117,
+              38.961815
+            ],
+            [
+              -77.091943,
+              38.961776
+            ],
+            [
+              -77.092063,
+              38.961456
+            ],
+            [
+              -77.092237,
+              38.961496
+            ],
+            [
+              -77.092117,
+              38.961815
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 13",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.091829,
+              38.961766
+            ],
+            [
+              -77.091618,
+              38.961718
+            ],
+            [
+              -77.091763,
+              38.96133
+            ],
+            [
+              -77.091975,
+              38.961378
+            ],
+            [
+              -77.091829,
+              38.961766
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 14",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.091573,
+              38.961704
+            ],
+            [
+              -77.091398,
+              38.961665
+            ],
+            [
+              -77.091525,
+              38.961325
+            ],
+            [
+              -77.0917,
+              38.961365
+            ],
+            [
+              -77.091573,
+              38.961704
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 15",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.091399,
+              38.961418
+            ],
+            [
+              -77.090862,
+              38.961134
+            ],
+            [
+              -77.09095,
+              38.961034
+            ],
+            [
+              -77.091486,
+              38.961318
+            ],
+            [
+              -77.091399,
+              38.961418
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 16",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.091191,
+              38.961553
+            ],
+            [
+              -77.090815,
+              38.961354
+            ],
+            [
+              -77.090903,
+              38.961254
+            ],
+            [
+              -77.091279,
+              38.961453
+            ],
+            [
+              -77.091191,
+              38.961553
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 17",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090692,
+              38.961664
+            ],
+            [
+              -77.090542,
+              38.961585
+            ],
+            [
+              -77.090871,
+              38.961209
+            ],
+            [
+              -77.091021,
+              38.961289
+            ],
+            [
+              -77.090692,
+              38.961664
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 18",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090278,
+              38.961449
+            ],
+            [
+              -77.090117,
+              38.961364
+            ],
+            [
+              -77.090446,
+              38.960988
+            ],
+            [
+              -77.090607,
+              38.961074
+            ],
+            [
+              -77.090278,
+              38.961449
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 19",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090075,
+              38.961355
+            ],
+            [
+              -77.089914,
+              38.961269
+            ],
+            [
+              -77.090206,
+              38.960936
+            ],
+            [
+              -77.090367,
+              38.961021
+            ],
+            [
+              -77.090075,
+              38.961355
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 20",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090209,
+              38.961612
+            ],
+            [
+              -77.089871,
+              38.961509
+            ],
+            [
+              -77.089927,
+              38.961397
+            ],
+            [
+              -77.090266,
+              38.961499
+            ],
+            [
+              -77.090209,
+              38.961612
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 21",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090617,
+              38.961157
+            ],
+            [
+              -77.090316,
+              38.960998
+            ],
+            [
+              -77.090426,
+              38.960873
+            ],
+            [
+              -77.090726,
+              38.961032
+            ],
+            [
+              -77.090617,
+              38.961157
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 22",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089768,
+              38.961179
+            ],
+            [
+              -77.089558,
+              38.961235
+            ],
+            [
+              -77.0895,
+              38.961101
+            ],
+            [
+              -77.089709,
+              38.961046
+            ],
+            [
+              -77.089768,
+              38.961179
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 23",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.090096,
+              38.960856
+            ],
+            [
+              -77.089604,
+              38.960985
+            ],
+            [
+              -77.089512,
+              38.960775
+            ],
+            [
+              -77.090004,
+              38.960645
+            ],
+            [
+              -77.090096,
+              38.960856
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 24",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089585,
+              38.961014
+            ],
+            [
+              -77.089401,
+              38.961062
+            ],
+            [
+              -77.089272,
+              38.960766
+            ],
+            [
+              -77.089456,
+              38.960717
+            ],
+            [
+              -77.089585,
+              38.961014
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 25",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089889,
+              38.960645
+            ],
+            [
+              -77.089335,
+              38.960791
+            ],
+            [
+              -77.089285,
+              38.960676
+            ],
+            [
+              -77.089839,
+              38.960531
+            ],
+            [
+              -77.089889,
+              38.960645
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 26",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089806,
+              38.960388
+            ],
+            [
+              -77.089138,
+              38.960584
+            ],
+            [
+              -77.089074,
+              38.960452
+            ],
+            [
+              -77.089742,
+              38.960256
+            ],
+            [
+              -77.089806,
+              38.960388
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 27",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089739,
+              38.960212
+            ],
+            [
+              -77.089071,
+              38.960408
+            ],
+            [
+              -77.089006,
+              38.960276
+            ],
+            [
+              -77.089674,
+              38.96008
+            ],
+            [
+              -77.089739,
+              38.960212
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 28",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089623,
+              38.960014
+            ],
+            [
+              -77.089015,
+              38.960193
+            ],
+            [
+              -77.088946,
+              38.960051
+            ],
+            [
+              -77.089554,
+              38.959873
+            ],
+            [
+              -77.089623,
+              38.960014
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 29",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089598,
+              38.959794
+            ],
+            [
+              -77.08893,
+              38.95999
+            ],
+            [
+              -77.088861,
+              38.959849
+            ],
+            [
+              -77.089529,
+              38.959652
+            ],
+            [
+              -77.089598,
+              38.959794
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 30",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089147,
+              38.959691
+            ],
+            [
+              -77.088965,
+              38.959744
+            ],
+            [
+              -77.088822,
+              38.959452
+            ],
+            [
+              -77.089005,
+              38.959398
+            ],
+            [
+              -77.089147,
+              38.959691
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouses 31",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.088937,
+              38.959924
+            ],
+            [
+              -77.088767,
+              38.959974
+            ],
+            [
+              -77.088584,
+              38.959596
+            ],
+            [
+              -77.088754,
+              38.959546
+            ],
+            [
+              -77.088937,
+              38.959924
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.24,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.092079,
+            38.961913
+          ],
+          [
+            -77.091822,
+            38.962123
+          ],
+          [
+            -77.09141,
+            38.96188
+          ],
+          [
+            -77.091101,
+            38.961696
+          ],
+          [
+            -77.090757,
+            38.961462
+          ],
+          [
+            -77.0905,
+            38.961312
+          ],
+          [
+            -77.090071,
+            38.961095
+          ],
+          [
+            -77.08947,
+            38.960662
+          ],
+          [
+            -77.089736,
+            38.960401
+          ],
+          [
+            -77.090157,
+            38.960695
+          ],
+          [
+            -77.090757,
+            38.961062
+          ],
+          [
+            -77.091358,
+            38.961296
+          ],
+          [
+            -77.091573,
+            38.961262
+          ],
+          [
+            -77.092002,
+            38.961629
+          ],
+          [
+            -77.092079,
+            38.961913
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.091122,
+            38.961796
+          ],
+          [
+            -77.090929,
+            38.961913
+          ],
+          [
+            -77.090757,
+            38.961779
+          ],
+          [
+            -77.090929,
+            38.961646
+          ],
+          [
+            -77.091122,
+            38.961796
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.090178,
+            38.961296
+          ],
+          [
+            -77.089942,
+            38.961496
+          ],
+          [
+            -77.089685,
+            38.961329
+          ],
+          [
+            -77.089942,
+            38.961112
+          ],
+          [
+            -77.090178,
+            38.961296
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Friendship Commons sketch, preliminary and site plan staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/07/Friendship-Commons-Sketch-Preliminary-Site-FC-Plan-Staff-Report-Final-for-Posting-20260720.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Bethesda Magazine on the public hearing",
+      "url": "https://bethesdamagazine.com/2026/08/03/trees-friendship-commons-development/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "EYA"
+  },
+  "notes": "Up to 356 apartments and condos in three buildings plus up to 180 townhouses; UrbanTurf says 520. Townhouse rows are approximate blocks. 50 and 80 to 90 ft are the approved maximums.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint"
+    ]
+  },
+  "groundElevationM": 54
+}

@@ -1,0 +1,153 @@
+{
+  "id": "1603-marion-barry-ave-se",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1603 Marion Barry Avenue SE",
+  "caseNumbers": [
+    "ZC 24-03"
+  ],
+  "address": "1603 Marion Barry Ave SE",
+  "neighborhood": "Anacostia",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11",
+      "note": "Listed as planned with no timeline; ZC 24-03 rezoned the lot to MU-7A"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 60
+  },
+  "heightFt": 65,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Residential building over retail",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.981582,
+              38.866034
+            ],
+            [
+              -76.981837,
+              38.86608
+            ],
+            [
+              -76.981926,
+              38.865779
+            ],
+            [
+              -76.981671,
+              38.865732
+            ],
+            [
+              -76.981582,
+              38.866034
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.81,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.98155,
+            38.866041
+          ],
+          [
+            -76.981552,
+            38.866048
+          ],
+          [
+            -76.981559,
+            38.866052
+          ],
+          [
+            -76.981847,
+            38.866104
+          ],
+          [
+            -76.981857,
+            38.866102
+          ],
+          [
+            -76.981957,
+            38.865771
+          ],
+          [
+            -76.981956,
+            38.865764
+          ],
+          [
+            -76.981949,
+            38.86576
+          ],
+          [
+            -76.981661,
+            38.865708
+          ],
+          [
+            -76.981651,
+            38.86571
+          ],
+          [
+            -76.98155,
+            38.866041
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf: A new 60-unit apartment project planned for Good Hope Road",
+      "url": "https://dc.urbanturf.com/articles/blog/a_new_60-unit_apartment_project_planned_for_good_hope_road_in_anacostia/20718",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "ZC 24-03: map amendment for 1603 Marion Barry Avenue SE",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=24-03",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC record lots",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Hundred Fund",
+    "architect": "Square 134 Architects"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. 65 ft from the 2023 filing; story count assumed. Footprint is the lot shrunk. The former laundromat still stands.",
+  "groundElevationM": -14.6
+}

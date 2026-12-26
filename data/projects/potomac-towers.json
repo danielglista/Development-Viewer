@@ -1,0 +1,328 @@
+{
+  "id": "potomac-towers",
+  "jurisdiction": "arlington",
+  "batch": 26,
+  "draft": true,
+  "name": "Potomac Towers (2001 N Adams Street)",
+  "caseNumbers": [
+    "SPLN26-00002",
+    "SPLN26-00001",
+    "REZN26-00001",
+    "GLPA26-00001"
+  ],
+  "address": "2001 N Adams St",
+  "neighborhood": "North Highlands",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026",
+      "note": "Applications filed; county expects to accept them in December 2026"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 800
+  },
+  "heightFt": 165,
+  "stories": 16,
+  "masses": [
+    {
+      "name": "First phase tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.089021,
+              38.898263
+            ],
+            [
+              -77.088365,
+              38.898328
+            ],
+            [
+              -77.088329,
+              38.898088
+            ],
+            [
+              -77.088985,
+              38.898018
+            ],
+            [
+              -77.089021,
+              38.898263
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 50.3,
+      "use": "residential"
+    },
+    {
+      "name": "Later phase podium",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.087499,
+              38.89828
+            ],
+            [
+              -77.086994,
+              38.898319
+            ],
+            [
+              -77.086843,
+              38.897215
+            ],
+            [
+              -77.087319,
+              38.897094
+            ],
+            [
+              -77.087499,
+              38.89828
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.1,
+      "use": "residential"
+    },
+    {
+      "name": "Later phase north tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.087445,
+              38.898243
+            ],
+            [
+              -77.087012,
+              38.89828
+            ],
+            [
+              -77.086965,
+              38.897933
+            ],
+            [
+              -77.087398,
+              38.8979
+            ],
+            [
+              -77.087445,
+              38.898243
+            ]
+          ]
+        ]
+      },
+      "baseM": 9.1,
+      "topM": 50.3,
+      "use": "residential"
+    },
+    {
+      "name": "Later phase south tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.087355,
+              38.89761
+            ],
+            [
+              -77.086922,
+              38.897643
+            ],
+            [
+              -77.086868,
+              38.897258
+            ],
+            [
+              -77.087283,
+              38.897173
+            ],
+            [
+              -77.087355,
+              38.89761
+            ]
+          ]
+        ]
+      },
+      "baseM": 9.1,
+      "topM": 50.3,
+      "use": "residential"
+    }
+  ],
+  "credits": {
+    "developer": "The Caruthers Companies",
+    "architect": "KGD Architecture"
+  },
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.089032,
+            38.898262
+          ],
+          [
+            -77.088996,
+            38.898017
+          ],
+          [
+            -77.088992,
+            38.898011
+          ],
+          [
+            -77.088983,
+            38.898009
+          ],
+          [
+            -77.088327,
+            38.898079
+          ],
+          [
+            -77.08832,
+            38.898082
+          ],
+          [
+            -77.088318,
+            38.898089
+          ],
+          [
+            -77.088354,
+            38.898329
+          ],
+          [
+            -77.088358,
+            38.898335
+          ],
+          [
+            -77.088366,
+            38.898337
+          ],
+          [
+            -77.089022,
+            38.898272
+          ],
+          [
+            -77.08903,
+            38.898269
+          ],
+          [
+            -77.089032,
+            38.898262
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.08751,
+            38.898279
+          ],
+          [
+            -77.08733,
+            38.897093
+          ],
+          [
+            -77.087325,
+            38.897086
+          ],
+          [
+            -77.087315,
+            38.897085
+          ],
+          [
+            -77.086839,
+            38.897206
+          ],
+          [
+            -77.086833,
+            38.89721
+          ],
+          [
+            -77.086832,
+            38.897216
+          ],
+          [
+            -77.086983,
+            38.89832
+          ],
+          [
+            -77.086987,
+            38.898326
+          ],
+          [
+            -77.086995,
+            38.898328
+          ],
+          [
+            -77.0875,
+            38.898289
+          ],
+          [
+            -77.087508,
+            38.898286
+          ],
+          [
+            -77.08751,
+            38.898279
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 29.2,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "Arlington County Private Development page",
+      "url": "https://www.arlingtonva.us/Government/Projects/Private-Development",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: an 800-unit expansion pitched for Potomac Towers",
+      "url": "https://dc.urbanturf.com/articles/blog/an_800-unit_expansion_pitched_for_arlingtons_potomac_towers/24776",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 15-story, 310-unit development pitched off I-66",
+      "url": "https://dc.urbanturf.com/articles/blog/15-story_310-unit_development_pitched_off_i-66_in_arlington/24253",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County property polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "extraction": {
+    "model": "drafted by Claude from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "dates",
+      "heightFt",
+      "stories",
+      "masses",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Up to 800 added units in two phases beside the existing 406-unit tower, which stays. The first phase is a 15 or 16-story, 300-unit building; up to 500 units in two towers on a podium follow on the east parking lot. The county calls the first-phase site Landbay C and the news reports call it Landbay B; it is drawn at the north-west per the reports. Heights are estimates and the later towers have none published."
+}

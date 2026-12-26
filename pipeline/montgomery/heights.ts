@@ -1,8 +1,8 @@
-// Saves building heights from OpenStreetMap (ODbL) for Bethesda and Silver Spring to data/montgomery-heights.json.
+// Saves building heights from OpenStreetMap (ODbL) for the lower county (Bethesda to Silver Spring, north to Twinbrook and Wheaton) to data/montgomery-heights.json.
 // The county's footprints have no heights. Usage: node pipeline/montgomery/heights.ts
 import { writeFileSync } from 'node:fs';
 
-const BOX = '38.93,-77.14,39.03,-76.98';
+const BOX = '38.93,-77.16,39.07,-76.96';
 const query = `[out:json][timeout:120];(way["building"]["height"](${BOX});way["building"]["building:levels"](${BOX}););out tags geom;`;
 const response = await fetch('https://overpass-api.de/api/interpreter', {
   method: 'POST',

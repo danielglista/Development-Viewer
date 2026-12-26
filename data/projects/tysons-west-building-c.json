@@ -1,0 +1,267 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "tysons-west-building-c",
+  "name": "Tysons West Building C",
+  "caseNumbers": [
+    "FDPA-2011-HM-032-002"
+  ],
+  "address": "8740 Yard St",
+  "neighborhood": "Tysons West (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-03",
+      "note": "Smaller redesign filed"
+    },
+    {
+      "status": "approved",
+      "date": "2024-05",
+      "note": "Planning Commission approved the final development plan amendment"
+    }
+  ],
+  "dates": {
+    "filed": "2023-03",
+    "approved": "2024-05"
+  },
+  "program": {
+    "residentialUnits": 265,
+    "retailSqFt": 5000,
+    "parkingSpaces": 269
+  },
+  "heightFt": 85,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Building C",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.24465,
+              38.93062
+            ],
+            [
+              -77.24418,
+              38.93064
+            ],
+            [
+              -77.24398,
+              38.9304
+            ],
+            [
+              -77.24437,
+              38.93022
+            ],
+            [
+              -77.24464,
+              38.93024
+            ],
+            [
+              -77.24465,
+              38.93062
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.244708,
+            38.930619
+          ],
+          [
+            -77.244698,
+            38.930239
+          ],
+          [
+            -77.244696,
+            38.93023
+          ],
+          [
+            -77.244692,
+            38.930221
+          ],
+          [
+            -77.244686,
+            38.930213
+          ],
+          [
+            -77.244678,
+            38.930206
+          ],
+          [
+            -77.244668,
+            38.930201
+          ],
+          [
+            -77.244657,
+            38.930197
+          ],
+          [
+            -77.244645,
+            38.930195
+          ],
+          [
+            -77.244375,
+            38.930175
+          ],
+          [
+            -77.244363,
+            38.930175
+          ],
+          [
+            -77.244352,
+            38.930177
+          ],
+          [
+            -77.244341,
+            38.930181
+          ],
+          [
+            -77.243951,
+            38.930361
+          ],
+          [
+            -77.243941,
+            38.930367
+          ],
+          [
+            -77.243933,
+            38.930373
+          ],
+          [
+            -77.243927,
+            38.930381
+          ],
+          [
+            -77.243924,
+            38.93039
+          ],
+          [
+            -77.243922,
+            38.930399
+          ],
+          [
+            -77.243923,
+            38.930408
+          ],
+          [
+            -77.243926,
+            38.930416
+          ],
+          [
+            -77.243931,
+            38.930424
+          ],
+          [
+            -77.244131,
+            38.930664
+          ],
+          [
+            -77.244139,
+            38.930672
+          ],
+          [
+            -77.244149,
+            38.930678
+          ],
+          [
+            -77.244159,
+            38.930682
+          ],
+          [
+            -77.244171,
+            38.930684
+          ],
+          [
+            -77.244183,
+            38.930685
+          ],
+          [
+            -77.244653,
+            38.930665
+          ],
+          [
+            -77.244664,
+            38.930664
+          ],
+          [
+            -77.244675,
+            38.930661
+          ],
+          [
+            -77.244684,
+            38.930656
+          ],
+          [
+            -77.244692,
+            38.930651
+          ],
+          [
+            -77.244699,
+            38.930644
+          ],
+          [
+            -77.244704,
+            38.930636
+          ],
+          [
+            -77.244707,
+            38.930628
+          ],
+          [
+            -77.244708,
+            38.930619
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: Final plan for new residential building in Tysons West approved",
+      "url": "https://www.ffxnow.com/2024/05/30/final-plan-for-new-residential-building-in-tysons-west-approved/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Tysons West developer downsizes plan for residential building",
+      "url": "https://www.ffxnow.com/2023/04/04/tysons-west-developer-downsizes-plan-for-residential-building-next-to-sheraton-hotel/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Fairfax County zoning record FDPA-2011-HM-032-002",
+      "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=REC23&capID2=00000&capID3=023EV&agencyCode=FFX&FromACA=Y",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "JBG Smith"
+  },
+  "notes": "A five- to eight-story apartment building with ground-floor retail on a gravel lot beside the former Sheraton. Units, retail space and parking are the plan maximums. No start of construction was found.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (placeholder shape; the building steps between five and eight stories)",
+      "status (no news on construction since the 2024 approval)"
+    ]
+  },
+  "groundElevationM": 88.4
+}

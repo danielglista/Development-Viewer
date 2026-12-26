@@ -1,0 +1,354 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 33,
+  "draft": true,
+  "id": "hampton-park-capitol-heights",
+  "name": "Hampton Park",
+  "caseNumbers": [
+    "DSP-16052-03"
+  ],
+  "address": "Southwest corner of Central Avenue and I-495",
+  "neighborhood": "Capitol Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2021-07-08",
+      "note": "Planning Board adopted its approval after the June 17 meeting"
+    }
+  ],
+  "dates": {
+    "filed": "2021-04-01",
+    "approved": "2021-07-08"
+  },
+  "program": {
+    "residentialUnits": 200
+  },
+  "heightFt": 56,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Apartments",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.848709,
+              38.888784
+            ],
+            [
+              -76.848545,
+              38.889015
+            ],
+            [
+              -76.847579,
+              38.889287
+            ],
+            [
+              -76.847539,
+              38.889357
+            ],
+            [
+              -76.847215,
+              38.889421
+            ],
+            [
+              -76.846944,
+              38.888757
+            ],
+            [
+              -76.847197,
+              38.888693
+            ],
+            [
+              -76.847379,
+              38.889164
+            ],
+            [
+              -76.847535,
+              38.88913
+            ],
+            [
+              -76.847717,
+              38.889075
+            ],
+            [
+              -76.847667,
+              38.888838
+            ],
+            [
+              -76.847894,
+              38.888779
+            ],
+            [
+              -76.847976,
+              38.888971
+            ],
+            [
+              -76.848333,
+              38.888867
+            ],
+            [
+              -76.848425,
+              38.888777
+            ],
+            [
+              -76.848235,
+              38.888362
+            ],
+            [
+              -76.848494,
+              38.888303
+            ],
+            [
+              -76.848709,
+              38.888784
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 17,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Garage",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.8482,
+              38.888609
+            ],
+            [
+              -76.847382,
+              38.888912
+            ],
+            [
+              -76.847191,
+              38.888608
+            ],
+            [
+              -76.848009,
+              38.8883
+            ],
+            [
+              -76.8482,
+              38.888609
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 4.4,
+      "use": "parking",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.848494,
+            38.888276
+          ],
+          [
+            -76.848009,
+            38.888273
+          ],
+          [
+            -76.848001,
+            38.888274
+          ],
+          [
+            -76.847994,
+            38.888276
+          ],
+          [
+            -76.847176,
+            38.888584
+          ],
+          [
+            -76.84717,
+            38.888587
+          ],
+          [
+            -76.846923,
+            38.888736
+          ],
+          [
+            -76.846918,
+            38.888739
+          ],
+          [
+            -76.846914,
+            38.888744
+          ],
+          [
+            -76.846911,
+            38.888749
+          ],
+          [
+            -76.84691,
+            38.888754
+          ],
+          [
+            -76.84691,
+            38.88876
+          ],
+          [
+            -76.846911,
+            38.888765
+          ],
+          [
+            -76.847182,
+            38.889429
+          ],
+          [
+            -76.847185,
+            38.889434
+          ],
+          [
+            -76.847188,
+            38.889438
+          ],
+          [
+            -76.847193,
+            38.889442
+          ],
+          [
+            -76.847198,
+            38.889445
+          ],
+          [
+            -76.847204,
+            38.889447
+          ],
+          [
+            -76.847211,
+            38.889448
+          ],
+          [
+            -76.847217,
+            38.889448
+          ],
+          [
+            -76.847224,
+            38.889447
+          ],
+          [
+            -76.847548,
+            38.889383
+          ],
+          [
+            -76.847553,
+            38.889382
+          ],
+          [
+            -76.848559,
+            38.88904
+          ],
+          [
+            -76.848565,
+            38.889037
+          ],
+          [
+            -76.848571,
+            38.889033
+          ],
+          [
+            -76.848575,
+            38.889028
+          ],
+          [
+            -76.848739,
+            38.888797
+          ],
+          [
+            -76.848742,
+            38.888792
+          ],
+          [
+            -76.848744,
+            38.888786
+          ],
+          [
+            -76.848743,
+            38.888781
+          ],
+          [
+            -76.848742,
+            38.888775
+          ],
+          [
+            -76.848527,
+            38.888294
+          ],
+          [
+            -76.848524,
+            38.888289
+          ],
+          [
+            -76.848519,
+            38.888285
+          ],
+          [
+            -76.848514,
+            38.888281
+          ],
+          [
+            -76.848508,
+            38.888278
+          ],
+          [
+            -76.848501,
+            38.888277
+          ],
+          [
+            -76.848494,
+            38.888276
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-16052-03 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/35481452-7cb7-4f44-84a9-b96e8b62f308.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-16052-03 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/b70cde49-14a3-4f3a-bd76-d36495be25b0.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Velocity Capital, LLC"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "status"
+    ]
+  },
+  "notes": "Four stories with a two-level garage. The pad was still vacant on the March 2026 county aerial; whether the 2021 approval is still valid was not checked.",
+  "groundElevationM": 2.8
+}

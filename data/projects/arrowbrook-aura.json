@@ -1,0 +1,451 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "arrowbrook-aura",
+  "name": "Aura at Arrowbrook Centre",
+  "caseNumbers": [
+    "FDPA-2002-HM-043-007"
+  ],
+  "address": "Arrowbrook Centre Land Bay A, off Silver Arrow Way",
+  "neighborhood": "Innovation Center",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2022-05",
+      "note": "Application to rearrange the buildings on Land Bay A"
+    },
+    {
+      "status": "approved",
+      "date": "2023-06",
+      "note": "Board of Supervisors approved the rearrangement"
+    }
+  ],
+  "dates": {
+    "filed": "2022-05",
+    "approved": "2023-06"
+  },
+  "program": {
+    "residentialUnits": 435
+  },
+  "heightFt": 170,
+  "stories": 14,
+  "masses": [
+    {
+      "name": "Mid-rise",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.40815,
+              38.9564
+            ],
+            [
+              -77.40788,
+              38.9569
+            ],
+            [
+              -77.40705,
+              38.95668
+            ],
+            [
+              -77.4073,
+              38.95618
+            ],
+            [
+              -77.40815,
+              38.9564
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.9,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.409,
+              38.95672
+            ],
+            [
+              -77.40855,
+              38.9566
+            ],
+            [
+              -77.4084,
+              38.95692
+            ],
+            [
+              -77.40885,
+              38.95704
+            ],
+            [
+              -77.409,
+              38.95672
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 51.8,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.408168,
+            38.956357
+          ],
+          [
+            -77.407318,
+            38.956137
+          ],
+          [
+            -77.407308,
+            38.956135
+          ],
+          [
+            -77.407297,
+            38.956135
+          ],
+          [
+            -77.407286,
+            38.956136
+          ],
+          [
+            -77.407275,
+            38.956139
+          ],
+          [
+            -77.407266,
+            38.956144
+          ],
+          [
+            -77.407258,
+            38.956149
+          ],
+          [
+            -77.407251,
+            38.956156
+          ],
+          [
+            -77.407246,
+            38.956164
+          ],
+          [
+            -77.406996,
+            38.956664
+          ],
+          [
+            -77.406993,
+            38.956672
+          ],
+          [
+            -77.406992,
+            38.956681
+          ],
+          [
+            -77.406994,
+            38.95669
+          ],
+          [
+            -77.406998,
+            38.956699
+          ],
+          [
+            -77.407004,
+            38.956707
+          ],
+          [
+            -77.407011,
+            38.956713
+          ],
+          [
+            -77.407021,
+            38.956719
+          ],
+          [
+            -77.407031,
+            38.956723
+          ],
+          [
+            -77.407861,
+            38.956943
+          ],
+          [
+            -77.407872,
+            38.956945
+          ],
+          [
+            -77.407883,
+            38.956945
+          ],
+          [
+            -77.407893,
+            38.956944
+          ],
+          [
+            -77.407904,
+            38.956941
+          ],
+          [
+            -77.407913,
+            38.956937
+          ],
+          [
+            -77.407921,
+            38.956931
+          ],
+          [
+            -77.407928,
+            38.956925
+          ],
+          [
+            -77.407933,
+            38.956917
+          ],
+          [
+            -77.408203,
+            38.956417
+          ],
+          [
+            -77.408207,
+            38.956409
+          ],
+          [
+            -77.408208,
+            38.956399
+          ],
+          [
+            -77.408206,
+            38.95639
+          ],
+          [
+            -77.408203,
+            38.956381
+          ],
+          [
+            -77.408197,
+            38.956373
+          ],
+          [
+            -77.408189,
+            38.956367
+          ],
+          [
+            -77.408179,
+            38.956361
+          ],
+          [
+            -77.408168,
+            38.956357
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.409054,
+            38.956735
+          ],
+          [
+            -77.409057,
+            38.956727
+          ],
+          [
+            -77.409058,
+            38.956718
+          ],
+          [
+            -77.409056,
+            38.956709
+          ],
+          [
+            -77.409052,
+            38.956701
+          ],
+          [
+            -77.409046,
+            38.956693
+          ],
+          [
+            -77.409038,
+            38.956686
+          ],
+          [
+            -77.409029,
+            38.956681
+          ],
+          [
+            -77.409019,
+            38.956677
+          ],
+          [
+            -77.408569,
+            38.956557
+          ],
+          [
+            -77.408558,
+            38.956555
+          ],
+          [
+            -77.408547,
+            38.956555
+          ],
+          [
+            -77.408536,
+            38.956556
+          ],
+          [
+            -77.408525,
+            38.956559
+          ],
+          [
+            -77.408515,
+            38.956564
+          ],
+          [
+            -77.408507,
+            38.95657
+          ],
+          [
+            -77.408501,
+            38.956577
+          ],
+          [
+            -77.408496,
+            38.956585
+          ],
+          [
+            -77.408346,
+            38.956905
+          ],
+          [
+            -77.408343,
+            38.956913
+          ],
+          [
+            -77.408342,
+            38.956922
+          ],
+          [
+            -77.408344,
+            38.956931
+          ],
+          [
+            -77.408348,
+            38.956939
+          ],
+          [
+            -77.408354,
+            38.956947
+          ],
+          [
+            -77.408362,
+            38.956954
+          ],
+          [
+            -77.408371,
+            38.956959
+          ],
+          [
+            -77.408381,
+            38.956963
+          ],
+          [
+            -77.408831,
+            38.957083
+          ],
+          [
+            -77.408842,
+            38.957085
+          ],
+          [
+            -77.408853,
+            38.957085
+          ],
+          [
+            -77.408864,
+            38.957084
+          ],
+          [
+            -77.408875,
+            38.957081
+          ],
+          [
+            -77.408885,
+            38.957076
+          ],
+          [
+            -77.408893,
+            38.95707
+          ],
+          [
+            -77.408899,
+            38.957063
+          ],
+          [
+            -77.408904,
+            38.957055
+          ],
+          [
+            -77.409054,
+            38.956735
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: Rearranging of buildings at Arrowbrook Centre approved",
+      "url": "https://www.ffxnow.com/2023/06/08/rearranging-of-buildings-at-herndons-arrowbrook-centre-approved/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Big changes proposed for final piece of Arrowbrook Centre",
+      "url": "https://www.ffxnow.com/2022/06/03/big-changes-building-shuffle-proposed-for-final-piece-of-herndons-arrowbrook-centre/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Fairfax County zoning record FDPA-2002-HM-043-007",
+      "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=REC22&capID2=00000&capID3=00CHD&agencyCode=FFX&FromACA=Y",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Trinsic Residential Group"
+  },
+  "notes": "The last residential piece of Arrowbrook Centre. The 2023 approval coverage gives a 435-unit building called Aura. The 2022 application described a 290-unit building of five to eight stories and a separate, unchanged 140-unit tower of up to 14 stories; both are drawn. Offices and a hotel planned on the same land are not drawn. No start of construction was found.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "program (435 units in 2023 coverage; 290 plus 140 in the 2022 application)",
+      "masses (placeholder shapes and positions; the tower may no longer be separate)",
+      "heightFt (plan maximum)"
+    ]
+  },
+  "groundElevationM": 83.1
+}

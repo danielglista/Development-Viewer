@@ -1,0 +1,575 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 33,
+  "draft": true,
+  "id": "allora-brandywine",
+  "name": "Allora Brandywine",
+  "caseNumbers": [
+    "DET-2022-003"
+  ],
+  "address": "East side of Matapeake Business Drive, about 1,280 ft north of Timothy Branch Drive",
+  "neighborhood": "Brandywine",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-07-13",
+      "note": "Planning Board adopted its approval after the June 22 meeting"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-03-31",
+      "note": "Construction visible on March 2026 county aerial imagery; exact start date not found"
+    }
+  ],
+  "dates": {
+    "filed": "2023-04-04",
+    "approved": "2023-07-13"
+  },
+  "program": {
+    "residentialUnits": 221
+  },
+  "heightFt": 55,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Building 1000",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.870433,
+              38.678916
+            ],
+            [
+              -76.87038,
+              38.67905
+            ],
+            [
+              -76.870335,
+              38.679039
+            ],
+            [
+              -76.870263,
+              38.679219
+            ],
+            [
+              -76.8703,
+              38.679228
+            ],
+            [
+              -76.870261,
+              38.679327
+            ],
+            [
+              -76.870144,
+              38.679298
+            ],
+            [
+              -76.870131,
+              38.679329
+            ],
+            [
+              -76.869965,
+              38.679289
+            ],
+            [
+              -76.870142,
+              38.678845
+            ],
+            [
+              -76.870433,
+              38.678916
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.1,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2000",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.870702,
+              38.678329
+            ],
+            [
+              -76.87053,
+              38.678763
+            ],
+            [
+              -76.870283,
+              38.678703
+            ],
+            [
+              -76.870335,
+              38.678573
+            ],
+            [
+              -76.870365,
+              38.67858
+            ],
+            [
+              -76.870429,
+              38.678419
+            ],
+            [
+              -76.870399,
+              38.678412
+            ],
+            [
+              -76.870456,
+              38.678269
+            ],
+            [
+              -76.870702,
+              38.678329
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.9,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 3000",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.869836,
+              38.678883
+            ],
+            [
+              -76.869712,
+              38.679195
+            ],
+            [
+              -76.869597,
+              38.679167
+            ],
+            [
+              -76.869608,
+              38.67914
+            ],
+            [
+              -76.869274,
+              38.679058
+            ],
+            [
+              -76.869359,
+              38.678843
+            ],
+            [
+              -76.869573,
+              38.678895
+            ],
+            [
+              -76.869563,
+              38.67892
+            ],
+            [
+              -76.86963,
+              38.678936
+            ],
+            [
+              -76.869711,
+              38.678853
+            ],
+            [
+              -76.869836,
+              38.678883
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.3,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 4000",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.870046,
+              38.678356
+            ],
+            [
+              -76.869939,
+              38.678626
+            ],
+            [
+              -76.869706,
+              38.678569
+            ],
+            [
+              -76.869735,
+              38.678496
+            ],
+            [
+              -76.869502,
+              38.678439
+            ],
+            [
+              -76.869581,
+              38.678242
+            ],
+            [
+              -76.869706,
+              38.678273
+            ],
+            [
+              -76.869716,
+              38.678248
+            ],
+            [
+              -76.86993,
+              38.6783
+            ],
+            [
+              -76.86992,
+              38.678325
+            ],
+            [
+              -76.870046,
+              38.678356
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.9,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Clubhouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.869939,
+              38.678626
+            ],
+            [
+              -76.869836,
+              38.678883
+            ],
+            [
+              -76.869668,
+              38.678842
+            ],
+            [
+              -76.869655,
+              38.67877
+            ],
+            [
+              -76.869586,
+              38.678753
+            ],
+            [
+              -76.869636,
+              38.678628
+            ],
+            [
+              -76.869705,
+              38.678645
+            ],
+            [
+              -76.86977,
+              38.678585
+            ],
+            [
+              -76.869939,
+              38.678626
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 8.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 5000",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.868843,
+              38.678437
+            ],
+            [
+              -76.868649,
+              38.678925
+            ],
+            [
+              -76.868481,
+              38.678884
+            ],
+            [
+              -76.868492,
+              38.678854
+            ],
+            [
+              -76.86842,
+              38.678837
+            ],
+            [
+              -76.868603,
+              38.678378
+            ],
+            [
+              -76.868843,
+              38.678437
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.870457,
+            38.678242
+          ],
+          [
+            -76.869582,
+            38.678215
+          ],
+          [
+            -76.869575,
+            38.678215
+          ],
+          [
+            -76.868597,
+            38.678351
+          ],
+          [
+            -76.868591,
+            38.678353
+          ],
+          [
+            -76.868585,
+            38.678355
+          ],
+          [
+            -76.86858,
+            38.678358
+          ],
+          [
+            -76.868576,
+            38.678361
+          ],
+          [
+            -76.868572,
+            38.678365
+          ],
+          [
+            -76.86857,
+            38.67837
+          ],
+          [
+            -76.868387,
+            38.678829
+          ],
+          [
+            -76.868386,
+            38.678834
+          ],
+          [
+            -76.868386,
+            38.678839
+          ],
+          [
+            -76.868386,
+            38.678844
+          ],
+          [
+            -76.868389,
+            38.678848
+          ],
+          [
+            -76.868392,
+            38.678852
+          ],
+          [
+            -76.868396,
+            38.678856
+          ],
+          [
+            -76.868457,
+            38.678903
+          ],
+          [
+            -76.868463,
+            38.678907
+          ],
+          [
+            -76.86847,
+            38.678909
+          ],
+          [
+            -76.869954,
+            38.679314
+          ],
+          [
+            -76.869955,
+            38.679315
+          ],
+          [
+            -76.870121,
+            38.679355
+          ],
+          [
+            -76.870126,
+            38.679356
+          ],
+          [
+            -76.870132,
+            38.679356
+          ],
+          [
+            -76.870262,
+            38.679354
+          ],
+          [
+            -76.870269,
+            38.679353
+          ],
+          [
+            -76.870275,
+            38.679352
+          ],
+          [
+            -76.870281,
+            38.679349
+          ],
+          [
+            -76.870286,
+            38.679345
+          ],
+          [
+            -76.87029,
+            38.679341
+          ],
+          [
+            -76.870293,
+            38.679336
+          ],
+          [
+            -76.870562,
+            38.678772
+          ],
+          [
+            -76.870563,
+            38.678771
+          ],
+          [
+            -76.870735,
+            38.678337
+          ],
+          [
+            -76.870736,
+            38.678332
+          ],
+          [
+            -76.870736,
+            38.678327
+          ],
+          [
+            -76.870735,
+            38.678321
+          ],
+          [
+            -76.870733,
+            38.678316
+          ],
+          [
+            -76.870729,
+            38.678312
+          ],
+          [
+            -76.870724,
+            38.678308
+          ],
+          [
+            -76.870719,
+            38.678305
+          ],
+          [
+            -76.870712,
+            38.678303
+          ],
+          [
+            -76.870466,
+            38.678243
+          ],
+          [
+            -76.870457,
+            38.678242
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DET-2022-003 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/371e9474-dcca-4914-8d5c-4baea407176c.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DET-2022-003 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/10e11321-1fde-45c3-9718-14c544ffff35.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Brandywine Crossing Apartments Phase II, LLC"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "status"
+    ]
+  },
+  "notes": "Five apartment buildings and a clubhouse. Buildings were under construction on the March 2026 county aerial; no dated report of the start or of completion was found.",
+  "groundElevationM": 29.7
+}

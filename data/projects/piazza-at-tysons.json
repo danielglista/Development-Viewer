@@ -1,0 +1,202 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "piazza-at-tysons",
+  "name": "Piazza at Tysons",
+  "caseNumbers": [
+    "RZ-2019-PR-004"
+  ],
+  "address": "8520 and 8526 Leesburg Pike",
+  "neighborhood": "Tysons West (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2019-03",
+      "note": "Rezoning filed"
+    },
+    {
+      "status": "approved",
+      "date": "2025-11",
+      "note": "Board of Supervisors unanimously approved the conceptual development plan"
+    }
+  ],
+  "dates": {
+    "filed": "2019-03",
+    "approved": "2025-11"
+  },
+  "program": {
+    "hotelRooms": 310
+  },
+  "heightFt": 360,
+  "stories": 33,
+  "masses": [
+    {
+      "name": "Building A",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.23915,
+              38.92815
+            ],
+            [
+              -77.23875,
+              38.92815
+            ],
+            [
+              -77.23875,
+              38.9284
+            ],
+            [
+              -77.23915,
+              38.9284
+            ],
+            [
+              -77.23915,
+              38.92815
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 100.6,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Building B",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.23982,
+              38.9282
+            ],
+            [
+              -77.2394,
+              38.9282
+            ],
+            [
+              -77.2394,
+              38.92845
+            ],
+            [
+              -77.23982,
+              38.92845
+            ],
+            [
+              -77.23982,
+              38.9282
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 109.7,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Building C",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.2394,
+              38.92778
+            ],
+            [
+              -77.23898,
+              38.92778
+            ],
+            [
+              -77.23898,
+              38.92802
+            ],
+            [
+              -77.2394,
+              38.92802
+            ],
+            [
+              -77.2394,
+              38.92778
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 109.7,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.24,
+            38.92848
+          ],
+          [
+            -77.23885,
+            38.92852
+          ],
+          [
+            -77.23835,
+            38.928
+          ],
+          [
+            -77.23885,
+            38.9277
+          ],
+          [
+            -77.24,
+            38.92785
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: Conceptual plan approved for Piazza at Tysons",
+      "url": "https://www.ffxnow.com/2025/11/20/conceptual-plan-approved-for-piazza-at-tysons-development/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "FFXnow: Piazza at Tysons development embraced as potential Route 7 game-changer",
+      "url": "https://www.ffxnow.com/2025/10/28/piazza-at-tysons-development-embraced-as-potential-route-7-game-changer/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Fairfax County zoning record RZ-2019-PR-004",
+      "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=19HS5&capID2=00000&capID3=003T7&agencyCode=FFX&FromACA=Y",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Tysons MK LLC (Capitol Petroleum Group)"
+  },
+  "notes": "Two 33-story towers and one 30-story tower around a public piazza, replacing the Tysons 3 shopping center and an Exxon station. Building B has a 310-room hotel and nearly 300 homes. Only the conceptual plan is approved; each building still needs a final development plan, and there is no construction date. The one-story retail kiosk is not drawn.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses (placeholder shapes; which tower is 30 stories and where each sits are guesses)",
+      "heightFt (estimated from story counts)",
+      "program (total homes not published)"
+    ]
+  },
+  "groundElevationM": 94.7
+}

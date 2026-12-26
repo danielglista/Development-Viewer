@@ -1,0 +1,1919 @@
+[
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "wheaton-gateway",
+  "name": "Wheaton Gateway",
+  "caseNumbers": [
+   "120240120",
+   "820240150",
+   "320210060"
+  ],
+  "address": "11250 Veirs Mill Road",
+  "neighborhood": "Wheaton",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2025-02-19",
+    "note": "Preliminary and site plans accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2025-11-20",
+    "note": "Planning Board hearing on the preliminary and site plans"
+   }
+  ],
+  "dates": {
+   "filed": "2025-02-19",
+   "approved": "2025-11-20"
+  },
+  "program": {
+   "residentialUnits": 800,
+   "retailSqFt": 55000,
+   "parkingSpaces": 1027
+  },
+  "heightFt": 166,
+  "stories": 15,
+  "structures": [
+   {
+    "name": "Section 1",
+    "heightFt": 136,
+    "stories": 11
+   },
+   {
+    "name": "Section 2",
+    "heightFt": 71,
+    "stories": 6
+   },
+   {
+    "name": "Section 3",
+    "heightFt": 166,
+    "stories": 15
+   }
+  ],
+  "masses": [
+   {
+    "name": "Section 1",
+    "footprint": {
+     "$trace": [
+      [
+       -77.058209,
+       39.040939
+      ],
+      [
+       -77.057985,
+       39.04106
+      ],
+      [
+       -77.057959,
+       39.04104
+      ],
+      [
+       -77.057931,
+       39.041055
+      ],
+      [
+       -77.057901,
+       39.041033
+      ],
+      [
+       -77.057876,
+       39.041044
+      ],
+      [
+       -77.057847,
+       39.041019
+      ],
+      [
+       -77.057822,
+       39.041025
+      ],
+      [
+       -77.057803,
+       39.040983
+      ],
+      [
+       -77.057945,
+       39.040906
+      ],
+      [
+       -77.057802,
+       39.040761
+      ],
+      [
+       -77.057624,
+       39.040868
+      ],
+      [
+       -77.057598,
+       39.040848
+      ],
+      [
+       -77.057573,
+       39.040863
+      ],
+      [
+       -77.057544,
+       39.04084
+      ],
+      [
+       -77.057519,
+       39.040852
+      ],
+      [
+       -77.057489,
+       39.040827
+      ],
+      [
+       -77.057468,
+       39.040833
+      ],
+      [
+       -77.057416,
+       39.040772
+      ],
+      [
+       -77.057673,
+       39.040628
+      ],
+      [
+       -77.057485,
+       39.040439
+      ],
+      [
+       -77.057161,
+       39.040629
+      ],
+      [
+       -77.057135,
+       39.04061
+      ],
+      [
+       -77.05711,
+       39.040624
+      ],
+      [
+       -77.057081,
+       39.040599
+      ],
+      [
+       -77.057056,
+       39.040611
+      ],
+      [
+       -77.057026,
+       39.040586
+      ],
+      [
+       -77.057005,
+       39.040592
+      ],
+      [
+       -77.056953,
+       39.040533
+      ],
+      [
+       -77.057502,
+       39.040214
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 41.45,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Section 2",
+    "footprint": {
+     "$trace": [
+      [
+       -77.058493,
+       39.04068
+      ],
+      [
+       -77.058225,
+       39.040826
+      ],
+      [
+       -77.058114,
+       39.04071
+      ],
+      [
+       -77.0582,
+       39.040661
+      ],
+      [
+       -77.057666,
+       39.040114
+      ],
+      [
+       -77.057837,
+       39.040016
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 21.64,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Section 3",
+    "footprint": {
+     "$trace": [
+      [
+       -77.057312,
+       39.040079
+      ],
+      [
+       -77.057137,
+       39.040191
+      ],
+      [
+       -77.056717,
+       39.039761
+      ],
+      [
+       -77.056382,
+       39.039961
+      ],
+      [
+       -77.056615,
+       39.040211
+      ],
+      [
+       -77.056561,
+       39.040246
+      ],
+      [
+       -77.056573,
+       39.040277
+      ],
+      [
+       -77.056491,
+       39.040317
+      ],
+      [
+       -77.056417,
+       39.040253
+      ],
+      [
+       -77.056396,
+       39.040268
+      ],
+      [
+       -77.05603,
+       39.039991
+      ],
+      [
+       -77.056055,
+       39.03998
+      ],
+      [
+       -77.056004,
+       39.039966
+      ],
+      [
+       -77.056036,
+       39.039926
+      ],
+      [
+       -77.056264,
+       39.039831
+      ],
+      [
+       -77.05625,
+       39.039817
+      ],
+      [
+       -77.05651,
+       39.039679
+      ],
+      [
+       -77.056499,
+       39.039665
+      ],
+      [
+       -77.056756,
+       39.039518
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 50.6,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Wheaton Gateway staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/11/Wheaton-Gateway-Preliminary-Plan-No.-120240120-Site-Plan-No.-820240150-Forest-Conservation-Plan-No.-F20240810-Final.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Housing Opportunities Commission with PS Ventures, Duffie Companies and Willco"
+  },
+  "notes": "Three mixed-income buildings (40% MPDUs) at the southwest corner of Veirs Mill Road and University Boulevard, replacing a car dealership. Section 3 is a later phase. The 55,000 sq ft is all non-residential space.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "dates.approved"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "mhp-amherst",
+  "name": "MHP Amherst",
+  "caseNumbers": [
+   "120250010",
+   "820250010"
+  ],
+  "address": "Amherst Avenue and Elkin Street",
+  "neighborhood": "Wheaton",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2024-10-30",
+    "note": "Preliminary and site plans accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2025-06-05",
+    "note": "Planning Board approved the preliminary and site plans (MCPB 25-070, 25-071)"
+   }
+  ],
+  "dates": {
+   "filed": "2024-10-30",
+   "approved": "2025-06-05"
+  },
+  "program": {
+   "residentialUnits": 272,
+   "parkingSpaces": 528
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "structures": [
+   {
+    "name": "Building 1",
+    "heightFt": 72,
+    "stories": 7
+   },
+   {
+    "name": "Building 2",
+    "heightFt": 75,
+    "stories": 7
+   }
+  ],
+  "masses": [
+   {
+    "name": "Building 1",
+    "footprint": {
+     "$trace": [
+      [
+       -77.051868,
+       39.044681
+      ],
+      [
+       -77.050886,
+       39.044711
+      ],
+      [
+       -77.050858,
+       39.044133
+      ],
+      [
+       -77.050519,
+       39.044143
+      ],
+      [
+       -77.050508,
+       39.043923
+      ],
+      [
+       -77.051728,
+       39.044143
+      ],
+      [
+       -77.051856,
+       39.044169
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 21.95,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Garage",
+    "footprint": {
+     "$trace": [
+      [
+       -77.050885,
+       39.044675
+      ],
+      [
+       -77.050461,
+       39.044688
+      ],
+      [
+       -77.050434,
+       39.044151
+      ],
+      [
+       -77.050858,
+       39.044139
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 16.76,
+    "use": "parking",
+    "roof": "flat"
+   },
+   {
+    "name": "Building 2",
+    "footprint": {
+     "$trace": [
+      [
+       -77.050463,
+       39.044718
+      ],
+      [
+       -77.050286,
+       39.044723
+      ],
+      [
+       -77.050266,
+       39.044316
+      ],
+      [
+       -77.050176,
+       39.044223
+      ],
+      [
+       -77.050136,
+       39.044127
+      ],
+      [
+       -77.049922,
+       39.044084
+      ],
+      [
+       -77.049622,
+       39.044011
+      ],
+      [
+       -77.049748,
+       39.043853
+      ],
+      [
+       -77.050498,
+       39.044012
+      ],
+      [
+       -77.050505,
+       39.044144
+      ],
+      [
+       -77.050434,
+       39.044151
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 22.86,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 4,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "MHP Amherst staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/05/MHP-Amherst-Staff-Report-FINAL.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "staff_report",
+    "title": "MHP Amherst plan attachments",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/05/Attachment-full.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Montgomery Housing Partnership"
+  },
+  "notes": "Two apartment buildings and a garage between Georgia Avenue and Elkin Street, replacing 59 garden apartments. The approval also includes 39 townhouses and a 42,000 sq ft site for the Wheaton Arts and Cultural Center, neither modeled. The garage height is an estimate.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "masses.topM",
+    "stories"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "12500-ardennes",
+  "name": "12500 Ardennes Avenue",
+  "caseNumbers": [
+   "820240060",
+   "32018020A"
+  ],
+  "address": "12500 Ardennes Avenue",
+  "neighborhood": "Twinbrook",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2023-11-01",
+    "note": "Site plan accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2024-02-22",
+    "note": "Planning Board approved the site plan (MCPB 24-021)"
+   }
+  ],
+  "dates": {
+   "filed": "2023-11-01",
+   "approved": "2024-02-22"
+  },
+  "program": {
+   "residentialUnits": 213,
+   "parkingSpaces": 106
+  },
+  "heightFt": 100,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.117352,
+       39.063955
+      ],
+      [
+       -77.116522,
+       39.063686
+      ],
+      [
+       -77.116518,
+       39.06366
+      ],
+      [
+       -77.116512,
+       39.063395
+      ],
+      [
+       -77.116752,
+       39.063392
+      ],
+      [
+       -77.116756,
+       39.063575
+      ],
+      [
+       -77.116738,
+       39.063578
+      ],
+      [
+       -77.116743,
+       39.063602
+      ],
+      [
+       -77.116762,
+       39.063602
+      ],
+      [
+       -77.116762,
+       39.063588
+      ],
+      [
+       -77.117187,
+       39.063735
+      ],
+      [
+       -77.117203,
+       39.063705
+      ],
+      [
+       -77.117181,
+       39.063697
+      ],
+      [
+       -77.117262,
+       39.063532
+      ],
+      [
+       -77.117291,
+       39.063484
+      ],
+      [
+       -77.11729,
+       39.06345
+      ],
+      [
+       -77.117266,
+       39.06345
+      ],
+      [
+       -77.117247,
+       39.063447
+      ],
+      [
+       -77.117245,
+       39.063386
+      ],
+      [
+       -77.117609,
+       39.063381
+      ],
+      [
+       -77.117611,
+       39.063463
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 30.48,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "12500 Ardennes staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/02/12500-Ardennes_32018020A-820240060-F20240250_2.9.24_FINAL.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Fairstead"
+  },
+  "notes": "U-shaped all-affordable building around a raised courtyard, replacing a one-story office building.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "stories"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "democracy-center",
+  "name": "Democracy Center",
+  "caseNumbers": [
+   "120250020",
+   "820250020",
+   "320240050"
+  ],
+  "address": "6903 Rockledge Drive",
+  "neighborhood": "Rock Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2024-09-20",
+    "note": "Preliminary and site plans accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2025-01-16",
+    "note": "Planning Board approved the preliminary and site plans (MCPB 25-011, 25-012)"
+   }
+  ],
+  "dates": {
+   "filed": "2024-09-20",
+   "approved": "2025-01-16"
+  },
+  "program": {
+   "residentialUnits": 386,
+   "parkingSpaces": 465
+  },
+  "heightFt": 100,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.140793,
+       39.029825
+      ],
+      [
+       -77.140587,
+       39.029823
+      ],
+      [
+       -77.140589,
+       39.029672
+      ],
+      [
+       -77.140154,
+       39.029662
+      ],
+      [
+       -77.139951,
+       39.029537
+      ],
+      [
+       -77.139602,
+       39.029411
+      ],
+      [
+       -77.139612,
+       39.028783
+      ],
+      [
+       -77.139999,
+       39.028799
+      ],
+      [
+       -77.140568,
+       39.028789
+      ],
+      [
+       -77.14057,
+       39.028667
+      ],
+      [
+       -77.140834,
+       39.028669
+      ],
+      [
+       -77.140827,
+       39.029056
+      ],
+      [
+       -77.140799,
+       39.029433
+      ]
+     ],
+     "$holes": [
+      [
+       [
+        -77.140138,
+        39.02946
+       ],
+       [
+        -77.139845,
+        39.029325
+       ],
+       [
+        -77.139851,
+        39.028971
+       ],
+       [
+        -77.140146,
+        39.028983
+       ]
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 30.48,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 4,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Democracy Center staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/01/Democracy-Center-Final-Jan-6-with-attachments.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Democracy Center MF, LLC"
+  },
+  "notes": "Apartment building wrapped around a six-level garage, added to the north part of an existing office campus. The county pipeline shows building permits for 388 units from February 2026; no construction was confirmed.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "status",
+    "address"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "springvale-terrace",
+  "name": "Springvale Terrace",
+  "caseNumbers": [
+   "320240020",
+   "120240030",
+   "820240040"
+  ],
+  "address": "8505 Springvale Road",
+  "neighborhood": "Downtown Silver Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2023-12-27",
+    "note": "Sketch, preliminary and site plans accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2024-04-18",
+    "note": "Planning Board approved the plans (MCPB 24-046 to 24-048)"
+   }
+  ],
+  "dates": {
+   "filed": "2023-12-27",
+   "approved": "2024-04-18"
+  },
+  "program": {
+   "residentialUnits": 237,
+   "parkingSpaces": 55
+  },
+  "heightFt": 65,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "West end",
+    "footprint": {
+     "$trace": [
+      [
+       -77.0213513,
+       38.9992466
+      ],
+      [
+       -77.0212298,
+       38.9991808
+      ],
+      [
+       -77.0216312,
+       38.9988435
+      ],
+      [
+       -77.0217378,
+       38.9989201
+      ],
+      [
+       -77.0216264,
+       38.9990138
+      ],
+      [
+       -77.021648,
+       38.9990339
+      ],
+      [
+       -77.0214852,
+       38.9991706
+      ],
+      [
+       -77.0214598,
+       38.9991554
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 11.58,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Main building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.0212298,
+       38.9991808
+      ],
+      [
+       -77.0205378,
+       38.9988031
+      ],
+      [
+       -77.0206531,
+       38.9987061
+      ],
+      [
+       -77.0206946,
+       38.9987328
+      ],
+      [
+       -77.0209046,
+       38.9985563
+      ],
+      [
+       -77.0207964,
+       38.9984477
+      ],
+      [
+       -77.0209276,
+       38.9983375
+      ],
+      [
+       -77.0216312,
+       38.9988435
+      ]
+     ],
+     "$holes": [
+      [
+       [
+        -77.0212977,
+        38.9990373
+       ],
+       [
+        -77.0208734,
+        38.9987953
+       ],
+       [
+        -77.020904,
+        38.9987696
+       ],
+       [
+        -77.0209178,
+        38.998778
+       ],
+       [
+        -77.0210647,
+        38.9986545
+       ],
+       [
+        -77.0214389,
+        38.9989236
+       ],
+       [
+        -77.0214123,
+        38.998946
+       ],
+       [
+        -77.0213975,
+        38.9989368
+       ],
+       [
+        -77.0213205,
+        38.9990015
+       ],
+       [
+        -77.0213292,
+        38.9990092
+       ]
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 19.81,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 8,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Springvale Terrace staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/03/Springvale-Terrace-Speed-to-Market-Staff-Report-4-8-2024.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Springvale Terrace Inc. and Enterprise Community Development"
+  },
+  "notes": "All-affordable senior housing replacing the existing Springvale Terrace building. Five floors stepping down to three at the west end; where the step falls and the lower height are estimates. Placed from street intersections, so it may be off by several metres. The county pipeline shows building permits from March 2026.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "masses.topM",
+    "status"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "tevis-place",
+  "name": "Tevis Place",
+  "caseNumbers": [
+   "620250090",
+   "E20250010"
+  ],
+  "address": "11800 Nebel Street",
+  "neighborhood": "White Flint",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2024-10-08",
+    "note": "Administrative subdivision plan accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2025-04-17",
+    "note": "Planning Board approved the subdivision and mixed-income housing community plans (MCPB 25-046, 25-047)"
+   }
+  ],
+  "dates": {
+   "filed": "2024-10-08",
+   "approved": "2025-04-17"
+  },
+  "program": {
+   "residentialUnits": 154,
+   "parkingSpaces": 75
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.107358,
+       39.049223
+      ],
+      [
+       -77.107258,
+       39.049298
+      ],
+      [
+       -77.106595,
+       39.048708
+      ],
+      [
+       -77.106725,
+       39.048666
+      ],
+      [
+       -77.106935,
+       39.04852
+      ],
+      [
+       -77.107038,
+       39.048521
+      ],
+      [
+       -77.10715,
+       39.048617
+      ],
+      [
+       -77.106995,
+       39.048723
+      ],
+      [
+       -77.107099,
+       39.048805
+      ],
+      [
+       -77.107254,
+       39.048705
+      ],
+      [
+       -77.107354,
+       39.048809
+      ],
+      [
+       -77.107311,
+       39.048834
+      ],
+      [
+       -77.107361,
+       39.048882
+      ],
+      [
+       -77.107237,
+       39.048966
+      ],
+      [
+       -77.107198,
+       39.048949
+      ],
+      [
+       -77.107235,
+       39.048997
+      ],
+      [
+       -77.107378,
+       39.04912
+      ],
+      [
+       -77.107303,
+       39.049173
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 24.38,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 4,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Tevis Place staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/04/Tevis-Place-Admin-Sub-MIHCP-FCP_FINAL.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "TM Associates"
+  },
+  "notes": "All 154 units are moderately priced; five floors of wood frame over two of concrete, replacing a vacant two-story commercial building.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "5500-wisconsin-avenue",
+  "name": "5500 Wisconsin Avenue",
+  "caseNumbers": [
+   "820230040",
+   "32022001A"
+  ],
+  "address": "5500 Wisconsin Avenue",
+  "neighborhood": "Friendship Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2022-12-14",
+    "note": "Sketch plan amendment and site plan accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2023-04-13",
+    "note": "Planning Board approved the sketch plan amendment and site plan (MCPB 23-034)"
+   }
+  ],
+  "dates": {
+   "filed": "2022-12-14",
+   "approved": "2023-04-13"
+  },
+  "program": {
+   "residentialUnits": 300,
+   "retailSqFt": 11015,
+   "parkingSpaces": 340
+  },
+  "heightFt": 187,
+  "stories": 18,
+  "masses": [
+   {
+    "name": "Shoulders",
+    "footprint": {
+     "$trace": [
+      [
+       -77.088165,
+       38.963579
+      ],
+      [
+       -77.088346,
+       38.963942
+      ],
+      [
+       -77.087633,
+       38.964147
+      ],
+      [
+       -77.087481,
+       38.963851
+      ],
+      [
+       -77.087674,
+       38.96378
+      ],
+      [
+       -77.087708,
+       38.963836
+      ],
+      [
+       -77.088019,
+       38.963747
+      ],
+      [
+       -77.087975,
+       38.963654
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 22.86,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.088213,
+       38.963719
+      ],
+      [
+       -77.088298,
+       38.963899
+      ],
+      [
+       -77.087643,
+       38.964087
+      ],
+      [
+       -77.087606,
+       38.964009
+      ],
+      [
+       -77.087585,
+       38.964015
+      ],
+      [
+       -77.087538,
+       38.963915
+      ]
+     ]
+    },
+    "baseM": 22.86,
+    "topM": 57.0,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 2,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "5500 Wisconsin Avenue staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/03/5500-Wisconsin-Avenue-Staff-Report-32022001A_820230040-Final.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 5500 Wisconsin Avenue pipeline page",
+    "url": "https://dc.urbanturf.com/pipeline/987/5500_Wisconsin_Avenue",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Carr Companies and The Donohoe Companies"
+  },
+  "notes": "Replaces the one-story retail wing south of the hotel, which stays. UrbanTurf (updated September 2026) lists it as under construction with first move-ins in 2027, but the county pipeline shows no building permit, so it is kept as approved. The shoulder height is an estimate for seven stories.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "masses.topM",
+    "program.parkingSpaces"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "hillandale-gateway",
+  "name": "Hillandale Gateway",
+  "caseNumbers": [
+   "120190220",
+   "820190130",
+   "32018002A"
+  ],
+  "address": "10110 and 10140 New Hampshire Avenue",
+  "neighborhood": "Hillandale",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2019-06-20",
+    "note": "Sketch amendment, preliminary and site plans accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2021-02-18",
+    "note": "Planning Board approved the plans"
+   },
+   {
+    "status": "under_construction",
+    "date": "2024-04-09",
+    "note": "First multifamily building permit in the county pipeline"
+   }
+  ],
+  "dates": {
+   "filed": "2019-06-20",
+   "approved": "2021-02-18",
+   "constructionStart": "2024-04-09",
+   "expectedCompletion": "2027"
+  },
+  "program": {
+   "residentialUnits": 463,
+   "retailSqFt": 16039,
+   "parkingSpaces": 691
+  },
+  "heightFt": 121,
+  "stories": 11,
+  "masses": [
+   {
+    "name": "Family building, north wing",
+    "footprint": {
+     "$trace": [
+      [
+       -76.979054,
+       39.021257
+      ],
+      [
+       -76.978968,
+       39.021286
+      ],
+      [
+       -76.978942,
+       39.021264
+      ],
+      [
+       -76.978832,
+       39.021292
+      ],
+      [
+       -76.978591,
+       39.020815
+      ],
+      [
+       -76.978726,
+       39.020764
+      ],
+      [
+       -76.978714,
+       39.02074
+      ],
+      [
+       -76.979114,
+       39.020654
+      ],
+      [
+       -76.979159,
+       39.020743
+      ],
+      [
+       -76.979086,
+       39.020775
+      ],
+      [
+       -76.979127,
+       39.020856
+      ],
+      [
+       -76.978892,
+       39.020937
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 36.88,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Family building, south wing",
+    "footprint": {
+     "$trace": [
+      [
+       -76.979247,
+       39.020367
+      ],
+      [
+       -76.978628,
+       39.02057
+      ],
+      [
+       -76.978714,
+       39.02074
+      ],
+      [
+       -76.97862,
+       39.020769
+      ],
+      [
+       -76.978453,
+       39.020437
+      ],
+      [
+       -76.979202,
+       39.020213
+      ],
+      [
+       -76.979245,
+       39.020297
+      ],
+      [
+       -76.979224,
+       39.020322
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 36.88,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Garage",
+    "footprint": {
+     "$trace": [
+      [
+       -76.978596,
+       39.02072
+      ],
+      [
+       -76.9777,
+       39.020995
+      ],
+      [
+       -76.977618,
+       39.020834
+      ],
+      [
+       -76.977598,
+       39.020653
+      ],
+      [
+       -76.978432,
+       39.020397
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 18.29,
+    "use": "parking",
+    "roof": "flat"
+   },
+   {
+    "name": "Senior building",
+    "footprint": {
+     "$trace": [
+      [
+       -76.977824,
+       39.021278
+      ],
+      [
+       -76.977425,
+       39.021401
+      ],
+      [
+       -76.977338,
+       39.021228
+      ],
+      [
+       -76.977423,
+       39.021136
+      ],
+      [
+       -76.977321,
+       39.020934
+      ],
+      [
+       -76.97757,
+       39.020858
+      ],
+      [
+       -76.977648,
+       39.021011
+      ],
+      [
+       -76.977736,
+       39.021105
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 36.88,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Hillandale Gateway staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2021/02/Hillandale-Gateway-Report-320180020A_120190220_-820190130_-1.29.21-FINAL.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Housing Opportunities Commission and The Duffie Companies"
+  },
+  "notes": "Two 11-story buildings (155 age-restricted and 308 other apartments) replacing the demolished Holly Hall apartments. Two small retail buildings are not modeled. The garage height is an estimate.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "masses.topM",
+    "dates.constructionStart"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "chevy-chase-lake-block-a",
+  "name": "Chevy Chase Lake Block A",
+  "caseNumbers": [
+   "120230110"
+  ],
+  "address": "8550 Connecticut Avenue",
+  "neighborhood": "Chevy Chase Lake",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2023-08-09",
+    "note": "Preliminary plan accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2023-12-07",
+    "note": "Planning Board approved the preliminary plan (MCPB 23-125)"
+   }
+  ],
+  "dates": {
+   "filed": "2023-08-09",
+   "approved": "2023-12-07"
+  },
+  "program": {
+   "residentialUnits": 220,
+   "retailSqFt": 19000
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Connecticut Avenue side",
+    "footprint": {
+     "$trace": [
+      [
+       -77.077694,
+       38.994961
+      ],
+      [
+       -77.077699,
+       38.996017
+      ],
+      [
+       -77.07738,
+       38.996018
+      ],
+      [
+       -77.077379,
+       38.995805
+      ],
+      [
+       -77.077431,
+       38.995804
+      ],
+      [
+       -77.077429,
+       38.995254
+      ],
+      [
+       -77.077376,
+       38.995254
+      ],
+      [
+       -77.077375,
+       38.994962
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 21.34,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Loughborough Place side",
+    "footprint": {
+     "$trace": [
+      [
+       -77.078011,
+       38.994974
+      ],
+      [
+       -77.078016,
+       38.996038
+      ],
+      [
+       -77.077706,
+       38.996014
+      ],
+      [
+       -77.077701,
+       38.994975
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 12.19,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 3,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Chevy Chase Lake Block A staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/11/Chevy-Chase-Lake-Block-A-120230110-Final.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "The Chevy Chase Land Company and Bozzuto"
+  },
+  "notes": "Replaces a low shopping strip and its parking lot. Only a preliminary plan is approved, so the outline is schematic: the height limits are 70 ft along Connecticut Avenue and 40 ft along Loughborough Place. No site plan was found.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "masses.topM",
+    "stories"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "loehmanns-plaza",
+  "name": "Loehmann's Plaza",
+  "caseNumbers": [
+   "120240100",
+   "320230050",
+   "12024010A",
+   "82024012A"
+  ],
+  "address": "5200 Randolph Road",
+  "neighborhood": "White Flint",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2024-04-26",
+    "note": "Preliminary plan and phase 1 site plan filed"
+   },
+   {
+    "status": "approved",
+    "date": "2024-11-21",
+    "note": "Planning Board hearing on the preliminary plan"
+   }
+  ],
+  "dates": {
+   "filed": "2024-04-26",
+   "approved": "2024-11-21"
+  },
+  "program": {
+   "residentialUnits": 546
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "North building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.105161,
+       39.053388
+      ],
+      [
+       -77.104293,
+       39.053413
+      ],
+      [
+       -77.104275,
+       39.053031
+      ],
+      [
+       -77.104922,
+       39.053012
+      ],
+      [
+       -77.105142,
+       39.053006
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 22.86,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "South building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.105133,
+       39.052882
+      ],
+      [
+       -77.104916,
+       39.052888
+      ],
+      [
+       -77.10491,
+       39.052768
+      ],
+      [
+       -77.104475,
+       39.052781
+      ],
+      [
+       -77.10448,
+       39.052901
+      ],
+      [
+       -77.10426,
+       39.052907
+      ],
+      [
+       -77.104229,
+       39.05226
+      ],
+      [
+       -77.105102,
+       39.052235
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 22.86,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 3,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Loehmann's Plaza staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/11/LPlaza_Prelim_Site_SR_FINAL_POST.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Rosenfeld Investment, LLC"
+  },
+  "notes": "The later apartment phase of the shopping center redevelopment. The townhouse first phase is not modeled. No site plan exists for the apartments, so outlines come from the lotting plan and 75 ft is the sector plan height.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "masses.topM",
+    "dates.approved",
+    "stories",
+    "program.residentialUnits"
+   ]
+  }
+ }
+]

@@ -35,6 +35,11 @@ export const AREAS: Record<Jurisdiction, Area> = {
     home: { lon: -77.07, lat: 38.99, range: 12000 },
     buildingsCredit: 'Montgomery County GIS, OpenStreetMap',
   },
+  'prince-georges': {
+    label: "Prince George's County",
+    home: { lon: -76.93, lat: 38.97, range: 12000 },
+    buildingsCredit: "M-NCPPC Prince George's County Planning Department",
+  },
   'falls-church': {
     label: 'Falls Church',
     home: { lon: -77.175, lat: 38.886, range: 5000 },

@@ -1,0 +1,150 @@
+{
+  "id": "new-bethany-apartments",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "New Bethany Apartments",
+  "caseNumbers": [],
+  "address": "1301 11th St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-12-12",
+      "note": "Concept filed with the Historic Preservation Review Board in 2021. UrbanTurf (December 2025) and a DHCD listing say under construction, but no issued building permit was found"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 44,
+    "parkingSpaces": 9
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Four-story apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.026842,
+              38.907372
+            ],
+            [
+              -77.026545,
+              38.907372
+            ],
+            [
+              -77.026545,
+              38.907622
+            ],
+            [
+              -77.026842,
+              38.907622
+            ],
+            [
+              -77.026842,
+              38.907372
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.72,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.026459,
+            38.90735
+          ],
+          [
+            -77.026451,
+            38.907352
+          ],
+          [
+            -77.026448,
+            38.907359
+          ],
+          [
+            -77.026448,
+            38.907633
+          ],
+          [
+            -77.026451,
+            38.90764
+          ],
+          [
+            -77.02646,
+            38.907642
+          ],
+          [
+            -77.026846,
+            38.907642
+          ],
+          [
+            -77.026855,
+            38.907638
+          ],
+          [
+            -77.026857,
+            38.907358
+          ],
+          [
+            -77.026854,
+            38.907352
+          ],
+          [
+            -77.026846,
+            38.907349
+          ],
+          [
+            -77.026459,
+            38.90735
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: New Bethany Apartments",
+      "url": "https://dc.urbanturf.com/pipeline/1153/New_Bethany_Apartments",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: A church-led residential development in Shaw",
+      "url": "https://dc.urbanturf.com/articles/blog/a-church-led-residential-development-in-shaw/17918",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Gragg Cardona Partners and EHT Traceries",
+    "architect": "Eric Colbert & Associates"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Construction is reported but not confirmed: the spring 2025 aerial photo shows the church parking lot and no permit was found. No drawings read; shape and height are estimates, leaving room for parking beside the church.",
+  "groundElevationM": -1.7
+}

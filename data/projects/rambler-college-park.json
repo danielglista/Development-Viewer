@@ -1,0 +1,482 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 31,
+  "draft": true,
+  "id": "rambler-college-park",
+  "name": "Rambler College Park (8133 Baltimore Avenue)",
+  "caseNumbers": [
+    "DSP-23009",
+    "4-23002"
+  ],
+  "address": "8133 Baltimore Avenue",
+  "neighborhood": "Lakeland, College Park",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-07-18",
+      "note": "Planning Board adopted its approval (PGCPB 2024-069) after the June 27 hearing"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-03-31",
+      "note": "Framing visible on March 2026 county aerial imagery; exact start date not found"
+    }
+  ],
+  "dates": {
+    "filed": "2024-04-22",
+    "approved": "2024-07-18"
+  },
+  "program": {
+    "residentialUnits": 299,
+    "retailSqFt": 15903,
+    "parkingSpaces": 284
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Main building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.933341,
+              38.991802
+            ],
+            [
+              -76.933233,
+              38.991776
+            ],
+            [
+              -76.933235,
+              38.99176
+            ],
+            [
+              -76.932419,
+              38.991299
+            ],
+            [
+              -76.932399,
+              38.991305
+            ],
+            [
+              -76.932278,
+              38.99123
+            ],
+            [
+              -76.932414,
+              38.991095
+            ],
+            [
+              -76.932542,
+              38.990973
+            ],
+            [
+              -76.932627,
+              38.990803
+            ],
+            [
+              -76.932752,
+              38.99058
+            ],
+            [
+              -76.932971,
+              38.990647
+            ],
+            [
+              -76.933691,
+              38.990894
+            ],
+            [
+              -76.933341,
+              38.991802
+            ]
+          ],
+          [
+            [
+              -76.933225,
+              38.991554
+            ],
+            [
+              -76.933152,
+              38.99149
+            ],
+            [
+              -76.932934,
+              38.991381
+            ],
+            [
+              -76.932943,
+              38.991365
+            ],
+            [
+              -76.932982,
+              38.991375
+            ],
+            [
+              -76.933203,
+              38.99092
+            ],
+            [
+              -76.933225,
+              38.990918
+            ],
+            [
+              -76.933288,
+              38.990928
+            ],
+            [
+              -76.933471,
+              38.990984
+            ],
+            [
+              -76.933347,
+              38.991228
+            ],
+            [
+              -76.933246,
+              38.991486
+            ],
+            [
+              -76.933271,
+              38.991506
+            ],
+            [
+              -76.933225,
+              38.991554
+            ]
+          ],
+          [
+            [
+              -76.932795,
+              38.991322
+            ],
+            [
+              -76.932577,
+              38.991178
+            ],
+            [
+              -76.932603,
+              38.991155
+            ],
+            [
+              -76.932648,
+              38.991166
+            ],
+            [
+              -76.932765,
+              38.991027
+            ],
+            [
+              -76.932826,
+              38.990827
+            ],
+            [
+              -76.932846,
+              38.990789
+            ],
+            [
+              -76.933052,
+              38.99085
+            ],
+            [
+              -76.93304,
+              38.990881
+            ],
+            [
+              -76.933017,
+              38.990877
+            ],
+            [
+              -76.932848,
+              38.991204
+            ],
+            [
+              -76.932833,
+              38.991268
+            ],
+            [
+              -76.932795,
+              38.991322
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.4,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Townhouse units",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.932278,
+              38.99123
+            ],
+            [
+              -76.932219,
+              38.991211
+            ],
+            [
+              -76.932466,
+              38.990965
+            ],
+            [
+              -76.932542,
+              38.990859
+            ],
+            [
+              -76.932694,
+              38.990542
+            ],
+            [
+              -76.932873,
+              38.990599
+            ],
+            [
+              -76.932865,
+              38.990617
+            ],
+            [
+              -76.932752,
+              38.99058
+            ],
+            [
+              -76.932627,
+              38.990803
+            ],
+            [
+              -76.932542,
+              38.990973
+            ],
+            [
+              -76.932414,
+              38.991095
+            ],
+            [
+              -76.932278,
+              38.99123
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 8.5,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.932886,
+            38.990574
+          ],
+          [
+            -76.932707,
+            38.990517
+          ],
+          [
+            -76.9327,
+            38.990515
+          ],
+          [
+            -76.932693,
+            38.990515
+          ],
+          [
+            -76.932686,
+            38.990516
+          ],
+          [
+            -76.932679,
+            38.990518
+          ],
+          [
+            -76.932673,
+            38.990521
+          ],
+          [
+            -76.932668,
+            38.990524
+          ],
+          [
+            -76.932664,
+            38.990529
+          ],
+          [
+            -76.932189,
+            38.991198
+          ],
+          [
+            -76.932186,
+            38.991203
+          ],
+          [
+            -76.932184,
+            38.991209
+          ],
+          [
+            -76.932185,
+            38.991214
+          ],
+          [
+            -76.932186,
+            38.99122
+          ],
+          [
+            -76.932189,
+            38.991225
+          ],
+          [
+            -76.932193,
+            38.991229
+          ],
+          [
+            -76.932199,
+            38.991233
+          ],
+          [
+            -76.933213,
+            38.991798
+          ],
+          [
+            -76.933218,
+            38.9918
+          ],
+          [
+            -76.933223,
+            38.991802
+          ],
+          [
+            -76.933331,
+            38.991828
+          ],
+          [
+            -76.933337,
+            38.991829
+          ],
+          [
+            -76.933344,
+            38.991829
+          ],
+          [
+            -76.933351,
+            38.991828
+          ],
+          [
+            -76.933357,
+            38.991826
+          ],
+          [
+            -76.933363,
+            38.991823
+          ],
+          [
+            -76.933368,
+            38.991819
+          ],
+          [
+            -76.933372,
+            38.991815
+          ],
+          [
+            -76.933374,
+            38.99181
+          ],
+          [
+            -76.933724,
+            38.990902
+          ],
+          [
+            -76.933726,
+            38.990896
+          ],
+          [
+            -76.933725,
+            38.990891
+          ],
+          [
+            -76.933724,
+            38.990885
+          ],
+          [
+            -76.933721,
+            38.99088
+          ],
+          [
+            -76.933717,
+            38.990876
+          ],
+          [
+            -76.933712,
+            38.990872
+          ],
+          [
+            -76.933706,
+            38.99087
+          ],
+          [
+            -76.932888,
+            38.990575
+          ],
+          [
+            -76.932886,
+            38.990574
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-23009 Project Turtle staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/2eac8590-dd40-424b-baa5-c40584b6d37d.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "PGCPB Resolution 2024-069",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/48cd0347-5315-4230-8c03-6b7a529be6d7.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Student Housing Business: Harrison Street and LV Collective to break ground near University of Maryland",
+      "url": "https://studenthousingbusiness.com/harrison-street-lv-collective-to-break-ground-on-1003-bed-mixed-use-development-near-university-of-maryland/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "architect": "WDG Architecture",
+    "developer": "LV Collective and Harrison Street"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "dates.constructionStart",
+      "name"
+    ]
+  },
+  "notes": "Filed as Project Turtle. The approved plan has 299 units; 2025 press coverage says 288. Delivery was announced for fall 2027. The townhouse height is an estimate.",
+  "groundElevationM": -12.1
+}

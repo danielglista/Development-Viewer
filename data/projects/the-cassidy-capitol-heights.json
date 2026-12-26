@@ -1,0 +1,386 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 33,
+  "draft": true,
+  "id": "the-cassidy-capitol-heights",
+  "name": "The Cassidy",
+  "caseNumbers": [
+    "DSP-21045"
+  ],
+  "address": "1200 Karen Boulevard",
+  "neighborhood": "Capitol Heights",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2022-10-06",
+      "note": "Planning Board adopted its approval after the September 15 meeting"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-12-20",
+      "note": "County housing department announced the start of construction"
+    }
+  ],
+  "dates": {
+    "filed": "2022-06-07",
+    "approved": "2022-10-06",
+    "constructionStart": "2024-12-20",
+    "expectedCompletion": "2027-04"
+  },
+  "program": {
+    "residentialUnits": 175
+  },
+  "heightFt": 51,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.889018,
+              38.872933
+            ],
+            [
+              -76.887899,
+              38.87367
+            ],
+            [
+              -76.887797,
+              38.873549
+            ],
+            [
+              -76.888916,
+              38.872821
+            ],
+            [
+              -76.889018,
+              38.872933
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.5,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.887434,
+              38.87432
+            ],
+            [
+              -76.887285,
+              38.874393
+            ],
+            [
+              -76.886592,
+              38.873529
+            ],
+            [
+              -76.886741,
+              38.873452
+            ],
+            [
+              -76.887434,
+              38.87432
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.5,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 3",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.888611,
+              38.87407
+            ],
+            [
+              -76.888048,
+              38.87447
+            ],
+            [
+              -76.887924,
+              38.874346
+            ],
+            [
+              -76.888508,
+              38.873963
+            ],
+            [
+              -76.888611,
+              38.87407
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15.5,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Clubhouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.887842,
+              38.874381
+            ],
+            [
+              -76.88754,
+              38.87438
+            ],
+            [
+              -76.88754,
+              38.87425
+            ],
+            [
+              -76.887843,
+              38.874251
+            ],
+            [
+              -76.887842,
+              38.874381
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.888904,
+            38.872796
+          ],
+          [
+            -76.886729,
+            38.873427
+          ],
+          [
+            -76.886722,
+            38.87343
+          ],
+          [
+            -76.886573,
+            38.873507
+          ],
+          [
+            -76.886568,
+            38.87351
+          ],
+          [
+            -76.886563,
+            38.873514
+          ],
+          [
+            -76.88656,
+            38.873518
+          ],
+          [
+            -76.886558,
+            38.873523
+          ],
+          [
+            -76.886557,
+            38.873528
+          ],
+          [
+            -76.886558,
+            38.873534
+          ],
+          [
+            -76.88656,
+            38.873539
+          ],
+          [
+            -76.886563,
+            38.873543
+          ],
+          [
+            -76.887256,
+            38.874407
+          ],
+          [
+            -76.887259,
+            38.874411
+          ],
+          [
+            -76.887264,
+            38.874414
+          ],
+          [
+            -76.887269,
+            38.874417
+          ],
+          [
+            -76.887275,
+            38.874419
+          ],
+          [
+            -76.887281,
+            38.87442
+          ],
+          [
+            -76.888044,
+            38.874497
+          ],
+          [
+            -76.888051,
+            38.874497
+          ],
+          [
+            -76.888058,
+            38.874496
+          ],
+          [
+            -76.888065,
+            38.874493
+          ],
+          [
+            -76.888071,
+            38.87449
+          ],
+          [
+            -76.888634,
+            38.87409
+          ],
+          [
+            -76.888639,
+            38.874086
+          ],
+          [
+            -76.888642,
+            38.874082
+          ],
+          [
+            -76.888644,
+            38.874077
+          ],
+          [
+            -76.889051,
+            38.87294
+          ],
+          [
+            -76.889053,
+            38.872936
+          ],
+          [
+            -76.889053,
+            38.872931
+          ],
+          [
+            -76.889051,
+            38.872926
+          ],
+          [
+            -76.889049,
+            38.872922
+          ],
+          [
+            -76.889046,
+            38.872917
+          ],
+          [
+            -76.888944,
+            38.872805
+          ],
+          [
+            -76.88894,
+            38.872802
+          ],
+          [
+            -76.888935,
+            38.872798
+          ],
+          [
+            -76.888929,
+            38.872796
+          ],
+          [
+            -76.888923,
+            38.872795
+          ],
+          [
+            -76.888917,
+            38.872794
+          ],
+          [
+            -76.88891,
+            38.872794
+          ],
+          [
+            -76.888904,
+            38.872796
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-21045 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/9640fc39-f43e-4ce2-81be-a1f6ea606e8f.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-21045 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/ca6348e1-a4f5-4266-8f51-b76c336d20ed.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Prince George's County DHCD: New affordable housing project in Capitol Heights begins construction",
+      "url": "https://content.govdelivery.com/accounts/MDPGC/bulletins/3c881ed",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "KCG SSP Capitol Heights GP, LLC"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses"
+    ]
+  },
+  "notes": "175 affordable units in three four-story buildings with a one-story community building. The county projected completion by April 2027.",
+  "groundElevationM": 36.5
+}

@@ -1,0 +1,447 @@
+{
+  "id": "st-elizabeths-east-parcel-6",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "The Martin and The Malcolm",
+  "caseNumbers": [
+    "B26-0530"
+  ],
+  "address": "2700 Martin Luther King Jr Ave SE",
+  "neighborhood": "Congress Heights",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-12-05",
+      "note": "Surplus and disposition bill B26-0530 sent to the Council; developer selected 2024-09-04. Council action not confirmed"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 516,
+    "retailSqFt": 17700,
+    "parkingSpaces": 185
+  },
+  "heightFt": 72,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "The Martin (Building 2, 221 apartments)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.992099,
+              38.849288
+            ],
+            [
+              -76.991985,
+              38.849288
+            ],
+            [
+              -76.991985,
+              38.849251
+            ],
+            [
+              -76.991487,
+              38.849251
+            ],
+            [
+              -76.991487,
+              38.849288
+            ],
+            [
+              -76.991373,
+              38.849288
+            ],
+            [
+              -76.991373,
+              38.848984
+            ],
+            [
+              -76.991487,
+              38.848984
+            ],
+            [
+              -76.991487,
+              38.849067
+            ],
+            [
+              -76.991774,
+              38.849067
+            ],
+            [
+              -76.991774,
+              38.848984
+            ],
+            [
+              -76.991753,
+              38.848984
+            ],
+            [
+              -76.991753,
+              38.848852
+            ],
+            [
+              -76.991778,
+              38.848852
+            ],
+            [
+              -76.991778,
+              38.848754
+            ],
+            [
+              -76.991825,
+              38.848737
+            ],
+            [
+              -76.991732,
+              38.848737
+            ],
+            [
+              -76.991732,
+              38.848786
+            ],
+            [
+              -76.991614,
+              38.848826
+            ],
+            [
+              -76.991571,
+              38.848803
+            ],
+            [
+              -76.991571,
+              38.848932
+            ],
+            [
+              -76.991373,
+              38.848932
+            ],
+            [
+              -76.991344,
+              38.84873
+            ],
+            [
+              -76.991943,
+              38.84849
+            ],
+            [
+              -76.992053,
+              38.848615
+            ],
+            [
+              -76.992053,
+              38.848714
+            ],
+            [
+              -76.991998,
+              38.848737
+            ],
+            [
+              -76.992002,
+              38.84905
+            ],
+            [
+              -76.991993,
+              38.8491
+            ],
+            [
+              -76.992099,
+              38.849077
+            ],
+            [
+              -76.992099,
+              38.849288
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.95,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "The Malcolm (Building 3, 286 apartments)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.992103,
+              38.85026
+            ],
+            [
+              -76.991993,
+              38.85026
+            ],
+            [
+              -76.991993,
+              38.85025
+            ],
+            [
+              -76.991487,
+              38.85025
+            ],
+            [
+              -76.991487,
+              38.850267
+            ],
+            [
+              -76.991382,
+              38.850267
+            ],
+            [
+              -76.991382,
+              38.849983
+            ],
+            [
+              -76.991495,
+              38.849983
+            ],
+            [
+              -76.991495,
+              38.850066
+            ],
+            [
+              -76.991778,
+              38.850066
+            ],
+            [
+              -76.991778,
+              38.849924
+            ],
+            [
+              -76.991382,
+              38.849924
+            ],
+            [
+              -76.991382,
+              38.849749
+            ],
+            [
+              -76.991778,
+              38.849749
+            ],
+            [
+              -76.991778,
+              38.849601
+            ],
+            [
+              -76.991744,
+              38.849601
+            ],
+            [
+              -76.991744,
+              38.849621
+            ],
+            [
+              -76.991495,
+              38.849621
+            ],
+            [
+              -76.991495,
+              38.849703
+            ],
+            [
+              -76.991382,
+              38.849703
+            ],
+            [
+              -76.991382,
+              38.849403
+            ],
+            [
+              -76.991495,
+              38.849403
+            ],
+            [
+              -76.991495,
+              38.849436
+            ],
+            [
+              -76.991993,
+              38.849436
+            ],
+            [
+              -76.991993,
+              38.84941
+            ],
+            [
+              -76.992103,
+              38.84941
+            ],
+            [
+              -76.992103,
+              38.849611
+            ],
+            [
+              -76.991934,
+              38.849611
+            ],
+            [
+              -76.991934,
+              38.849749
+            ],
+            [
+              -76.992103,
+              38.849749
+            ],
+            [
+              -76.992103,
+              38.84993
+            ],
+            [
+              -76.991934,
+              38.84993
+            ],
+            [
+              -76.991934,
+              38.850066
+            ],
+            [
+              -76.992103,
+              38.850066
+            ],
+            [
+              -76.992103,
+              38.85026
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.95,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Live/work townhouses (Building 1)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.99169,
+              38.848078
+            ],
+            [
+              -76.991626,
+              38.848127
+            ],
+            [
+              -76.991162,
+              38.847804
+            ],
+            [
+              -76.991225,
+              38.847738
+            ],
+            [
+              -76.99169,
+              38.848078
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.99212,
+            38.850287
+          ],
+          [
+            -76.991352,
+            38.850287
+          ],
+          [
+            -76.991344,
+            38.848655
+          ],
+          [
+            -76.991901,
+            38.848424
+          ],
+          [
+            -76.992133,
+            38.848688
+          ],
+          [
+            -76.99212,
+            38.850287
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.99169,
+            38.848078
+          ],
+          [
+            -76.991626,
+            38.848127
+          ],
+          [
+            -76.991162,
+            38.847804
+          ],
+          [
+            -76.991225,
+            38.847738
+          ],
+          [
+            -76.99169,
+            38.848078
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "DC Council B26-0530: St. Elizabeths East Parcel 6 surplus and disposition (with the approved Parcel 6 plan)",
+      "url": "https://lims.dccouncil.gov/downloads/LIMS/60951/Introduction/B26-0530-Introduction.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 500 apartments, live/work units and a park",
+      "url": "https://dc.urbanturf.com/articles/blog/500_apartments_livework_units_and_a_park_the_new_plans_coming_to_st_elizabe/22672",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Parcel 6 Community Partners (led by Banneker Communities)",
+    "architect": "Torti Gallas Urban"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. 507 apartments (221 and 286) plus nine townhouses in the plan (the bill text also says eight). Outlines are traced from the phasing diagram and placed on the vacant parcel by the surrounding streets and buildings. Six stories is read from a rendering; heights in feet are estimates. UrbanTurf gives 2724 Martin Luther King Jr Ave.",
+  "groundElevationM": 21.2
+}

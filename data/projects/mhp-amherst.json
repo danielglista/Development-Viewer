@@ -1,0 +1,412 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "mhp-amherst",
+  "name": "MHP Amherst",
+  "caseNumbers": [
+    "120250010",
+    "820250010"
+  ],
+  "address": "Amherst Avenue and Elkin Street",
+  "neighborhood": "Wheaton",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2024-10-30",
+      "note": "Preliminary and site plans accepted"
+    },
+    {
+      "status": "approved",
+      "date": "2025-06-05",
+      "note": "Planning Board approved the preliminary and site plans (MCPB 25-070, 25-071)"
+    }
+  ],
+  "dates": {
+    "filed": "2024-10-30",
+    "approved": "2025-06-05"
+  },
+  "program": {
+    "residentialUnits": 272,
+    "parkingSpaces": 528
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "Building 1",
+      "heightFt": 72,
+      "stories": 7
+    },
+    {
+      "name": "Building 2",
+      "heightFt": 75,
+      "stories": 7
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.051868,
+              39.044681
+            ],
+            [
+              -77.050886,
+              39.044711
+            ],
+            [
+              -77.050858,
+              39.044133
+            ],
+            [
+              -77.050519,
+              39.044143
+            ],
+            [
+              -77.050508,
+              39.043923
+            ],
+            [
+              -77.051728,
+              39.044143
+            ],
+            [
+              -77.051856,
+              39.044169
+            ],
+            [
+              -77.051868,
+              39.044681
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 21.95,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Garage",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050885,
+              39.044675
+            ],
+            [
+              -77.050461,
+              39.044688
+            ],
+            [
+              -77.050434,
+              39.044151
+            ],
+            [
+              -77.050858,
+              39.044139
+            ],
+            [
+              -77.050885,
+              39.044675
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "parking",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.050463,
+              39.044718
+            ],
+            [
+              -77.050286,
+              39.044723
+            ],
+            [
+              -77.050266,
+              39.044316
+            ],
+            [
+              -77.050176,
+              39.044223
+            ],
+            [
+              -77.050136,
+              39.044127
+            ],
+            [
+              -77.049922,
+              39.044084
+            ],
+            [
+              -77.049622,
+              39.044011
+            ],
+            [
+              -77.049748,
+              39.043853
+            ],
+            [
+              -77.050498,
+              39.044012
+            ],
+            [
+              -77.050505,
+              39.044144
+            ],
+            [
+              -77.050434,
+              39.044151
+            ],
+            [
+              -77.050463,
+              39.044718
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.86,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.051868,
+            39.044134
+          ],
+          [
+            -77.05174,
+            39.044108
+          ],
+          [
+            -77.051738,
+            39.044108
+          ],
+          [
+            -77.050518,
+            39.043888
+          ],
+          [
+            -77.050513,
+            39.043887
+          ],
+          [
+            -77.049753,
+            39.043817
+          ],
+          [
+            -77.049745,
+            39.043817
+          ],
+          [
+            -77.049736,
+            39.043818
+          ],
+          [
+            -77.049728,
+            39.043821
+          ],
+          [
+            -77.04972,
+            39.043824
+          ],
+          [
+            -77.049714,
+            39.043829
+          ],
+          [
+            -77.049709,
+            39.043834
+          ],
+          [
+            -77.049583,
+            39.043992
+          ],
+          [
+            -77.049579,
+            39.043998
+          ],
+          [
+            -77.049576,
+            39.044005
+          ],
+          [
+            -77.049576,
+            39.044012
+          ],
+          [
+            -77.049577,
+            39.044019
+          ],
+          [
+            -77.04958,
+            39.044026
+          ],
+          [
+            -77.049584,
+            39.044032
+          ],
+          [
+            -77.050248,
+            39.044744
+          ],
+          [
+            -77.050254,
+            39.044749
+          ],
+          [
+            -77.050262,
+            39.044754
+          ],
+          [
+            -77.05027,
+            39.044757
+          ],
+          [
+            -77.050278,
+            39.044758
+          ],
+          [
+            -77.050287,
+            39.044759
+          ],
+          [
+            -77.050887,
+            39.044747
+          ],
+          [
+            -77.050888,
+            39.044747
+          ],
+          [
+            -77.05187,
+            39.044717
+          ],
+          [
+            -77.051879,
+            39.044716
+          ],
+          [
+            -77.051887,
+            39.044714
+          ],
+          [
+            -77.051895,
+            39.04471
+          ],
+          [
+            -77.051902,
+            39.044706
+          ],
+          [
+            -77.051907,
+            39.0447
+          ],
+          [
+            -77.051911,
+            39.044694
+          ],
+          [
+            -77.051914,
+            39.044687
+          ],
+          [
+            -77.051914,
+            39.04468
+          ],
+          [
+            -77.051902,
+            39.044168
+          ],
+          [
+            -77.051901,
+            39.044162
+          ],
+          [
+            -77.051899,
+            39.044155
+          ],
+          [
+            -77.051895,
+            39.044149
+          ],
+          [
+            -77.05189,
+            39.044144
+          ],
+          [
+            -77.051883,
+            39.04414
+          ],
+          [
+            -77.051876,
+            39.044136
+          ],
+          [
+            -77.051868,
+            39.044134
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "MHP Amherst staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/05/MHP-Amherst-Staff-Report-FINAL.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "MHP Amherst plan attachments",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2025/05/Attachment-full.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development pipeline",
+      "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Montgomery Housing Partnership"
+  },
+  "notes": "Two apartment buildings and a garage between Georgia Avenue and Elkin Street, replacing 59 garden apartments. The approval also includes 39 townhouses and a 42,000 sq ft site for the Wheaton Arts and Cultural Center, neither modeled. The garage height is an estimate.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "stories"
+    ]
+  },
+  "groundElevationM": 107.3
+}

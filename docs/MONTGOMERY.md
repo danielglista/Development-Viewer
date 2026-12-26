@@ -1,6 +1,6 @@
-# Montgomery County (Bethesda and Silver Spring)
+# Montgomery County
 
-**Status:** batches 1 to 4 drafted (10, 5, 5 and 5 projects, batches 11, 14, 15 and 18), awaiting owner review · **Last updated:** 2026-12-22
+**Status:** batches 1 to 7 drafted (10, 5, 5, 5, 10, 4 and 8 projects, batches 11, 14, 15, 18, 23, 25 and 27), awaiting owner review · **Last updated:** 2026-12-22
 **Related:** [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md), [ALEXANDRIA.md](ALEXANDRIA.md#1-rules) (the rules carry over)
 
 ## Sources
@@ -15,6 +15,9 @@
 
 `node pipeline/montgomery/draft.ts` turns `data/montgomery-spec.json` into project files.
 `node pipeline/montgomery/heights.ts` refreshes the OpenStreetMap heights.
+
+Existing buildings cover longitude -77.16 to -76.96 and latitude 38.93 to 39.07 (widened in batch 5; the box is set in
+both `footprints.ts` and `heights.ts`). The project schema rejects latitudes above 39.07.
 
 ## Batch 1
 
@@ -59,7 +62,53 @@ Left out: Urby's second phase (county pipeline status "Removed"), 4 Bethesda Met
 Silver Spring United Methodist Church (no drawings filed yet), 7820 Wisconsin (no readable current filing) and The
 Seasons (as in batch 3).
 
+## Batch 5
+
+The first batch from beyond Bethesda and Silver Spring's downtowns: Wheaton Gateway, MHP Amherst, 12500 Ardennes,
+Democracy Center, Springvale Terrace, Tevis Place, 5500 Wisconsin, Hillandale Gateway, Chevy Chase Lake Block A and the
+Loehmann's Plaza apartments. Spec: `data/montgomery-batch5-spec.json`. Footprints are traced from plan drawings and
+lined up with county plan outlines or street corners. A footprint can carry `$holes` for courtyards.
+
+Weakest points: Chevy Chase Lake and Loehmann's have only preliminary plans, so their shapes are schematic; Springvale's
+placement may be off by about 5 m and its west-end step is a guess; garage heights (MHP, Hillandale) and 5500
+Wisconsin's shoulder height are estimates.
+
+To recheck: UrbanTurf lists 5500 Wisconsin as under construction, but the county shows no building permit (kept as
+approved). The county shows permits for Democracy Center and Springvale from early 2026 with no construction confirmed.
+
+## Batch 6
+
+The Reserve at Strathmore Square, the second phase of The Grandview at Rock Spring (ELP Bethesda), the Park Potomac
+apartments and Sumner Place Apartments. Spec: `data/montgomery-batch6-spec.json`. Footprints are traced from site
+plans. The Reserve's is placed from the plan's Maryland State Plane grid ticks; the others are fitted to county
+outlines or streets.
+
+Weakest points: Rock Spring's story counts are estimates from the approved heights; the Reserve is one mass at an
+estimated 250 ft with a rooftop block to 271 ft, without the stepped floors its renderings show; Sumner Place may be off
+by about 4 m.
+
+To recheck: whether Rock Spring's second phase has started. The Reserve's report gives 97 assisted living and memory
+care beds in its summary and 110 in its conditions, and the press reports 207 or 220 units (the record has 129
+independent living units).
+
+## Batch 7
+
+The eight planned Montgomery projects in [URBANTURF_COMPARISON.md](URBANTURF_COMPARISON.md): Rose Village, Pike
+Center, Farm Women's Market, Friendship Commons, 2101 East Jefferson, 6610 Rockledge Drive, Metro Plaza at Wheaton and
+The Flats at Columbia. The active-permit rule was waived. Spec: `data/montgomery-batch7-spec.json`. Footprints are
+traced from plan figures and lined up with street intersections, except 2101 East Jefferson and The Flats, which are
+placed by eye from perspective views.
+
+Weakest points: Metro Plaza rests on drawings from about 2014 with no county filing found; 2101 East Jefferson's and
+Metro Plaza's heights are estimates; Rose Village's buildings A and B are placeholders.
+
+To recheck: the appeal against Friendship Commons; whether the Farm Women's Market sketch plan (2019) is still valid;
+site plans for Pike Center, Rose Village and The Flats.
+
 ## Next
+
+- The Bethesda and Silver Spring watch list is nearly used up. Pick further projects from the county pipeline for the
+  whole area covered by existing buildings.
 
 - Silver Spring is still thin. Look again at Woodside Place, the Methodist church site (preliminary plan expected around
   March 2027) and the rest of the `keep` and `check` rows in the watch list.

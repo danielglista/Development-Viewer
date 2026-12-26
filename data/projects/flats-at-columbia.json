@@ -1,0 +1,136 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "flats-at-columbia",
+  "name": "The Flats at Columbia",
+  "caseNumbers": [
+    "320270020"
+  ],
+  "address": "8402 Connecticut Avenue",
+  "neighborhood": "Chevy Chase",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-05-05",
+      "note": "Concept plan filed (UrbanTurf)"
+    },
+    {
+      "status": "proposed",
+      "date": "2026-12-16",
+      "note": "Sketch plan filed"
+    }
+  ],
+  "dates": {
+    "filed": "2026-12-16"
+  },
+  "program": {
+    "residentialUnits": 134,
+    "parkingSpaces": 157
+  },
+  "heightFt": 82,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.077496,
+              38.994171
+            ],
+            [
+              -77.077383,
+              38.994014
+            ],
+            [
+              -77.07815,
+              38.993677
+            ],
+            [
+              -77.078264,
+              38.993833
+            ],
+            [
+              -77.077496,
+              38.994171
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.99,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.077769,
+            38.993953
+          ],
+          [
+            -77.077447,
+            38.994085
+          ],
+          [
+            -77.077389,
+            38.994049
+          ],
+          [
+            -77.077389,
+            38.993946
+          ],
+          [
+            -77.077703,
+            38.993811
+          ],
+          [
+            -77.077736,
+            38.993843
+          ],
+          [
+            -77.077769,
+            38.993953
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf on the 134-unit proposal",
+      "url": "https://dc.urbanturf.com/articles/blog/134-unit_residential_project_planned_for_long-vacant_chevy_chase_site_on_co/24590",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development review layers",
+      "url": "https://mcmaps.org/server11/rest/services/Overlays/MCAtlas_Development_Review/MapServer",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Potomac Development Group and Landmark Realty",
+    "architect": "BCT Design Group"
+  },
+  "notes": "No plan drawing read: a plain bar placed from a concept massing view. The storey count is an estimate from the 82 ft height.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "stories"
+    ]
+  },
+  "groundElevationM": 44.7
+}

@@ -1,0 +1,193 @@
+{
+  "id": "s-street-village",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "S Street Village (Manna)",
+  "caseNumbers": [
+    "B2300466"
+  ],
+  "address": "614 S St NW",
+  "neighborhood": "Shaw",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-03-24",
+      "note": "Building permit B2300466 issued (basement, 7 stories and penthouse)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-07",
+      "note": "Tower crane permit TC2500011; new-elevator permits followed in May 2026"
+    }
+  ],
+  "dates": {
+    "approved": "2025-03-24",
+    "constructionStart": "2025-07"
+  },
+  "program": {
+    "residentialUnits": 90,
+    "parkingSpaces": 30
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Seven-story building around the retained church",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.020994,
+              38.913974
+            ],
+            [
+              -77.020745,
+              38.913974
+            ],
+            [
+              -77.020745,
+              38.91375
+            ],
+            [
+              -77.020545,
+              38.91375
+            ],
+            [
+              -77.020545,
+              38.913519
+            ],
+            [
+              -77.020994,
+              38.913519
+            ],
+            [
+              -77.020994,
+              38.913974
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.86,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.020955,
+              38.913686
+            ],
+            [
+              -77.020587,
+              38.913686
+            ],
+            [
+              -77.020587,
+              38.913557
+            ],
+            [
+              -77.020955,
+              38.913557
+            ],
+            [
+              -77.020955,
+              38.913686
+            ]
+          ]
+        ]
+      },
+      "baseM": 22.86,
+      "topM": 26,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.020994,
+            38.913974
+          ],
+          [
+            -77.020745,
+            38.913974
+          ],
+          [
+            -77.020745,
+            38.91375
+          ],
+          [
+            -77.020545,
+            38.91375
+          ],
+          [
+            -77.020545,
+            38.913519
+          ],
+          [
+            -77.020994,
+            38.913519
+          ],
+          [
+            -77.020994,
+            38.913974
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2300466: S Street Village, 90 units, 30 parking spaces",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2300466%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC permit TC2500011: tower crane at 614 S Street NW",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27TC2500011%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "McCullough Construction: S Street Village",
+      "url": "https://www.mccullough-construction.com/portfolio-item/s-street-village/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: Manna mixed-use",
+      "url": "https://dc.urbanturf.com/pipeline/1150/Manna_MixedUse",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "MANNA",
+    "architect": "Michael Graves"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. No drawings read. The footprint is the lot less the retained church buildings, placed by eye; the courtyard is not shown, and the kept rowhouse facades are not separated. Height is an estimate for seven stories.",
+  "groundElevationM": -7.7
+}

@@ -1,0 +1,567 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "rose-village",
+  "name": "Rose Village",
+  "caseNumbers": [
+    "32021012A",
+    "320210120"
+  ],
+  "address": "6011 Executive Boulevard",
+  "neighborhood": "North Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2021-10-07",
+      "note": "Original sketch plan approved"
+    },
+    {
+      "status": "proposed",
+      "date": "2024-10-31",
+      "note": "Smaller sketch plan amendment approved; later plans still needed"
+    }
+  ],
+  "dates": {
+    "filed": "2021-06-17"
+  },
+  "program": {
+    "residentialUnits": 1100,
+    "retailSqFt": 33000
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "structures": [
+    {
+      "name": "Buildings C and F",
+      "heightFt": 85,
+      "stories": 7
+    },
+    {
+      "name": "Building D",
+      "heightFt": 60,
+      "stories": 5
+    },
+    {
+      "name": "Building E (retail)",
+      "heightFt": 30,
+      "stories": 2
+    },
+    {
+      "name": "Garage expansion",
+      "heightFt": 30,
+      "stories": 3
+    },
+    {
+      "name": "Buildings A and B (future)",
+      "heightFt": 85,
+      "stories": 7
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building C",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.121932,
+              39.051121
+            ],
+            [
+              -77.121471,
+              39.051147
+            ],
+            [
+              -77.121436,
+              39.050961
+            ],
+            [
+              -77.121659,
+              39.05094
+            ],
+            [
+              -77.121629,
+              39.050644
+            ],
+            [
+              -77.121382,
+              39.050671
+            ],
+            [
+              -77.121339,
+              39.050488
+            ],
+            [
+              -77.121578,
+              39.050467
+            ],
+            [
+              -77.121527,
+              39.050203
+            ],
+            [
+              -77.121279,
+              39.05022
+            ],
+            [
+              -77.121224,
+              39.050034
+            ],
+            [
+              -77.121779,
+              39.049988
+            ],
+            [
+              -77.121932,
+              39.051121
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.91,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building D",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.121171,
+              39.049493
+            ],
+            [
+              -77.119555,
+              39.049441
+            ],
+            [
+              -77.119611,
+              39.049217
+            ],
+            [
+              -77.119623,
+              39.049142
+            ],
+            [
+              -77.119644,
+              39.048964
+            ],
+            [
+              -77.119793,
+              39.048968
+            ],
+            [
+              -77.119995,
+              39.048971
+            ],
+            [
+              -77.120025,
+              39.048919
+            ],
+            [
+              -77.121042,
+              39.048997
+            ],
+            [
+              -77.121056,
+              39.049054
+            ],
+            [
+              -77.12114,
+              39.049063
+            ],
+            [
+              -77.121118,
+              39.049256
+            ],
+            [
+              -77.121182,
+              39.049264
+            ],
+            [
+              -77.121171,
+              39.049493
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building E",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.119549,
+              39.051402
+            ],
+            [
+              -77.118976,
+              39.051573
+            ],
+            [
+              -77.118824,
+              39.051531
+            ],
+            [
+              -77.118984,
+              39.051009
+            ],
+            [
+              -77.11903,
+              39.050904
+            ],
+            [
+              -77.119405,
+              39.05089
+            ],
+            [
+              -77.119549,
+              39.051402
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.14,
+      "use": "retail",
+      "roof": "flat"
+    },
+    {
+      "name": "Building F",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.119728,
+              39.050656
+            ],
+            [
+              -77.119154,
+              39.050666
+            ],
+            [
+              -77.119181,
+              39.05046
+            ],
+            [
+              -77.119572,
+              39.050466
+            ],
+            [
+              -77.119584,
+              39.050238
+            ],
+            [
+              -77.119237,
+              39.050227
+            ],
+            [
+              -77.119279,
+              39.050034
+            ],
+            [
+              -77.119597,
+              39.05005
+            ],
+            [
+              -77.119613,
+              39.049818
+            ],
+            [
+              -77.119315,
+              39.049812
+            ],
+            [
+              -77.119364,
+              39.049629
+            ],
+            [
+              -77.11986,
+              39.049644
+            ],
+            [
+              -77.119811,
+              39.050379
+            ],
+            [
+              -77.119728,
+              39.050656
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.91,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Garage expansion",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.12137,
+              39.051154
+            ],
+            [
+              -77.119811,
+              39.05141
+            ],
+            [
+              -77.119759,
+              39.051246
+            ],
+            [
+              -77.12122,
+              39.050999
+            ],
+            [
+              -77.121224,
+              39.050927
+            ],
+            [
+              -77.121301,
+              39.050916
+            ],
+            [
+              -77.12137,
+              39.051154
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.14,
+      "use": "parking",
+      "roof": "flat"
+    },
+    {
+      "name": "Building A (future MIHC)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.122657,
+              39.049626
+            ],
+            [
+              -77.121818,
+              39.049632
+            ],
+            [
+              -77.121342,
+              39.049062
+            ],
+            [
+              -77.121429,
+              39.04893
+            ],
+            [
+              -77.122691,
+              39.048953
+            ],
+            [
+              -77.122657,
+              39.049626
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.91,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building B (future MIHC)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.123624,
+              39.050937
+            ],
+            [
+              -77.122035,
+              39.050929
+            ],
+            [
+              -77.12201,
+              39.050625
+            ],
+            [
+              -77.122284,
+              39.050617
+            ],
+            [
+              -77.122302,
+              39.050759
+            ],
+            [
+              -77.122447,
+              39.050754
+            ],
+            [
+              -77.122435,
+              39.050512
+            ],
+            [
+              -77.122702,
+              39.050505
+            ],
+            [
+              -77.122722,
+              39.05074
+            ],
+            [
+              -77.122972,
+              39.050738
+            ],
+            [
+              -77.122956,
+              39.050497
+            ],
+            [
+              -77.123227,
+              39.050492
+            ],
+            [
+              -77.123248,
+              39.050725
+            ],
+            [
+              -77.123619,
+              39.050717
+            ],
+            [
+              -77.123624,
+              39.050937
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.91,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.122149,
+            39.049867
+          ],
+          [
+            -77.121362,
+            39.049867
+          ],
+          [
+            -77.121362,
+            39.049795
+          ],
+          [
+            -77.121177,
+            39.049795
+          ],
+          [
+            -77.121177,
+            39.049562
+          ],
+          [
+            -77.121362,
+            39.049544
+          ],
+          [
+            -77.121362,
+            39.049454
+          ],
+          [
+            -77.122149,
+            39.049454
+          ],
+          [
+            -77.122149,
+            39.049867
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.119951,
+            39.05046
+          ],
+          [
+            -77.119442,
+            39.05046
+          ],
+          [
+            -77.119419,
+            39.049598
+          ],
+          [
+            -77.119951,
+            39.049598
+          ],
+          [
+            -77.119951,
+            39.05046
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Rose Village sketch plan amendment 32021012A staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/10/32021012A-Rose-Village-Sketch-Plan-Amendment-FINAL.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Bethesda Magazine on the revised Rose Village plan",
+      "url": "https://bethesdamagazine.com/2024/11/01/rose-village-north-bethesda-affordable-housing/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Willco"
+  },
+  "notes": "Sketch plan only. Buildings C, D and F hold 700 units; A and B (about 400 units) are a separate mixed-income plan with no filing found, so their shapes and height are placeholders. The office at 6001 Executive Blvd and its garage stay; the other two offices come down.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "stories",
+      "program.residentialUnits"
+    ]
+  },
+  "groundElevationM": 82.4
+}

@@ -1,0 +1,2945 @@
+[
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "rose-village",
+  "name": "Rose Village",
+  "caseNumbers": [
+   "32021012A",
+   "320210120"
+  ],
+  "address": "6011 Executive Boulevard",
+  "neighborhood": "North Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2021-10-07",
+    "note": "Original sketch plan approved"
+   },
+   {
+    "status": "proposed",
+    "date": "2024-10-31",
+    "note": "Smaller sketch plan amendment approved; later plans still needed"
+   }
+  ],
+  "dates": {
+   "filed": "2021-06-17"
+  },
+  "program": {
+   "residentialUnits": 1100,
+   "retailSqFt": 33000
+  },
+  "heightFt": 85,
+  "stories": 7,
+  "structures": [
+   {
+    "name": "Buildings C and F",
+    "heightFt": 85,
+    "stories": 7
+   },
+   {
+    "name": "Building D",
+    "heightFt": 60,
+    "stories": 5
+   },
+   {
+    "name": "Building E (retail)",
+    "heightFt": 30,
+    "stories": 2
+   },
+   {
+    "name": "Garage expansion",
+    "heightFt": 30,
+    "stories": 3
+   },
+   {
+    "name": "Buildings A and B (future)",
+    "heightFt": 85,
+    "stories": 7
+   }
+  ],
+  "masses": [
+   {
+    "name": "Building C",
+    "footprint": {
+     "$trace": [
+      [
+       -77.121932,
+       39.051121
+      ],
+      [
+       -77.121471,
+       39.051147
+      ],
+      [
+       -77.121436,
+       39.050961
+      ],
+      [
+       -77.121659,
+       39.05094
+      ],
+      [
+       -77.121629,
+       39.050644
+      ],
+      [
+       -77.121382,
+       39.050671
+      ],
+      [
+       -77.121339,
+       39.050488
+      ],
+      [
+       -77.121578,
+       39.050467
+      ],
+      [
+       -77.121527,
+       39.050203
+      ],
+      [
+       -77.121279,
+       39.05022
+      ],
+      [
+       -77.121224,
+       39.050034
+      ],
+      [
+       -77.121779,
+       39.049988
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 25.91,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building D",
+    "footprint": {
+     "$trace": [
+      [
+       -77.121171,
+       39.049493
+      ],
+      [
+       -77.119555,
+       39.049441
+      ],
+      [
+       -77.119611,
+       39.049217
+      ],
+      [
+       -77.119623,
+       39.049142
+      ],
+      [
+       -77.119644,
+       39.048964
+      ],
+      [
+       -77.119793,
+       39.048968
+      ],
+      [
+       -77.119995,
+       39.048971
+      ],
+      [
+       -77.120025,
+       39.048919
+      ],
+      [
+       -77.121042,
+       39.048997
+      ],
+      [
+       -77.121056,
+       39.049054
+      ],
+      [
+       -77.12114,
+       39.049063
+      ],
+      [
+       -77.121118,
+       39.049256
+      ],
+      [
+       -77.121182,
+       39.049264
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 18.29,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building E",
+    "footprint": {
+     "$trace": [
+      [
+       -77.119549,
+       39.051402
+      ],
+      [
+       -77.118976,
+       39.051573
+      ],
+      [
+       -77.118824,
+       39.051531
+      ],
+      [
+       -77.118984,
+       39.051009
+      ],
+      [
+       -77.11903,
+       39.050904
+      ],
+      [
+       -77.119405,
+       39.05089
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 9.14,
+    "use": "retail",
+    "roof": "flat"
+   },
+   {
+    "name": "Building F",
+    "footprint": {
+     "$trace": [
+      [
+       -77.119728,
+       39.050656
+      ],
+      [
+       -77.119154,
+       39.050666
+      ],
+      [
+       -77.119181,
+       39.05046
+      ],
+      [
+       -77.119572,
+       39.050466
+      ],
+      [
+       -77.119584,
+       39.050238
+      ],
+      [
+       -77.119237,
+       39.050227
+      ],
+      [
+       -77.119279,
+       39.050034
+      ],
+      [
+       -77.119597,
+       39.05005
+      ],
+      [
+       -77.119613,
+       39.049818
+      ],
+      [
+       -77.119315,
+       39.049812
+      ],
+      [
+       -77.119364,
+       39.049629
+      ],
+      [
+       -77.11986,
+       39.049644
+      ],
+      [
+       -77.119811,
+       39.050379
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 25.91,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Garage expansion",
+    "footprint": {
+     "$trace": [
+      [
+       -77.12137,
+       39.051154
+      ],
+      [
+       -77.119811,
+       39.05141
+      ],
+      [
+       -77.119759,
+       39.051246
+      ],
+      [
+       -77.12122,
+       39.050999
+      ],
+      [
+       -77.121224,
+       39.050927
+      ],
+      [
+       -77.121301,
+       39.050916
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 9.14,
+    "use": "parking",
+    "roof": "flat"
+   },
+   {
+    "name": "Building A (future MIHC)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.122657,
+       39.049626
+      ],
+      [
+       -77.121818,
+       39.049632
+      ],
+      [
+       -77.121342,
+       39.049062
+      ],
+      [
+       -77.121429,
+       39.04893
+      ],
+      [
+       -77.122691,
+       39.048953
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 25.91,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Building B (future MIHC)",
+    "footprint": {
+     "$trace": [
+      [
+       -77.123624,
+       39.050937
+      ],
+      [
+       -77.122035,
+       39.050929
+      ],
+      [
+       -77.12201,
+       39.050625
+      ],
+      [
+       -77.122284,
+       39.050617
+      ],
+      [
+       -77.122302,
+       39.050759
+      ],
+      [
+       -77.122447,
+       39.050754
+      ],
+      [
+       -77.122435,
+       39.050512
+      ],
+      [
+       -77.122702,
+       39.050505
+      ],
+      [
+       -77.122722,
+       39.05074
+      ],
+      [
+       -77.122972,
+       39.050738
+      ],
+      [
+       -77.122956,
+       39.050497
+      ],
+      [
+       -77.123227,
+       39.050492
+      ],
+      [
+       -77.123248,
+       39.050725
+      ],
+      [
+       -77.123619,
+       39.050717
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 25.91,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.122149,
+       39.049867
+      ],
+      [
+       -77.121362,
+       39.049867
+      ],
+      [
+       -77.121362,
+       39.049795
+      ],
+      [
+       -77.121177,
+       39.049795
+      ],
+      [
+       -77.121177,
+       39.049562
+      ],
+      [
+       -77.121362,
+       39.049544
+      ],
+      [
+       -77.121362,
+       39.049454
+      ],
+      [
+       -77.122149,
+       39.049454
+      ],
+      [
+       -77.122149,
+       39.049867
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.119951,
+       39.05046
+      ],
+      [
+       -77.119442,
+       39.05046
+      ],
+      [
+       -77.119419,
+       39.049598
+      ],
+      [
+       -77.119951,
+       39.049598
+      ],
+      [
+       -77.119951,
+       39.05046
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Rose Village sketch plan amendment 32021012A staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/10/32021012A-Rose-Village-Sketch-Plan-Amendment-FINAL.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Bethesda Magazine on the revised Rose Village plan",
+    "url": "https://bethesdamagazine.com/2024/11/01/rose-village-north-bethesda-affordable-housing/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Willco"
+  },
+  "notes": "Sketch plan only. Buildings C, D and F hold 700 units; A and B (about 400 units) are a separate mixed-income plan with no filing found, so their shapes and height are placeholders. The office at 6001 Executive Blvd and its garage stay; the other two offices come down.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "stories",
+    "program.residentialUnits"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "pike-center",
+  "name": "Pike Center",
+  "caseNumbers": [
+   "H-155"
+  ],
+  "address": "12101 Rockville Pike",
+  "neighborhood": "North Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2025-09-30",
+    "note": "County Council approved the rezoning (H-155); preliminary and site plans still needed"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 760,
+   "retailSqFt": 90000
+  },
+  "heightFt": 200,
+  "stories": 18,
+  "structures": [
+   {
+    "name": "Building A",
+    "heightFt": 90,
+    "stories": 8
+   },
+   {
+    "name": "Building B",
+    "heightFt": 200,
+    "stories": 18
+   }
+  ],
+  "masses": [
+   {
+    "name": "Building A",
+    "footprint": {
+     "$trace": [
+      [
+       -77.118225,
+       39.057475
+      ],
+      [
+       -77.117867,
+       39.057064
+      ],
+      [
+       -77.117932,
+       39.057027
+      ],
+      [
+       -77.117912,
+       39.057003
+      ],
+      [
+       -77.118345,
+       39.056769
+      ],
+      [
+       -77.118356,
+       39.056776
+      ],
+      [
+       -77.118433,
+       39.056731
+      ],
+      [
+       -77.118412,
+       39.056699
+      ],
+      [
+       -77.118905,
+       39.056441
+      ],
+      [
+       -77.118978,
+       39.056457
+      ],
+      [
+       -77.119359,
+       39.056901
+      ],
+      [
+       -77.118826,
+       39.057183
+      ],
+      [
+       -77.118796,
+       39.057151
+      ],
+      [
+       -77.118707,
+       39.057201
+      ],
+      [
+       -77.118717,
+       39.05722
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 27.43,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building B",
+    "footprint": {
+     "$trace": [
+      [
+       -77.118632,
+       39.057936
+      ],
+      [
+       -77.118385,
+       39.057654
+      ],
+      [
+       -77.119014,
+       39.057318
+      ],
+      [
+       -77.11918,
+       39.057515
+      ],
+      [
+       -77.119174,
+       39.057586
+      ],
+      [
+       -77.119969,
+       39.057628
+      ],
+      [
+       -77.120246,
+       39.057945
+      ],
+      [
+       -77.120088,
+       39.058029
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 33.53,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building B tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.118632,
+       39.057936
+      ],
+      [
+       -77.118385,
+       39.057654
+      ],
+      [
+       -77.118768,
+       39.057448
+      ],
+      [
+       -77.119011,
+       39.057722
+      ],
+      [
+       -77.119324,
+       39.057767
+      ],
+      [
+       -77.119284,
+       39.05797
+      ]
+     ]
+    },
+    "baseM": 33.53,
+    "topM": 60.96,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.120137,
+       39.058141
+      ],
+      [
+       -77.119988,
+       39.058141
+      ],
+      [
+       -77.119013,
+       39.058077
+      ],
+      [
+       -77.119013,
+       39.058
+      ],
+      [
+       -77.118518,
+       39.057794
+      ],
+      [
+       -77.117923,
+       39.057114
+      ],
+      [
+       -77.11827,
+       39.056934
+      ],
+      [
+       -77.118518,
+       39.057217
+      ],
+      [
+       -77.118848,
+       39.05764
+      ],
+      [
+       -77.119179,
+       39.057756
+      ],
+      [
+       -77.120071,
+       39.057794
+      ],
+      [
+       -77.120137,
+       39.058141
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.119608,
+       39.057127
+      ],
+      [
+       -77.119426,
+       39.05723
+      ],
+      [
+       -77.119212,
+       39.056999
+      ],
+      [
+       -77.119426,
+       39.056934
+      ],
+      [
+       -77.119608,
+       39.057127
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.119179,
+       39.056626
+      ],
+      [
+       -77.118881,
+       39.056768
+      ],
+      [
+       -77.118749,
+       39.056601
+      ],
+      [
+       -77.119046,
+       39.05646
+      ],
+      [
+       -77.119179,
+       39.056626
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.120484,
+       39.058102
+      ],
+      [
+       -77.120302,
+       39.058166
+      ],
+      [
+       -77.12022,
+       39.058064
+      ],
+      [
+       -77.120418,
+       39.058
+      ],
+      [
+       -77.120484,
+       39.058102
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Pike Center H-155 Council packet with hearing examiner and staff reports",
+    "url": "https://montgomerycountymd.granicus.com/MetaViewer.php?view_id=169&event_id=16571&meta_id=201559",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Council approves Pike Center rezoning",
+    "url": "https://citizenportal.ai/articles/6426825/maryland/montgomery-county/council-approves-pike-center-rezoning-for-mixed-use-redevelopment-with-760-units",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {},
+  "notes": "Two phases replacing the shopping center. Heights are the rezoning's binding maximums (90 ft and 200 ft). Building B's split into a 110 ft base and a 200 ft part is read from a massing view. Up to 760 units (UrbanTurf says 780).",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "masses.topM",
+    "stories"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "farm-womens-market",
+  "name": "Farm Women's Market (7121 Wisconsin)",
+  "caseNumbers": [
+   "320190030"
+  ],
+  "address": "7155 Wisconsin Avenue",
+  "neighborhood": "Downtown Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2019-12-16",
+    "note": "Planning Board resolution approving the sketch plan (MCPB 19-123); no site plan found"
+   }
+  ],
+  "dates": {
+   "filed": "2018-10-03"
+  },
+  "program": {
+   "residentialUnits": 325,
+   "retailSqFt": 32000
+  },
+  "heightFt": 175,
+  "stories": 17,
+  "structures": [
+   {
+    "name": "Tower",
+    "heightFt": 175,
+    "stories": 17
+   },
+   {
+    "name": "Lower wings",
+    "heightFt": 90,
+    "stories": 8
+   }
+  ],
+  "masses": [
+   {
+    "name": "Tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092209,
+       38.980825
+      ],
+      [
+       -77.09165,
+       38.980963
+      ],
+      [
+       -77.091569,
+       38.980767
+      ],
+      [
+       -77.092129,
+       38.980629
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 53.34,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Podium",
+    "footprint": {
+     "$trace": [
+      [
+       -77.09165,
+       38.980963
+      ],
+      [
+       -77.091356,
+       38.981036
+      ],
+      [
+       -77.091078,
+       38.980356
+      ],
+      [
+       -77.091258,
+       38.980311
+      ],
+      [
+       -77.091305,
+       38.980428
+      ],
+      [
+       -77.091508,
+       38.980701
+      ],
+      [
+       -77.092101,
+       38.980561
+      ],
+      [
+       -77.092129,
+       38.980629
+      ],
+      [
+       -77.091569,
+       38.980767
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 27.43,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.092318,
+       38.98084
+      ],
+      [
+       -77.091922,
+       38.980953
+      ],
+      [
+       -77.091822,
+       38.980925
+      ],
+      [
+       -77.091741,
+       38.980727
+      ],
+      [
+       -77.092222,
+       38.980621
+      ],
+      [
+       -77.092318,
+       38.98084
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Bethesda Market sketch plan staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2019/10/320190030-Bethesda-Market-FINAL.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "staff_report",
+    "title": "Bethesda Market sketch plan resolution MCPB 19-123",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/02/Attachment-E-Prior-Approval-320190030-MCPB-No.-19-123.pdf",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "EYA and Bernstein Management"
+  },
+  "notes": "East side of the sketch plan only; the west side is 7126 Wisconsin Ave, drafted separately. 325 units is the 585 total less up to 260 on the west side. The historic market stays, moved slightly north (not modelled). The sketch plan is old and may have lapsed or changed.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status",
+    "masses.footprint",
+    "stories",
+    "program.residentialUnits"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "friendship-commons",
+  "name": "Friendship Commons",
+  "caseNumbers": [
+   "320260030",
+   "120260140",
+   "820260120"
+  ],
+  "address": "5260 Western Avenue",
+  "neighborhood": "Friendship Heights",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-03-09",
+    "note": "Sketch, preliminary and site plans filed"
+   },
+   {
+    "status": "approved",
+    "date": "2026-07-30",
+    "note": "Planning Board approved the plans; neighbours appealed (press)"
+   }
+  ],
+  "dates": {
+   "filed": "2026-03-09",
+   "approved": "2026-07-30"
+  },
+  "program": {
+   "residentialUnits": 536,
+   "retailSqFt": 5000
+  },
+  "heightFt": 90,
+  "stories": 7,
+  "structures": [
+   {
+    "name": "Eastern apartment building",
+    "heightFt": 90,
+    "stories": 7
+   },
+   {
+    "name": "Two condominium buildings",
+    "heightFt": 80,
+    "stories": 6
+   },
+   {
+    "name": "Townhouses",
+    "heightFt": 50,
+    "stories": 4
+   }
+  ],
+  "masses": [
+   {
+    "name": "CD-1 condominiums",
+    "footprint": {
+     "$trace": [
+      [
+       -77.093191,
+       38.96266
+      ],
+      [
+       -77.092332,
+       38.962537
+      ],
+      [
+       -77.092393,
+       38.962314
+      ],
+      [
+       -77.093239,
+       38.962437
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 24.38,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "CD-2 condominiums",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092026,
+       38.962464
+      ],
+      [
+       -77.091199,
+       38.962321
+      ],
+      [
+       -77.09126,
+       38.962098
+      ],
+      [
+       -77.092087,
+       38.962247
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 24.38,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "MF-1 west",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090931,
+       38.962263
+      ],
+      [
+       -77.090209,
+       38.962149
+      ],
+      [
+       -77.090333,
+       38.961774
+      ],
+      [
+       -77.090482,
+       38.961798
+      ],
+      [
+       -77.090426,
+       38.961955
+      ],
+      [
+       -77.090609,
+       38.961989
+      ],
+      [
+       -77.090629,
+       38.962059
+      ],
+      [
+       -77.090714,
+       38.962073
+      ],
+      [
+       -77.090739,
+       38.961987
+      ],
+      [
+       -77.090569,
+       38.961954
+      ],
+      [
+       -77.0906,
+       38.961878
+      ],
+      [
+       -77.09103,
+       38.961949
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 27.43,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "MF-1 east",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090208,
+       38.962129
+      ],
+      [
+       -77.089486,
+       38.96202
+      ],
+      [
+       -77.089603,
+       38.961615
+      ],
+      [
+       -77.089851,
+       38.961688
+      ],
+      [
+       -77.089782,
+       38.961886
+      ],
+      [
+       -77.090258,
+       38.961957
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 27.43,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 1",
+    "footprint": {
+     "$trace": [
+      [
+       -77.094111,
+       38.962652
+      ],
+      [
+       -77.09397,
+       38.962669
+      ],
+      [
+       -77.093944,
+       38.96254
+      ],
+      [
+       -77.094085,
+       38.962523
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 2",
+    "footprint": {
+     "$trace": [
+      [
+       -77.09384,
+       38.962675
+      ],
+      [
+       -77.093699,
+       38.962692
+      ],
+      [
+       -77.093656,
+       38.962472
+      ],
+      [
+       -77.093797,
+       38.962455
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 3",
+    "footprint": {
+     "$trace": [
+      [
+       -77.094106,
+       38.962468
+      ],
+      [
+       -77.093926,
+       38.96249
+      ],
+      [
+       -77.093891,
+       38.96231
+      ],
+      [
+       -77.09407,
+       38.962289
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 4",
+    "footprint": {
+     "$trace": [
+      [
+       -77.093651,
+       38.962458
+      ],
+      [
+       -77.09341,
+       38.962304
+      ],
+      [
+       -77.0935,
+       38.962218
+      ],
+      [
+       -77.093741,
+       38.962372
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 5",
+    "footprint": {
+     "$trace": [
+      [
+       -77.093304,
+       38.962266
+      ],
+      [
+       -77.092771,
+       38.962176
+      ],
+      [
+       -77.092802,
+       38.962067
+      ],
+      [
+       -77.093335,
+       38.962157
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 6",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092793,
+       38.962176
+      ],
+      [
+       -77.092314,
+       38.962082
+      ],
+      [
+       -77.09235,
+       38.961974
+      ],
+      [
+       -77.092828,
+       38.962069
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 7",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092248,
+       38.962082
+      ],
+      [
+       -77.091812,
+       38.961983
+      ],
+      [
+       -77.091852,
+       38.961877
+      ],
+      [
+       -77.092288,
+       38.961976
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 8",
+    "footprint": {
+     "$trace": [
+      [
+       -77.09173,
+       38.961955
+      ],
+      [
+       -77.091344,
+       38.961867
+      ],
+      [
+       -77.091391,
+       38.961741
+      ],
+      [
+       -77.091778,
+       38.961829
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 9",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092874,
+       38.962003
+      ],
+      [
+       -77.092662,
+       38.961955
+      ],
+      [
+       -77.092804,
+       38.961577
+      ],
+      [
+       -77.093016,
+       38.961625
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 10",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092621,
+       38.961933
+      ],
+      [
+       -77.092434,
+       38.96189
+      ],
+      [
+       -77.092562,
+       38.961551
+      ],
+      [
+       -77.092749,
+       38.961593
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 11",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092373,
+       38.961879
+      ],
+      [
+       -77.092149,
+       38.961828
+      ],
+      [
+       -77.092276,
+       38.961489
+      ],
+      [
+       -77.0925,
+       38.96154
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 12",
+    "footprint": {
+     "$trace": [
+      [
+       -77.092117,
+       38.961815
+      ],
+      [
+       -77.091943,
+       38.961776
+      ],
+      [
+       -77.092063,
+       38.961456
+      ],
+      [
+       -77.092237,
+       38.961496
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 13",
+    "footprint": {
+     "$trace": [
+      [
+       -77.091829,
+       38.961766
+      ],
+      [
+       -77.091618,
+       38.961718
+      ],
+      [
+       -77.091763,
+       38.96133
+      ],
+      [
+       -77.091975,
+       38.961378
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 14",
+    "footprint": {
+     "$trace": [
+      [
+       -77.091573,
+       38.961704
+      ],
+      [
+       -77.091398,
+       38.961665
+      ],
+      [
+       -77.091525,
+       38.961325
+      ],
+      [
+       -77.0917,
+       38.961365
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 15",
+    "footprint": {
+     "$trace": [
+      [
+       -77.091399,
+       38.961418
+      ],
+      [
+       -77.090862,
+       38.961134
+      ],
+      [
+       -77.09095,
+       38.961034
+      ],
+      [
+       -77.091486,
+       38.961318
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 16",
+    "footprint": {
+     "$trace": [
+      [
+       -77.091191,
+       38.961553
+      ],
+      [
+       -77.090815,
+       38.961354
+      ],
+      [
+       -77.090903,
+       38.961254
+      ],
+      [
+       -77.091279,
+       38.961453
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 17",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090692,
+       38.961664
+      ],
+      [
+       -77.090542,
+       38.961585
+      ],
+      [
+       -77.090871,
+       38.961209
+      ],
+      [
+       -77.091021,
+       38.961289
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 18",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090278,
+       38.961449
+      ],
+      [
+       -77.090117,
+       38.961364
+      ],
+      [
+       -77.090446,
+       38.960988
+      ],
+      [
+       -77.090607,
+       38.961074
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 19",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090075,
+       38.961355
+      ],
+      [
+       -77.089914,
+       38.961269
+      ],
+      [
+       -77.090206,
+       38.960936
+      ],
+      [
+       -77.090367,
+       38.961021
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 20",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090209,
+       38.961612
+      ],
+      [
+       -77.089871,
+       38.961509
+      ],
+      [
+       -77.089927,
+       38.961397
+      ],
+      [
+       -77.090266,
+       38.961499
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 21",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090617,
+       38.961157
+      ],
+      [
+       -77.090316,
+       38.960998
+      ],
+      [
+       -77.090426,
+       38.960873
+      ],
+      [
+       -77.090726,
+       38.961032
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 22",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089768,
+       38.961179
+      ],
+      [
+       -77.089558,
+       38.961235
+      ],
+      [
+       -77.0895,
+       38.961101
+      ],
+      [
+       -77.089709,
+       38.961046
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 23",
+    "footprint": {
+     "$trace": [
+      [
+       -77.090096,
+       38.960856
+      ],
+      [
+       -77.089604,
+       38.960985
+      ],
+      [
+       -77.089512,
+       38.960775
+      ],
+      [
+       -77.090004,
+       38.960645
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 24",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089585,
+       38.961014
+      ],
+      [
+       -77.089401,
+       38.961062
+      ],
+      [
+       -77.089272,
+       38.960766
+      ],
+      [
+       -77.089456,
+       38.960717
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 25",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089889,
+       38.960645
+      ],
+      [
+       -77.089335,
+       38.960791
+      ],
+      [
+       -77.089285,
+       38.960676
+      ],
+      [
+       -77.089839,
+       38.960531
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 26",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089806,
+       38.960388
+      ],
+      [
+       -77.089138,
+       38.960584
+      ],
+      [
+       -77.089074,
+       38.960452
+      ],
+      [
+       -77.089742,
+       38.960256
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 27",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089739,
+       38.960212
+      ],
+      [
+       -77.089071,
+       38.960408
+      ],
+      [
+       -77.089006,
+       38.960276
+      ],
+      [
+       -77.089674,
+       38.96008
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 28",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089623,
+       38.960014
+      ],
+      [
+       -77.089015,
+       38.960193
+      ],
+      [
+       -77.088946,
+       38.960051
+      ],
+      [
+       -77.089554,
+       38.959873
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 29",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089598,
+       38.959794
+      ],
+      [
+       -77.08893,
+       38.95999
+      ],
+      [
+       -77.088861,
+       38.959849
+      ],
+      [
+       -77.089529,
+       38.959652
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 30",
+    "footprint": {
+     "$trace": [
+      [
+       -77.089147,
+       38.959691
+      ],
+      [
+       -77.088965,
+       38.959744
+      ],
+      [
+       -77.088822,
+       38.959452
+      ],
+      [
+       -77.089005,
+       38.959398
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Townhouses 31",
+    "footprint": {
+     "$trace": [
+      [
+       -77.088937,
+       38.959924
+      ],
+      [
+       -77.088767,
+       38.959974
+      ],
+      [
+       -77.088584,
+       38.959596
+      ],
+      [
+       -77.088754,
+       38.959546
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 15.24,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.092079,
+       38.961913
+      ],
+      [
+       -77.091822,
+       38.962123
+      ],
+      [
+       -77.09141,
+       38.96188
+      ],
+      [
+       -77.091101,
+       38.961696
+      ],
+      [
+       -77.090757,
+       38.961462
+      ],
+      [
+       -77.0905,
+       38.961312
+      ],
+      [
+       -77.090071,
+       38.961095
+      ],
+      [
+       -77.08947,
+       38.960662
+      ],
+      [
+       -77.089736,
+       38.960401
+      ],
+      [
+       -77.090157,
+       38.960695
+      ],
+      [
+       -77.090757,
+       38.961062
+      ],
+      [
+       -77.091358,
+       38.961296
+      ],
+      [
+       -77.091573,
+       38.961262
+      ],
+      [
+       -77.092002,
+       38.961629
+      ],
+      [
+       -77.092079,
+       38.961913
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.091122,
+       38.961796
+      ],
+      [
+       -77.090929,
+       38.961913
+      ],
+      [
+       -77.090757,
+       38.961779
+      ],
+      [
+       -77.090929,
+       38.961646
+      ],
+      [
+       -77.091122,
+       38.961796
+      ]
+     ]
+    ]
+   },
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.090178,
+       38.961296
+      ],
+      [
+       -77.089942,
+       38.961496
+      ],
+      [
+       -77.089685,
+       38.961329
+      ],
+      [
+       -77.089942,
+       38.961112
+      ],
+      [
+       -77.090178,
+       38.961296
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Friendship Commons sketch, preliminary and site plan staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/07/Friendship-Commons-Sketch-Preliminary-Site-FC-Plan-Staff-Report-Final-for-Posting-20260720.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Bethesda Magazine on the public hearing",
+    "url": "https://bethesdamagazine.com/2026/08/03/trees-friendship-commons-development/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "EYA"
+  },
+  "notes": "Up to 356 apartments and condos in three buildings plus up to 180 townhouses; UrbanTurf says 520. Townhouse rows are approximate blocks. 50 and 80 to 90 ft are the approved maximums.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "2101-e-jefferson",
+  "name": "2101 East Jefferson",
+  "caseNumbers": [],
+  "address": "2101 East Jefferson Street",
+  "neighborhood": "North Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-11-03",
+    "note": "UrbanTurf reports plans filed under the commercial-to-residential process"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 300
+  },
+  "heightFt": 70,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Residential building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.128094,
+       39.050139
+      ],
+      [
+       -77.128094,
+       39.050532
+      ],
+      [
+       -77.127781,
+       39.050532
+      ],
+      [
+       -77.127781,
+       39.050289
+      ],
+      [
+       -77.127469,
+       39.050289
+      ],
+      [
+       -77.127469,
+       39.050486
+      ],
+      [
+       -77.127142,
+       39.050486
+      ],
+      [
+       -77.127142,
+       39.050289
+      ],
+      [
+       -77.126725,
+       39.050289
+      ],
+      [
+       -77.126725,
+       39.050555
+      ],
+      [
+       -77.126398,
+       39.050555
+      ],
+      [
+       -77.126398,
+       39.049943
+      ],
+      [
+       -77.127261,
+       39.049943
+      ],
+      [
+       -77.127261,
+       39.050012
+      ],
+      [
+       -77.128094,
+       39.050012
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 21.34,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.128177,
+       39.050197
+      ],
+      [
+       -77.128138,
+       39.050266
+      ],
+      [
+       -77.128034,
+       39.050289
+      ],
+      [
+       -77.126711,
+       39.050352
+      ],
+      [
+       -77.126607,
+       39.050301
+      ],
+      [
+       -77.126592,
+       39.050197
+      ],
+      [
+       -77.126651,
+       39.050128
+      ],
+      [
+       -77.126785,
+       39.050105
+      ],
+      [
+       -77.127261,
+       39.050081
+      ],
+      [
+       -77.128034,
+       39.050058
+      ],
+      [
+       -77.128153,
+       39.050116
+      ],
+      [
+       -77.128177,
+       39.050197
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf on the 300-unit proposal",
+    "url": "https://dc.urbanturf.com/articles/blog/six_story_300-unit_apartment_building_planned/25158",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Network Realty Partners",
+   "architect": "MV+A Architects"
+  },
+  "notes": "Six storeys of apartments replacing the vacant office, reusing its garage. No plan drawing read: the E shape is placed by eye from a perspective rendering, and 70 ft is an estimate.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "heightFt",
+    "dates"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "6610-rockledge-drive",
+  "name": "6610 Rockledge Drive",
+  "caseNumbers": [
+   "E20270020",
+   "81979044A"
+  ],
+  "address": "6610 Rockledge Drive",
+  "neighborhood": "Rock Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-08-06",
+    "note": "Site plan amendment filed"
+   },
+   {
+    "status": "approved",
+    "date": "2026-12-17",
+    "note": "Planning Board approved the expedited approval plan (press)"
+   }
+  ],
+  "dates": {
+   "approved": "2026-12-17"
+  },
+  "program": {
+   "residentialUnits": 295,
+   "parkingSpaces": 356
+  },
+  "heightFt": 85,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Residential building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.133321,
+       39.02966
+      ],
+      [
+       -77.133053,
+       39.029616
+      ],
+      [
+       -77.133104,
+       39.029472
+      ],
+      [
+       -77.132746,
+       39.029424
+      ],
+      [
+       -77.132802,
+       39.029234
+      ],
+      [
+       -77.133097,
+       39.02928
+      ],
+      [
+       -77.133135,
+       39.029305
+      ],
+      [
+       -77.133149,
+       39.029183
+      ],
+      [
+       -77.133098,
+       39.029079
+      ],
+      [
+       -77.13297,
+       39.029093
+      ],
+      [
+       -77.132923,
+       39.028921
+      ],
+      [
+       -77.13312,
+       39.028898
+      ],
+      [
+       -77.133084,
+       39.028801
+      ],
+      [
+       -77.133028,
+       39.028705
+      ],
+      [
+       -77.132608,
+       39.028763
+      ],
+      [
+       -77.132565,
+       39.028587
+      ],
+      [
+       -77.133291,
+       39.028488
+      ],
+      [
+       -77.133316,
+       39.028559
+      ],
+      [
+       -77.133444,
+       39.029174
+      ],
+      [
+       -77.133385,
+       39.029387
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 25.91,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.133402,
+       39.029248
+      ],
+      [
+       -77.133283,
+       39.029382
+      ],
+      [
+       -77.133164,
+       39.0293
+      ],
+      [
+       -77.132953,
+       39.029207
+      ],
+      [
+       -77.132847,
+       39.028776
+      ],
+      [
+       -77.132926,
+       39.028766
+      ],
+      [
+       -77.132913,
+       39.028591
+      ],
+      [
+       -77.133283,
+       39.028571
+      ],
+      [
+       -77.133389,
+       39.028971
+      ],
+      [
+       -77.133309,
+       39.029074
+      ],
+      [
+       -77.133402,
+       39.029248
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "6610 Rockledge Drive staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/12/E20270020-81979044A-F20270130-Staff-Report-Final.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Bethesda Magazine on the approval",
+    "url": "https://bethesdamagazine.com/2026/12/17/office-conversion-rockledge-drive-westfield-montgomery/",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Rockledge Associates"
+  },
+  "notes": "Replaces the vacant office building and keeps the existing garage. Five storeys above a podium; 85 ft is the approved maximum.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "stories"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "metro-plaza-wheaton",
+  "name": "Metro Plaza at Wheaton",
+  "caseNumbers": [],
+  "address": "11171 Georgia Avenue",
+  "neighborhood": "Wheaton",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2023-01-25",
+    "note": "Last UrbanTurf update; no county filing found"
+   }
+  ],
+  "dates": {},
+  "program": {
+   "residentialUnits": 250,
+   "officeSqFt": 300000,
+   "retailSqFt": 10000,
+   "parkingSpaces": 500
+  },
+  "heightFt": 150,
+  "stories": 11,
+  "structures": [
+   {
+    "name": "Office tower",
+    "heightFt": 150,
+    "stories": 11
+   },
+   {
+    "name": "Residential building",
+    "heightFt": 110,
+    "stories": 10
+   }
+  ],
+  "masses": [
+   {
+    "name": "Residential building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.050844,
+       39.037714
+      ],
+      [
+       -77.050632,
+       39.03709
+      ],
+      [
+       -77.050742,
+       39.037075
+      ],
+      [
+       -77.050854,
+       39.036995
+      ],
+      [
+       -77.05108,
+       39.037184
+      ],
+      [
+       -77.050966,
+       39.037271
+      ],
+      [
+       -77.0511,
+       39.037683
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 33.53,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Office tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.051031,
+       39.038145
+      ],
+      [
+       -77.050907,
+       39.037971
+      ],
+      [
+       -77.050895,
+       39.037863
+      ],
+      [
+       -77.05167,
+       39.037705
+      ],
+      [
+       -77.051711,
+       39.037816
+      ],
+      [
+       -77.051741,
+       39.037821
+      ],
+      [
+       -77.051804,
+       39.037986
+      ],
+      [
+       -77.051224,
+       39.03811
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 45.72,
+    "use": "office",
+    "roof": "flat"
+   },
+   {
+    "name": "Retail",
+    "footprint": {
+     "$trace": [
+      [
+       -77.051036,
+       39.038324
+      ],
+      [
+       -77.050896,
+       39.037968
+      ],
+      [
+       -77.050926,
+       39.037959
+      ],
+      [
+       -77.051031,
+       39.038145
+      ],
+      [
+       -77.051224,
+       39.03811
+      ],
+      [
+       -77.051263,
+       39.038204
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 6.1,
+    "use": "retail",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 1,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "other",
+    "title": "Bonstra Haresign project page with site plan",
+    "url": "https://www.bonstra.com/metro-plaza-wheaton-2/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/467/Metro_Plaza_at_Wheaton",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Maisel-Hollin Development",
+   "architect": "Bonstra Haresign Architects"
+  },
+  "notes": "Likely dormant: the drawings date from about 2014 and no county filing was found. It sits on the Metro bus loop. Heights are estimates from 11 office and 10 residential storeys.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "status",
+    "heightFt",
+    "masses.topM"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "flats-at-columbia",
+  "name": "The Flats at Columbia",
+  "caseNumbers": [
+   "320270020"
+  ],
+  "address": "8402 Connecticut Avenue",
+  "neighborhood": "Chevy Chase",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-05-05",
+    "note": "Concept plan filed (UrbanTurf)"
+   },
+   {
+    "status": "proposed",
+    "date": "2026-12-16",
+    "note": "Sketch plan filed"
+   }
+  ],
+  "dates": {
+   "filed": "2026-12-16"
+  },
+  "program": {
+   "residentialUnits": 134,
+   "parkingSpaces": 157
+  },
+  "heightFt": 82,
+  "stories": 7,
+  "masses": [
+   {
+    "name": "Residential building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.077496,
+       38.994171
+      ],
+      [
+       -77.077383,
+       38.994014
+      ],
+      [
+       -77.07815,
+       38.993677
+      ],
+      [
+       -77.078264,
+       38.993833
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 24.99,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -77.077769,
+       38.993953
+      ],
+      [
+       -77.077447,
+       38.994085
+      ],
+      [
+       -77.077389,
+       38.994049
+      ],
+      [
+       -77.077389,
+       38.993946
+      ],
+      [
+       -77.077703,
+       38.993811
+      ],
+      [
+       -77.077736,
+       38.993843
+      ],
+      [
+       -77.077769,
+       38.993953
+      ]
+     ]
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "kind": "news",
+    "title": "UrbanTurf on the 134-unit proposal",
+    "url": "https://dc.urbanturf.com/articles/blog/134-unit_residential_project_planned_for_long-vacant_chevy_chase_site_on_co/24590",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development review layers",
+    "url": "https://mcmaps.org/server11/rest/services/Overlays/MCAtlas_Development_Review/MapServer",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Potomac Development Group and Landmark Realty",
+   "architect": "BCT Design Group"
+  },
+  "notes": "No plan drawing read: a plain bar placed from a concept massing view. The storey count is an estimate from the 82 ft height.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.footprint",
+    "stories"
+   ]
+  }
+ }
+]

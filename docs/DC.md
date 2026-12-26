@@ -310,7 +310,28 @@ The five "model now" sites of [DC-candidates.md](DC-candidates.md), from `data/d
 | 840 18th St NE (38) | under construction | Estimate: 75 ft, 7 stories | One permit only; status from one photo |
 | SOME Shalom House, 1876 4th St NE (73) | approved (BZA 21030, extended) | Plans: 32 ft 2 in, 3 stories | Interior renovation; batch 6 had left it out |
 
-## 17. Order of work
+## 17. Batch 10 (2026-12-22): UrbanTurf under-construction list
+
+Six drafts from `data/dc-batch11-spec.json` (`batch: 29`), from [URBANTURF_COMPARISON.md](URBANTURF_COMPARISON.md) section 1.
+All unreviewed and passing `pipeline/build.ts`. Footprints were laid over the 2025 aerial photo. The active-permit rule was waived.
+
+| Project | Status | Source of shape and height | Weakest part |
+|---|---|---|---|
+| The Albert, 1133 19th St NW (209) | under construction | Existing outline; 130 ft estimated | Height; UrbanTurf says a 13th floor is added, the permit shows 12 |
+| S Street Village, 614 S St NW (90) | under construction (crane, elevators) | No drawings read; 75 ft estimated | Lot less the church, placed by eye |
+| 101 Tingey St SE (127) | approved (ZC 03-05A) | Approved plans, 130 ft | UrbanTurf says under construction; event tents permitted there October 2026 |
+| 5 M St SW, Phase A (371) | approved (ZC 20-14, 20-14A) | Approved JBG Smith plans, 130 ft | Construction deadline 2026-11-05 passed with no permit; parking lot in 2025 |
+| Skyland condos (24) | approved (ZC 09-03I) | NVR plans, 54 ft | Placement from the site plan against townhouse lots |
+| New Bethany, 1301 11th St NW (44) | proposed | Estimate, 45 ft | Reported under construction, no permit found |
+
+2914 Sherman Ave NW is not drafted: its 6,000 sf lot (2852 0807) was razed in 2016 and retired in 2021.
+
+## 18. Batch 11 (2026-12-22): UrbanTurf large sites
+
+One draft, `data/dc-batch12-spec.json` (`batch: 30`): Bond Bread, 2112-2146 Georgia Ave NW, `proposed`, shape from the written
+HPRB staff report. The other 12 large sites are not drafted; reasons are in [URBANTURF_COMPARISON.md](URBANTURF_COMPARISON.md) section 6.
+
+## 19. Order of work
 
 1. **Done 2026-12-19.** Source check and find script.
 2. **Done 2026-12-19.** Code changes in section 6.
@@ -355,6 +376,30 @@ elevations, and the garages are concept plans due back at NCPC in early 2027. Th
 districts are four `proposed` projects from `node pipeline/dc/rfk-districts.ts`: footprints traced from the RFK Campus
 Master Plan's illustrative plan, each drawn at the maximum height the plan allows.
 
+## Under-construction check (2026-12-23)
+
+All 54 DC drafts marked `under_construction` were checked against 2024-2026 permits (all years for the doubtful ones) and some press.
+No status was changed: none was shown to be wrong. 41 have a work permit or press from late 2025 or 2026. These 13 rest on
+older or indirect evidence and should be looked at on site or on newer aerial photos:
+
+| Project | Latest evidence |
+|---|---|
+| 38 Porter St NE | partial structure, spring 2025; permit from 2021 |
+| 840 18th St NE | excavation, spring 2025; permit from 2022 |
+| 6605 Georgia Ave NW | permits end 2024; looks built (may be finished) |
+| 1111 V St NW | shoring revision, July 2025 |
+| 916 Kennedy St NW | plumbing and mechanical permits, August 2025 |
+| 2709 Alabama Ave SE | permit extension only, October 2025 |
+| 838 20th St NE | permit extension, May 2026 |
+| 2377 Champlain St NW | permit extension, May 2026 |
+| 330 15th St SE | permit extensions, October 2026; looks built |
+| 850 South Capitol St SE | foundation permit August 2025, extended July 2026 |
+| 923 5th St NW | shoring permit from 2024, extended December 2026 |
+| 4016-4022 South Capitol St SE | city list; rear addition visible spring 2025; no construction permit |
+| Broadcast, 4620 Wisconsin Ave NW | UrbanTurf says under construction (2026-12-18); sold partially complete by a receiver in October 2026, so work may be paused |
+
+RFK Stadium was set to `under_construction` at the owner's direction: early site work only, groundbreaking expected spring 2027.
+
 ## Block drafts remodeled (2026-12-22)
 
 Seven drafts that were single blocks now have shape, through `data/dc-massing-spec.json` and `pipeline/dc/retrace.ts`.
@@ -374,3 +419,33 @@ Howard/Quadrangle stays a block: no plans, renderings or zoning case were found.
 
 The 2016 and 2021 Capitol Crossing floor plan pages are stretched (about 6% between the two axes), so trace from
 the dimensioned site plan where possible.
+
+## Retraced massing, second set (2026-12-23)
+
+Ten more block drafts, traced with `pipeline/dc/retrace.ts` from the spec in `data/dc-massing-spec.json`. Each project's notes give the exhibit and what is estimated.
+
+| Project | Basis | Weakest part |
+|---|---|---|
+| 633 Howard Rd SE | ZC 22-39 floor and roof plans | a later revision (Ex. 25B) may differ |
+| 850 South Capitol St SE | ZC 21-12 floor plans | penthouse height |
+| 25 Potomac Ave SE | ZC 04-14H floor and penthouse plans | pavilion and penthouse heights, site outline |
+| 923 5th St NW | BZA 19722 floor and roof plan | |
+| 620 I St NW | BZA 19124 roof plan, a 2018 design | the permit may describe a different shape |
+| 25 M St SE | ZC 08-30 plans from 2008 | the approval may lapse |
+| Union Market C2 | ZC 15-27G floor and penthouse plans | |
+| 1329-1345 4th St NE | ZC 22-35 final plans | East penthouse height |
+| 1333 M St SE | ZC 20-06B plans (East Tower), 20-06 first-stage plan (the rest) | the two first-stage buildings |
+| 1000 and 1050 Thomas Jefferson St NW | existing outlines and a published rendering | setbacks and penthouses, judged by eye |
+
+100 Potomac Ave SW stays a box: ZC 16-02 has only concept renderings for Parcel B and leaves its design to a later review.
+
+## Retraced massing, third set (2026-12-23)
+
+| Project | Basis | Weakest part |
+|---|---|---|
+| 2626 Pennsylvania Ave NW | BZA 20978 Ex. 30 floor plans and elevations | level 6 floor height |
+| 2401 Pennsylvania Ave NW | ZC 88-02A Ex. 2C existing floor and roof plans | |
+| 2121 Virginia Ave NW | July 2026 CFA package, floor plans and elevation | roof screen extent |
+| 2 Patterson Street | Monument Realty bid presentation, about 2018 | concept only; height estimated |
+
+Left as they were, for lack of drawings: 1455 Church St NW (the HPRB report describes an earlier six-story concept without plans), and the conversions at 1200 18th St, 1201 Connecticut Ave, 1090 Vermont Ave, 1111 14th St and 1200 K St NW, which keep their existing buildings' city outlines.

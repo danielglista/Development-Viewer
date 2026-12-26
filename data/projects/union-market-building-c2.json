@@ -5,7 +5,7 @@
     "approved": "2026-03-26"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -21,7 +21,7 @@
     "15-27G",
     "15-27H"
   ],
-  "name": "Union Market Building C2 (about 232 apartments)",
+  "name": "Union Market Building C2",
   "caseNumbers": [
     "ZC 15-27G",
     "ZC 15-27H"
@@ -44,38 +44,120 @@
   "stories": 13,
   "masses": [
     {
-      "name": "Building C2 (13 stories assumed)",
+      "name": "Building C2, 13 stories, 130 ft",
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -76.999853,
-              38.909306
+              -77.000529,
+              38.909006
             ],
             [
-              -77.000179,
-              38.909444
+              -77.000446,
+              38.90912
             ],
             [
-              -77.000487,
-              38.909001
+              -77.000431,
+              38.909113
+            ],
+            [
+              -77.000184,
+              38.90945
+            ],
+            [
+              -76.999835,
+              38.909295
+            ],
+            [
+              -76.999903,
+              38.909202
+            ],
+            [
+              -76.999949,
+              38.909222
+            ],
+            [
+              -77.000001,
+              38.909152
+            ],
+            [
+              -77.000081,
+              38.909187
             ],
             [
               -77.000162,
-              38.908863
+              38.909076
             ],
             [
-              -76.999853,
-              38.909306
+              -77.000082,
+              38.909041
+            ],
+            [
+              -77.000211,
+              38.908865
+            ],
+            [
+              -77.000529,
+              38.909006
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 39.62,
-      "use": "mixed",
-      "roof": "mechanical_penthouse"
+      }
+    },
+    {
+      "name": "Penthouse (amenity and mechanical)",
+      "baseM": 39.62,
+      "topM": 44.5,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.000461,
+              38.909022
+            ],
+            [
+              -77.000426,
+              38.909069
+            ],
+            [
+              -77.000411,
+              38.909062
+            ],
+            [
+              -77.000264,
+              38.909263
+            ],
+            [
+              -77.000126,
+              38.909201
+            ],
+            [
+              -77.00023,
+              38.90906
+            ],
+            [
+              -77.00015,
+              38.909025
+            ],
+            [
+              -77.000228,
+              38.908918
+            ],
+            [
+              -77.000461,
+              38.909022
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -145,7 +227,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. The footprint is the zoning site outline. The unit count may vary by 10%.",
+  "notes": "Unreviewed draft. The unit count may vary by 10%. Shape traced from the typical floor and penthouse plans (ZC 15-27G, Exhibit 24A): two notches along the alley side and a penthouse toward the southwest end. Thirteen stories as drawn.",
   "batch": 5,
   "groundElevationM": -6.4
 }

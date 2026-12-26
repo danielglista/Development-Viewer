@@ -1,0 +1,344 @@
+{
+  "id": "crestmont-1817-n-quinn",
+  "jurisdiction": "arlington",
+  "batch": 26,
+  "draft": true,
+  "name": "Crestmont Apartments (1817 N Quinn Street)",
+  "caseNumbers": [],
+  "address": "1817 N Quinn St",
+  "neighborhood": "North Rosslyn",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2024",
+      "note": "Revised conceptual site plan; county now lists it as on hold or expired"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 256,
+    "parkingSpaces": 156
+  },
+  "heightFt": 125,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.078411,
+              38.89679
+            ],
+            [
+              -77.078111,
+              38.896812
+            ],
+            [
+              -77.078082,
+              38.896542
+            ],
+            [
+              -77.077588,
+              38.896578
+            ],
+            [
+              -77.077538,
+              38.89624
+            ],
+            [
+              -77.078321,
+              38.896178
+            ],
+            [
+              -77.078411,
+              38.89679
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 38.1,
+      "use": "residential"
+    }
+  ],
+  "credits": {
+    "developer": "Sentinel Real Estate",
+    "architect": "WDG Architecture"
+  },
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.07816,
+            38.896915
+          ],
+          [
+            -77.078165,
+            38.89695
+          ],
+          [
+            -77.078169,
+            38.896983
+          ],
+          [
+            -77.078177,
+            38.897052
+          ],
+          [
+            -77.078178,
+            38.89706
+          ],
+          [
+            -77.078185,
+            38.897121
+          ],
+          [
+            -77.078191,
+            38.897167
+          ],
+          [
+            -77.078191,
+            38.897167
+          ],
+          [
+            -77.078193,
+            38.897186
+          ],
+          [
+            -77.078202,
+            38.897255
+          ],
+          [
+            -77.078204,
+            38.897277
+          ],
+          [
+            -77.07821,
+            38.897324
+          ],
+          [
+            -77.078218,
+            38.897388
+          ],
+          [
+            -77.078222,
+            38.897394
+          ],
+          [
+            -77.07823,
+            38.897396
+          ],
+          [
+            -77.07842,
+            38.897383
+          ],
+          [
+            -77.078508,
+            38.897377
+          ],
+          [
+            -77.078516,
+            38.897374
+          ],
+          [
+            -77.078519,
+            38.897367
+          ],
+          [
+            -77.078503,
+            38.897254
+          ],
+          [
+            -77.078491,
+            38.897145
+          ],
+          [
+            -77.078491,
+            38.897145
+          ],
+          [
+            -77.07848,
+            38.897037
+          ],
+          [
+            -77.078468,
+            38.896927
+          ],
+          [
+            -77.078468,
+            38.896927
+          ],
+          [
+            -77.078456,
+            38.896823
+          ],
+          [
+            -77.078456,
+            38.896822
+          ],
+          [
+            -77.078443,
+            38.896745
+          ],
+          [
+            -77.078437,
+            38.896707
+          ],
+          [
+            -77.078427,
+            38.896636
+          ],
+          [
+            -77.078421,
+            38.8966
+          ],
+          [
+            -77.078406,
+            38.89649
+          ],
+          [
+            -77.078406,
+            38.89649
+          ],
+          [
+            -77.078391,
+            38.896383
+          ],
+          [
+            -77.078379,
+            38.896273
+          ],
+          [
+            -77.078379,
+            38.896273
+          ],
+          [
+            -77.07836,
+            38.896135
+          ],
+          [
+            -77.078356,
+            38.896129
+          ],
+          [
+            -77.078348,
+            38.896127
+          ],
+          [
+            -77.077795,
+            38.89617
+          ],
+          [
+            -77.07764,
+            38.896182
+          ],
+          [
+            -77.077479,
+            38.896193
+          ],
+          [
+            -77.077471,
+            38.896197
+          ],
+          [
+            -77.077468,
+            38.896203
+          ],
+          [
+            -77.077525,
+            38.896545
+          ],
+          [
+            -77.077529,
+            38.896551
+          ],
+          [
+            -77.077537,
+            38.896552
+          ],
+          [
+            -77.077692,
+            38.896541
+          ],
+          [
+            -77.077693,
+            38.89654
+          ],
+          [
+            -77.077698,
+            38.89654
+          ],
+          [
+            -77.077708,
+            38.896629
+          ],
+          [
+            -77.077736,
+            38.896871
+          ],
+          [
+            -77.07774,
+            38.896877
+          ],
+          [
+            -77.077749,
+            38.896879
+          ],
+          [
+            -77.077889,
+            38.896867
+          ],
+          [
+            -77.078152,
+            38.896849
+          ],
+          [
+            -77.07816,
+            38.896915
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 12.2,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "Arlington County Private Development page",
+      "url": "https://www.arlingtonva.us/Government/Projects/Private-Development",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 256-unit project proposed to replace Rosslyn buildings",
+      "url": "https://dc.urbanturf.com/articles/blog/256-unit_project_proposed_to_replace_rosslyn_buildings_moves_forward/22985",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County property polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "extraction": {
+    "model": "drafted by Claude from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "dates",
+      "heightFt",
+      "masses",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "A 12-story, 256-unit building (24 townhouse-style units) replacing the 63-unit Crestmont and houses. The county lists it under On-Hold and Expired Site Plans. No drawings were read: 125 ft and the L shape are estimates, and only the main parcel is used."
+}

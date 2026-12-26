@@ -1,0 +1,501 @@
+[
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "piazza-at-tysons",
+  "name": "Piazza at Tysons",
+  "caseNumbers": [
+   "RZ-2019-PR-004"
+  ],
+  "address": "8520 and 8526 Leesburg Pike",
+  "neighborhood": "Tysons West (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2019-03",
+    "note": "Rezoning filed"
+   },
+   {
+    "status": "approved",
+    "date": "2025-11",
+    "note": "Board of Supervisors unanimously approved the conceptual development plan"
+   }
+  ],
+  "dates": {
+   "filed": "2019-03",
+   "approved": "2025-11"
+  },
+  "program": {
+   "hotelRooms": 310
+  },
+  "heightFt": 360,
+  "stories": 33,
+  "masses": [
+   {
+    "name": "Building A",
+    "footprint": {
+     "$trace": [
+      [
+       -77.23915,
+       38.92815
+      ],
+      [
+       -77.23875,
+       38.92815
+      ],
+      [
+       -77.23875,
+       38.9284
+      ],
+      [
+       -77.23915,
+       38.9284
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 100.6,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building B",
+    "footprint": {
+     "$trace": [
+      [
+       -77.23982,
+       38.9282
+      ],
+      [
+       -77.2394,
+       38.9282
+      ],
+      [
+       -77.2394,
+       38.92845
+      ],
+      [
+       -77.23982,
+       38.92845
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 109.7,
+    "use": "mixed",
+    "roof": "flat"
+   },
+   {
+    "name": "Building C",
+    "footprint": {
+     "$trace": [
+      [
+       -77.2394,
+       38.92778
+      ],
+      [
+       -77.23898,
+       38.92778
+      ],
+      [
+       -77.23898,
+       38.92802
+      ],
+      [
+       -77.2394,
+       38.92802
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 109.7,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "rings": [
+    [
+     [
+      -77.24,
+      38.92848
+     ],
+     [
+      -77.23885,
+      38.92852
+     ],
+     [
+      -77.23835,
+      38.928
+     ],
+     [
+      -77.23885,
+      38.9277
+     ],
+     [
+      -77.24,
+      38.92785
+     ]
+    ]
+   ]
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Conceptual plan approved for Piazza at Tysons",
+    "url": "https://www.ffxnow.com/2025/11/20/conceptual-plan-approved-for-piazza-at-tysons-development/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Piazza at Tysons development embraced as potential Route 7 game-changer",
+    "url": "https://www.ffxnow.com/2025/10/28/piazza-at-tysons-development-embraced-as-potential-route-7-game-changer/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Fairfax County zoning record RZ-2019-PR-004",
+    "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=19HS5&capID2=00000&capID3=003T7&agencyCode=FFX&FromACA=Y",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Tysons MK LLC (Capitol Petroleum Group)"
+  },
+  "notes": "Two 33-story towers and one 30-story tower around a public piazza, replacing the Tysons 3 shopping center and an Exxon station. Building B has a 310-room hotel and nearly 300 homes. Only the conceptual plan is approved; each building still needs a final development plan, and there is no construction date. The one-story retail kiosk is not drawn.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses (placeholder shapes; which tower is 30 stories and where each sits are guesses)",
+    "heightFt (estimated from story counts)",
+    "program (total homes not published)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "tysons-west-building-c",
+  "name": "Tysons West Building C",
+  "caseNumbers": [
+   "FDPA-2011-HM-032-002"
+  ],
+  "address": "8740 Yard St",
+  "neighborhood": "Tysons West (Spring Hill Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2023-03",
+    "note": "Smaller redesign filed"
+   },
+   {
+    "status": "approved",
+    "date": "2024-05",
+    "note": "Planning Commission approved the final development plan amendment"
+   }
+  ],
+  "dates": {
+   "filed": "2023-03",
+   "approved": "2024-05"
+  },
+  "program": {
+   "residentialUnits": 265,
+   "retailSqFt": 5000,
+   "parkingSpaces": 269
+  },
+  "heightFt": 85,
+  "stories": 8,
+  "masses": [
+   {
+    "name": "Building C",
+    "footprint": {
+     "$trace": [
+      [
+       -77.24465,
+       38.93062
+      ],
+      [
+       -77.24418,
+       38.93064
+      ],
+      [
+       -77.24398,
+       38.9304
+      ],
+      [
+       -77.24437,
+       38.93022
+      ],
+      [
+       -77.24464,
+       38.93024
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 25.9,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Final plan for new residential building in Tysons West approved",
+    "url": "https://www.ffxnow.com/2024/05/30/final-plan-for-new-residential-building-in-tysons-west-approved/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Tysons West developer downsizes plan for residential building",
+    "url": "https://www.ffxnow.com/2023/04/04/tysons-west-developer-downsizes-plan-for-residential-building-next-to-sheraton-hotel/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Fairfax County zoning record FDPA-2011-HM-032-002",
+    "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=REC23&capID2=00000&capID3=023EV&agencyCode=FFX&FromACA=Y",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "JBG Smith"
+  },
+  "notes": "A five- to eight-story apartment building with ground-floor retail on a gravel lot beside the former Sheraton. Units, retail space and parking are the plan maximums. No start of construction was found.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses (placeholder shape; the building steps between five and eight stories)",
+    "status (no news on construction since the 2024 approval)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "arrowbrook-aura",
+  "name": "Aura at Arrowbrook Centre",
+  "caseNumbers": [
+   "FDPA-2002-HM-043-007"
+  ],
+  "address": "Arrowbrook Centre Land Bay A, off Silver Arrow Way",
+  "neighborhood": "Innovation Center",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2022-05",
+    "note": "Application to rearrange the buildings on Land Bay A"
+   },
+   {
+    "status": "approved",
+    "date": "2023-06",
+    "note": "Board of Supervisors approved the rearrangement"
+   }
+  ],
+  "dates": {
+   "filed": "2022-05",
+   "approved": "2023-06"
+  },
+  "program": {
+   "residentialUnits": 435
+  },
+  "heightFt": 170,
+  "stories": 14,
+  "masses": [
+   {
+    "name": "Mid-rise",
+    "footprint": {
+     "$trace": [
+      [
+       -77.40815,
+       38.9564
+      ],
+      [
+       -77.40788,
+       38.9569
+      ],
+      [
+       -77.40705,
+       38.95668
+      ],
+      [
+       -77.4073,
+       38.95618
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 25.9,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Tower",
+    "footprint": {
+     "$trace": [
+      [
+       -77.409,
+       38.95672
+      ],
+      [
+       -77.40855,
+       38.9566
+      ],
+      [
+       -77.4084,
+       38.95692
+      ],
+      [
+       -77.40885,
+       38.95704
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 51.8,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Rearranging of buildings at Arrowbrook Centre approved",
+    "url": "https://www.ffxnow.com/2023/06/08/rearranging-of-buildings-at-herndons-arrowbrook-centre-approved/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "FFXnow: Big changes proposed for final piece of Arrowbrook Centre",
+    "url": "https://www.ffxnow.com/2022/06/03/big-changes-building-shuffle-proposed-for-final-piece-of-herndons-arrowbrook-centre/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Fairfax County zoning record FDPA-2002-HM-043-007",
+    "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=REC22&capID2=00000&capID3=00CHD&agencyCode=FFX&FromACA=Y",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Trinsic Residential Group"
+  },
+  "notes": "The last residential piece of Arrowbrook Centre. The 2023 approval coverage gives a 435-unit building called Aura. The 2022 application described a 290-unit building of five to eight stories and a separate, unchanged 140-unit tower of up to 14 stories; both are drawn. Offices and a hotel planned on the same land are not drawn. No start of construction was found.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "program (435 units in 2023 coverage; 290 plus 140 in the 2022 application)",
+    "masses (placeholder shapes and positions; the tower may no longer be separate)",
+    "heightFt (plan maximum)"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "parkline-woodland-park",
+  "name": "Parkline at Woodland Park",
+  "caseNumbers": [
+   "RZ-2025-MD-00017"
+  ],
+  "address": "2291 Wood Oak Dr",
+  "neighborhood": "Woodland Park (Herndon Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2026-10",
+    "note": "Board of Supervisors approved two alternative layouts"
+   }
+  ],
+  "dates": {
+   "approved": "2026-10"
+  },
+  "program": {
+   "residentialUnits": 230
+  },
+  "heightFt": 48,
+  "stories": 4,
+  "masses": [
+   {
+    "name": "Apartment building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.39918,
+       38.95218
+      ],
+      [
+       -77.3982,
+       38.95218
+      ],
+      [
+       -77.3982,
+       38.95272
+      ],
+      [
+       -77.39918,
+       38.95272
+      ]
+     ]
+    },
+    "baseM": 0,
+    "topM": 14.6,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5
+  },
+  "sources": [
+   {
+    "kind": "news",
+    "title": "FFXnow: Plan to replace obsolete Woodland Park offices with housing approved",
+    "url": "https://www.ffxnow.com/2026/11/05/plan-to-replace-obsolete-woodland-park-offices-with-housing-approved/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Fairfax County zoning record RZ-2025-MD-00017",
+    "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=REC25&capID2=00000&capID3=01EL6&agencyCode=FFX&FromACA=Y",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "The Pinkard Group"
+  },
+  "notes": "The county approved two options for this 34-acre office park: 429 townhouse-style homes, or 354 townhouses and stacked homes plus a 230-unit apartment building (584 in all). Only the apartment building from the second option is drawn, and it may never be built. No construction dates are set.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "caseNumbers (matched by site and applicant)",
+    "status (the developer has not chosen an option)",
+    "masses (placeholder shape and position)",
+    "stories",
+    "heightFt"
+   ]
+  }
+ }
+]

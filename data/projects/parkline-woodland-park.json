@@ -1,0 +1,252 @@
+{
+  "jurisdiction": "fairfax-county",
+  "batch": 24,
+  "draft": true,
+  "id": "parkline-woodland-park",
+  "name": "Parkline at Woodland Park",
+  "caseNumbers": [
+    "RZ-2025-MD-00017"
+  ],
+  "address": "2291 Wood Oak Dr",
+  "neighborhood": "Woodland Park (Herndon Metro)",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-10",
+      "note": "Board of Supervisors approved two alternative layouts"
+    }
+  ],
+  "dates": {
+    "approved": "2026-10"
+  },
+  "program": {
+    "residentialUnits": 230
+  },
+  "heightFt": 48,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.39918,
+              38.95218
+            ],
+            [
+              -77.3982,
+              38.95218
+            ],
+            [
+              -77.3982,
+              38.95272
+            ],
+            [
+              -77.39918,
+              38.95272
+            ],
+            [
+              -77.39918,
+              38.95218
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 14.6,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.399238,
+            38.95218
+          ],
+          [
+            -77.399237,
+            38.952171
+          ],
+          [
+            -77.399233,
+            38.952163
+          ],
+          [
+            -77.399228,
+            38.952155
+          ],
+          [
+            -77.399221,
+            38.952148
+          ],
+          [
+            -77.399212,
+            38.952143
+          ],
+          [
+            -77.399202,
+            38.952138
+          ],
+          [
+            -77.399191,
+            38.952136
+          ],
+          [
+            -77.39918,
+            38.952135
+          ],
+          [
+            -77.3982,
+            38.952135
+          ],
+          [
+            -77.398189,
+            38.952136
+          ],
+          [
+            -77.398178,
+            38.952138
+          ],
+          [
+            -77.398168,
+            38.952143
+          ],
+          [
+            -77.398159,
+            38.952148
+          ],
+          [
+            -77.398152,
+            38.952155
+          ],
+          [
+            -77.398147,
+            38.952163
+          ],
+          [
+            -77.398143,
+            38.952171
+          ],
+          [
+            -77.398142,
+            38.95218
+          ],
+          [
+            -77.398142,
+            38.95272
+          ],
+          [
+            -77.398143,
+            38.952729
+          ],
+          [
+            -77.398147,
+            38.952737
+          ],
+          [
+            -77.398152,
+            38.952745
+          ],
+          [
+            -77.398159,
+            38.952752
+          ],
+          [
+            -77.398168,
+            38.952757
+          ],
+          [
+            -77.398178,
+            38.952762
+          ],
+          [
+            -77.398189,
+            38.952764
+          ],
+          [
+            -77.3982,
+            38.952765
+          ],
+          [
+            -77.39918,
+            38.952765
+          ],
+          [
+            -77.399191,
+            38.952764
+          ],
+          [
+            -77.399202,
+            38.952762
+          ],
+          [
+            -77.399212,
+            38.952757
+          ],
+          [
+            -77.399221,
+            38.952752
+          ],
+          [
+            -77.399228,
+            38.952745
+          ],
+          [
+            -77.399233,
+            38.952737
+          ],
+          [
+            -77.399237,
+            38.952729
+          ],
+          [
+            -77.399238,
+            38.95272
+          ],
+          [
+            -77.399238,
+            38.95218
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "FFXnow: Plan to replace obsolete Woodland Park offices with housing approved",
+      "url": "https://www.ffxnow.com/2026/11/05/plan-to-replace-obsolete-woodland-park-offices-with-housing-approved/",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "Fairfax County zoning record RZ-2025-MD-00017",
+      "url": "https://plus.fairfaxcounty.gov/CitizenAccess/urlrouting.ashx?type=1000&Module=Zoning&capID1=REC25&capID2=00000&capID3=01EL6&agencyCode=FFX&FromACA=Y",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "The Pinkard Group"
+  },
+  "notes": "The county approved two options for this 34-acre office park: 429 townhouse-style homes, or 354 townhouses and stacked homes plus a 230-unit apartment building (584 in all). Only the apartment building from the second option is drawn, and it may never be built. No construction dates are set.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "caseNumbers (matched by site and applicant)",
+      "status (the developer has not chosen an option)",
+      "masses (placeholder shape and position)",
+      "stories",
+      "heightFt"
+    ]
+  },
+  "groundElevationM": 87.8
+}

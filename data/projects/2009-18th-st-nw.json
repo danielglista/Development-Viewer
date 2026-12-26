@@ -1,0 +1,154 @@
+{
+  "id": "2009-18th-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "2009 18th Street NW",
+  "caseNumbers": [],
+  "address": "2009 18th St NW",
+  "neighborhood": "Adams Morgan",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-09",
+      "note": "Concept before the Historic Preservation Review Board; outcome not confirmed"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 31
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.041146,
+              38.917459
+            ],
+            [
+              -77.041146,
+              38.917704
+            ],
+            [
+              -77.041477,
+              38.917704
+            ],
+            [
+              -77.041477,
+              38.917459
+            ],
+            [
+              -77.041146,
+              38.917459
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.76,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.041127,
+            38.917435
+          ],
+          [
+            -77.041119,
+            38.917438
+          ],
+          [
+            -77.041115,
+            38.917444
+          ],
+          [
+            -77.041115,
+            38.917719
+          ],
+          [
+            -77.041119,
+            38.917725
+          ],
+          [
+            -77.041127,
+            38.917728
+          ],
+          [
+            -77.041496,
+            38.917727
+          ],
+          [
+            -77.041505,
+            38.917723
+          ],
+          [
+            -77.041507,
+            38.917444
+          ],
+          [
+            -77.041504,
+            38.917437
+          ],
+          [
+            -77.041496,
+            38.917435
+          ],
+          [
+            -77.041127,
+            38.917435
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 31-unit development looks for final approval",
+      "url": "https://dc.urbanturf.com/articles/blog/31-unit_development_pitched_for_18th_street_in_adams_morgan_looks_for_final/23890",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 2009 18th Street NW pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/1276/2009_18th_Street_NW",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC record lots",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Premier Homes Group",
+    "architect": "Teass/Warren Architects"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. The one-story restaurant building would be razed. Height is an estimate and the footprint is the lot shrunk.",
+  "groundElevationM": 3.7
+}

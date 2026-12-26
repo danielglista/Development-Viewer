@@ -1,0 +1,576 @@
+{
+  "id": "parcel-z-6809-16th-st-nw",
+  "jurisdiction": "dc",
+  "batch": 35,
+  "draft": true,
+  "name": "Walter Reed Parcel Z Townhomes",
+  "sourceIds": [
+    "B2508973",
+    "B2508969",
+    "SL 26-036"
+  ],
+  "caseNumbers": [
+    "HPA 24-243",
+    "SL 26-036"
+  ],
+  "address": "6809 16th St NW",
+  "neighborhood": "Walter Reed",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-04-18",
+      "note": "Commission of Fine Arts approved the concept design"
+    },
+    {
+      "status": "approved",
+      "date": "2025-12-12",
+      "note": "First townhome building permits issued. Start of work not confirmed (checked 2026-12-23)"
+    }
+  ],
+  "dates": {
+    "approved": "2024-04-18"
+  },
+  "program": {
+    "residentialUnits": 37
+  },
+  "heightFt": 45,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "16th Street row, north",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.03606,
+              38.972725
+            ],
+            [
+              -77.035962,
+              38.972725
+            ],
+            [
+              -77.035962,
+              38.972999
+            ],
+            [
+              -77.03606,
+              38.972999
+            ],
+            [
+              -77.03606,
+              38.972725
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "16th Street row, north, rear",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035962,
+              38.972725
+            ],
+            [
+              -77.035906,
+              38.972725
+            ],
+            [
+              -77.035906,
+              38.972999
+            ],
+            [
+              -77.035962,
+              38.972999
+            ],
+            [
+              -77.035962,
+              38.972725
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "16th Street row, south",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.03606,
+              38.972423
+            ],
+            [
+              -77.035962,
+              38.972423
+            ],
+            [
+              -77.035962,
+              38.972697
+            ],
+            [
+              -77.03606,
+              38.972697
+            ],
+            [
+              -77.03606,
+              38.972423
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.7,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "16th Street row, south, rear",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035962,
+              38.972423
+            ],
+            [
+              -77.035906,
+              38.972423
+            ],
+            [
+              -77.035906,
+              38.972697
+            ],
+            [
+              -77.035962,
+              38.972697
+            ],
+            [
+              -77.035962,
+              38.972423
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Main Drive row",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035785,
+              38.973008
+            ],
+            [
+              -77.035291,
+              38.973008
+            ],
+            [
+              -77.035291,
+              38.973078
+            ],
+            [
+              -77.035785,
+              38.973078
+            ],
+            [
+              -77.035785,
+              38.973008
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Main Drive row, rear",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035785,
+              38.972968
+            ],
+            [
+              -77.035291,
+              38.972968
+            ],
+            [
+              -77.035291,
+              38.973008
+            ],
+            [
+              -77.035785,
+              38.973008
+            ],
+            [
+              -77.035785,
+              38.972968
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "North mews row",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035714,
+              38.972827
+            ],
+            [
+              -77.035292,
+              38.972827
+            ],
+            [
+              -77.035292,
+              38.972897
+            ],
+            [
+              -77.035714,
+              38.972897
+            ],
+            [
+              -77.035714,
+              38.972827
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "North mews row, terrace side",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035714,
+              38.972787
+            ],
+            [
+              -77.035292,
+              38.972787
+            ],
+            [
+              -77.035292,
+              38.972827
+            ],
+            [
+              -77.035714,
+              38.972827
+            ],
+            [
+              -77.035714,
+              38.972787
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "South mews row, terrace side",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035785,
+              38.972677
+            ],
+            [
+              -77.035291,
+              38.972677
+            ],
+            [
+              -77.035291,
+              38.972717
+            ],
+            [
+              -77.035785,
+              38.972717
+            ],
+            [
+              -77.035785,
+              38.972677
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "South mews row",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035785,
+              38.972608
+            ],
+            [
+              -77.035291,
+              38.972608
+            ],
+            [
+              -77.035291,
+              38.972678
+            ],
+            [
+              -77.035785,
+              38.972678
+            ],
+            [
+              -77.035785,
+              38.972608
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.2,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Aspen Street row, rear",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035785,
+              38.972497
+            ],
+            [
+              -77.035291,
+              38.972497
+            ],
+            [
+              -77.035291,
+              38.972537
+            ],
+            [
+              -77.035785,
+              38.972537
+            ],
+            [
+              -77.035785,
+              38.972497
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 9.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Aspen Street row",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.035785,
+              38.972427
+            ],
+            [
+              -77.035291,
+              38.972427
+            ],
+            [
+              -77.035291,
+              38.972497
+            ],
+            [
+              -77.035785,
+              38.972497
+            ],
+            [
+              -77.035785,
+              38.972427
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.2,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.036058,
+            38.972409
+          ],
+          [
+            -77.035292,
+            38.972409
+          ],
+          [
+            -77.035283,
+            38.972413
+          ],
+          [
+            -77.035281,
+            38.973285
+          ],
+          [
+            -77.035285,
+            38.973291
+          ],
+          [
+            -77.035291,
+            38.973293
+          ],
+          [
+            -77.0353,
+            38.973292
+          ],
+          [
+            -77.035341,
+            38.973254
+          ],
+          [
+            -77.035388,
+            38.973221
+          ],
+          [
+            -77.035437,
+            38.973192
+          ],
+          [
+            -77.035489,
+            38.973168
+          ],
+          [
+            -77.035543,
+            38.973148
+          ],
+          [
+            -77.035918,
+            38.973053
+          ],
+          [
+            -77.03597,
+            38.973043
+          ],
+          [
+            -77.036062,
+            38.97304
+          ],
+          [
+            -77.036072,
+            38.973036
+          ],
+          [
+            -77.036076,
+            38.972418
+          ],
+          [
+            -77.036071,
+            38.97241
+          ],
+          [
+            -77.036058,
+            38.972409
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "Commission of Fine Arts SL 26-036: permit for 37 townhouses on Parcel Z (2026-01-22)",
+      "url": "https://www.cfa.gov/records-research/project-search/sl-26-036",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "kind": "other",
+      "title": "Commission of Fine Arts SL 24-106: concept approval (2024-04-18)",
+      "url": "https://www.cfa.gov/records-research/project-search/sl-24-106",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "kind": "other",
+      "title": "Parcel Z concept design presentation to the Commission of Fine Arts, with site plan (2024-04)",
+      "url": "https://www.cfa.gov/system/files/meeting-materials/TPWR%20Parcel%20Z_CFA%20Presentation_20240215.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "kind": "gis",
+      "title": "DC building permit B2508973: new 4-story townhome, 6815 16th St NW",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2508973%27&outFields=*&f=html",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "credits": {
+    "developer": "Hines and Urban Atlantic",
+    "architect": "Sutton Yantis Associates Architects"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-23",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. 37 townhomes, three affordable. Footprints follow the site plan in the April 2024 concept presentation; the permit design may differ. Heights are estimated from its drawings, which give no building heights. The Commission of Fine Arts lists 17 three-story and 20 four-story homes; which homes are which is not confirmed, and here the two mews rows are shown stepped. The site slopes, and the model uses one ground level.",
+  "groundElevationM": 53
+}

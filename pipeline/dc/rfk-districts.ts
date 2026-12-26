@@ -76,7 +76,7 @@ const districts = [
   { id: 'rfk-plaza-district', name: 'RFK Campus: Plaza District', address: 'East Capitol St at 19th to 22nd St NE', blocks: plaza, program: { residentialUnits: 2200, hotelRooms: 700, retailSqFt: 150000 } },
   { id: 'rfk-riverfront-district', name: 'RFK Campus: Riverfront District', address: 'Independence Ave SE at the Anacostia River', blocks: riverfront, program: { residentialUnits: 3100, hotelRooms: 500, retailSqFt: 92000 } },
   { id: 'rfk-kingman-commons', name: 'RFK Campus: Kingman Commons', address: 'Oklahoma Ave NE, C St to Benning Rd', blocks: kingman, program: { residentialUnits: 1200, retailSqFt: 20000 } },
-  { id: 'rfk-stadium-district', name: 'RFK Campus: Stadium District blocks', address: '22nd St SE at Independence Ave', blocks: stadiumBlocks, program: { retailSqFt: 25000 } },
+  { id: 'rfk-stadium-district', name: 'RFK Campus: Stadium District', address: '22nd St SE at Independence Ave', blocks: stadiumBlocks, program: { retailSqFt: 25000 } },
 ];
 
 for (const { id, name, address, blocks, program } of districts) {

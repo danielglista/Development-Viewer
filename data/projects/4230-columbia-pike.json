@@ -1,0 +1,145 @@
+{
+  "id": "4230-columbia-pike",
+  "jurisdiction": "arlington",
+  "batch": 26,
+  "draft": true,
+  "name": "4230 Columbia Pike",
+  "caseNumbers": [
+    "FBCN24-00003"
+  ],
+  "address": "4230 Columbia Pike",
+  "neighborhood": "Barcroft",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-02",
+      "note": "County Board use permit (hearing set for February 22, 2025)"
+    }
+  ],
+  "dates": {
+    "approved": "2025-02"
+  },
+  "program": {
+    "residentialUnits": 110,
+    "parkingSpaces": 89
+  },
+  "heightFt": 75,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.103047,
+              38.858148
+            ],
+            [
+              -77.10243,
+              38.85832
+            ],
+            [
+              -77.102167,
+              38.85781
+            ],
+            [
+              -77.102776,
+              38.857618
+            ],
+            [
+              -77.102856,
+              38.857773
+            ],
+            [
+              -77.102618,
+              38.857847
+            ],
+            [
+              -77.102733,
+              38.858066
+            ],
+            [
+              -77.102971,
+              38.857999
+            ],
+            [
+              -77.103047,
+              38.858148
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 22.9,
+      "use": "residential"
+    }
+  ],
+  "credits": {
+    "developer": "Jair Lynch Real Estate Partners",
+    "architect": "KGD Architecture"
+  },
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.103075,
+            38.858156
+          ],
+          [
+            -77.102416,
+            38.858337
+          ],
+          [
+            -77.102138,
+            38.857799
+          ],
+          [
+            -77.102787,
+            38.857596
+          ],
+          [
+            -77.103075,
+            38.858156
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 20.2,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County page, 4230 Columbia Pike",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Form-Based-Code/4230-Columbia-Pike",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "County Board report, FBCN24-00003",
+      "url": "https://meetings.arlingtonva.us/CountyBoard/Documents/DownloadFileBytes/_1%20-%20Board%20Report%20(Final)%20-%2028460967%20CMO%20-%20BOARD%20REPORT.pdf?documentType=1&meetingId=2591&itemId=55014&publishId=61558&isSection=False&isAttachment=True",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County property polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "extraction": {
+    "model": "drafted by Claude from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "All 110 units committed affordable, replacing a 14-unit two-story garden building; 3-level garage below. About 75 ft and 6 stories per the Board report. The 0.82-acre site is part of a larger parcel; its outline and the U shape are placed by eye from the report figures."
+}

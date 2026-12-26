@@ -1,6 +1,6 @@
 # Fairfax County
 
-**Status:** seven batches drafted (50 projects, batches 10, 12, 13, 16, 19, 20 and 22), awaiting owner review · **Last updated:** 2026-12-22
+**Status:** eight batches drafted (54 projects, batches 10, 12, 13, 16, 19, 20, 22 and 24), awaiting owner review · **Last updated:** 2026-12-22
 **Related:** [ADDING_A_PROJECT.md](ADDING_A_PROJECT.md), [ALEXANDRIA.md](ALEXANDRIA.md#1-rules) (the rules carry over)
 
 ## Sources
@@ -17,9 +17,9 @@ All are under `services1.arcgis.com/ioennV6PpG5Xodq0`. The first pull is in `dat
 
 `node pipeline/fairfax-county/draft.ts` turns `data/fairfax-county-spec.json` into project files. Batch 2 is in
 `data/fairfax-county-batch2-spec.json`; pass it as the argument,
-as are batches 3 to 7 (`data/fairfax-county-batch3-spec.json`, `...-batch4-spec.json`,
+as are batches 3 to 8 (`data/fairfax-county-batch3-spec.json`, `...-batch4-spec.json`,
 `...-batch5-spec.json`, `...-batch6-spec.json`,
-`...-batch7-spec.json`).
+`...-batch7-spec.json`, `...-batch8-spec.json`).
 
 ## Batch 1
 
@@ -79,6 +79,16 @@ To recheck: whether Woodleigh's last buildings have started; no recent news on t
 City House's position and story count; no start found for the Ritz-Carlton or Park Crest; Westpark Plaza's pending
 redesign (up to 1,681 units); Reston Midline is stalled.
 
+## Batch 8
+
+Piazza at Tysons (three towers, conceptual plan approved), Tysons West Building C (265 units), Aura at Arrowbrook Centre
+(435 units) and Parkline at Woodland Park (230-unit apartment building). All are approved, none has a current county
+outline, so every shape is a placeholder.
+
+To recheck: which Piazza tower is 30 stories and where each sits; no start found for Tysons West C; whether Aura is one
+435-unit building or the 290-unit building and 140-unit tower of the 2022 application; whether Parkline's developer
+picks the townhouse-only option, which has no qualifying building.
+
 ## Other sites found
 
 Not yet drafted: Reston Station Block D condos (Elm Street, 82 units, site plan under review in December 2026).
@@ -98,7 +108,6 @@ Missing from the county screening, found while researching:
 
 | Name | Size | Note |
 |---|---|---|
-| Parkline at Woodland Park | up to 584 homes, one 4-story building of 230 units in one option | Approved 2026-10-27. The other option is townhouses only |
 | Fairfax Crossing, Fair Oaks Business Park | 420 apartments and 286 townhouses | Plan amendment approved late 2025; no rezoning approval found |
 | Prosperity Business Campus, Merrifield | about 1,700 to 1,900 homes | Plans approved September 2026. Building sizes not found; the first phase is townhouses |
 | Dulles Greene, near Innovation Center Metro | 437 affordable units, 4 to 7 stories | Plan amendment approved 2026-12-08; rezoning expected early 2027 |
@@ -131,6 +140,11 @@ Springfield Town Center Building 4 (the Hanover building, finished) and Sunrise 
 towers are The Exchange at Spring Hill Station, in batch 1.
 
 ## Remaining: need a status check
+
+A quick screen on 2026-12-22 (footprints, some aerial photos and a few searches) found most older entries already built
+or out of scope. Trinity Centre in Centreville (737 to 1,098 homes, filed September 2026) belongs on the watch list.
+Still unchecked: Reston Heights, One Reston, the Chantilly mixed-use cases (Buchanan Partners, EB Albemarle), TPC
+Freedom, and the Pulte and Regency mixed-use filings.
 
 | Name | Units | Stories | Screening note |
 |---|---|---|---|
@@ -183,7 +197,6 @@ towers are The Exchange at Spring Hill Station, in batch 1.
 | 8221 Old Courthouse Road, L.C. |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | APA Properties No. 6, L.P. |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | Amir J. Filipour, Trustee and Sharon V. Filipour, Trustee |  |  | Rezoning approved since 2019; check for a matching site plan above |
-| Arrowbrook Centre, LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | BORO BASE A3 |  | 16 | Status is from before 2022; may already be built or lapsed |
 | BORO BASE B3 |  | 9 | Status is from before 2022; may already be built or lapsed |
 | BORO C3 |  | 20 | Status is from before 2022; may already be built or lapsed |
@@ -294,12 +307,9 @@ towers are The Exchange at Spring Hill Station, in batch 1.
 | TPC Freedom I LC and TPC Freedom II LC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | TPC Hornbaker LC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | TYSONS CENTRAL BUILDING A |  | 21 | Status is from before 2022; may already be built or lapsed |
-| TYSONS MK, LLC AND TYSONS MK II, LLC |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | TYSONS TECHNOLOGY CENTER |  | 5 | Status is from before 2022; may already be built or lapsed |
-| TYSONS WEST RESIDENTIAL BLDG C |  | 6 | Status is from before 2022; may already be built or lapsed |
 | The Boro II Developer, L.P. |  |  | Rezoning under review; may be townhouses only |
 | Toll Mid-Atlantic LP Company, Inc. |  |  | Rezoning under review; may be townhouses only |
-| Tysons West Phase 2, L.L.C. |  |  | Rezoning approved since 2019; check for a matching site plan above |
 | WEST MAC PHASE V |  | 7 | No status given |
 
 ## Watch list: proposed, no site plan yet (23)

@@ -1,0 +1,474 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 32,
+  "draft": true,
+  "id": "new-carrollton-multifamily-iv",
+  "name": "New Carrollton Station",
+  "caseNumbers": [
+    "DSP-22030"
+  ],
+  "address": "Pennsy Drive and Cobb Road, beside US 50",
+  "neighborhood": "New Carrollton",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2024-10-03",
+      "note": "Planning Board adopted its approval after the September 26 meeting"
+    },
+    {
+      "status": "under_construction",
+      "date": "2025-12-02",
+      "note": "WMATA announced the groundbreaking"
+    }
+  ],
+  "dates": {
+    "filed": "2024-07-24",
+    "approved": "2024-10-03"
+  },
+  "program": {
+    "residentialUnits": 364
+  },
+  "heightFt": 55,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.86894,
+              38.94565
+            ],
+            [
+              -76.868684,
+              38.945673
+            ],
+            [
+              -76.868451,
+              38.945694
+            ],
+            [
+              -76.868427,
+              38.945799
+            ],
+            [
+              -76.868229,
+              38.945879
+            ],
+            [
+              -76.868124,
+              38.945721
+            ],
+            [
+              -76.868055,
+              38.945726
+            ],
+            [
+              -76.868043,
+              38.945667
+            ],
+            [
+              -76.867962,
+              38.94563
+            ],
+            [
+              -76.867966,
+              38.94557
+            ],
+            [
+              -76.868941,
+              38.945501
+            ],
+            [
+              -76.86894,
+              38.94565
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.8,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.869698,
+              38.945415
+            ],
+            [
+              -76.869185,
+              38.945886
+            ],
+            [
+              -76.869005,
+              38.945753
+            ],
+            [
+              -76.869034,
+              38.945728
+            ],
+            [
+              -76.869396,
+              38.945369
+            ],
+            [
+              -76.869536,
+              38.945322
+            ],
+            [
+              -76.869698,
+              38.945415
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.4,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 3",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.869108,
+              38.945953
+            ],
+            [
+              -76.868221,
+              38.946305
+            ],
+            [
+              -76.868123,
+              38.946278
+            ],
+            [
+              -76.86803,
+              38.946183
+            ],
+            [
+              -76.868928,
+              38.945804
+            ],
+            [
+              -76.869108,
+              38.945953
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.8,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 4",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.868142,
+              38.946078
+            ],
+            [
+              -76.867914,
+              38.946216
+            ],
+            [
+              -76.867321,
+              38.945566
+            ],
+            [
+              -76.867566,
+              38.945448
+            ],
+            [
+              -76.868142,
+              38.946078
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.8,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Parking structure",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.869757,
+              38.945275
+            ],
+            [
+              -76.867151,
+              38.945491
+            ],
+            [
+              -76.8671,
+              38.945326
+            ],
+            [
+              -76.869739,
+              38.945112
+            ],
+            [
+              -76.869757,
+              38.945275
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 4,
+      "use": "parking",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.869735,
+            38.945085
+          ],
+          [
+            -76.867096,
+            38.945299
+          ],
+          [
+            -76.86709,
+            38.9453
+          ],
+          [
+            -76.867084,
+            38.945302
+          ],
+          [
+            -76.867078,
+            38.945305
+          ],
+          [
+            -76.867074,
+            38.945308
+          ],
+          [
+            -76.86707,
+            38.945313
+          ],
+          [
+            -76.867067,
+            38.945317
+          ],
+          [
+            -76.867066,
+            38.945322
+          ],
+          [
+            -76.867065,
+            38.945327
+          ],
+          [
+            -76.867066,
+            38.945332
+          ],
+          [
+            -76.867117,
+            38.945497
+          ],
+          [
+            -76.86712,
+            38.945503
+          ],
+          [
+            -76.867124,
+            38.945508
+          ],
+          [
+            -76.867887,
+            38.946233
+          ],
+          [
+            -76.867891,
+            38.946236
+          ],
+          [
+            -76.867896,
+            38.946239
+          ],
+          [
+            -76.867902,
+            38.946241
+          ],
+          [
+            -76.868111,
+            38.946303
+          ],
+          [
+            -76.868111,
+            38.946303
+          ],
+          [
+            -76.868209,
+            38.94633
+          ],
+          [
+            -76.868216,
+            38.946332
+          ],
+          [
+            -76.868223,
+            38.946332
+          ],
+          [
+            -76.86823,
+            38.946331
+          ],
+          [
+            -76.868237,
+            38.946329
+          ],
+          [
+            -76.869124,
+            38.945977
+          ],
+          [
+            -76.869129,
+            38.945974
+          ],
+          [
+            -76.869134,
+            38.945971
+          ],
+          [
+            -76.869211,
+            38.945904
+          ],
+          [
+            -76.869211,
+            38.945903
+          ],
+          [
+            -76.869724,
+            38.945432
+          ],
+          [
+            -76.869728,
+            38.945428
+          ],
+          [
+            -76.869731,
+            38.945423
+          ],
+          [
+            -76.86979,
+            38.945283
+          ],
+          [
+            -76.869791,
+            38.945278
+          ],
+          [
+            -76.869792,
+            38.945273
+          ],
+          [
+            -76.869774,
+            38.94511
+          ],
+          [
+            -76.869772,
+            38.945104
+          ],
+          [
+            -76.86977,
+            38.945099
+          ],
+          [
+            -76.869766,
+            38.945095
+          ],
+          [
+            -76.869761,
+            38.945091
+          ],
+          [
+            -76.869755,
+            38.945088
+          ],
+          [
+            -76.869749,
+            38.945086
+          ],
+          [
+            -76.869742,
+            38.945085
+          ],
+          [
+            -76.869735,
+            38.945085
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-22030 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/6c1b547d-eceb-4fbe-8be8-4cb36e63e1ac.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-22030 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/8f138385-a014-408e-9336-280062ff0f95.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "WMATA: groundbreaking at New Carrollton",
+      "url": "https://www.wmata.com/news/metro-and-urban-atlantic-celebrate-groundbreaking-of-next-phase-of-transit-oriented-development-at-new-carrollton.html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Urban Atlantic"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses"
+    ]
+  },
+  "notes": "Four phases. WMATA said construction was under way in December 2025, starting with 112 senior homes.",
+  "groundElevationM": -8.3
+}

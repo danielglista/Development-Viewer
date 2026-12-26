@@ -1,0 +1,185 @@
+{
+  "id": "the-albert-1133-19th",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "The Albert (1133 19th Street NW)",
+  "caseNumbers": [
+    "B2507353"
+  ],
+  "address": "1133 19th St NW",
+  "neighborhood": "Golden Triangle",
+  "kind": "conversion",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-06-15",
+      "note": "Building permit B2507353 issued for conversion to 209 apartments"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-09",
+      "note": "Construction start announced by Tower Companies; demolition permit D2500382 and concrete-pour after-hours permits through December 2026"
+    }
+  ],
+  "dates": {
+    "approved": "2026-06-15",
+    "constructionStart": "2026-09"
+  },
+  "program": {
+    "residentialUnits": 209,
+    "retailSqFt": 4600
+  },
+  "heightFt": 130,
+  "stories": 12,
+  "masses": [
+    {
+      "name": "Existing 12-story office building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.042606,
+              38.904925
+            ],
+            [
+              -77.043267,
+              38.904925
+            ],
+            [
+              -77.043267,
+              38.90466
+            ],
+            [
+              -77.042606,
+              38.90466
+            ],
+            [
+              -77.042606,
+              38.904925
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.042675,
+              38.904871
+            ],
+            [
+              -77.043198,
+              38.904871
+            ],
+            [
+              -77.043198,
+              38.904714
+            ],
+            [
+              -77.042675,
+              38.904714
+            ],
+            [
+              -77.042675,
+              38.904871
+            ]
+          ]
+        ]
+      },
+      "baseM": 39.62,
+      "topM": 45.7,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.042594,
+            38.904925
+          ],
+          [
+            -77.042598,
+            38.904932
+          ],
+          [
+            -77.042606,
+            38.904934
+          ],
+          [
+            -77.043271,
+            38.904934
+          ],
+          [
+            -77.043279,
+            38.904925
+          ],
+          [
+            -77.043278,
+            38.904656
+          ],
+          [
+            -77.043267,
+            38.904651
+          ],
+          [
+            -77.042602,
+            38.904652
+          ],
+          [
+            -77.042595,
+            38.90466
+          ],
+          [
+            -77.042594,
+            38.904925
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "gis",
+      "title": "DC building permit B2507353: 209 units, 12 above-grade levels (permit feed record)",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2507353%27&outFields=PERMIT_ID,PERMIT_SUBTYPE_NAME,APPLICATION_STATUS_NAME,ISSUE_DATE,FULL_ADDRESS,DESC_OF_WORK&returnGeometry=false&f=html",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: Former Verizon HQ in Dupont breaks ground on its path to 209 apartments",
+      "url": "https://dc.urbanturf.com/articles/blog/209-unit_office-to-residential_conversion_near_dupont_circle/24994",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "The Tower Companies",
+    "architect": "WDG Architecture"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "stories",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Outline is the city footprint of the existing building. The 130 ft roof is an estimate (lidar reads 156 ft including rooftop structures). UrbanTurf says a 13th floor is added; the permit describes 12 levels plus roof and penthouse, used here.",
+  "groundElevationM": -15.9
+}

@@ -1,0 +1,1480 @@
+[
+ {
+  "jurisdiction": "montgomery",
+  "batch": 25,
+  "draft": true,
+  "id": "reserve-at-strathmore-square",
+  "name": "The Reserve at Strathmore Square",
+  "caseNumbers": [
+   "820230070",
+   "82023007A"
+  ],
+  "address": "10514 Strathmore Hall Street",
+  "neighborhood": "Grosvenor",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+   {
+    "status": "approved",
+    "date": "2023-06-30",
+    "note": "Planning Board approved the original 28-story site plan (MCPB 23-067)"
+   },
+   {
+    "status": "approved",
+    "date": "2024-09-26",
+    "note": "Hearing on the amendment cutting the tower to 20 stories (filed 2024-07-25)"
+   },
+   {
+    "status": "under_construction",
+    "date": "2025-11-10",
+    "note": "Metro reports construction began"
+   }
+  ],
+  "dates": {
+   "approved": "2023-06-30",
+   "constructionStart": "2025-11-10"
+  },
+  "program": {
+   "residentialUnits": 129,
+   "retailSqFt": 4000,
+   "parkingSpaces": 79
+  },
+  "heightFt": 271,
+  "stories": 20,
+  "masses": [
+   {
+    "name": "Building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.10215,
+       39.029557
+      ],
+      [
+       -77.102148,
+       39.029545
+      ],
+      [
+       -77.10217,
+       39.029232
+      ],
+      [
+       -77.102172,
+       39.029196
+      ],
+      [
+       -77.10218,
+       39.029181
+      ],
+      [
+       -77.102393,
+       39.029115
+      ],
+      [
+       -77.102409,
+       39.029114
+      ],
+      [
+       -77.102529,
+       39.029077
+      ],
+      [
+       -77.102566,
+       39.029068
+      ],
+      [
+       -77.102645,
+       39.029078
+      ],
+      [
+       -77.102825,
+       39.029119
+      ],
+      [
+       -77.102872,
+       39.029123
+      ],
+      [
+       -77.102924,
+       39.02912
+      ],
+      [
+       -77.102972,
+       39.029214
+      ],
+      [
+       -77.102973,
+       39.029232
+      ],
+      [
+       -77.102936,
+       39.029249
+      ],
+      [
+       -77.102965,
+       39.029305
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 76.2,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "Rooftop mechanical",
+    "footprint": {
+     "$trace": [
+      [
+       -77.102726,
+       39.029334
+      ],
+      [
+       -77.102608,
+       39.029071
+      ],
+      [
+       -77.102645,
+       39.029078
+      ],
+      [
+       -77.102825,
+       39.029119
+      ],
+      [
+       -77.102899,
+       39.029128
+      ],
+      [
+       -77.102953,
+       39.029232
+      ],
+      [
+       -77.102931,
+       39.029271
+      ]
+     ]
+    },
+    "baseM": 76.2,
+    "topM": 82.6,
+    "use": "residential",
+    "roof": "mechanical_penthouse"
+   }
+  ],
+  "demolition": {
+   "buffer": 2,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Reserve at Strathmore Square site plan amendment staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/09/Reserve-at-Strathmore-Square-82023007A-FINAL2.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Bethesda Magazine: construction underway on 20-story senior living community",
+    "url": "https://bethesdamagazine.com/2025/12/12/construction-senior-living-north-bethesda-strathmore-square/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "WMATA Grosvenor-Strathmore joint development",
+    "url": "https://www.wmata.com/initiatives/plans/Grosvenor-Strathmore-Joint-Development.cfm",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Experience Senior Living, Fivesquares",
+   "architect": "Handel Architects"
+  },
+  "notes": "A senior living tower beside the WMATA garage at Grosvenor-Strathmore Metro. The 129 units are independent living; the report also lists 97 assisted living and memory care beds in its summary and 110 in its conditions, and news reports give totals of 207 or 220 units. The main roof height is an estimate.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "program.residentialUnits",
+    "masses.topM",
+    "masses.footprint"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 25,
+  "draft": true,
+  "id": "elp-rock-spring-phase-2",
+  "name": "The Grandview at Rock Spring, Phase 2",
+  "caseNumbers": [
+   "820240130",
+   "120210040"
+  ],
+  "address": "10400 Fernwood Road",
+  "neighborhood": "Rock Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2024-07-19",
+    "note": "Site plan accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2024-10-24",
+    "note": "Planning Board approved the site plan (MCPB 24-102)"
+   }
+  ],
+  "dates": {
+   "filed": "2024-07-19",
+   "approved": "2024-10-24"
+  },
+  "program": {
+   "residentialUnits": 700,
+   "retailSqFt": 3400,
+   "parkingSpaces": 695
+  },
+  "heightFt": 115,
+  "stories": 9,
+  "structures": [
+   {
+    "name": "RB 2.1",
+    "heightFt": 90
+   },
+   {
+    "name": "RB 2.2",
+    "heightFt": 115
+   },
+   {
+    "name": "RB 2.3",
+    "heightFt": 115
+   },
+   {
+    "name": "RB 2.4",
+    "heightFt": 80
+   }
+  ],
+  "masses": [
+   {
+    "name": "RB 2.1",
+    "footprint": {
+     "$trace": [
+      [
+       -77.138787,
+       39.025058
+      ],
+      [
+       -77.138679,
+       39.025047
+      ],
+      [
+       -77.138683,
+       39.025022
+      ],
+      [
+       -77.138515,
+       39.025006
+      ],
+      [
+       -77.138513,
+       39.024993
+      ],
+      [
+       -77.138336,
+       39.024976
+      ],
+      [
+       -77.138338,
+       39.02496
+      ],
+      [
+       -77.138133,
+       39.024933
+      ],
+      [
+       -77.138137,
+       39.024864
+      ],
+      [
+       -77.138073,
+       39.024855
+      ],
+      [
+       -77.138103,
+       39.024782
+      ],
+      [
+       -77.138369,
+       39.024807
+      ],
+      [
+       -77.138367,
+       39.024824
+      ],
+      [
+       -77.13867,
+       39.024863
+      ],
+      [
+       -77.138698,
+       39.024749
+      ],
+      [
+       -77.138551,
+       39.024566
+      ],
+      [
+       -77.138363,
+       39.024383
+      ],
+      [
+       -77.13828,
+       39.024281
+      ],
+      [
+       -77.138439,
+       39.024199
+      ],
+      [
+       -77.138565,
+       39.024317
+      ],
+      [
+       -77.138607,
+       39.024424
+      ],
+      [
+       -77.138665,
+       39.024409
+      ],
+      [
+       -77.138814,
+       39.024616
+      ],
+      [
+       -77.138901,
+       39.024719
+      ],
+      [
+       -77.138857,
+       39.024886
+      ],
+      [
+       -77.138835,
+       39.024971
+      ],
+      [
+       -77.138809,
+       39.024977
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 27.43,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "RB 2.2",
+    "footprint": {
+     "$trace": [
+      [
+       -77.138045,
+       39.024872
+      ],
+      [
+       -77.137929,
+       39.024972
+      ],
+      [
+       -77.13784,
+       39.024914
+      ],
+      [
+       -77.137836,
+       39.024906
+      ],
+      [
+       -77.137686,
+       39.024885
+      ],
+      [
+       -77.13769,
+       39.024862
+      ],
+      [
+       -77.137424,
+       39.024831
+      ],
+      [
+       -77.137422,
+       39.024844
+      ],
+      [
+       -77.137184,
+       39.024803
+      ],
+      [
+       -77.137149,
+       39.024792
+      ],
+      [
+       -77.137145,
+       39.024823
+      ],
+      [
+       -77.136943,
+       39.024786
+      ],
+      [
+       -77.136969,
+       39.024661
+      ],
+      [
+       -77.137004,
+       39.024664
+      ],
+      [
+       -77.137037,
+       39.02454
+      ],
+      [
+       -77.13705,
+       39.024518
+      ],
+      [
+       -77.13708,
+       39.024345
+      ],
+      [
+       -77.137101,
+       39.024339
+      ],
+      [
+       -77.137144,
+       39.024212
+      ],
+      [
+       -77.137323,
+       39.024243
+      ],
+      [
+       -77.137284,
+       39.024379
+      ],
+      [
+       -77.1373,
+       39.024384
+      ],
+      [
+       -77.137292,
+       39.024443
+      ],
+      [
+       -77.13727,
+       39.024441
+      ],
+      [
+       -77.137229,
+       39.024588
+      ],
+      [
+       -77.137243,
+       39.024597
+      ],
+      [
+       -77.137246,
+       39.024649
+      ],
+      [
+       -77.137295,
+       39.024661
+      ],
+      [
+       -77.137313,
+       39.024643
+      ],
+      [
+       -77.137373,
+       39.024652
+      ],
+      [
+       -77.137376,
+       39.024668
+      ],
+      [
+       -77.137445,
+       39.024682
+      ],
+      [
+       -77.137448,
+       39.024659
+      ],
+      [
+       -77.137484,
+       39.024658
+      ],
+      [
+       -77.1375,
+       39.024619
+      ],
+      [
+       -77.137794,
+       39.02466
+      ],
+      [
+       -77.137831,
+       39.024473
+      ],
+      [
+       -77.137871,
+       39.024437
+      ],
+      [
+       -77.137904,
+       39.024455
+      ],
+      [
+       -77.138065,
+       39.024469
+      ],
+      [
+       -77.138059,
+       39.024512
+      ],
+      [
+       -77.138089,
+       39.024519
+      ],
+      [
+       -77.138043,
+       39.024777
+      ],
+      [
+       -77.138118,
+       39.024783
+      ],
+      [
+       -77.138097,
+       39.024825
+      ],
+      [
+       -77.138142,
+       39.024864
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 35.05,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "RB 2.3",
+    "footprint": {
+     "$trace": [
+      [
+       -77.138637,
+       39.025694
+      ],
+      [
+       -77.138442,
+       39.025671
+      ],
+      [
+       -77.138494,
+       39.02541
+      ],
+      [
+       -77.138276,
+       39.025386
+      ],
+      [
+       -77.13827,
+       39.025367
+      ],
+      [
+       -77.137803,
+       39.025322
+      ],
+      [
+       -77.137749,
+       39.025382
+      ],
+      [
+       -77.137684,
+       39.025407
+      ],
+      [
+       -77.137587,
+       39.025339
+      ],
+      [
+       -77.137644,
+       39.025314
+      ],
+      [
+       -77.137704,
+       39.025212
+      ],
+      [
+       -77.137789,
+       39.025207
+      ],
+      [
+       -77.137831,
+       39.025175
+      ],
+      [
+       -77.138365,
+       39.025235
+      ],
+      [
+       -77.138376,
+       39.025216
+      ],
+      [
+       -77.138742,
+       39.025274
+      ],
+      [
+       -77.138723,
+       39.025406
+      ],
+      [
+       -77.138668,
+       39.02558
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 35.05,
+    "use": "residential",
+    "roof": "flat"
+   },
+   {
+    "name": "RB 2.4",
+    "footprint": {
+     "$trace": [
+      [
+       -77.138544,
+       39.025847
+      ],
+      [
+       -77.138479,
+       39.025949
+      ],
+      [
+       -77.138407,
+       39.02592
+      ],
+      [
+       -77.138375,
+       39.025962
+      ],
+      [
+       -77.13829,
+       39.02592
+      ],
+      [
+       -77.138303,
+       39.025898
+      ],
+      [
+       -77.138098,
+       39.025833
+      ],
+      [
+       -77.137894,
+       39.025764
+      ],
+      [
+       -77.137882,
+       39.025743
+      ],
+      [
+       -77.137769,
+       39.025713
+      ],
+      [
+       -77.137578,
+       39.025618
+      ],
+      [
+       -77.137438,
+       39.025531
+      ],
+      [
+       -77.137455,
+       39.025516
+      ],
+      [
+       -77.137346,
+       39.025459
+      ],
+      [
+       -77.137358,
+       39.025448
+      ],
+      [
+       -77.137163,
+       39.025309
+      ],
+      [
+       -77.137261,
+       39.025194
+      ],
+      [
+       -77.137372,
+       39.025239
+      ],
+      [
+       -77.137432,
+       39.025284
+      ],
+      [
+       -77.137525,
+       39.025344
+      ],
+      [
+       -77.137643,
+       39.025449
+      ],
+      [
+       -77.13767,
+       39.025475
+      ],
+      [
+       -77.137844,
+       39.025541
+      ],
+      [
+       -77.137866,
+       39.025567
+      ],
+      [
+       -77.137892,
+       39.025557
+      ],
+      [
+       -77.138093,
+       39.02565
+      ],
+      [
+       -77.1382,
+       39.025687
+      ],
+      [
+       -77.138212,
+       39.025672
+      ],
+      [
+       -77.138296,
+       39.025731
+      ],
+      [
+       -77.138408,
+       39.025764
+      ],
+      [
+       -77.138441,
+       39.025787
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 24.38,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 6,
+   "hull": true
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "ELP Bethesda at Rock Spring Phases 1B and 2 staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/10/ELP-Bethesda-Phase-2-FINAL.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "ELP Bethesda at Rock Spring Phase 2 resolution",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/12/ELP-Bethesda-at-Rock-Spring-Phase-2-Site-Plan-No.-820240130-MCPB-No.-24-102.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "Bethesda Magazine: green light for second phase",
+    "url": "https://bethesdamagazine.com/2024/10/25/north-bethesda-senior-living-erickson-phase-two/",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Erickson Senior Living"
+  },
+  "notes": "Four senior independent living buildings on the former Marriott headquarters site. The first phase and the low marketing building are not modeled. Story counts are estimates from the approved heights, and it is not confirmed whether Phase 2 work has started.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "stories",
+    "masses.footprint",
+    "status"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 25,
+  "draft": true,
+  "id": "park-potomac-building-ab",
+  "name": "Park Potomac Apartments",
+  "caseNumbers": [
+   "820230030",
+   "12003029B",
+   "12003029C"
+  ],
+  "address": "12405 Park Potomac Avenue",
+  "neighborhood": "Park Potomac",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2022-09-07",
+    "note": "Preliminary plan amendment and site plan accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2023-06-01",
+    "note": "Planning Board approved the site plan (MCPB 23-063)"
+   },
+   {
+    "status": "approved",
+    "date": "2025-12-11",
+    "note": "Hearing on a 12-year extension of the public facilities approval"
+   }
+  ],
+  "dates": {
+   "filed": "2022-09-07",
+   "approved": "2023-06-01"
+  },
+  "program": {
+   "residentialUnits": 307,
+   "parkingSpaces": 357
+  },
+  "heightFt": 75,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Building A/B",
+    "footprint": {
+     "$trace": [
+      [
+       -77.157595,
+       39.057699
+      ],
+      [
+       -77.157371,
+       39.058376
+      ],
+      [
+       -77.157394,
+       39.05838
+      ],
+      [
+       -77.157359,
+       39.05849
+      ],
+      [
+       -77.157337,
+       39.058486
+      ],
+      [
+       -77.157319,
+       39.058535
+      ],
+      [
+       -77.157096,
+       39.058495
+      ],
+      [
+       -77.157146,
+       39.058342
+      ],
+      [
+       -77.157163,
+       39.058345
+      ],
+      [
+       -77.157169,
+       39.058332
+      ],
+      [
+       -77.157146,
+       39.058303
+      ],
+      [
+       -77.157132,
+       39.0583
+      ],
+      [
+       -77.157127,
+       39.058315
+      ],
+      [
+       -77.156898,
+       39.058268
+      ],
+      [
+       -77.156903,
+       39.058253
+      ],
+      [
+       -77.15689,
+       39.05825
+      ],
+      [
+       -77.156848,
+       39.058269
+      ],
+      [
+       -77.156845,
+       39.058279
+      ],
+      [
+       -77.156864,
+       39.058283
+      ],
+      [
+       -77.156774,
+       39.058543
+      ],
+      [
+       -77.156758,
+       39.058545
+      ],
+      [
+       -77.15675,
+       39.058565
+      ],
+      [
+       -77.156763,
+       39.058596
+      ],
+      [
+       -77.156776,
+       39.058595
+      ],
+      [
+       -77.156784,
+       39.058579
+      ],
+      [
+       -77.15707,
+       39.058571
+      ],
+      [
+       -77.157249,
+       39.058573
+      ],
+      [
+       -77.157292,
+       39.058736
+      ],
+      [
+       -77.157163,
+       39.058756
+      ],
+      [
+       -77.15705,
+       39.058794
+      ],
+      [
+       -77.157036,
+       39.058763
+      ],
+      [
+       -77.156913,
+       39.058781
+      ],
+      [
+       -77.156912,
+       39.058763
+      ],
+      [
+       -77.156777,
+       39.058794
+      ],
+      [
+       -77.156776,
+       39.058765
+      ],
+      [
+       -77.156651,
+       39.05879
+      ],
+      [
+       -77.156648,
+       39.058764
+      ],
+      [
+       -77.156526,
+       39.058783
+      ],
+      [
+       -77.156522,
+       39.058768
+      ],
+      [
+       -77.156438,
+       39.058787
+      ],
+      [
+       -77.156433,
+       39.058718
+      ],
+      [
+       -77.156499,
+       39.058629
+      ],
+      [
+       -77.15648,
+       39.058618
+      ],
+      [
+       -77.156567,
+       39.058433
+      ],
+      [
+       -77.156548,
+       39.058422
+      ],
+      [
+       -77.156635,
+       39.058237
+      ],
+      [
+       -77.156615,
+       39.05823
+      ],
+      [
+       -77.156667,
+       39.058141
+      ],
+      [
+       -77.156651,
+       39.058134
+      ],
+      [
+       -77.156702,
+       39.058045
+      ],
+      [
+       -77.156724,
+       39.058049
+      ],
+      [
+       -77.156751,
+       39.058009
+      ],
+      [
+       -77.156726,
+       39.058
+      ],
+      [
+       -77.156802,
+       39.05788
+      ],
+      [
+       -77.156819,
+       39.057884
+      ],
+      [
+       -77.156833,
+       39.057855
+      ],
+      [
+       -77.156814,
+       39.057851
+      ],
+      [
+       -77.156965,
+       39.057589
+      ],
+      [
+       -77.157187,
+       39.057633
+      ],
+      [
+       -77.157182,
+       39.057647
+      ],
+      [
+       -77.157317,
+       39.057674
+      ],
+      [
+       -77.157321,
+       39.057662
+      ],
+      [
+       -77.157374,
+       39.057672
+      ],
+      [
+       -77.157381,
+       39.057657
+      ]
+     ],
+     "$holes": [
+      [
+       [
+        -77.157346,
+        39.057843
+       ],
+       [
+        -77.157338,
+        39.057869
+       ],
+       [
+        -77.157321,
+        39.057866
+       ],
+       [
+        -77.157234,
+        39.058125
+       ],
+       [
+        -77.157252,
+        39.058131
+       ],
+       [
+        -77.157247,
+        39.058149
+       ],
+       [
+        -77.157214,
+        39.05816
+       ],
+       [
+        -77.157194,
+        39.058156
+       ],
+       [
+        -77.157198,
+        39.058143
+       ],
+       [
+        -77.156972,
+        39.058096
+       ],
+       [
+        -77.156967,
+        39.058112
+       ],
+       [
+        -77.156903,
+        39.058099
+       ],
+       [
+        -77.156927,
+        39.058061
+       ],
+       [
+        -77.156942,
+        39.058064
+       ],
+       [
+        -77.157081,
+        39.057819
+       ],
+       [
+        -77.157065,
+        39.057812
+       ],
+       [
+        -77.157077,
+        39.057788
+       ]
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 22.86,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 3,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Park Potomac staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/05/Revised-Final-Staff-Report-Park-Potomac-12003029B-820230030.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "staff_report",
+    "title": "Park Potomac plan attachments",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2023/05/All_Attachments_Combined.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Park Potomac extension resolution",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/01/Park-Potomac-Preliminary-Plan-Amendment-No-12003029C-MCPB-No.-25-133.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "Foulger-Pratt",
+   "architect": "Torti Gallas and Partners"
+  },
+  "notes": "A five-story apartment building over below-grade parking on a vacant lot between Park Potomac Avenue and the I-270 ramps. No start date has been announced. The whole roof is drawn at the approved 75-foot maximum.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.topM"
+   ]
+  }
+ },
+ {
+  "jurisdiction": "montgomery",
+  "batch": 25,
+  "draft": true,
+  "id": "sumner-place-apartments",
+  "name": "Sumner Place Apartments",
+  "caseNumbers": [
+   "820230140",
+   "11985202A"
+  ],
+  "address": "Sentinel Drive at Sangamore Road",
+  "neighborhood": "Sumner",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2023-11-29",
+    "note": "Preliminary plan amendment and site plan accepted"
+   },
+   {
+    "status": "approved",
+    "date": "2024-07-18",
+    "note": "Planning Board approved the site plan (MCPB 24-068)"
+   }
+  ],
+  "dates": {
+   "filed": "2023-11-29",
+   "approved": "2024-07-18"
+  },
+  "program": {
+   "residentialUnits": 118,
+   "parkingSpaces": 50
+  },
+  "heightFt": 57,
+  "stories": 5,
+  "masses": [
+   {
+    "name": "Building",
+    "footprint": {
+     "$trace": [
+      [
+       -77.118158,
+       38.951191
+      ],
+      [
+       -77.118109,
+       38.950963
+      ],
+      [
+       -77.118111,
+       38.950963
+      ],
+      [
+       -77.11808,
+       38.950788
+      ],
+      [
+       -77.118096,
+       38.950786
+      ],
+      [
+       -77.118077,
+       38.950681
+      ],
+      [
+       -77.118057,
+       38.950683
+      ],
+      [
+       -77.118023,
+       38.950487
+      ],
+      [
+       -77.118043,
+       38.950485
+      ],
+      [
+       -77.118007,
+       38.950281
+      ],
+      [
+       -77.118106,
+       38.950271
+      ],
+      [
+       -77.118109,
+       38.950289
+      ],
+      [
+       -77.118168,
+       38.950283
+      ],
+      [
+       -77.118166,
+       38.950269
+      ],
+      [
+       -77.118224,
+       38.950263
+      ],
+      [
+       -77.118264,
+       38.950387
+      ],
+      [
+       -77.118285,
+       38.950384
+      ],
+      [
+       -77.118351,
+       38.950759
+      ],
+      [
+       -77.118336,
+       38.95076
+      ],
+      [
+       -77.118356,
+       38.950888
+      ],
+      [
+       -77.11834,
+       38.95089
+      ],
+      [
+       -77.118346,
+       38.950924
+      ],
+      [
+       -77.118362,
+       38.950922
+      ],
+      [
+       -77.118378,
+       38.951002
+      ],
+      [
+       -77.118361,
+       38.951004
+      ],
+      [
+       -77.118365,
+       38.951032
+      ],
+      [
+       -77.118381,
+       38.95103
+      ],
+      [
+       -77.1184,
+       38.951138
+      ],
+      [
+       -77.118367,
+       38.951141
+      ],
+      [
+       -77.118369,
+       38.951166
+      ]
+     ]
+    },
+    "baseM": 0.0,
+    "topM": 17.37,
+    "use": "residential",
+    "roof": "flat"
+   }
+  ],
+  "demolition": {
+   "buffer": 5,
+   "hull": false
+  },
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "Sumner Place staff report",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/06/Sumner-Place-Staff-Report-July5.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "staff_report",
+    "title": "Sumner Place plan attachments",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/06/AllCombinedAttachments.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "other",
+    "title": "Sumner Place site plan resolution",
+    "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/07/Shops-at-Sumner-Sumner-Place-Apartments-Site-Plan-No.-820230140-MCPB-No.-24-068.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "Montgomery County development pipeline",
+    "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "W.C. & A.N. Miller Development",
+   "architect": "Architects Collaborative"
+  },
+  "notes": "A five-story apartment building replacing a bank pad and part of the surface lot at the Shops at Sumner Place. No start date has been announced.",
+  "extraction": {
+   "model": "claude-sonnet-5-6",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "masses.topM"
+   ]
+  }
+ }
+]

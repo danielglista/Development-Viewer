@@ -1,0 +1,663 @@
+[
+  {
+    "id": "canopy-row-at-walter-reed",
+    "jurisdiction": "dc",
+    "batch": 35,
+    "draft": true,
+    "name": "Canopy Row at Walter Reed",
+    "sourceIds": [
+      "B2509032",
+      "B2605336",
+      "B2607684"
+    ],
+    "caseNumbers": [],
+    "address": "Fern St NW at Georgia Ave NW",
+    "neighborhood": "Walter Reed",
+    "kind": "new",
+    "status": "under_construction",
+    "statusHistory": [
+      {
+        "status": "under_construction",
+        "date": "2026-06-08",
+        "note": "Mayor's office groundbreaking announcement"
+      }
+    ],
+    "dates": {
+      "constructionStart": "2026-06-08",
+      "expectedCompletion": "2028"
+    },
+    "program": {
+      "residentialUnits": 141
+    },
+    "heightFt": 45,
+    "stories": 4,
+    "masses": [
+      {
+        "name": "East block, Fern Street townhomes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.027305,
+                38.977852
+              ],
+              "w": 79.6,
+              "d": 12.2
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East block, 12th Street stacked homes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.027663,
+                38.977559
+              ],
+              "w": 18.7,
+              "d": 34.7
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East block, Georgia Avenue stacked homes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.026723,
+                38.977649
+              ],
+              "w": 16.7,
+              "d": 53.6
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East block, Elder Street stacked homes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.02718,
+                38.977463
+              ],
+              "w": 41.5,
+              "d": 12.2
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "East block, inner stacked homes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.02718,
+                38.977663
+              ],
+              "w": 41.5,
+              "d": 12.2
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Middle block, Fern Street townhomes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.028753,
+                38.977846
+              ],
+              "w": 122.8,
+              "d": 12.2
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Middle block, Elder Street stacked homes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.028871,
+                38.977464
+              ],
+              "w": 102.4,
+              "d": 12
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Middle block, 13th Street townhomes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.029415,
+                38.977644
+              ],
+              "w": 12.3,
+              "d": 21
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Middle block, 12th Street townhomes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.028115,
+                38.977562
+              ],
+              "w": 12.3,
+              "d": 33.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "West block, 13th Street townhomes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.029956,
+                38.977656
+              ],
+              "w": 13.7,
+              "d": 54.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "West block, Elder Street stacked homes",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.030314,
+                38.977464
+              ],
+              "w": 36.6,
+              "d": 12
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "$geom": {
+          "parcels": [
+            5108427
+          ],
+          "steps": [
+            {
+              "buffer": 1
+            }
+          ]
+        }
+      },
+      {
+        "$geom": {
+          "parcels": [
+            5090400
+          ],
+          "steps": [
+            {
+              "buffer": 1
+            }
+          ]
+        }
+      },
+      {
+        "$geom": {
+          "parcels": [
+            5180537
+          ],
+          "steps": [
+            {
+              "buffer": 1
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "kind": "news",
+        "title": "Mayor Bowser breaks ground on Canopy Row at Walter Reed (2026-06-08)",
+        "url": "https://mayor.dc.gov/release/mayor-bowser-breaks-ground-canopy-row-walter-reed-continuing-transformation-campus-vibrant",
+        "retrieved": "2026-12-23"
+      },
+      {
+        "kind": "news",
+        "title": "UrbanTurf: 47 townhomes and 96 condos back on the boards at Walter Reed (2025-04-22)",
+        "url": "https://dc.urbanturf.com/articles/blog/47_townhomes__96_condos_big_residential_plans_back_on_the_boards_at_walter_/23432",
+        "retrieved": "2026-12-23"
+      },
+      {
+        "kind": "gis",
+        "title": "DC building permit B2509032: new 4-story townhome, 7202 12th St NW",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2509032%27&outFields=*&f=html",
+        "retrieved": "2026-12-23"
+      },
+      {
+        "kind": "gis",
+        "title": "DC building permit B2605336: new 4-story townhome, 7201 12th St NW",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2605336%27&outFields=*&f=html",
+        "retrieved": "2026-12-23"
+      },
+      {
+        "kind": "gis",
+        "title": "DC building permit B2607684: new 4-story townhome, 1118 Fern St NW",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/18/query?where=PERMIT_ID%3D%27B2607684%27&outFields=*&f=html",
+        "retrieved": "2026-12-23"
+      }
+    ],
+    "credits": {
+      "developer": "Urban Atlantic, NV Homes and Triden Development Group",
+      "architect": "EHT Traceries (design revisions)"
+    },
+    "extraction": {
+      "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+      "extractedAt": "2026-12-23",
+      "lowConfidenceFields": [
+        "heightFt",
+        "masses.footprint",
+        "masses.topM",
+        "groundElevationM"
+      ]
+    },
+    "notes": "Unreviewed draft. 141 homes: 47 townhomes and 94 stacked two-over-two homes. No site plan was read. Row positions follow permit address points (22 of the homes), the street grid and the written description; the rest are assumed, especially the west block. Height of 45 ft is an estimate for four stories.",
+    "groundFrom": [
+      5108427,
+      5090400,
+      5180537
+    ]
+  },
+  {
+    "id": "parcel-z-6809-16th-st-nw",
+    "jurisdiction": "dc",
+    "batch": 35,
+    "draft": true,
+    "name": "Walter Reed Parcel Z Townhomes",
+    "sourceIds": [
+      "B2508973",
+      "B2508969",
+      "SL 26-036"
+    ],
+    "caseNumbers": [
+      "HPA 24-243",
+      "SL 26-036"
+    ],
+    "address": "6809 16th St NW",
+    "neighborhood": "Walter Reed",
+    "kind": "new",
+    "status": "approved",
+    "statusHistory": [
+      {
+        "status": "approved",
+        "date": "2024-04-18",
+        "note": "Commission of Fine Arts approved the concept design"
+      },
+      {
+        "status": "approved",
+        "date": "2025-12-12",
+        "note": "First townhome building permits issued. Start of work not confirmed (checked 2026-12-23)"
+      }
+    ],
+    "dates": {
+      "approved": "2024-04-18"
+    },
+    "program": {
+      "residentialUnits": 37
+    },
+    "heightFt": 45,
+    "stories": 4,
+    "masses": [
+      {
+        "name": "16th Street row, north",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.036011,
+                38.972862
+              ],
+              "w": 8.5,
+              "d": 30.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "16th Street row, north, rear",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035934,
+                38.972862
+              ],
+              "w": 4.9,
+              "d": 30.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 9.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "16th Street row, south",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.036011,
+                38.97256
+              ],
+              "w": 8.5,
+              "d": 30.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 13.7,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "16th Street row, south, rear",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035934,
+                38.97256
+              ],
+              "w": 4.9,
+              "d": 30.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 9.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Main Drive row",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035538,
+                38.973043
+              ],
+              "w": 42.7,
+              "d": 7.8
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 12.2,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Main Drive row, rear",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035538,
+                38.972988
+              ],
+              "w": 42.7,
+              "d": 4.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 9.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "North mews row",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035503,
+                38.972862
+              ],
+              "w": 36.6,
+              "d": 7.8
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 12.2,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "North mews row, terrace side",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035503,
+                38.972807
+              ],
+              "w": 36.6,
+              "d": 4.4
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 9.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "South mews row, terrace side",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035538,
+                38.972697
+              ],
+              "w": 42.7,
+              "d": 4.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 9.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "South mews row",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035538,
+                38.972643
+              ],
+              "w": 42.7,
+              "d": 7.7
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 12.2,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Aspen Street row, rear",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035538,
+                38.972517
+              ],
+              "w": 42.7,
+              "d": 4.5
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 9.4,
+        "use": "residential",
+        "roof": "flat"
+      },
+      {
+        "name": "Aspen Street row",
+        "footprint": {
+          "$geom": {
+            "rect": {
+              "at": [
+                -77.035538,
+                38.972462
+              ],
+              "w": 42.7,
+              "d": 7.8
+            }
+          }
+        },
+        "baseM": 0,
+        "topM": 12.2,
+        "use": "residential",
+        "roof": "flat"
+      }
+    ],
+    "demolition": [
+      {
+        "$geom": {
+          "parcels": [
+            5126340
+          ],
+          "steps": [
+            {
+              "buffer": 1
+            }
+          ]
+        }
+      }
+    ],
+    "sources": [
+      {
+        "kind": "other",
+        "title": "Commission of Fine Arts SL 26-036: permit for 37 townhouses on Parcel Z (2026-01-22)",
+        "url": "https://www.cfa.gov/records-research/project-search/sl-26-036",
+        "retrieved": "2026-12-23"
+      },
+      {
+        "kind": "other",
+        "title": "Commission of Fine Arts SL 24-106: concept approval (2024-04-18)",
+        "url": "https://www.cfa.gov/records-research/project-search/sl-24-106",
+        "retrieved": "2026-12-23"
+      },
+      {
+        "kind": "other",
+        "title": "Parcel Z concept design presentation to the Commission of Fine Arts, with site plan (2024-04)",
+        "url": "https://www.cfa.gov/system/files/meeting-materials/TPWR%20Parcel%20Z_CFA%20Presentation_20240215.pdf",
+        "retrieved": "2026-12-23"
+      },
+      {
+        "kind": "gis",
+        "title": "DC building permit B2508973: new 4-story townhome, 6815 16th St NW",
+        "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/FEEDS/DCRA/MapServer/17/query?where=PERMIT_ID%3D%27B2508973%27&outFields=*&f=html",
+        "retrieved": "2026-12-23"
+      }
+    ],
+    "credits": {
+      "developer": "Hines and Urban Atlantic",
+      "architect": "Sutton Yantis Associates Architects"
+    },
+    "extraction": {
+      "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+      "extractedAt": "2026-12-23",
+      "lowConfidenceFields": [
+        "heightFt",
+        "masses.topM",
+        "groundElevationM"
+      ]
+    },
+    "notes": "Unreviewed draft. 37 townhomes, three affordable. Footprints follow the site plan in the April 2024 concept presentation; the permit design may differ. Heights are estimated from its drawings, which give no building heights. The Commission of Fine Arts lists 17 three-story and 20 four-story homes; which homes are which is not confirmed, and here the two mews rows are shown stepped. The site slopes, and the model uses one ground level.",
+    "groundFrom": [
+      5126340
+    ]
+  }
+]

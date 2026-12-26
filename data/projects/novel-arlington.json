@@ -1,0 +1,595 @@
+{
+  "id": "novel-arlington",
+  "jurisdiction": "arlington",
+  "batch": 26,
+  "draft": true,
+  "name": "NOVEL Arlington (2480 S Glebe Road)",
+  "caseNumbers": [
+    "SPLA23-00053"
+  ],
+  "address": "2480 S Glebe Rd",
+  "neighborhood": "Long Branch Creek",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2025-04",
+      "note": "County Board approval (ARLnow)"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-03-31",
+      "note": "Groundbreaking (ARLnow)"
+    }
+  ],
+  "dates": {
+    "approved": "2025-04",
+    "constructionStart": "2026-03-31",
+    "expectedCompletion": "2028"
+  },
+  "program": {
+    "residentialUnits": 530
+  },
+  "heightFt": 103,
+  "stories": 9,
+  "structures": [
+    {
+      "name": "Building E (apartments)",
+      "heightFt": 103,
+      "stories": 9
+    },
+    {
+      "name": "Buildings A-D (townhouses)",
+      "heightFt": 44,
+      "stories": 4
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building E",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081821,
+              38.847912
+            ],
+            [
+              -77.080559,
+              38.848081
+            ],
+            [
+              -77.080451,
+              38.847926
+            ],
+            [
+              -77.080902,
+              38.847785
+            ],
+            [
+              -77.080829,
+              38.847447
+            ],
+            [
+              -77.080235,
+              38.847622
+            ],
+            [
+              -77.080073,
+              38.847396
+            ],
+            [
+              -77.080902,
+              38.847025
+            ],
+            [
+              -77.081695,
+              38.846968
+            ],
+            [
+              -77.081821,
+              38.847912
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 26.8,
+      "use": "residential"
+    },
+    {
+      "name": "Building E rooftop level",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081695,
+              38.847856
+            ],
+            [
+              -77.081046,
+              38.847912
+            ],
+            [
+              -77.08101,
+              38.847672
+            ],
+            [
+              -77.081658,
+              38.847616
+            ],
+            [
+              -77.081695,
+              38.847856
+            ]
+          ]
+        ]
+      },
+      "baseM": 26.8,
+      "topM": 31.4,
+      "use": "residential"
+    },
+    {
+      "name": "Townhouses A",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081661,
+              38.846616
+            ],
+            [
+              -77.081699,
+              38.846954
+            ],
+            [
+              -77.081519,
+              38.846954
+            ],
+            [
+              -77.081481,
+              38.846616
+            ],
+            [
+              -77.081661,
+              38.846616
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.4,
+      "use": "residential"
+    },
+    {
+      "name": "Townhouses B",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081621,
+              38.84625
+            ],
+            [
+              -77.081658,
+              38.846588
+            ],
+            [
+              -77.081478,
+              38.846588
+            ],
+            [
+              -77.081441,
+              38.84625
+            ],
+            [
+              -77.081621,
+              38.84625
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.8,
+      "use": "residential"
+    },
+    {
+      "name": "Townhouses C",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081242,
+              38.84625
+            ],
+            [
+              -77.08128,
+              38.846588
+            ],
+            [
+              -77.0811,
+              38.846588
+            ],
+            [
+              -77.081062,
+              38.84625
+            ],
+            [
+              -77.081242,
+              38.84625
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.8,
+      "use": "residential"
+    },
+    {
+      "name": "Townhouses D",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.081283,
+              38.846616
+            ],
+            [
+              -77.081321,
+              38.846954
+            ],
+            [
+              -77.08114,
+              38.846954
+            ],
+            [
+              -77.081103,
+              38.846616
+            ],
+            [
+              -77.081283,
+              38.846616
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 13.4,
+      "use": "residential"
+    }
+  ],
+  "credits": {
+    "developer": "Crescent Communities and Rockefeller Group",
+    "architect": "Hord Coplan Macht"
+  },
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.08097,
+            38.846165
+          ],
+          [
+            -77.080962,
+            38.846168
+          ],
+          [
+            -77.08096,
+            38.846175
+          ],
+          [
+            -77.081046,
+            38.846907
+          ],
+          [
+            -77.079963,
+            38.847387
+          ],
+          [
+            -77.079958,
+            38.847393
+          ],
+          [
+            -77.079959,
+            38.847399
+          ],
+          [
+            -77.080191,
+            38.847719
+          ],
+          [
+            -77.080191,
+            38.847719
+          ],
+          [
+            -77.080289,
+            38.84785
+          ],
+          [
+            -77.080284,
+            38.847853
+          ],
+          [
+            -77.080278,
+            38.847858
+          ],
+          [
+            -77.08028,
+            38.847865
+          ],
+          [
+            -77.08039,
+            38.848004
+          ],
+          [
+            -77.08039,
+            38.848004
+          ],
+          [
+            -77.080505,
+            38.848139
+          ],
+          [
+            -77.080514,
+            38.848143
+          ],
+          [
+            -77.080526,
+            38.848143
+          ],
+          [
+            -77.080528,
+            38.848143
+          ],
+          [
+            -77.080541,
+            38.848142
+          ],
+          [
+            -77.080541,
+            38.848142
+          ],
+          [
+            -77.080907,
+            38.848096
+          ],
+          [
+            -77.080924,
+            38.848094
+          ],
+          [
+            -77.080925,
+            38.848094
+          ],
+          [
+            -77.08093,
+            38.848093
+          ],
+          [
+            -77.080932,
+            38.848092
+          ],
+          [
+            -77.080937,
+            38.848091
+          ],
+          [
+            -77.080938,
+            38.84809
+          ],
+          [
+            -77.080943,
+            38.848088
+          ],
+          [
+            -77.080945,
+            38.848087
+          ],
+          [
+            -77.080949,
+            38.848084
+          ],
+          [
+            -77.08095,
+            38.848083
+          ],
+          [
+            -77.080954,
+            38.848079
+          ],
+          [
+            -77.080957,
+            38.848076
+          ],
+          [
+            -77.080961,
+            38.848074
+          ],
+          [
+            -77.080964,
+            38.848072
+          ],
+          [
+            -77.080968,
+            38.848071
+          ],
+          [
+            -77.080972,
+            38.84807
+          ],
+          [
+            -77.081191,
+            38.848042
+          ],
+          [
+            -77.081439,
+            38.848011
+          ],
+          [
+            -77.081444,
+            38.848011
+          ],
+          [
+            -77.081449,
+            38.848011
+          ],
+          [
+            -77.081454,
+            38.848013
+          ],
+          [
+            -77.081459,
+            38.848015
+          ],
+          [
+            -77.081461,
+            38.848016
+          ],
+          [
+            -77.081462,
+            38.848016
+          ],
+          [
+            -77.081468,
+            38.848019
+          ],
+          [
+            -77.08147,
+            38.84802
+          ],
+          [
+            -77.081476,
+            38.848022
+          ],
+          [
+            -77.081478,
+            38.848022
+          ],
+          [
+            -77.081485,
+            38.848023
+          ],
+          [
+            -77.081487,
+            38.848023
+          ],
+          [
+            -77.081494,
+            38.848022
+          ],
+          [
+            -77.081495,
+            38.848022
+          ],
+          [
+            -77.081658,
+            38.848002
+          ],
+          [
+            -77.081853,
+            38.847984
+          ],
+          [
+            -77.081854,
+            38.847984
+          ],
+          [
+            -77.081913,
+            38.847977
+          ],
+          [
+            -77.08192,
+            38.847973
+          ],
+          [
+            -77.081923,
+            38.847967
+          ],
+          [
+            -77.081921,
+            38.847952
+          ],
+          [
+            -77.081802,
+            38.846919
+          ],
+          [
+            -77.081801,
+            38.846916
+          ],
+          [
+            -77.081771,
+            38.846652
+          ],
+          [
+            -77.081761,
+            38.84657
+          ],
+          [
+            -77.081707,
+            38.846101
+          ],
+          [
+            -77.081703,
+            38.846095
+          ],
+          [
+            -77.081694,
+            38.846093
+          ],
+          [
+            -77.08097,
+            38.846165
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": -9,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County site plan page, 2480 S. Glebe Road (Hotel Pentagon)",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Site-Plan/2480-South-Glebe-Road",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "rendering",
+      "title": "Public hearing architectural plans (3/3/2025)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/projects/documents/site-plan-projects/2480-south-glebe-road/public-hearing-plan-set/architecture-plans-3.3.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "ARLnow, NOVEL Arlington groundbreaking",
+      "url": "https://www.arlnow.com/?p=409297",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County property polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "extraction": {
+    "model": "drafted by Claude from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "caseNumbers",
+      "dates.approved",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Replaces the Hotel Pentagon and Comfort Inn. 493 apartments and 37 rental townhouses (the March 2025 drawings total 531 units). Heights and stories are from the drawing tabulation: Building E 9 stories, 103 ft 6 in to the highest roof; townhouses 4 stories, 42 to 44 ft. The 88 ft main roof is derived from the level elevations. Footprints are placed by eye from the site plan sheet, not traced. UrbanTurf lists the address as 2626 24th Road S."
+}

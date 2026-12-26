@@ -1,0 +1,150 @@
+{
+  "id": "1327-girard-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1327 Girard Street NW",
+  "caseNumbers": [
+    "ZC 26-13"
+  ],
+  "address": "1327 Girard St NW",
+  "neighborhood": "Columbia Heights",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-11-04",
+      "note": "ZC 26-13 map amendment to RA-4 filed; rezoning only, no building application"
+    }
+  ],
+  "dates": {
+    "filed": "2026-11-04"
+  },
+  "program": {
+    "residentialUnits": 30
+  },
+  "heightFt": 90,
+  "stories": 9,
+  "masses": [
+    {
+      "name": "Nine-story apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.030884,
+              38.926165
+            ],
+            [
+              -77.030884,
+              38.925843
+            ],
+            [
+              -77.03072,
+              38.925843
+            ],
+            [
+              -77.03072,
+              38.926165
+            ],
+            [
+              -77.030884,
+              38.926165
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.030714,
+            38.92583
+          ],
+          [
+            -77.030706,
+            38.925833
+          ],
+          [
+            -77.030702,
+            38.925839
+          ],
+          [
+            -77.030704,
+            38.926256
+          ],
+          [
+            -77.030714,
+            38.926261
+          ],
+          [
+            -77.030896,
+            38.92626
+          ],
+          [
+            -77.030902,
+            38.926252
+          ],
+          [
+            -77.0309,
+            38.925835
+          ],
+          [
+            -77.03089,
+            38.92583
+          ],
+          [
+            -77.030714,
+            38.92583
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 26-13: map amendment application",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=26-13",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 1327 Girard Street NW pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/1378/1327_Girard_Street_NW",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC record lots",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Andy and Debbie Wilson LLC"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM",
+      "program.residentialUnits"
+    ]
+  },
+  "notes": "Unreviewed draft. Nine stories and more than 30 units from UrbanTurf; 90 ft is the RA-4 limit, not a design. An earlier rezoning request (ZC 26-08) was withdrawn. The footprint is the front of the vacant lot.",
+  "groundElevationM": 26
+}

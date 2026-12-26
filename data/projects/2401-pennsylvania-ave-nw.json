@@ -6,7 +6,7 @@
     "B2601741",
     "88-02A"
   ],
-  "name": "2401 Pennsylvania Ave NW office-to-residential",
+  "name": "2401 Pennsylvania Ave NW",
   "caseNumbers": [
     "B2601741",
     "88-02A"
@@ -26,122 +26,224 @@
     "approved": "2026-04-21"
   },
   "program": {},
-  "heightFt": 90,
+  "heightFt": 92,
   "stories": 8,
   "masses": [
     {
-      "name": "Converted building (height estimated)",
+      "name": "Existing eight-story building, 92 ft (floors 2 to 4 convert to homes)",
+      "baseM": 0,
+      "topM": 28.04,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.052249,
-              38.903473
-            ],
-            [
-              -77.052049,
-              38.903405
-            ],
-            [
-              -77.052036,
-              38.903403
-            ],
-            [
-              -77.052,
-              38.903411
-            ],
-            [
-              -77.051972,
-              38.903412
-            ],
-            [
-              -77.051954,
-              38.903411
-            ],
-            [
-              -77.05192,
-              38.903403
-            ],
-            [
-              -77.0519,
-              38.903394
-            ],
-            [
-              -77.051875,
-              38.903376
-            ],
-            [
-              -77.05186,
-              38.90336
-            ],
-            [
-              -77.051842,
-              38.903333
-            ],
-            [
-              -77.05183,
-              38.903325
-            ],
-            [
-              -77.051631,
-              38.903255
-            ],
-            [
-              -77.051629,
-              38.903262
-            ],
-            [
-              -77.051615,
-              38.903262
-            ],
-            [
-              -77.051595,
-              38.903266
-            ],
-            [
-              -77.051584,
-              38.903275
-            ],
-            [
-              -77.051578,
-              38.903287
-            ],
-            [
-              -77.051568,
-              38.903287
-            ],
-            [
-              -77.051568,
-              38.903613
-            ],
-            [
-              -77.051573,
+              -77.052204,
               38.903622
             ],
             [
-              -77.051584,
-              38.903629
+              -77.0516,
+              38.903622
+            ],
+            [
+              -77.051581,
+              38.903617
+            ],
+            [
+              -77.051575,
+              38.903604
+            ],
+            [
+              -77.051575,
+              38.903284
+            ],
+            [
+              -77.051581,
+              38.903272
+            ],
+            [
+              -77.0516,
+              38.903262
+            ],
+            [
+              -77.051619,
+              38.903259
+            ],
+            [
+              -77.051636,
+              38.90326
+            ],
+            [
+              -77.051835,
+              38.903328
+            ],
+            [
+              -77.051848,
+              38.903337
+            ],
+            [
+              -77.051867,
+              38.903364
+            ],
+            [
+              -77.051893,
+              38.903388
+            ],
+            [
+              -77.051925,
+              38.903404
+            ],
+            [
+              -77.051963,
+              38.903411
+            ],
+            [
+              -77.051995,
+              38.903413
+            ],
+            [
+              -77.052027,
+              38.903407
+            ],
+            [
+              -77.052047,
+              38.9034
+            ],
+            [
+              -77.052059,
+              38.903401
+            ],
+            [
+              -77.05225,
+              38.90347
             ],
             [
               -77.052204,
-              38.903629
+              38.903548
             ],
             [
               -77.052204,
-              38.903551
-            ],
-            [
-              -77.052249,
-              38.903473
+              38.903622
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 27.43,
-      "use": "mixed",
-      "roof": "mechanical_penthouse"
+      }
+    },
+    {
+      "name": "Existing mechanical penthouse, 18.5 ft",
+      "baseM": 28.04,
+      "topM": 33.68,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.052125,
+              38.903524
+            ],
+            [
+              -77.05212,
+              38.903541
+            ],
+            [
+              -77.052104,
+              38.903553
+            ],
+            [
+              -77.052085,
+              38.903557
+            ],
+            [
+              -77.051693,
+              38.903557
+            ],
+            [
+              -77.051674,
+              38.903553
+            ],
+            [
+              -77.051664,
+              38.903538
+            ],
+            [
+              -77.051665,
+              38.903372
+            ],
+            [
+              -77.051672,
+              38.903361
+            ],
+            [
+              -77.051688,
+              38.903357
+            ],
+            [
+              -77.051709,
+              38.90336
+            ],
+            [
+              -77.051757,
+              38.903376
+            ],
+            [
+              -77.051778,
+              38.903389
+            ],
+            [
+              -77.051789,
+              38.903397
+            ],
+            [
+              -77.051816,
+              38.903426
+            ],
+            [
+              -77.051848,
+              38.903447
+            ],
+            [
+              -77.051885,
+              38.903466
+            ],
+            [
+              -77.051922,
+              38.903475
+            ],
+            [
+              -77.051965,
+              38.903478
+            ],
+            [
+              -77.052002,
+              38.903477
+            ],
+            [
+              -77.052034,
+              38.903474
+            ],
+            [
+              -77.052056,
+              38.903478
+            ],
+            [
+              -77.052104,
+              38.903495
+            ],
+            [
+              -77.052122,
+              38.903509
+            ],
+            [
+              -77.052125,
+              38.903524
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -281,18 +383,17 @@
   ],
   "credits": {},
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "groundElevationM",
-      "heightFt",
       "masses.footprint",
       "masses.topM",
       "status",
       "stories"
     ]
   },
-  "notes": "Unreviewed draft. Floors 2 to 4 convert from office to homes. Unit count was not found. Interior demolition was permitted in February 2026 and work may have started. Height and stories are guesses.",
+  "notes": "Unreviewed draft. The existing building is kept: floors 2 to 4 change from office to homes (60 new apartments beside the 40 existing), with new windows. Shape traced from the existing floor and roof plans in ZC 88-02A, Exhibit 2C, including the curved notch on the Pennsylvania Avenue side and the penthouse. Height 92 ft, eight stories and the 18.5 ft penthouse are from its zoning table. Interior demolition was permitted in February 2026 and work may have started.",
   "batch": 6,
   "groundElevationM": -12.2
 }

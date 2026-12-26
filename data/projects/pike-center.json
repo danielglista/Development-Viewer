@@ -1,0 +1,376 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "pike-center",
+  "name": "Pike Center",
+  "caseNumbers": [
+    "H-155"
+  ],
+  "address": "12101 Rockville Pike",
+  "neighborhood": "North Bethesda",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-09-30",
+      "note": "County Council approved the rezoning (H-155); preliminary and site plans still needed"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 760,
+    "retailSqFt": 90000
+  },
+  "heightFt": 200,
+  "stories": 18,
+  "structures": [
+    {
+      "name": "Building A",
+      "heightFt": 90,
+      "stories": 8
+    },
+    {
+      "name": "Building B",
+      "heightFt": 200,
+      "stories": 18
+    }
+  ],
+  "masses": [
+    {
+      "name": "Building A",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.118225,
+              39.057475
+            ],
+            [
+              -77.117867,
+              39.057064
+            ],
+            [
+              -77.117932,
+              39.057027
+            ],
+            [
+              -77.117912,
+              39.057003
+            ],
+            [
+              -77.118345,
+              39.056769
+            ],
+            [
+              -77.118356,
+              39.056776
+            ],
+            [
+              -77.118433,
+              39.056731
+            ],
+            [
+              -77.118412,
+              39.056699
+            ],
+            [
+              -77.118905,
+              39.056441
+            ],
+            [
+              -77.118978,
+              39.056457
+            ],
+            [
+              -77.119359,
+              39.056901
+            ],
+            [
+              -77.118826,
+              39.057183
+            ],
+            [
+              -77.118796,
+              39.057151
+            ],
+            [
+              -77.118707,
+              39.057201
+            ],
+            [
+              -77.118717,
+              39.05722
+            ],
+            [
+              -77.118225,
+              39.057475
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Building B",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.118632,
+              39.057936
+            ],
+            [
+              -77.118385,
+              39.057654
+            ],
+            [
+              -77.119014,
+              39.057318
+            ],
+            [
+              -77.11918,
+              39.057515
+            ],
+            [
+              -77.119174,
+              39.057586
+            ],
+            [
+              -77.119969,
+              39.057628
+            ],
+            [
+              -77.120246,
+              39.057945
+            ],
+            [
+              -77.120088,
+              39.058029
+            ],
+            [
+              -77.118632,
+              39.057936
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "mixed",
+      "roof": "flat"
+    },
+    {
+      "name": "Building B tower",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.118632,
+              39.057936
+            ],
+            [
+              -77.118385,
+              39.057654
+            ],
+            [
+              -77.118768,
+              39.057448
+            ],
+            [
+              -77.119011,
+              39.057722
+            ],
+            [
+              -77.119324,
+              39.057767
+            ],
+            [
+              -77.119284,
+              39.05797
+            ],
+            [
+              -77.118632,
+              39.057936
+            ]
+          ]
+        ]
+      },
+      "baseM": 33.53,
+      "topM": 60.96,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.120137,
+            39.058141
+          ],
+          [
+            -77.119988,
+            39.058141
+          ],
+          [
+            -77.119013,
+            39.058077
+          ],
+          [
+            -77.119013,
+            39.058
+          ],
+          [
+            -77.118518,
+            39.057794
+          ],
+          [
+            -77.117923,
+            39.057114
+          ],
+          [
+            -77.11827,
+            39.056934
+          ],
+          [
+            -77.118518,
+            39.057217
+          ],
+          [
+            -77.118848,
+            39.05764
+          ],
+          [
+            -77.119179,
+            39.057756
+          ],
+          [
+            -77.120071,
+            39.057794
+          ],
+          [
+            -77.120137,
+            39.058141
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.119608,
+            39.057127
+          ],
+          [
+            -77.119426,
+            39.05723
+          ],
+          [
+            -77.119212,
+            39.056999
+          ],
+          [
+            -77.119426,
+            39.056934
+          ],
+          [
+            -77.119608,
+            39.057127
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.119179,
+            39.056626
+          ],
+          [
+            -77.118881,
+            39.056768
+          ],
+          [
+            -77.118749,
+            39.056601
+          ],
+          [
+            -77.119046,
+            39.05646
+          ],
+          [
+            -77.119179,
+            39.056626
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.120484,
+            39.058102
+          ],
+          [
+            -77.120302,
+            39.058166
+          ],
+          [
+            -77.12022,
+            39.058064
+          ],
+          [
+            -77.120418,
+            39.058
+          ],
+          [
+            -77.120484,
+            39.058102
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Pike Center H-155 Council packet with hearing examiner and staff reports",
+      "url": "https://montgomerycountymd.granicus.com/MetaViewer.php?view_id=169&event_id=16571&meta_id=201559",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Council approves Pike Center rezoning",
+      "url": "https://citizenportal.ai/articles/6426825/maryland/montgomery-county/council-approves-pike-center-rezoning-for-mixed-use-redevelopment-with-760-units",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {},
+  "notes": "Two phases replacing the shopping center. Heights are the rezoning's binding maximums (90 ft and 200 ft). Building B's split into a 110 ft base and a 200 ft part is read from a massing view. Up to 760 units (UrbanTurf says 780).",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "stories"
+    ]
+  },
+  "groundElevationM": 88.4
+}

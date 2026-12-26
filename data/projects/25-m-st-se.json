@@ -6,7 +6,7 @@
     "08-30",
     "08-30F"
   ],
-  "name": "25 M St SE office, phase 2",
+  "name": "25 M St SE, Phase 2",
   "caseNumbers": [
     "08-30",
     "08-30F"
@@ -30,38 +30,144 @@
   "stories": 9,
   "masses": [
     {
-      "name": "Office building",
+      "name": "Office building, 110 ft",
+      "baseM": 0,
+      "topM": 33.53,
+      "use": "office",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.008125,
-              38.875844
+              -77.008134,
+              38.875842
             ],
             [
-              -77.007606,
-              38.875844
+              -77.008155,
+              38.875913
             ],
             [
-              -77.007606,
-              38.87637
+              -77.008133,
+              38.875919
             ],
             [
-              -77.008125,
-              38.87637
+              -77.008154,
+              38.875993
             ],
             [
-              -77.008125,
-              38.875844
+              -77.008131,
+              38.875999
+            ],
+            [
+              -77.008152,
+              38.876076
+            ],
+            [
+              -77.00813,
+              38.876083
+            ],
+            [
+              -77.008124,
+              38.876382
+            ],
+            [
+              -77.00793,
+              38.876379
+            ],
+            [
+              -77.007928,
+              38.876363
+            ],
+            [
+              -77.007783,
+              38.876399
+            ],
+            [
+              -77.007778,
+              38.876385
+            ],
+            [
+              -77.007594,
+              38.876383
+            ],
+            [
+              -77.007595,
+              38.876317
+            ],
+            [
+              -77.007654,
+              38.876308
+            ],
+            [
+              -77.007659,
+              38.876077
+            ],
+            [
+              -77.007576,
+              38.875864
+            ],
+            [
+              -77.007668,
+              38.875843
+            ],
+            [
+              -77.007676,
+              38.875861
+            ],
+            [
+              -77.007774,
+              38.875838
+            ],
+            [
+              -77.008134,
+              38.875842
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 33.53,
+      }
+    },
+    {
+      "name": "Mechanical penthouse",
+      "baseM": 33.53,
+      "topM": 39.17,
       "use": "office",
-      "roof": "mechanical_penthouse"
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00796,
+              38.875997
+            ],
+            [
+              -77.007956,
+              38.876233
+            ],
+            [
+              -77.00783,
+              38.876231
+            ],
+            [
+              -77.007764,
+              38.876049
+            ],
+            [
+              -77.007773,
+              38.876019
+            ],
+            [
+              -77.007855,
+              38.875995
+            ],
+            [
+              -77.00796,
+              38.875997
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -129,7 +235,7 @@
   ],
   "credits": {},
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "groundElevationM",
@@ -139,7 +245,7 @@
       "stories"
     ]
   },
-  "notes": "Unreviewed draft. The listed deadline of 2026-12-03 has passed with a further extension request pending, so the approval may lapse. Stories and footprint are estimates.",
+  "notes": "Unreviewed draft. The listed deadline of 2026-12-03 has passed with a further extension request pending, so the approval may lapse. Shape traced from the upper level and roof plans in the 2008 application (ZC 08-30, Exhibit 3A), with its angled bays on the Half Street side; the design may change before construction. Story count is an estimate.",
   "batch": 6,
   "groundElevationM": -22.9
 }

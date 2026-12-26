@@ -1,0 +1,383 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "springvale-terrace",
+  "name": "Springvale Terrace",
+  "caseNumbers": [
+    "320240020",
+    "120240030",
+    "820240040"
+  ],
+  "address": "8505 Springvale Road",
+  "neighborhood": "Downtown Silver Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-12-27",
+      "note": "Sketch, preliminary and site plans accepted"
+    },
+    {
+      "status": "approved",
+      "date": "2024-04-18",
+      "note": "Planning Board approved the plans (MCPB 24-046 to 24-048)"
+    }
+  ],
+  "dates": {
+    "filed": "2023-12-27",
+    "approved": "2024-04-18"
+  },
+  "program": {
+    "residentialUnits": 237,
+    "parkingSpaces": 55
+  },
+  "heightFt": 65,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "West end",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.021351,
+              38.999247
+            ],
+            [
+              -77.02123,
+              38.999181
+            ],
+            [
+              -77.021631,
+              38.998843
+            ],
+            [
+              -77.021738,
+              38.99892
+            ],
+            [
+              -77.021626,
+              38.999014
+            ],
+            [
+              -77.021648,
+              38.999034
+            ],
+            [
+              -77.021485,
+              38.999171
+            ],
+            [
+              -77.02146,
+              38.999155
+            ],
+            [
+              -77.021351,
+              38.999247
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 11.58,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Main building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02123,
+              38.999181
+            ],
+            [
+              -77.020538,
+              38.998803
+            ],
+            [
+              -77.020653,
+              38.998706
+            ],
+            [
+              -77.020695,
+              38.998733
+            ],
+            [
+              -77.020905,
+              38.998556
+            ],
+            [
+              -77.020796,
+              38.998448
+            ],
+            [
+              -77.020928,
+              38.998337
+            ],
+            [
+              -77.021631,
+              38.998843
+            ],
+            [
+              -77.02123,
+              38.999181
+            ]
+          ],
+          [
+            [
+              -77.021298,
+              38.999037
+            ],
+            [
+              -77.020873,
+              38.998795
+            ],
+            [
+              -77.020904,
+              38.99877
+            ],
+            [
+              -77.020918,
+              38.998778
+            ],
+            [
+              -77.021065,
+              38.998655
+            ],
+            [
+              -77.021439,
+              38.998924
+            ],
+            [
+              -77.021412,
+              38.998946
+            ],
+            [
+              -77.021398,
+              38.998937
+            ],
+            [
+              -77.021321,
+              38.999001
+            ],
+            [
+              -77.021329,
+              38.999009
+            ],
+            [
+              -77.021298,
+              38.999037
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.81,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.02086,
+            38.998288
+          ],
+          [
+            -77.020728,
+            38.998399
+          ],
+          [
+            -77.020715,
+            38.998413
+          ],
+          [
+            -77.020457,
+            38.998768
+          ],
+          [
+            -77.02045,
+            38.998781
+          ],
+          [
+            -77.020446,
+            38.998796
+          ],
+          [
+            -77.020446,
+            38.998811
+          ],
+          [
+            -77.02045,
+            38.998826
+          ],
+          [
+            -77.020458,
+            38.99884
+          ],
+          [
+            -77.02047,
+            38.998852
+          ],
+          [
+            -77.020485,
+            38.998862
+          ],
+          [
+            -77.021177,
+            38.99924
+          ],
+          [
+            -77.021298,
+            38.999306
+          ],
+          [
+            -77.021315,
+            38.999313
+          ],
+          [
+            -77.021333,
+            38.999318
+          ],
+          [
+            -77.021352,
+            38.999319
+          ],
+          [
+            -77.021371,
+            38.999317
+          ],
+          [
+            -77.021389,
+            38.999313
+          ],
+          [
+            -77.021406,
+            38.999305
+          ],
+          [
+            -77.02154,
+            38.999229
+          ],
+          [
+            -77.021553,
+            38.99922
+          ],
+          [
+            -77.021716,
+            38.999083
+          ],
+          [
+            -77.021727,
+            38.999072
+          ],
+          [
+            -77.021817,
+            38.998958
+          ],
+          [
+            -77.021825,
+            38.998945
+          ],
+          [
+            -77.021829,
+            38.998931
+          ],
+          [
+            -77.021831,
+            38.998917
+          ],
+          [
+            -77.021828,
+            38.998903
+          ],
+          [
+            -77.021822,
+            38.99889
+          ],
+          [
+            -77.021813,
+            38.998878
+          ],
+          [
+            -77.021801,
+            38.998867
+          ],
+          [
+            -77.020991,
+            38.998284
+          ],
+          [
+            -77.020976,
+            38.998276
+          ],
+          [
+            -77.02096,
+            38.99827
+          ],
+          [
+            -77.020943,
+            38.998266
+          ],
+          [
+            -77.020924,
+            38.998265
+          ],
+          [
+            -77.020906,
+            38.998267
+          ],
+          [
+            -77.020889,
+            38.998272
+          ],
+          [
+            -77.020874,
+            38.998279
+          ],
+          [
+            -77.02086,
+            38.998288
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Springvale Terrace staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2024/03/Springvale-Terrace-Speed-to-Market-Staff-Report-4-8-2024.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development pipeline",
+      "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Springvale Terrace Inc. and Enterprise Community Development"
+  },
+  "notes": "All-affordable senior housing replacing the existing Springvale Terrace building. Five floors stepping down to three at the west end; where the step falls and the lower height are estimates. Placed from street intersections, so it may be off by several metres. The county pipeline shows building permits from March 2026.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "status"
+    ]
+  },
+  "groundElevationM": 65.8
+}

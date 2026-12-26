@@ -1,0 +1,277 @@
+{
+  "id": "3601-m-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "Hillside Residences (3601-3607 M Street NW)",
+  "caseNumbers": [],
+  "address": "3601 M St NW",
+  "neighborhood": "Georgetown",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-02-18",
+      "note": "Application resubmitted to the Old Georgetown Board; the concept was approved by the Commission of Fine Arts in 2018"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 21,
+    "parkingSpaces": 47
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Five-story condominium building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.07051,
+              38.905162
+            ],
+            [
+              -77.070394,
+              38.905163
+            ],
+            [
+              -77.070397,
+              38.905263
+            ],
+            [
+              -77.070469,
+              38.905263
+            ],
+            [
+              -77.07049,
+              38.905272
+            ],
+            [
+              -77.070499,
+              38.905282
+            ],
+            [
+              -77.070503,
+              38.905294
+            ],
+            [
+              -77.070506,
+              38.905427
+            ],
+            [
+              -77.07095,
+              38.90542
+            ],
+            [
+              -77.070944,
+              38.905168
+            ],
+            [
+              -77.070534,
+              38.905167
+            ],
+            [
+              -77.07051,
+              38.905162
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.070891,
+              38.905376
+            ],
+            [
+              -77.070887,
+              38.905213
+            ],
+            [
+              -77.070534,
+              38.905212
+            ],
+            [
+              -77.070498,
+              38.905207
+            ],
+            [
+              -77.070453,
+              38.905208
+            ],
+            [
+              -77.070453,
+              38.905218
+            ],
+            [
+              -77.070479,
+              38.905219
+            ],
+            [
+              -77.070515,
+              38.90523
+            ],
+            [
+              -77.070543,
+              38.905251
+            ],
+            [
+              -77.070552,
+              38.905264
+            ],
+            [
+              -77.070561,
+              38.905294
+            ],
+            [
+              -77.070563,
+              38.905381
+            ],
+            [
+              -77.070891,
+              38.905376
+            ]
+          ]
+        ]
+      },
+      "baseM": 18.29,
+      "topM": 21.34,
+      "use": "residential",
+      "roof": "mechanical_penthouse"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.070544,
+            38.905126
+          ],
+          [
+            -77.070533,
+            38.90512
+          ],
+          [
+            -77.070352,
+            38.905123
+          ],
+          [
+            -77.070344,
+            38.905125
+          ],
+          [
+            -77.070341,
+            38.90513
+          ],
+          [
+            -77.070344,
+            38.905298
+          ],
+          [
+            -77.07035,
+            38.905304
+          ],
+          [
+            -77.070356,
+            38.905305
+          ],
+          [
+            -77.07045,
+            38.905304
+          ],
+          [
+            -77.070453,
+            38.90546
+          ],
+          [
+            -77.070457,
+            38.905466
+          ],
+          [
+            -77.070465,
+            38.905469
+          ],
+          [
+            -77.070992,
+            38.905461
+          ],
+          [
+            -77.071002,
+            38.905457
+          ],
+          [
+            -77.070996,
+            38.905136
+          ],
+          [
+            -77.070993,
+            38.90513
+          ],
+          [
+            -77.070985,
+            38.905127
+          ],
+          [
+            -77.070774,
+            38.905125
+          ],
+          [
+            -77.070544,
+            38.905126
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf: A 21-unit development is back on the table",
+      "url": "https://dc.urbanturf.com/articles/blog/a_21-unit_development_is_back_on_the_table_for_georgetown_exxon_site/23201",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: Hillside Residences pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/71/Hillside_Residences",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC record lots",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Altus Realty Partners",
+    "architect": "Handel Architects"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Five stories plus penthouse on the former Exxon site. Height in feet is an estimate and the footprint is the lot shrunk; the real building steps up the slope toward Prospect Street.",
+  "groundElevationM": -2.3
+}

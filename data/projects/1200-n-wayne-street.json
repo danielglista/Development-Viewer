@@ -1,0 +1,288 @@
+{
+  "id": "1200-n-wayne-street",
+  "jurisdiction": "arlington",
+  "batch": 26,
+  "draft": true,
+  "name": "Colin Place (1200 N Wayne Street)",
+  "caseNumbers": [
+    "SPLA26-00039"
+  ],
+  "address": "1200 N Wayne St",
+  "neighborhood": "Courthouse",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026",
+      "note": "Formal site plan amendment filed"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 218,
+    "parkingSpaces": 170
+  },
+  "heightFt": 85,
+  "stories": 10,
+  "masses": [
+    {
+      "name": "Lower floors",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.086661,
+              38.887811
+            ],
+            [
+              -77.0863,
+              38.887839
+            ],
+            [
+              -77.086232,
+              38.887276
+            ],
+            [
+              -77.086596,
+              38.887248
+            ],
+            [
+              -77.086661,
+              38.887811
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 19.8,
+      "use": "residential"
+    },
+    {
+      "name": "Upper floors",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.086625,
+              38.887749
+            ],
+            [
+              -77.086337,
+              38.887772
+            ],
+            [
+              -77.086279,
+              38.887338
+            ],
+            [
+              -77.086567,
+              38.887315
+            ],
+            [
+              -77.086625,
+              38.887749
+            ]
+          ]
+        ]
+      },
+      "baseM": 19.8,
+      "topM": 25.9,
+      "use": "residential"
+    }
+  ],
+  "credits": {
+    "developer": "Trammell Crow Residential",
+    "architect": "SK+I Architecture"
+  },
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.086204,
+            38.887248
+          ],
+          [
+            -77.086197,
+            38.887251
+          ],
+          [
+            -77.086194,
+            38.887257
+          ],
+          [
+            -77.0862,
+            38.88732
+          ],
+          [
+            -77.0862,
+            38.887321
+          ],
+          [
+            -77.086209,
+            38.887389
+          ],
+          [
+            -77.086218,
+            38.887461
+          ],
+          [
+            -77.086218,
+            38.887461
+          ],
+          [
+            -77.086227,
+            38.887527
+          ],
+          [
+            -77.086236,
+            38.887599
+          ],
+          [
+            -77.086236,
+            38.887599
+          ],
+          [
+            -77.086246,
+            38.887665
+          ],
+          [
+            -77.086255,
+            38.887733
+          ],
+          [
+            -77.08626,
+            38.887802
+          ],
+          [
+            -77.08626,
+            38.887802
+          ],
+          [
+            -77.086266,
+            38.887868
+          ],
+          [
+            -77.08627,
+            38.887874
+          ],
+          [
+            -77.086279,
+            38.887876
+          ],
+          [
+            -77.086701,
+            38.887842
+          ],
+          [
+            -77.086709,
+            38.887839
+          ],
+          [
+            -77.086712,
+            38.887832
+          ],
+          [
+            -77.086703,
+            38.887764
+          ],
+          [
+            -77.086694,
+            38.887698
+          ],
+          [
+            -77.086685,
+            38.887629
+          ],
+          [
+            -77.086676,
+            38.88756
+          ],
+          [
+            -77.086672,
+            38.887528
+          ],
+          [
+            -77.086669,
+            38.887492
+          ],
+          [
+            -77.086669,
+            38.887492
+          ],
+          [
+            -77.086663,
+            38.887426
+          ],
+          [
+            -77.086663,
+            38.887426
+          ],
+          [
+            -77.086654,
+            38.887357
+          ],
+          [
+            -77.086645,
+            38.887286
+          ],
+          [
+            -77.086645,
+            38.887285
+          ],
+          [
+            -77.086636,
+            38.887222
+          ],
+          [
+            -77.086631,
+            38.887216
+          ],
+          [
+            -77.086623,
+            38.887214
+          ],
+          [
+            -77.086204,
+            38.887248
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 37.4,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "Arlington County Private Development page",
+      "url": "https://www.arlingtonva.us/Government/Projects/Private-Development",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: Trammell Crow files revised plans off Fairfax Drive",
+      "url": "https://dc.urbanturf.com/articles/blog/218_units_10_stories_trammell_crow_files_revised_plans_off_fairfax_drive/25037",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County property polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "extraction": {
+    "model": "drafted by Claude from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "dates",
+      "masses",
+      "groundElevationM"
+    ]
+  },
+  "notes": "A 10-story building replacing the 16 Colin Place rental townhouses, with three garage levels in the hillside. 85 ft is as reported; the site slopes, so it may be measured from a high grade. The massing and step-back are not from drawings."
+}

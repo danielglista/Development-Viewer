@@ -1,0 +1,348 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 33,
+  "draft": true,
+  "id": "highland-park-senior-landover",
+  "name": "Highland Park Senior Housing",
+  "caseNumbers": [
+    "DSP-91071-03"
+  ],
+  "address": "South side of Sheriff Road, about 150 ft east of MD 704",
+  "neighborhood": "Landover",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2023-07-27",
+      "note": "Planning Board adopted its approval after the July 6 meeting"
+    },
+    {
+      "status": "under_construction",
+      "date": "2026-03-31",
+      "note": "Footings visible on March 2026 county aerial imagery; exact start date not found"
+    }
+  ],
+  "dates": {
+    "filed": "2023-05-03",
+    "approved": "2023-07-27"
+  },
+  "program": {
+    "residentialUnits": 137
+  },
+  "heightFt": 60,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Apartment building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.887265,
+              38.910753
+            ],
+            [
+              -76.886795,
+              38.910734
+            ],
+            [
+              -76.886685,
+              38.910715
+            ],
+            [
+              -76.886697,
+              38.910595
+            ],
+            [
+              -76.886844,
+              38.910605
+            ],
+            [
+              -76.887115,
+              38.910624
+            ],
+            [
+              -76.887167,
+              38.910371
+            ],
+            [
+              -76.887082,
+              38.910347
+            ],
+            [
+              -76.887131,
+              38.910171
+            ],
+            [
+              -76.887183,
+              38.909968
+            ],
+            [
+              -76.887302,
+              38.909961
+            ],
+            [
+              -76.887387,
+              38.909708
+            ],
+            [
+              -76.88751,
+              38.909723
+            ],
+            [
+              -76.887464,
+              38.909921
+            ],
+            [
+              -76.88743,
+              38.910028
+            ],
+            [
+              -76.887412,
+              38.910171
+            ],
+            [
+              -76.887363,
+              38.910314
+            ],
+            [
+              -76.887323,
+              38.910457
+            ],
+            [
+              -76.887228,
+              38.9106
+            ],
+            [
+              -76.887265,
+              38.910753
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.3,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.887357,
+            38.909694
+          ],
+          [
+            -76.887153,
+            38.909954
+          ],
+          [
+            -76.887153,
+            38.909954
+          ],
+          [
+            -76.886667,
+            38.910581
+          ],
+          [
+            -76.886664,
+            38.910587
+          ],
+          [
+            -76.886662,
+            38.910593
+          ],
+          [
+            -76.88665,
+            38.910713
+          ],
+          [
+            -76.886651,
+            38.910718
+          ],
+          [
+            -76.886652,
+            38.910724
+          ],
+          [
+            -76.886655,
+            38.910729
+          ],
+          [
+            -76.886659,
+            38.910733
+          ],
+          [
+            -76.886665,
+            38.910737
+          ],
+          [
+            -76.886671,
+            38.91074
+          ],
+          [
+            -76.886677,
+            38.910741
+          ],
+          [
+            -76.886787,
+            38.91076
+          ],
+          [
+            -76.886793,
+            38.910761
+          ],
+          [
+            -76.887263,
+            38.91078
+          ],
+          [
+            -76.88727,
+            38.91078
+          ],
+          [
+            -76.887277,
+            38.910778
+          ],
+          [
+            -76.887283,
+            38.910776
+          ],
+          [
+            -76.887289,
+            38.910772
+          ],
+          [
+            -76.887294,
+            38.910768
+          ],
+          [
+            -76.887297,
+            38.910763
+          ],
+          [
+            -76.887299,
+            38.910758
+          ],
+          [
+            -76.887446,
+            38.910176
+          ],
+          [
+            -76.887446,
+            38.910176
+          ],
+          [
+            -76.887544,
+            38.909728
+          ],
+          [
+            -76.887545,
+            38.909722
+          ],
+          [
+            -76.887544,
+            38.909717
+          ],
+          [
+            -76.887542,
+            38.909712
+          ],
+          [
+            -76.887538,
+            38.909707
+          ],
+          [
+            -76.887534,
+            38.909703
+          ],
+          [
+            -76.887528,
+            38.9097
+          ],
+          [
+            -76.887522,
+            38.909698
+          ],
+          [
+            -76.887515,
+            38.909696
+          ],
+          [
+            -76.887392,
+            38.909681
+          ],
+          [
+            -76.887386,
+            38.909681
+          ],
+          [
+            -76.887379,
+            38.909682
+          ],
+          [
+            -76.887372,
+            38.909684
+          ],
+          [
+            -76.887367,
+            38.909686
+          ],
+          [
+            -76.887362,
+            38.90969
+          ],
+          [
+            -76.887357,
+            38.909694
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DSP-91071-03 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/97c3a18c-4ee5-48f6-9b2a-29e9c41335cc.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DSP-91071-03 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/4ccc04f5-0a87-441c-a037-986dbb84fb00.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Connect CRE: Community Housing Initiative to build affordable senior housing on Landover church parking lot",
+      "url": "https://www.connectcre.com/stories/community-housing-initiative-to-build-affordable-senior-housing-on-landover-church-parking-lot/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Highland Senior Living LLLP (Community Housing Initiative and First Baptist Church of Highland Park)"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "heightFt",
+      "status"
+    ]
+  },
+  "notes": "137 affordable senior units. The outline is traced from footings on the March 2026 county aerial, not from the site plan, and the height is approximate. No dated report of construction starting was found.",
+  "groundElevationM": 20.5
+}

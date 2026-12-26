@@ -4,7 +4,7 @@
   "batch": 13,
   "draft": true,
   "id": "tysons-concourse",
-  "name": "Tysons Concourse redevelopment",
+  "name": "Tysons Concourse",
   "caseNumbers": [
    "RZ-2026-HM-00003",
    "FDP-2026-HM-00003"
@@ -614,7 +614,7 @@
   "batch": 13,
   "draft": true,
   "id": "high-ridge-fair-oaks",
-  "name": "High Ridge apartments",
+  "name": "High Ridge",
   "caseNumbers": [
    "RZ-2025-SP-00003",
    "FDP-2025-SP-00003"
@@ -806,7 +806,7 @@
   "batch": 13,
   "draft": true,
   "id": "franconia-governmental-center",
-  "name": "Franconia Governmental Center apartments",
+  "name": "Franconia Governmental Center",
   "caseNumbers": [
    "RZ-2025-FR-00005",
    "FDP-2025-FR-00005"
@@ -1122,7 +1122,7 @@
   "batch": 13,
   "draft": true,
   "id": "mclean-office-center",
-  "name": "McLean Office Center apartments",
+  "name": "McLean Office Center",
   "caseNumbers": [
    "RZ-2025-DR-00016",
    "FDP-2025-DR-00016"

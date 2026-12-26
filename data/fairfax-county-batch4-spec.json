@@ -4,7 +4,7 @@
   "batch": 16,
   "draft": true,
   "id": "8250-greensboro-drive",
-  "name": "8250 Greensboro Drive apartments",
+  "name": "8250 Greensboro Drive",
   "caseNumbers": [
    "RZ-2025-PR-00004",
    "FDP-2025-PR-00004"
@@ -287,7 +287,7 @@
   "batch": 16,
   "draft": true,
   "id": "kingstowne-office-conversion",
-  "name": "Kingstowne Towne Center office conversion",
+  "name": "Kingstowne Towne Center",
   "caseNumbers": [
    "PCA-84-L-020-29",
    "CDPA-84-L-020-10"

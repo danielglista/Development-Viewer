@@ -1,0 +1,339 @@
+{
+  "id": "4110-columbia-pike",
+  "jurisdiction": "arlington",
+  "batch": 26,
+  "draft": true,
+  "name": "4110 Columbia Pike",
+  "caseNumbers": [
+    "FBCN25-00001"
+  ],
+  "address": "4110 Columbia Pike",
+  "neighborhood": "Barcroft",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2025-02",
+      "note": "First preliminary use permit submission"
+    }
+  ],
+  "dates": {
+    "filed": "2025-02"
+  },
+  "program": {
+    "residentialUnits": 260,
+    "retailSqFt": 7288,
+    "parkingSpaces": 301
+  },
+  "heightFt": 90,
+  "stories": 8,
+  "masses": [
+    {
+      "name": "Mixed-use building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.100911,
+              38.858726
+            ],
+            [
+              -77.100298,
+              38.858906
+            ],
+            [
+              -77.100237,
+              38.858726
+            ],
+            [
+              -77.100633,
+              38.858605
+            ],
+            [
+              -77.100496,
+              38.858304
+            ],
+            [
+              -77.100695,
+              38.858247
+            ],
+            [
+              -77.100821,
+              38.858444
+            ],
+            [
+              -77.100958,
+              38.858658
+            ],
+            [
+              -77.100911,
+              38.858726
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 27.4,
+      "use": "mixed"
+    }
+  ],
+  "credits": {
+    "developer": "Jair Lynch Real Estate Partners",
+    "architect": "KGD Architecture"
+  },
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.100353,
+            38.858337
+          ],
+          [
+            -77.100347,
+            38.858342
+          ],
+          [
+            -77.100346,
+            38.858349
+          ],
+          [
+            -77.100591,
+            38.858858
+          ],
+          [
+            -77.100598,
+            38.858863
+          ],
+          [
+            -77.100606,
+            38.858864
+          ],
+          [
+            -77.100943,
+            38.858762
+          ],
+          [
+            -77.100953,
+            38.85876
+          ],
+          [
+            -77.100955,
+            38.858759
+          ],
+          [
+            -77.100966,
+            38.858755
+          ],
+          [
+            -77.100967,
+            38.858754
+          ],
+          [
+            -77.100977,
+            38.858748
+          ],
+          [
+            -77.100978,
+            38.858747
+          ],
+          [
+            -77.100987,
+            38.85874
+          ],
+          [
+            -77.100988,
+            38.858739
+          ],
+          [
+            -77.100995,
+            38.85873
+          ],
+          [
+            -77.100996,
+            38.858729
+          ],
+          [
+            -77.101001,
+            38.858719
+          ],
+          [
+            -77.101002,
+            38.858718
+          ],
+          [
+            -77.101006,
+            38.858708
+          ],
+          [
+            -77.101006,
+            38.858707
+          ],
+          [
+            -77.101009,
+            38.858696
+          ],
+          [
+            -77.101009,
+            38.858695
+          ],
+          [
+            -77.101009,
+            38.858684
+          ],
+          [
+            -77.101009,
+            38.858682
+          ],
+          [
+            -77.101008,
+            38.858671
+          ],
+          [
+            -77.101007,
+            38.85867
+          ],
+          [
+            -77.101004,
+            38.85866
+          ],
+          [
+            -77.101004,
+            38.858658
+          ],
+          [
+            -77.100999,
+            38.858648
+          ],
+          [
+            -77.100998,
+            38.858647
+          ],
+          [
+            -77.100905,
+            38.858517
+          ],
+          [
+            -77.100817,
+            38.858383
+          ],
+          [
+            -77.100735,
+            38.858246
+          ],
+          [
+            -77.100733,
+            38.858242
+          ],
+          [
+            -77.100727,
+            38.858237
+          ],
+          [
+            -77.100718,
+            38.858237
+          ],
+          [
+            -77.100353,
+            38.858337
+          ]
+        ]
+      ]
+    },
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.100098,
+            38.858407
+          ],
+          [
+            -77.100092,
+            38.858412
+          ],
+          [
+            -77.100091,
+            38.858418
+          ],
+          [
+            -77.100275,
+            38.858953
+          ],
+          [
+            -77.100281,
+            38.858959
+          ],
+          [
+            -77.10029,
+            38.858959
+          ],
+          [
+            -77.100606,
+            38.858864
+          ],
+          [
+            -77.100613,
+            38.858859
+          ],
+          [
+            -77.100613,
+            38.858852
+          ],
+          [
+            -77.100368,
+            38.858342
+          ],
+          [
+            -77.100362,
+            38.858337
+          ],
+          [
+            -77.100353,
+            38.858337
+          ],
+          [
+            -77.100098,
+            38.858407
+          ]
+        ]
+      ]
+    }
+  ],
+  "groundElevationM": 10.7,
+  "sources": [
+    {
+      "kind": "other",
+      "title": "County page, 4110 Columbia Pike",
+      "url": "https://www.arlingtonva.us/Government/Projects/Project-Types/Form-Based-Code/4110-Columbia-Pike",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "staff_report",
+      "title": "Staff presentation to the FBC Advisory Working Group (5/21/2025)",
+      "url": "https://www.arlingtonva.us/files/sharedassets/public/v/1/commissions/documents/fbc-awg/barcroft-4110-columbia-pike_fbc-awg_staff-presentation_may-21-2025.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Arlington County property polygons (GIS)",
+      "url": "https://arlgis.arlingtonva.us/arcgis/rest/services/Open_Data/od_REA_Property_Polygons/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "extraction": {
+    "model": "drafted by Claude from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "heightFt",
+      "masses.footprint",
+      "demolition",
+      "groundElevationM"
+    ]
+  },
+  "notes": "8-story mixed-use building replacing the commercial buildings at the Columbia Pike and S George Mason Drive corner. The 2025 schedule aimed at a July 2025 County Board hearing; no approval was found, so it is shown as proposed. No height in feet was found: 90 ft is an estimate. The L shape and the site (parcels 27-001-004 and -005) are read from the renderings, not a site plan."
+}

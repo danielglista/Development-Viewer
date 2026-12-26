@@ -5,13 +5,12 @@
     "approved": "2023-11-20"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
       "groundElevationM",
-      "masses.topM",
-      "heightFt"
+      "masses.topM"
     ]
   },
   "credits": {},
@@ -20,7 +19,7 @@
     "20978",
     "B2508195"
   ],
-  "name": "2626 Pennsylvania Ave NW (West End, nine-story apartments)",
+  "name": "2626 Pennsylvania Ave NW",
   "caseNumbers": [
     "BZA 20978",
     "B2508195"
@@ -44,62 +43,226 @@
   "program": {
     "residentialUnits": 32
   },
-  "heightFt": 95,
+  "heightFt": 100,
   "stories": 9,
   "masses": [
     {
-      "name": "Nine-story apartment building (height estimated)",
+      "name": "Floors 1 to 5 with the east wing",
+      "baseM": 0,
+      "topM": 16.86,
+      "use": "residential",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.05527,
-              38.904
+              -77.055399,
+              38.904193
             ],
             [
-              -77.055209,
-              38.90411
-            ],
-            [
-              -77.055388,
-              38.904172
-            ],
-            [
-              -77.05555,
-              38.903887
-            ],
-            [
-              -77.055214,
-              38.903887
-            ],
-            [
-              -77.055214,
-              38.903962
-            ],
-            [
-              -77.055253,
-              38.903962
+              -77.055186,
+              38.90412
             ],
             [
               -77.055264,
-              38.903967
+              38.903983
             ],
             [
-              -77.05527,
-              38.903975
+              -77.055195,
+              38.90398
             ],
             [
-              -77.05527,
-              38.904
+              -77.055197,
+              38.903893
+            ],
+            [
+              -77.055277,
+              38.903892
+            ],
+            [
+              -77.055366,
+              38.903874
+            ],
+            [
+              -77.055546,
+              38.903936
+            ],
+            [
+              -77.055399,
+              38.904193
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 28.96,
+      }
+    },
+    {
+      "name": "Level 6",
+      "baseM": 16.86,
+      "topM": 20.12,
       "use": "residential",
-      "roof": "mechanical_penthouse"
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.055395,
+              38.904192
+            ],
+            [
+              -77.055184,
+              38.904119
+            ],
+            [
+              -77.055233,
+              38.904032
+            ],
+            [
+              -77.055225,
+              38.904029
+            ],
+            [
+              -77.055262,
+              38.903963
+            ],
+            [
+              -77.055194,
+              38.903975
+            ],
+            [
+              -77.055194,
+              38.90394
+            ],
+            [
+              -77.055278,
+              38.903946
+            ],
+            [
+              -77.055263,
+              38.903904
+            ],
+            [
+              -77.055365,
+              38.903876
+            ],
+            [
+              -77.05554,
+              38.903936
+            ],
+            [
+              -77.055395,
+              38.904192
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Levels 7 and 8 (angled upper floors)",
+      "baseM": 20.12,
+      "topM": 26.82,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.055404,
+              38.904178
+            ],
+            [
+              -77.055182,
+              38.904118
+            ],
+            [
+              -77.055277,
+              38.903951
+            ],
+            [
+              -77.055287,
+              38.903896
+            ],
+            [
+              -77.055521,
+              38.903904
+            ],
+            [
+              -77.055404,
+              38.904178
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Level 9 (set back)",
+      "baseM": 26.82,
+      "topM": 30.48,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.055368,
+              38.904146
+            ],
+            [
+              -77.055202,
+              38.904088
+            ],
+            [
+              -77.055309,
+              38.903899
+            ],
+            [
+              -77.055476,
+              38.903957
+            ],
+            [
+              -77.055368,
+              38.904146
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "Elevator overrun and roof equipment",
+      "baseM": 30.48,
+      "topM": 32,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.055316,
+              38.90406
+            ],
+            [
+              -77.055234,
+              38.904032
+            ],
+            [
+              -77.055271,
+              38.903967
+            ],
+            [
+              -77.055353,
+              38.903995
+            ],
+            [
+              -77.055316,
+              38.90406
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -185,7 +348,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Replaces a five-story office building. Height is an estimate for nine floors (the zone allows 100 ft with inclusionary units). The footprint is lot 0027 shrunk to about 600 m2, not the plan outline. The work permits are newer than the 2025 aerial photo, so no photo confirms the work.",
+  "notes": "Unreviewed draft. Replaces a five-story office building. Shape traced from the floor plans in BZA 20978, Exhibit 30 (updated plans, November 2023): an angled east wing on floors 1 to 5, wider slanted floors at levels 7 and 8, and a set-back ninth floor. Terrace heights of 66 and 88 ft, a 100 ft roof and a 105 ft overrun are from its elevations; the level 6 floor height is interpolated.",
   "batch": 3,
   "groundElevationM": -18.2
 }

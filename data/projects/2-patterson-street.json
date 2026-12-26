@@ -1,0 +1,225 @@
+{
+  "id": "2-patterson-street",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "2 Patterson Street",
+  "caseNumbers": [],
+  "address": "2 Patterson St NE",
+  "neighborhood": "NoMa",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-07",
+      "note": "City-selected development team (2019; disposition approved by the Council). Listed as planned by UrbanTurf; no building permit or zoning case found"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 577,
+    "retailSqFt": 12000
+  },
+  "heightFt": 130,
+  "stories": 13,
+  "masses": [
+    {
+      "name": "Thirteen stories around a courtyard open to North Capitol Street (height estimated)",
+      "baseM": 0,
+      "topM": 39.62,
+      "use": "residential",
+      "roof": "flat",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.00883,
+              38.907133
+            ],
+            [
+              -77.008165,
+              38.907133
+            ],
+            [
+              -77.008165,
+              38.90652
+            ],
+            [
+              -77.008676,
+              38.90652
+            ],
+            [
+              -77.008746,
+              38.906528
+            ],
+            [
+              -77.008762,
+              38.906582
+            ],
+            [
+              -77.008746,
+              38.906673
+            ],
+            [
+              -77.008686,
+              38.906704
+            ],
+            [
+              -77.008565,
+              38.906717
+            ],
+            [
+              -77.008465,
+              38.90671
+            ],
+            [
+              -77.008405,
+              38.906731
+            ],
+            [
+              -77.008405,
+              38.906941
+            ],
+            [
+              -77.008485,
+              38.906946
+            ],
+            [
+              -77.008595,
+              38.906938
+            ],
+            [
+              -77.008579,
+              38.906871
+            ],
+            [
+              -77.008605,
+              38.906832
+            ],
+            [
+              -77.008686,
+              38.906832
+            ],
+            [
+              -77.008756,
+              38.906824
+            ],
+            [
+              -77.008806,
+              38.906848
+            ],
+            [
+              -77.00883,
+              38.906879
+            ],
+            [
+              -77.00883,
+              38.907133
+            ]
+          ]
+        ]
+      }
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.008163,
+            38.906512
+          ],
+          [
+            -77.008155,
+            38.906515
+          ],
+          [
+            -77.008152,
+            38.906521
+          ],
+          [
+            -77.008152,
+            38.907132
+          ],
+          [
+            -77.008155,
+            38.907138
+          ],
+          [
+            -77.008163,
+            38.907141
+          ],
+          [
+            -77.008831,
+            38.907141
+          ],
+          [
+            -77.008841,
+            38.907137
+          ],
+          [
+            -77.008842,
+            38.906521
+          ],
+          [
+            -77.008839,
+            38.906515
+          ],
+          [
+            -77.008831,
+            38.906512
+          ],
+          [
+            -77.008163,
+            38.906512
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "other",
+      "title": "DMPED: 2 Patterson Street",
+      "url": "https://dmped.dc.gov/page/2-patterson-street",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 2 Patterson Street pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/932/2_Patterson_Street",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "DC record lots",
+      "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Property_and_Land_WebMercator/FeatureServer/35",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DMPED: Monument Realty presentation for 2 Patterson Street (concept plan, about 2018)",
+      "url": "https://dmped.dc.gov/sites/default/files/dc/sites/dmped/publication/attachments/Monument%20Realtys%20Presentation%20Nov%2028.pdf",
+      "retrieved": "2026-12-23"
+    }
+  ],
+  "credits": {
+    "developer": "Monument Realty, Morningstar Community Development and Community Housing Partners",
+    "architect": "KGD Architecture"
+  },
+  "extraction": {
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM"
+    ]
+  },
+  "notes": "Unreviewed draft. Thirteen stories and 577 units from the city selection and UrbanTurf; the city inventory says 660 units. The height in feet is an estimate. The site is a surface parking lot. The shape, with its wavy courtyard open to North Capitol Street, is traced from the plan on page 9 of the Monument Realty team's bid presentation to the city (about 2018, by KGD Architecture). No later design or zoning filing was found, so the building as designed may differ.",
+  "groundElevationM": -13.8
+}

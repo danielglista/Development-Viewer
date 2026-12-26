@@ -28,6 +28,8 @@ fieldset label { display: flex; align-items: center; gap: 6px; }
 #card dd { margin: 0; }
 #card ul { padding-left: 18px; margin: 6px 0; }
 #banner { left: 50%; transform: translateX(-50%); bottom: 40px; padding: 8px 14px; background: #fff4ce; max-width: 70%; }
+#map .cesium-widget-credits, #map .cesium-widget-credits a { color: #16202a; text-shadow: none; }
+#map .cesium-widget-credits { background: #fffc; }
 #panel-toggle { display: none; }
 #panel-toggle[aria-expanded="true"] { background: #16202a; border-color: #16202a; color: #fff; }
 @media (max-width: 768px) {

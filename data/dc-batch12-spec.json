@@ -1,0 +1,40 @@
+[
+  {
+    "id": "bond-bread-2112-georgia-ave-nw",
+    "jurisdiction": "dc",
+    "batch": 30,
+    "draft": true,
+    "name": "Bond Bread and WRECO",
+    "caseNumbers": ["HPA 22-444"],
+    "address": "2112-2146 Georgia Ave NW",
+    "neighborhood": "Shaw",
+    "kind": "new",
+    "status": "proposed",
+    "statusHistory": [
+      { "status": "proposed", "date": "2022-09-29", "note": "Historic Preservation Review Board approved the concept design. No building permit found (checked 2026-12-22)" }
+    ],
+    "dates": {},
+    "program": { "residentialUnits": 469, "hotelRooms": 180, "retailSqFt": 50100 },
+    "heightFt": 100,
+    "stories": 9,
+    "masses": [
+      { "name": "Bond Bread factory, retained", "footprint": { "$geom": { "bldg": [56152], "steps": [] } }, "baseM": 0, "topM": 14, "use": "mixed", "roof": "flat" },
+      { "name": "WRECO garage, retained", "footprint": { "$geom": { "bldg": [74046], "steps": [] } }, "baseM": 0, "topM": 8, "use": "mixed", "roof": "flat" },
+      { "name": "Bond Bread addition, 8th Street bar", "footprint": { "$geom": { "bldg": [56152], "steps": [ { "band": { "axis": "lon", "from": 0.02, "to": 0.28 } }, { "band": { "axis": "lat", "from": 0.04, "to": 0.96 } } ] } }, "baseM": 14, "topM": 30.48, "use": "hotel", "roof": "flat" },
+      { "name": "Bond Bread addition, stem", "footprint": { "$geom": { "bldg": [56152], "steps": [ { "band": { "axis": "lon", "from": 0.28, "to": 0.7 } }, { "band": { "axis": "lat", "from": 0.36, "to": 0.7 } } ] } }, "baseM": 14, "topM": 30.48, "use": "hotel", "roof": "flat" },
+      { "name": "WRECO addition, 8th Street bar", "footprint": { "$geom": { "bldg": [74046], "steps": [ { "band": { "axis": "lon", "from": 0.05, "to": 0.3 } }, { "band": { "axis": "lat", "from": 0.05, "to": 0.95 } } ] } }, "baseM": 8, "topM": 30.48, "use": "residential", "roof": "flat" },
+      { "name": "WRECO addition, Georgia Avenue bar", "footprint": { "$geom": { "bldg": [74046], "steps": [ { "band": { "axis": "lon", "from": 0.68, "to": 0.94 } }, { "band": { "axis": "lat", "from": 0.05, "to": 0.95 } } ] } }, "baseM": 8, "topM": 30.48, "use": "residential", "roof": "flat" },
+      { "name": "WRECO addition, connector", "footprint": { "$geom": { "bldg": [74046], "steps": [ { "band": { "axis": "lon", "from": 0.3, "to": 0.68 } }, { "band": { "axis": "lat", "from": 0.4, "to": 0.6 } } ] } }, "baseM": 8, "topM": 30.48, "use": "residential", "roof": "flat" }
+    ],
+    "demolition": [ { "$geom": { "bldg": [56152], "steps": [ { "buffer": 1 } ] } }, { "$geom": { "bldg": [74046], "steps": [ { "buffer": 1 } ] } } ],
+    "sources": [
+      { "kind": "staff_report", "title": "HPRB staff report HPA 22-444: Bond Bread and WRECO concept review", "url": "https://planning.dc.gov/sites/default/files/dc/sites/op/publication/attachments/Historic%20Landmark%20WRECOBond%20Bread%202112%2021146%20Georgia%20Avenue%20NW%20HPA%2022-444.pdf", "retrieved": "2026-12-22" },
+      { "kind": "news", "title": "Menkiti Group: Bond Bread project approved by the Historic Preservation Review Board", "url": "https://www.menkitigroup.com/post/bond-bread-project-received-approval-by-historic-preservation-review-board", "retrieved": "2026-12-22" },
+      { "kind": "news", "title": "UrbanTurf pipeline: Bond Bread Redevelopment", "url": "https://dc.urbanturf.com/pipeline/1005/Bond_Bread_Redevelopment", "retrieved": "2026-12-22" }
+    ],
+    "credits": { "developer": "The Menkiti Group, Fivesquares Development and EDENS (ground lease from Howard University)", "architect": "STUDIOS Architecture" },
+    "extraction": { "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources", "extractedAt": "2026-12-22", "lowConfidenceFields": ["heightFt", "stories", "masses.footprint", "masses.topM", "masses.use", "groundElevationM"] },
+    "notes": "Unreviewed draft. Only the concept design was approved (historic review, 2022); no permit. The addition shapes follow the staff report's written description (an H over the garage, a T over the factory), not drawings. Nine-story height, taken as 100 ft, and the retained buildings' heights are estimates. The open courtyard inside the garage is drawn solid. Which tower holds the hotel is assumed.",
+    "groundFrom": [ { "bldg": 56152 }, { "bldg": 74046 } ]
+  }
+]

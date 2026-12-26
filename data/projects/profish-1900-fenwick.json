@@ -1,0 +1,309 @@
+{
+  "id": "profish-1900-fenwick",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "1900 Fenwick Street NE",
+  "caseNumbers": [],
+  "address": "1900 Fenwick St NE",
+  "neighborhood": "Ivy City",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2023-07",
+      "note": "Announced plan; needs a PUD that does not appear in the zoning data. Possibly dormant"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 123,
+    "parkingSpaces": 80
+  },
+  "heightFt": 80,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Residential building over retail and makerspace",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.984507,
+              38.914052
+            ],
+            [
+              -76.984514,
+              38.914051
+            ],
+            [
+              -76.98452,
+              38.91406
+            ],
+            [
+              -76.984771,
+              38.914498
+            ],
+            [
+              -76.984906,
+              38.914451
+            ],
+            [
+              -76.984931,
+              38.914495
+            ],
+            [
+              -76.985037,
+              38.914458
+            ],
+            [
+              -76.984936,
+              38.914282
+            ],
+            [
+              -76.984955,
+              38.914275
+            ],
+            [
+              -76.984892,
+              38.914168
+            ],
+            [
+              -76.984904,
+              38.914164
+            ],
+            [
+              -76.984885,
+              38.914132
+            ],
+            [
+              -76.984857,
+              38.914143
+            ],
+            [
+              -76.984845,
+              38.914122
+            ],
+            [
+              -76.984878,
+              38.91411
+            ],
+            [
+              -76.98486,
+              38.91408
+            ],
+            [
+              -76.984856,
+              38.914082
+            ],
+            [
+              -76.984797,
+              38.913982
+            ],
+            [
+              -76.984771,
+              38.913991
+            ],
+            [
+              -76.984721,
+              38.913904
+            ],
+            [
+              -76.984478,
+              38.913989
+            ],
+            [
+              -76.984484,
+              38.914
+            ],
+            [
+              -76.984479,
+              38.914002
+            ],
+            [
+              -76.984507,
+              38.914052
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 24.38,
+      "use": "mixed",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.984863,
+            38.914072
+          ],
+          [
+            -76.984807,
+            38.913976
+          ],
+          [
+            -76.984797,
+            38.913973
+          ],
+          [
+            -76.984777,
+            38.913979
+          ],
+          [
+            -76.984732,
+            38.913901
+          ],
+          [
+            -76.984723,
+            38.913895
+          ],
+          [
+            -76.984474,
+            38.91398
+          ],
+          [
+            -76.984467,
+            38.913987
+          ],
+          [
+            -76.98447,
+            38.913996
+          ],
+          [
+            -76.984468,
+            38.914005
+          ],
+          [
+            -76.984498,
+            38.914057
+          ],
+          [
+            -76.98451,
+            38.914064
+          ],
+          [
+            -76.98476,
+            38.914502
+          ],
+          [
+            -76.984767,
+            38.914507
+          ],
+          [
+            -76.984776,
+            38.914506
+          ],
+          [
+            -76.984901,
+            38.914463
+          ],
+          [
+            -76.984922,
+            38.9145
+          ],
+          [
+            -76.984934,
+            38.914503
+          ],
+          [
+            -76.985041,
+            38.914466
+          ],
+          [
+            -76.985048,
+            38.91446
+          ],
+          [
+            -76.984951,
+            38.914286
+          ],
+          [
+            -76.984964,
+            38.914281
+          ],
+          [
+            -76.984966,
+            38.914273
+          ],
+          [
+            -76.984908,
+            38.914172
+          ],
+          [
+            -76.984915,
+            38.914167
+          ],
+          [
+            -76.984914,
+            38.91416
+          ],
+          [
+            -76.984893,
+            38.914126
+          ],
+          [
+            -76.984883,
+            38.914124
+          ],
+          [
+            -76.984862,
+            38.914131
+          ],
+          [
+            -76.98486,
+            38.914127
+          ],
+          [
+            -76.984885,
+            38.914118
+          ],
+          [
+            -76.984889,
+            38.91411
+          ],
+          [
+            -76.984871,
+            38.914077
+          ],
+          [
+            -76.984863,
+            38.914072
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf: ProFish redevelopment pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/1158/ProFish_Redevelopment",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "OceanPro Properties",
+    "architect": "PGN Architects"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM",
+      "stories",
+      "status"
+    ]
+  },
+  "notes": "Unreviewed draft. 80 ft from UrbanTurf; story count assumed. Footprint is the existing warehouse outline. No news since 2023 and no zoning case found, so it may be dead.",
+  "groundElevationM": -4.4
+}

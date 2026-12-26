@@ -66,7 +66,7 @@ A full-screen 3D map of Arlington built on photorealistic imagery. You switch be
 ### 5.1 Base map and navigation
 - The map loads centered on Arlington (about 38.88, −77.10) at an oblique angle from about 1,500 m.
 - Standard Cesium mouse and touch controls: left-drag pans, right-drag or Ctrl-drag tilts and rotates, scroll zooms.
-- The camera is limited to roughly the Arlington bounding box plus a margin, and to a height between ~5 m and ~20 km, so users don't wander off and load tiles needlessly.
+- The camera is limited to roughly the Arlington bounding box plus a margin, and to a height between ~5 m and ~30 km, so users don't wander off and load tiles needlessly.
 - **Reset view** flies back to the starting camera.
 
 **Acceptance:** first meaningful frame in under 5 s on a decent broadband connection; at least 30 fps while panning over Ballston on a mid-range laptop.
@@ -81,6 +81,9 @@ A full-screen 3D map of Arlington built on photorealistic imagery. You switch be
 
 ### 5.3 Project massing
 - Masses are drawn as solid extrusions colored by status: Proposed (yellow), Approved (blue), Under construction (orange). Colors are chosen to stay readable against photo imagery and for color-blind users, and the legend also labels them with text.
+- Black edges are strongest within 1.5 km of the camera, lighter to 3.5 km, then off, because at a distance they would hide the status color.
+- Zoomed out, each project is a dot in its status color with a white ring. Dots fade in between 6 and 8 km from the camera, and the masses stop being drawn at 8 km. Clicking a dot selects the project, like clicking its building.
+- The simplified street map is drawn pale and mostly gray so the status colors stand out.
 - They're slightly translucent (about 85% opaque) by default. A setting switches them to fully solid.
 - Hovering highlights the outline and shows a tooltip with the name and height.
 - Clicking selects the project: it gets an outline and the project card opens.

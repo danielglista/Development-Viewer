@@ -832,7 +832,7 @@
     "batch": 18,
     "draft": true,
     "id": "4702-west-virginia-ave",
-    "name": "4702 West Virginia Ave (Parking Lot 44)",
+    "name": "4702 West Virginia Ave",
     "caseNumbers": [
       "820240140",
       "120240110",
@@ -1103,7 +1103,7 @@
     "batch": 18,
     "draft": true,
     "id": "7070-arlington-road",
-    "name": "7070 Arlington Road (Bethesda Row)",
+    "name": "7070 Arlington Road",
     "caseNumbers": [
       "320210100",
       "32021010A",
@@ -1292,7 +1292,7 @@
     "batch": 18,
     "draft": true,
     "id": "ellsworth-place",
-    "name": "Ellsworth Place residential tower",
+    "name": "Ellsworth Place",
     "caseNumbers": [
       "320240060"
     ],

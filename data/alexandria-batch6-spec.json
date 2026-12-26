@@ -1,0 +1,103 @@
+[
+ {
+  "id": "1737-king-street",
+  "jurisdiction": "alexandria",
+  "batch": 28,
+  "draft": true,
+  "sourceIds": [
+   "19660"
+  ],
+  "name": "1737 King Street",
+  "caseNumbers": [
+   "SUP2026-00052"
+  ],
+  "address": "1737 King St",
+  "neighborhood": "Old Town",
+  "kind": "conversion",
+  "status": "proposed",
+  "statusHistory": [
+   {
+    "status": "proposed",
+    "date": "2026-11-12",
+    "note": "Special use permit filed; Planning Commission hearing set for 2027-01-05"
+   }
+  ],
+  "dates": {
+   "filed": "2026-11-12"
+  },
+  "program": {
+   "residentialUnits": 136
+  },
+  "heightFt": 72,
+  "stories": 6,
+  "masses": [
+   {
+    "name": "Existing six-story building",
+    "footprint": {
+     "$geom": {
+      "bldg": [
+       130167
+      ]
+     }
+    },
+    "baseM": 0,
+    "topM": 21.95,
+    "use": "mixed",
+    "roof": "flat"
+   }
+  ],
+  "demolition": [
+   {
+    "$geom": {
+     "bldg": [
+      130167
+     ],
+     "steps": [
+      {
+       "buffer": 1
+      }
+     ]
+    }
+   }
+  ],
+  "groundFrom": [
+   {
+    "bldg": 130167
+   }
+  ],
+  "sources": [
+   {
+    "kind": "staff_report",
+    "title": "SUP2026-00052 application materials",
+    "url": "https://legistar.granicus.com/alexandria/attachments/d489549c-5aff-4de6-b5d6-a5c46301fc0a.pdf",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "news",
+    "title": "UrbanTurf: 1737 King Street pipeline entry",
+    "url": "https://dc.urbanturf.com/pipeline/1408/1737_King_Street",
+    "retrieved": "2026-12-22"
+   },
+   {
+    "kind": "gis",
+    "title": "City of Alexandria building layer",
+    "url": "https://maps.alexandriava.gov/arcgis/rest/services/alxBuildingsWm/MapServer/0",
+    "retrieved": "2026-12-22"
+   }
+  ],
+  "credits": {
+   "developer": "1737 King Street LLC",
+   "architect": "Lessard Design"
+  },
+  "extraction": {
+   "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+   "extractedAt": "2026-12-22",
+   "lowConfidenceFields": [
+    "heightFt",
+    "masses.topM",
+    "groundElevationM"
+   ]
+  },
+  "notes": "Unreviewed draft. Apartments on floors two through six, ground-floor retail and the shared garage stay. The building footprint does not change. Height in feet is an estimate for six stories; an optional rooftop amenity is not drawn."
+ }
+]

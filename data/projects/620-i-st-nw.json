@@ -6,7 +6,7 @@
     "constructionStart": "2026-04-21"
   },
   "extraction": {
-    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5), drafted from DC Office of Zoning case files, DC building permit data, city datasets and aerial photos",
+    "model": "Claude Sonnet 5.5 (claude-sonnet-5-5) record; massing retraced by Claude Sonnet 5.6 (claude-sonnet-5-6)",
     "extractedAt": "2026-12-21",
     "lowConfidenceFields": [
       "masses.footprint",
@@ -21,7 +21,7 @@
     "B2509391",
     "19124"
   ],
-  "name": "620 I St NW (Chinatown, two eight-story apartment buildings)",
+  "name": "620 I St NW",
   "caseNumbers": [
     "B2509391",
     "BZA 19124"
@@ -48,87 +48,171 @@
   "masses": [
     {
       "name": "West building (8 stories, height estimated)",
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.021113,
-              38.900752
+              -77.021122,
+              38.900689
             ],
             [
-              -77.021113,
-              38.900396
+              -77.020968,
+              38.900686
             ],
             [
-              -77.020802,
-              38.900396
+              -77.020976,
+              38.900397
             ],
             [
-              -77.020802,
-              38.900752
+              -77.02113,
+              38.9004
             ],
             [
-              -77.021113,
-              38.900752
+              -77.021122,
+              38.900689
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 27.43,
-      "use": "mixed",
-      "roof": "mechanical_penthouse"
+      }
     },
     {
       "name": "East building (8 stories, height estimated)",
+      "baseM": 0,
+      "topM": 27.43,
+      "use": "mixed",
+      "roof": "flat",
       "footprint": {
         "type": "Polygon",
         "coordinates": [
           [
             [
-              -77.02075,
-              38.900395
+              -77.020899,
+              38.900591
             ],
             [
-              -77.020748,
-              38.900355
+              -77.020478,
+              38.900584
             ],
             [
-              -77.020545,
-              38.900355
+              -77.020479,
+              38.900563
             ],
             [
-              -77.020545,
-              38.900392
+              -77.020428,
+              38.900562
             ],
             [
-              -77.020541,
-              38.900396
+              -77.020432,
+              38.900393
             ],
             [
-              -77.020439,
-              38.900396
+              -77.020723,
+              38.900398
             ],
             [
-              -77.020439,
-              38.900752
+              -77.020721,
+              38.900449
             ],
             [
-              -77.02075,
-              38.900752
+              -77.020903,
+              38.900452
             ],
             [
-              -77.02075,
-              38.900395
+              -77.020899,
+              38.900591
             ]
           ]
         ]
-      },
-      "baseM": 0,
-      "topM": 27.43,
-      "use": "mixed",
-      "roof": "mechanical_penthouse"
+      }
+    },
+    {
+      "name": "West penthouse (height estimated)",
+      "baseM": 27.43,
+      "topM": 31.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.02112,
+              38.900658
+            ],
+            [
+              -77.021008,
+              38.900656
+            ],
+            [
+              -77.021014,
+              38.900439
+            ],
+            [
+              -77.021126,
+              38.900441
+            ],
+            [
+              -77.02112,
+              38.900658
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "name": "East penthouse (height estimated)",
+      "baseM": 27.43,
+      "topM": 31.1,
+      "use": "residential",
+      "roof": "mechanical_penthouse",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.020852,
+              38.900558
+            ],
+            [
+              -77.020618,
+              38.900554
+            ],
+            [
+              -77.020619,
+              38.900538
+            ],
+            [
+              -77.02047,
+              38.900536
+            ],
+            [
+              -77.020473,
+              38.900426
+            ],
+            [
+              -77.020683,
+              38.900429
+            ],
+            [
+              -77.020682,
+              38.900472
+            ],
+            [
+              -77.020854,
+              38.900474
+            ],
+            [
+              -77.020852,
+              38.900558
+            ]
+          ]
+        ]
+      }
     }
   ],
   "demolition": [
@@ -222,7 +306,7 @@
       "retrieved": "2026-12-21"
     }
   ],
-  "notes": "Unreviewed draft. Unit count not found. Height is an estimate for eight floors (five wood floors over a three-level podium). The footprint is the lot split in two; the kept historic rowhouses along I Street are not shown.",
+  "notes": "Unreviewed draft. Unit count not found. Footprints and penthouses are traced from the roof plan in the 2018 BZA set (19124, Exhibit 48), which showed taller buildings; the permit now says two eight-story buildings, so the height is an estimate for eight floors and the shape may have changed. The kept historic rowhouses along I Street are not shown.",
   "batch": 4,
   "groundElevationM": -17.6
 }

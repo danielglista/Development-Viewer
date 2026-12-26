@@ -1,0 +1,404 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 32,
+  "draft": true,
+  "id": "the-marion-central-avenue",
+  "name": "The Marion",
+  "caseNumbers": [
+    "DET-2024-007"
+  ],
+  "address": "7500 Central Avenue",
+  "neighborhood": "Morgan Boulevard",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-01-08",
+      "note": "Planning Board adopted its approval after the December 4 meeting"
+    }
+  ],
+  "dates": {
+    "filed": "2025-10-01",
+    "approved": "2026-01-08"
+  },
+  "program": {
+    "residentialUnits": 405
+  },
+  "heightFt": 55,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.877334,
+              38.889961
+            ],
+            [
+              -76.876494,
+              38.890169
+            ],
+            [
+              -76.8762,
+              38.889382
+            ],
+            [
+              -76.877043,
+              38.889196
+            ],
+            [
+              -76.877334,
+              38.889961
+            ]
+          ],
+          [
+            [
+              -76.87699,
+              38.88985
+            ],
+            [
+              -76.876773,
+              38.889906
+            ],
+            [
+              -76.876747,
+              38.88985
+            ],
+            [
+              -76.876694,
+              38.889862
+            ],
+            [
+              -76.876553,
+              38.889483
+            ],
+            [
+              -76.876855,
+              38.889431
+            ],
+            [
+              -76.876989,
+              38.889792
+            ],
+            [
+              -76.87699,
+              38.88985
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.8,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.876261,
+              38.890202
+            ],
+            [
+              -76.87542,
+              38.8904
+            ],
+            [
+              -76.875128,
+              38.889625
+            ],
+            [
+              -76.875983,
+              38.889434
+            ],
+            [
+              -76.876261,
+              38.890202
+            ]
+          ],
+          [
+            [
+              -76.875936,
+              38.890096
+            ],
+            [
+              -76.875676,
+              38.890155
+            ],
+            [
+              -76.875651,
+              38.890093
+            ],
+            [
+              -76.875612,
+              38.890101
+            ],
+            [
+              -76.875467,
+              38.889734
+            ],
+            [
+              -76.875788,
+              38.889678
+            ],
+            [
+              -76.875927,
+              38.890064
+            ],
+            [
+              -76.875936,
+              38.890096
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.8,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Parking deck",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.876404,
+              38.889212
+            ],
+            [
+              -76.875257,
+              38.889481
+            ],
+            [
+              -76.875131,
+              38.889174
+            ],
+            [
+              -76.876333,
+              38.88896
+            ],
+            [
+              -76.876404,
+              38.889212
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 3.5,
+      "use": "parking",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.877057,
+            38.889171
+          ],
+          [
+            -76.876347,
+            38.888935
+          ],
+          [
+            -76.87634,
+            38.888934
+          ],
+          [
+            -76.876332,
+            38.888933
+          ],
+          [
+            -76.876325,
+            38.888934
+          ],
+          [
+            -76.875123,
+            38.889148
+          ],
+          [
+            -76.875117,
+            38.889149
+          ],
+          [
+            -76.875111,
+            38.889152
+          ],
+          [
+            -76.875106,
+            38.889155
+          ],
+          [
+            -76.875102,
+            38.889159
+          ],
+          [
+            -76.875099,
+            38.889164
+          ],
+          [
+            -76.875097,
+            38.889169
+          ],
+          [
+            -76.875096,
+            38.889174
+          ],
+          [
+            -76.875093,
+            38.889625
+          ],
+          [
+            -76.875095,
+            38.889633
+          ],
+          [
+            -76.875387,
+            38.890408
+          ],
+          [
+            -76.875389,
+            38.890412
+          ],
+          [
+            -76.875393,
+            38.890417
+          ],
+          [
+            -76.875398,
+            38.890421
+          ],
+          [
+            -76.875403,
+            38.890424
+          ],
+          [
+            -76.875409,
+            38.890426
+          ],
+          [
+            -76.875416,
+            38.890427
+          ],
+          [
+            -76.875423,
+            38.890427
+          ],
+          [
+            -76.875429,
+            38.890426
+          ],
+          [
+            -76.876503,
+            38.890195
+          ],
+          [
+            -76.876505,
+            38.890195
+          ],
+          [
+            -76.877345,
+            38.889987
+          ],
+          [
+            -76.877351,
+            38.889985
+          ],
+          [
+            -76.877356,
+            38.889982
+          ],
+          [
+            -76.877361,
+            38.889978
+          ],
+          [
+            -76.877365,
+            38.889974
+          ],
+          [
+            -76.877367,
+            38.889969
+          ],
+          [
+            -76.877368,
+            38.889964
+          ],
+          [
+            -76.877369,
+            38.889958
+          ],
+          [
+            -76.877367,
+            38.889953
+          ],
+          [
+            -76.877076,
+            38.889188
+          ],
+          [
+            -76.877073,
+            38.889183
+          ],
+          [
+            -76.877069,
+            38.889178
+          ],
+          [
+            -76.877063,
+            38.889174
+          ],
+          [
+            -76.877057,
+            38.889171
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DET-2024-007 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/1bff98bf-1f83-4c24-87eb-8727ca87bfab.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DET-2024-007 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/e7a005ae-ca74-4370-9436-4f21887bef72.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "architect": "Niles Bolton Associates",
+    "developer": "Middleburg Communities"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses"
+    ]
+  },
+  "notes": "Two four-story buildings of about 55 ft. The parking deck height is an estimate.",
+  "groundElevationM": 34.4
+}

@@ -1,0 +1,473 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 23,
+  "draft": true,
+  "id": "hillandale-gateway",
+  "name": "Hillandale Gateway",
+  "caseNumbers": [
+    "120190220",
+    "820190130",
+    "32018002A"
+  ],
+  "address": "10110 and 10140 New Hampshire Avenue",
+  "neighborhood": "Hillandale",
+  "kind": "new",
+  "status": "under_construction",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2019-06-20",
+      "note": "Sketch amendment, preliminary and site plans accepted"
+    },
+    {
+      "status": "approved",
+      "date": "2021-02-18",
+      "note": "Planning Board approved the plans"
+    },
+    {
+      "status": "under_construction",
+      "date": "2024-04-09",
+      "note": "First multifamily building permit in the county pipeline"
+    }
+  ],
+  "dates": {
+    "filed": "2019-06-20",
+    "approved": "2021-02-18",
+    "constructionStart": "2024-04-09",
+    "expectedCompletion": "2027"
+  },
+  "program": {
+    "residentialUnits": 463,
+    "retailSqFt": 16039,
+    "parkingSpaces": 691
+  },
+  "heightFt": 121,
+  "stories": 11,
+  "masses": [
+    {
+      "name": "Family building, north wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.979054,
+              39.021257
+            ],
+            [
+              -76.978968,
+              39.021286
+            ],
+            [
+              -76.978942,
+              39.021264
+            ],
+            [
+              -76.978832,
+              39.021292
+            ],
+            [
+              -76.978591,
+              39.020815
+            ],
+            [
+              -76.978726,
+              39.020764
+            ],
+            [
+              -76.978714,
+              39.02074
+            ],
+            [
+              -76.979114,
+              39.020654
+            ],
+            [
+              -76.979159,
+              39.020743
+            ],
+            [
+              -76.979086,
+              39.020775
+            ],
+            [
+              -76.979127,
+              39.020856
+            ],
+            [
+              -76.978892,
+              39.020937
+            ],
+            [
+              -76.979054,
+              39.021257
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.88,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Family building, south wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.979247,
+              39.020367
+            ],
+            [
+              -76.978628,
+              39.02057
+            ],
+            [
+              -76.978714,
+              39.02074
+            ],
+            [
+              -76.97862,
+              39.020769
+            ],
+            [
+              -76.978453,
+              39.020437
+            ],
+            [
+              -76.979202,
+              39.020213
+            ],
+            [
+              -76.979245,
+              39.020297
+            ],
+            [
+              -76.979224,
+              39.020322
+            ],
+            [
+              -76.979247,
+              39.020367
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.88,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Garage",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.978596,
+              39.02072
+            ],
+            [
+              -76.9777,
+              39.020995
+            ],
+            [
+              -76.977618,
+              39.020834
+            ],
+            [
+              -76.977598,
+              39.020653
+            ],
+            [
+              -76.978432,
+              39.020397
+            ],
+            [
+              -76.978596,
+              39.02072
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 18.29,
+      "use": "parking",
+      "roof": "flat"
+    },
+    {
+      "name": "Senior building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.977824,
+              39.021278
+            ],
+            [
+              -76.977425,
+              39.021401
+            ],
+            [
+              -76.977338,
+              39.021228
+            ],
+            [
+              -76.977423,
+              39.021136
+            ],
+            [
+              -76.977321,
+              39.020934
+            ],
+            [
+              -76.97757,
+              39.020858
+            ],
+            [
+              -76.977648,
+              39.021011
+            ],
+            [
+              -76.977736,
+              39.021105
+            ],
+            [
+              -76.977824,
+              39.021278
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 36.88,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.979299,
+            39.02028
+          ],
+          [
+            -76.979256,
+            39.020196
+          ],
+          [
+            -76.979251,
+            39.020189
+          ],
+          [
+            -76.979244,
+            39.020182
+          ],
+          [
+            -76.979236,
+            39.020177
+          ],
+          [
+            -76.979227,
+            39.020172
+          ],
+          [
+            -76.979217,
+            39.02017
+          ],
+          [
+            -76.979206,
+            39.020168
+          ],
+          [
+            -76.979196,
+            39.020168
+          ],
+          [
+            -76.979185,
+            39.02017
+          ],
+          [
+            -76.978415,
+            39.020354
+          ],
+          [
+            -76.978411,
+            39.020355
+          ],
+          [
+            -76.977577,
+            39.020611
+          ],
+          [
+            -76.977567,
+            39.020615
+          ],
+          [
+            -76.977559,
+            39.02062
+          ],
+          [
+            -76.977552,
+            39.020626
+          ],
+          [
+            -76.977275,
+            39.020907
+          ],
+          [
+            -76.97727,
+            39.020913
+          ],
+          [
+            -76.977266,
+            39.020921
+          ],
+          [
+            -76.977264,
+            39.020928
+          ],
+          [
+            -76.977263,
+            39.020936
+          ],
+          [
+            -76.97728,
+            39.02123
+          ],
+          [
+            -76.977281,
+            39.021237
+          ],
+          [
+            -76.977284,
+            39.021244
+          ],
+          [
+            -76.977371,
+            39.021417
+          ],
+          [
+            -76.977376,
+            39.021425
+          ],
+          [
+            -76.977382,
+            39.021431
+          ],
+          [
+            -76.97739,
+            39.021437
+          ],
+          [
+            -76.977399,
+            39.021441
+          ],
+          [
+            -76.977409,
+            39.021444
+          ],
+          [
+            -76.97742,
+            39.021446
+          ],
+          [
+            -76.977431,
+            39.021446
+          ],
+          [
+            -76.978974,
+            39.021331
+          ],
+          [
+            -76.978982,
+            39.02133
+          ],
+          [
+            -76.978991,
+            39.021327
+          ],
+          [
+            -76.979077,
+            39.021298
+          ],
+          [
+            -76.979087,
+            39.021294
+          ],
+          [
+            -76.979096,
+            39.021288
+          ],
+          [
+            -76.979103,
+            39.021281
+          ],
+          [
+            -76.979108,
+            39.021273
+          ],
+          [
+            -76.979111,
+            39.021264
+          ],
+          [
+            -76.979304,
+            39.020374
+          ],
+          [
+            -76.979305,
+            39.020366
+          ],
+          [
+            -76.979303,
+            39.020296
+          ],
+          [
+            -76.979302,
+            39.020288
+          ],
+          [
+            -76.979299,
+            39.02028
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "Hillandale Gateway staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2021/02/Hillandale-Gateway-Report-320180020A_120190220_-820190130_-1.29.21-FINAL.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Montgomery County development pipeline",
+      "url": "https://mcmaps.org/server11/rest/services/PipelineWithDPS/MapServer/0",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Housing Opportunities Commission and The Duffie Companies"
+  },
+  "notes": "Two 11-story buildings (155 age-restricted and 308 other apartments) replacing the demolished Holly Hall apartments. Two small retail buildings are not modeled. The garage height is an estimate.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses.footprint",
+      "masses.topM",
+      "dates.constructionStart"
+    ]
+  },
+  "groundElevationM": 59.5
+}

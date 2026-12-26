@@ -1,0 +1,215 @@
+{
+  "jurisdiction": "montgomery",
+  "batch": 27,
+  "draft": true,
+  "id": "6610-rockledge-drive",
+  "name": "6610 Rockledge Drive",
+  "caseNumbers": [
+    "E20270020",
+    "81979044A"
+  ],
+  "address": "6610 Rockledge Drive",
+  "neighborhood": "Rock Spring",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-08-06",
+      "note": "Site plan amendment filed"
+    },
+    {
+      "status": "approved",
+      "date": "2026-12-17",
+      "note": "Planning Board approved the expedited approval plan (press)"
+    }
+  ],
+  "dates": {
+    "approved": "2026-12-17"
+  },
+  "program": {
+    "residentialUnits": 295,
+    "parkingSpaces": 356
+  },
+  "heightFt": 85,
+  "stories": 6,
+  "masses": [
+    {
+      "name": "Residential building",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.133321,
+              39.02966
+            ],
+            [
+              -77.133053,
+              39.029616
+            ],
+            [
+              -77.133104,
+              39.029472
+            ],
+            [
+              -77.132746,
+              39.029424
+            ],
+            [
+              -77.132802,
+              39.029234
+            ],
+            [
+              -77.133097,
+              39.02928
+            ],
+            [
+              -77.133135,
+              39.029305
+            ],
+            [
+              -77.133149,
+              39.029183
+            ],
+            [
+              -77.133098,
+              39.029079
+            ],
+            [
+              -77.13297,
+              39.029093
+            ],
+            [
+              -77.132923,
+              39.028921
+            ],
+            [
+              -77.13312,
+              39.028898
+            ],
+            [
+              -77.133084,
+              39.028801
+            ],
+            [
+              -77.133028,
+              39.028705
+            ],
+            [
+              -77.132608,
+              39.028763
+            ],
+            [
+              -77.132565,
+              39.028587
+            ],
+            [
+              -77.133291,
+              39.028488
+            ],
+            [
+              -77.133316,
+              39.028559
+            ],
+            [
+              -77.133444,
+              39.029174
+            ],
+            [
+              -77.133385,
+              39.029387
+            ],
+            [
+              -77.133321,
+              39.02966
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 25.91,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.133402,
+            39.029248
+          ],
+          [
+            -77.133283,
+            39.029382
+          ],
+          [
+            -77.133164,
+            39.0293
+          ],
+          [
+            -77.132953,
+            39.029207
+          ],
+          [
+            -77.132847,
+            39.028776
+          ],
+          [
+            -77.132926,
+            39.028766
+          ],
+          [
+            -77.132913,
+            39.028591
+          ],
+          [
+            -77.133283,
+            39.028571
+          ],
+          [
+            -77.133389,
+            39.028971
+          ],
+          [
+            -77.133309,
+            39.029074
+          ],
+          [
+            -77.133402,
+            39.029248
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "6610 Rockledge Drive staff report",
+      "url": "https://montgomeryplanningboard.org/wp-content/uploads/2026/12/E20270020-81979044A-F20270130-Staff-Report-Final.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "Bethesda Magazine on the approval",
+      "url": "https://bethesdamagazine.com/2026/12/17/office-conversion-rockledge-drive-westfield-montgomery/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Rockledge Associates"
+  },
+  "notes": "Replaces the vacant office building and keeps the existing garage. Five storeys above a podium; 85 ft is the approved maximum.",
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "stories"
+    ]
+  },
+  "groundElevationM": 75.5
+}

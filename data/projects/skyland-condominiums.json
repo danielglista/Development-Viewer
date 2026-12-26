@@ -1,0 +1,164 @@
+{
+  "id": "skyland-condominiums",
+  "jurisdiction": "dc",
+  "batch": 29,
+  "draft": true,
+  "name": "Skyland Town Center",
+  "caseNumbers": [
+    "ZC 09-03I"
+  ],
+  "address": "2704 Marion Barry Ave SE",
+  "neighborhood": "Skyland",
+  "kind": "new",
+  "status": "approved",
+  "statusHistory": [
+    {
+      "status": "approved",
+      "date": "2026-03-02",
+      "note": "ZC 09-03I replaced the approved senior building with a 24-unit condominium building (order effective 2026-07-24). No building permit found for it"
+    }
+  ],
+  "dates": {
+    "approved": "2026-03-02"
+  },
+  "program": {
+    "residentialUnits": 24
+  },
+  "heightFt": 54,
+  "stories": 4,
+  "masses": [
+    {
+      "name": "Condominium building, walls to eaves",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.968089,
+              38.862123
+            ],
+            [
+              -76.967987,
+              38.861937
+            ],
+            [
+              -76.967526,
+              38.862093
+            ],
+            [
+              -76.967629,
+              38.862278
+            ],
+            [
+              -76.968089,
+              38.862123
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 12.3,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Pitched roof (drawn as a block)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.967992,
+              38.862106
+            ],
+            [
+              -76.967936,
+              38.862004
+            ],
+            [
+              -76.967623,
+              38.862109
+            ],
+            [
+              -76.96768,
+              38.862212
+            ],
+            [
+              -76.967992,
+              38.862106
+            ]
+          ]
+        ]
+      },
+      "baseM": 12.3,
+      "topM": 16.46,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.968089,
+            38.862123
+          ],
+          [
+            -76.967987,
+            38.861937
+          ],
+          [
+            -76.967526,
+            38.862093
+          ],
+          [
+            -76.967629,
+            38.862278
+          ],
+          [
+            -76.968089,
+            38.862123
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "ZC 09-03I: order and architectural plans (Exhibits 3A3, 3A4 and 30)",
+      "url": "https://app.dcoz.dc.gov/CaseReport/PCaseReportPage.aspx?case_id=09-03I",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf pipeline: Skyland condominium final phase (listed as under construction)",
+      "url": "https://dc.urbanturf.com/pipeline/1289/Skyland_Town_Center_Condominium_Final_Phase",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "WC Smith: Skyland Town Center",
+      "url": "https://wcsmith.com/development/skyland-town-center/",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "WC Smith",
+    "architect": "NVR (building model)"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "status",
+      "masses.footprint",
+      "groundElevationM",
+      "stories"
+    ]
+  },
+  "notes": "Unreviewed draft. Plans show four floors and a 54 ft pitched roof; UrbanTurf says five stories. UrbanTurf lists it as under construction, but no building permit was found. Placed from the site plan against the townhouse lots. The address is the one UrbanTurf gives.",
+  "groundElevationM": 47.3
+}

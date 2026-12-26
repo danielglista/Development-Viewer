@@ -1,0 +1,486 @@
+{
+  "jurisdiction": "prince-georges",
+  "batch": 33,
+  "draft": true,
+  "id": "metro-grove-suitland",
+  "name": "Metro Grove",
+  "caseNumbers": [
+    "DET-2024-017"
+  ],
+  "address": "4315 and 4319 Silver Hill Road",
+  "neighborhood": "Suitland",
+  "kind": "new",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-05-11",
+      "note": "Filed. The Planning Board adopted its approval on September 3, 2026; District Council review is pending, with oral argument set for January 25, 2027"
+    }
+  ],
+  "dates": {
+    "filed": "2026-05-11"
+  },
+  "program": {
+    "residentialUnits": 250
+  },
+  "heightFt": 56,
+  "stories": 5,
+  "masses": [
+    {
+      "name": "Building 1",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.93333,
+              38.842267
+            ],
+            [
+              -76.933308,
+              38.842274
+            ],
+            [
+              -76.933317,
+              38.842296
+            ],
+            [
+              -76.933001,
+              38.842355
+            ],
+            [
+              -76.932976,
+              38.84235
+            ],
+            [
+              -76.932963,
+              38.84232
+            ],
+            [
+              -76.932804,
+              38.842335
+            ],
+            [
+              -76.932775,
+              38.842249
+            ],
+            [
+              -76.932741,
+              38.842242
+            ],
+            [
+              -76.932563,
+              38.842041
+            ],
+            [
+              -76.932697,
+              38.841963
+            ],
+            [
+              -76.932722,
+              38.841966
+            ],
+            [
+              -76.932932,
+              38.842181
+            ],
+            [
+              -76.932967,
+              38.842193
+            ],
+            [
+              -76.933267,
+              38.842137
+            ],
+            [
+              -76.933286,
+              38.842171
+            ],
+            [
+              -76.93333,
+              38.842267
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.3,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 2",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.93282,
+              38.841672
+            ],
+            [
+              -76.932362,
+              38.841831
+            ],
+            [
+              -76.9323,
+              38.841716
+            ],
+            [
+              -76.932316,
+              38.841708
+            ],
+            [
+              -76.932203,
+              38.84151
+            ],
+            [
+              -76.932222,
+              38.841503
+            ],
+            [
+              -76.93214,
+              38.841346
+            ],
+            [
+              -76.932175,
+              38.841334
+            ],
+            [
+              -76.932084,
+              38.841065
+            ],
+            [
+              -76.932442,
+              38.84095
+            ],
+            [
+              -76.932513,
+              38.841114
+            ],
+            [
+              -76.9323,
+              38.84118
+            ],
+            [
+              -76.932397,
+              38.841346
+            ],
+            [
+              -76.932475,
+              38.84154
+            ],
+            [
+              -76.932519,
+              38.841618
+            ],
+            [
+              -76.932776,
+              38.84155
+            ],
+            [
+              -76.93282,
+              38.841672
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 16.3,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Building 3",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -76.932013,
+              38.840825
+            ],
+            [
+              -76.931859,
+              38.840849
+            ],
+            [
+              -76.931622,
+              38.840323
+            ],
+            [
+              -76.931838,
+              38.840287
+            ],
+            [
+              -76.931878,
+              38.840375
+            ],
+            [
+              -76.931853,
+              38.840385
+            ],
+            [
+              -76.931978,
+              38.840673
+            ],
+            [
+              -76.931959,
+              38.840681
+            ],
+            [
+              -76.932013,
+              38.840825
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 17.1,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -76.933318,
+            38.84216
+          ],
+          [
+            -76.933299,
+            38.842126
+          ],
+          [
+            -76.933297,
+            38.842124
+          ],
+          [
+            -76.932472,
+            38.840937
+          ],
+          [
+            -76.93247,
+            38.840934
+          ],
+          [
+            -76.931866,
+            38.840271
+          ],
+          [
+            -76.931862,
+            38.840267
+          ],
+          [
+            -76.931857,
+            38.840264
+          ],
+          [
+            -76.931851,
+            38.840262
+          ],
+          [
+            -76.931844,
+            38.84026
+          ],
+          [
+            -76.931837,
+            38.84026
+          ],
+          [
+            -76.931831,
+            38.840261
+          ],
+          [
+            -76.931615,
+            38.840297
+          ],
+          [
+            -76.931609,
+            38.840298
+          ],
+          [
+            -76.931603,
+            38.840301
+          ],
+          [
+            -76.931598,
+            38.840304
+          ],
+          [
+            -76.931594,
+            38.840308
+          ],
+          [
+            -76.93159,
+            38.840312
+          ],
+          [
+            -76.931588,
+            38.840317
+          ],
+          [
+            -76.931587,
+            38.840322
+          ],
+          [
+            -76.931588,
+            38.840327
+          ],
+          [
+            -76.931589,
+            38.840332
+          ],
+          [
+            -76.931826,
+            38.840858
+          ],
+          [
+            -76.931827,
+            38.840859
+          ],
+          [
+            -76.932268,
+            38.841726
+          ],
+          [
+            -76.932268,
+            38.841726
+          ],
+          [
+            -76.93233,
+            38.841841
+          ],
+          [
+            -76.932333,
+            38.841846
+          ],
+          [
+            -76.932775,
+            38.84235
+          ],
+          [
+            -76.93278,
+            38.842355
+          ],
+          [
+            -76.932786,
+            38.842358
+          ],
+          [
+            -76.932792,
+            38.84236
+          ],
+          [
+            -76.9328,
+            38.842362
+          ],
+          [
+            -76.932997,
+            38.842382
+          ],
+          [
+            -76.933003,
+            38.842382
+          ],
+          [
+            -76.933009,
+            38.842381
+          ],
+          [
+            -76.933325,
+            38.842322
+          ],
+          [
+            -76.933332,
+            38.84232
+          ],
+          [
+            -76.933338,
+            38.842318
+          ],
+          [
+            -76.933343,
+            38.842314
+          ],
+          [
+            -76.933347,
+            38.84231
+          ],
+          [
+            -76.93335,
+            38.842305
+          ],
+          [
+            -76.933363,
+            38.842276
+          ],
+          [
+            -76.933364,
+            38.84227
+          ],
+          [
+            -76.933364,
+            38.842264
+          ],
+          [
+            -76.933363,
+            38.842258
+          ],
+          [
+            -76.933319,
+            38.842162
+          ],
+          [
+            -76.933318,
+            38.84216
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "staff_report",
+      "title": "DET-2024-017 Planning Board staff report",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/70b7222b-45d9-4fb7-a03e-8e67b56e0e5a.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DET-2024-017 Planning Board resolution",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/50a319e5-9215-4f7d-b631-5a6f502cd849.pdf",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "gis",
+      "title": "Prince George's County detailed site plan layer",
+      "url": "https://gis.pgatlas.com/pgatlas/rest/services/DevelopmentActivities/MapServer/1",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "other",
+      "title": "DET-2024-017 District Council notice of oral argument, December 18, 2026",
+      "url": "https://princegeorgescountymd.legistar1.com/princegeorgescountymd/attachments/23151442-82de-495d-9bf4-d016aa6f5e12.pdf",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Silver Hill 9, LLC; Silver Hill 4, LLC; Silver Hill Land Owner, LLC",
+    "architect": "Architecture by Design"
+  },
+  "extraction": {
+    "model": "claude-sonnet-5-6",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "masses",
+      "status"
+    ]
+  },
+  "notes": "250 affordable units in three buildings (65, 135 and 50); Building 3 is phase 2. The report gives a maximum height of 61 ft; the drawn heights are 53.4 ft and 56 ft. The District Council elected to review the Planning Board approval and set oral argument for January 25, 2027, so it is marked proposed.",
+  "groundElevationM": 54
+}

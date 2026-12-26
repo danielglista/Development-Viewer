@@ -21,7 +21,7 @@
       "20978",
       "B2508195"
     ],
-    "name": "2626 Pennsylvania Ave NW (West End, nine-story apartments)",
+    "name": "2626 Pennsylvania Ave NW",
     "caseNumbers": [
       "BZA 20978",
       "B2508195"
@@ -124,7 +124,7 @@
       "B2401641",
       "22-17"
     ],
-    "name": "3427 Wisconsin Ave NW (Cleveland Park, 23 apartments)",
+    "name": "3427 Wisconsin Ave NW",
     "caseNumbers": [
       "B2401641",
       "B2606255",
@@ -222,7 +222,7 @@
       "20823",
       "B2403601"
     ],
-    "name": "5433 Georgia Ave NW (Brightwood, apartments over retail)",
+    "name": "5433 Georgia Ave NW",
     "caseNumbers": [
       "BZA 20823",
       "B2403601"
@@ -325,7 +325,7 @@
     "sourceIds": [
       "B2304117"
     ],
-    "name": "824 Upshur St NW (Petworth, 30 apartments)",
+    "name": "824 Upshur St NW",
     "caseNumbers": [
       "B2304117"
     ],
@@ -421,7 +421,7 @@
     "sourceIds": [
       "B2300297"
     ],
-    "name": "1001 17th St NE (Trinidad, 31 apartments)",
+    "name": "1001 17th St NE",
     "caseNumbers": [
       "B2300297"
     ],
@@ -517,7 +517,7 @@
       "B2405623",
       "23-06"
     ],
-    "name": "1515 9th St NW (Shaw, 40 apartments)",
+    "name": "1515 9th St NW",
     "caseNumbers": [
       "B2405623",
       "ZC 23-06"
@@ -615,7 +615,7 @@
       "21197",
       "B2408324"
     ],
-    "name": "The Barnett Aden (10 Q St NW, Truxton Circle)",
+    "name": "The Barnett Aden (10 Q St NW)",
     "caseNumbers": [
       "BZA 21197",
       "B2408324"
@@ -712,7 +712,7 @@
     "sourceIds": [
       "B2400901"
     ],
-    "name": "2420 Martin Luther King Jr Ave SE (Anacostia, apartments over retail)",
+    "name": "2420 Martin Luther King Jr Ave SE",
     "caseNumbers": [
       "B2400901"
     ],
@@ -808,7 +808,7 @@
     "sourceIds": [
       "B2408169"
     ],
-    "name": "2739 Martin Luther King Jr Ave SE (22 apartments)",
+    "name": "2739 Martin Luther King Jr Ave SE",
     "caseNumbers": [
       "B2408169"
     ],
@@ -904,7 +904,7 @@
     "sourceIds": [
       "B2303630"
     ],
-    "name": "1455 Church St NW (Logan Circle, 65 apartments)",
+    "name": "1455 Church St NW",
     "caseNumbers": [
       "B2303630"
     ],
@@ -1005,7 +1005,7 @@
     "sourceIds": [
       "B2211909"
     ],
-    "name": "838 20th St NE (Kingman Park, 27 apartments)",
+    "name": "838 20th St NE",
     "caseNumbers": [
       "B2211909"
     ],
@@ -1098,7 +1098,7 @@
       "B2109981",
       "B2604066"
     ],
-    "name": "4840 Georgia Ave NW (Petworth, apartments over an existing shop building)",
+    "name": "4840 Georgia Ave NW",
     "caseNumbers": [
       "B2109981",
       "B2604066"
@@ -1195,7 +1195,7 @@
     "sourceIds": [
       "22-35"
     ],
-    "name": "1329-1345 4th St NE (Union Market, two buildings)",
+    "name": "1329-1345 4th St NE",
     "caseNumbers": [
       "ZC 22-35",
       "ZC 22-35A",
@@ -1360,7 +1360,7 @@
     "sourceIds": [
       "96-13"
     ],
-    "name": "5333 Wisconsin Ave NW (Friendship Heights, apartments over retail)",
+    "name": "5333 Wisconsin Ave NW",
     "caseNumbers": [
       "ZC 96-13A",
       "ZC 96-13B"
@@ -1460,7 +1460,7 @@
     "sourceIds": [
       "22-36"
     ],
-    "name": "Takoma Metro apartments (7032 Eastern Ave NW)",
+    "name": "7032 Eastern Ave NW",
     "caseNumbers": [
       "ZC 22-36",
       "ZC 22-36A"
@@ -1562,7 +1562,7 @@
     "sourceIds": [
       "23-29"
     ],
-    "name": "Martin's View (4337 Martin Luther King Jr Ave SW, four buildings)",
+    "name": "Martin's View (4337 Martin Luther King Jr Ave SW)",
     "caseNumbers": [
       "ZC 23-29"
     ],
@@ -1742,7 +1742,7 @@
     "sourceIds": [
       "22-04"
     ],
-    "name": "Reed Street PUD (Reed and Franklin Streets NE, Brookland)",
+    "name": "Reed and Franklin Streets NE",
     "caseNumbers": [
       "ZC 22-04",
       "ZC 22-04A",
@@ -1908,7 +1908,7 @@
     "sourceIds": [
       "20-06"
     ],
-    "name": "1333 M St SE (three residential buildings by the Anacostia)",
+    "name": "1333 M St SE",
     "caseNumbers": [
       "ZC 20-06",
       "ZC 20-06A",
@@ -2083,7 +2083,7 @@
     "sourceIds": [
       "23-18"
     ],
-    "name": "Pleasant Grove Baptist Church development (1800 Hamlin St NE, senior apartments)",
+    "name": "Pleasant Grove Baptist Church (1800 Hamlin St NE)",
     "caseNumbers": [
       "ZC 23-18",
       "ZC 23-18A"
@@ -2186,7 +2186,7 @@
     "sourceIds": [
       "23-24"
     ],
-    "name": "Eckington Mews (1708-1710 1st St NE, 27 homes)",
+    "name": "Eckington Mews (1708-1710 1st St NE)",
     "caseNumbers": [
       "ZC 23-24"
     ],
@@ -2284,7 +2284,7 @@
     "sourceIds": [
       "21208"
     ],
-    "name": "2033 11th St NW (U Street, apartments and child care at Christian Tabernacle)",
+    "name": "2033 11th St NW",
     "caseNumbers": [
       "BZA 21208",
       "BZA 21208A"
@@ -2382,7 +2382,7 @@
     "sourceIds": [
       "21067"
     ],
-    "name": "2001 Rhode Island Ave NE (Woodridge, apartments over retail)",
+    "name": "2001 Rhode Island Ave NE",
     "caseNumbers": [
       "BZA 21067"
     ],
@@ -2478,7 +2478,7 @@
     "sourceIds": [
       "21410"
     ],
-    "name": "2318-2324 Nicholson St SE (Randle Highlands, 62 apartments)",
+    "name": "2318-2324 Nicholson St SE",
     "caseNumbers": [
       "BZA 21410"
     ],
@@ -2580,7 +2580,7 @@
     "sourceIds": [
       "21568"
     ],
-    "name": "802 Rhode Island Ave NE (Brentwood, 245 apartments)",
+    "name": "802 Rhode Island Ave NE",
     "caseNumbers": [
       "BZA 21568"
     ],
@@ -2676,7 +2676,7 @@
     "sourceIds": [
       "21428"
     ],
-    "name": "1518 M St NW (apartment addition behind Metropolitan AME Church)",
+    "name": "1518 M St NW",
     "caseNumbers": [
       "BZA 21428"
     ],
@@ -2784,7 +2784,7 @@
     "sourceIds": [
       "26-05"
     ],
-    "name": "2100 M St NW (West End, new office building)",
+    "name": "2100 M St NW",
     "caseNumbers": [
       "ZC 26-05"
     ],
@@ -2877,7 +2877,7 @@
       "20974",
       "20974B"
     ],
-    "name": "503-517 H St NW (Chinatown, extended-stay hotel behind historic fronts)",
+    "name": "503-517 H St NW",
     "caseNumbers": [
       "BZA 20974",
       "BZA 20974A",

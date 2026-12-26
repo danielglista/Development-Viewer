@@ -1,0 +1,328 @@
+{
+  "id": "3224-16th-st-nw",
+  "jurisdiction": "dc",
+  "batch": 28,
+  "draft": true,
+  "name": "3224 16th Street NW",
+  "caseNumbers": [
+    "HPA 26-84"
+  ],
+  "address": "3224 16th St NW",
+  "neighborhood": "Mount Pleasant",
+  "kind": "conversion",
+  "status": "proposed",
+  "statusHistory": [
+    {
+      "status": "proposed",
+      "date": "2026-04-23",
+      "note": "HPRB found the massing compatible (7-0, concept review); revised concept HPA 26-84 was noticed in October 2026"
+    }
+  ],
+  "dates": {},
+  "program": {
+    "residentialUnits": 87
+  },
+  "heightFt": 75,
+  "stories": 7,
+  "masses": [
+    {
+      "name": "Historic mansion (21 condos)",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.036891,
+              38.931663
+            ],
+            [
+              -77.036745,
+              38.931656
+            ],
+            [
+              -77.036745,
+              38.931449
+            ],
+            [
+              -77.036988,
+              38.931449
+            ],
+            [
+              -77.036996,
+              38.931493
+            ],
+            [
+              -77.036934,
+              38.931587
+            ],
+            [
+              -77.036891,
+              38.931606
+            ],
+            [
+              -77.036891,
+              38.931663
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 15,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Addition over the school wing",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.037069,
+              38.93144
+            ],
+            [
+              -77.036748,
+              38.93144
+            ],
+            [
+              -77.036748,
+              38.931178
+            ],
+            [
+              -77.037106,
+              38.931317
+            ],
+            [
+              -77.037069,
+              38.93144
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 23,
+      "use": "residential",
+      "roof": "flat"
+    },
+    {
+      "name": "Addition at 1604 Park Road",
+      "footprint": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              -77.03698,
+              38.931665
+            ],
+            [
+              -77.036915,
+              38.931644
+            ],
+            [
+              -77.037069,
+              38.931405
+            ],
+            [
+              -77.037154,
+              38.931386
+            ],
+            [
+              -77.03698,
+              38.931665
+            ]
+          ]
+        ]
+      },
+      "baseM": 0,
+      "topM": 20,
+      "use": "residential",
+      "roof": "flat"
+    }
+  ],
+  "demolition": [
+    {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            -77.036904,
+            38.931644
+          ],
+          [
+            -77.036979,
+            38.931674
+          ],
+          [
+            -77.036988,
+            38.931674
+          ],
+          [
+            -77.036994,
+            38.931671
+          ],
+          [
+            -77.037174,
+            38.931385
+          ],
+          [
+            -77.037175,
+            38.931378
+          ],
+          [
+            -77.037169,
+            38.931373
+          ],
+          [
+            -77.037099,
+            38.931346
+          ],
+          [
+            -77.037118,
+            38.931316
+          ],
+          [
+            -77.037114,
+            38.931307
+          ],
+          [
+            -77.03675,
+            38.931167
+          ],
+          [
+            -77.036741,
+            38.931167
+          ],
+          [
+            -77.036734,
+            38.931175
+          ],
+          [
+            -77.036732,
+            38.931398
+          ],
+          [
+            -77.036737,
+            38.931405
+          ],
+          [
+            -77.036737,
+            38.931458
+          ],
+          [
+            -77.036725,
+            38.931469
+          ],
+          [
+            -77.036721,
+            38.931496
+          ],
+          [
+            -77.036724,
+            38.931502
+          ],
+          [
+            -77.036737,
+            38.931512
+          ],
+          [
+            -77.036735,
+            38.931574
+          ],
+          [
+            -77.036727,
+            38.931575
+          ],
+          [
+            -77.036722,
+            38.931581
+          ],
+          [
+            -77.036721,
+            38.931645
+          ],
+          [
+            -77.036725,
+            38.931651
+          ],
+          [
+            -77.036737,
+            38.931653
+          ],
+          [
+            -77.036742,
+            38.931663
+          ],
+          [
+            -77.036773,
+            38.931665
+          ],
+          [
+            -77.036775,
+            38.931672
+          ],
+          [
+            -77.036782,
+            38.931676
+          ],
+          [
+            -77.036856,
+            38.931677
+          ],
+          [
+            -77.036866,
+            38.931673
+          ],
+          [
+            -77.036868,
+            38.931665
+          ],
+          [
+            -77.036901,
+            38.931662
+          ],
+          [
+            -77.036904,
+            38.931658
+          ],
+          [
+            -77.036904,
+            38.931644
+          ]
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "kind": "news",
+      "title": "UrbanTurf: New renderings show condos planned for historic 16th Street mansion",
+      "url": "https://dc.urbanturf.com/articles/blog/new_renderings_show_90_condos_planned_for_historic_16th_street_mansion/24726",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "kind": "news",
+      "title": "UrbanTurf: 3224 16th Street NW pipeline entry",
+      "url": "https://dc.urbanturf.com/pipeline/1346/3224_16th_Street_NW",
+      "retrieved": "2026-12-22"
+    }
+  ],
+  "credits": {
+    "developer": "Dila Development",
+    "architect": "2Plys"
+  },
+  "extraction": {
+    "model": "drafted by Claude Sonnet 5.6 (claude-sonnet-5-6) from public sources",
+    "extractedAt": "2026-12-22",
+    "lowConfidenceFields": [
+      "heightFt",
+      "masses.topM",
+      "masses.footprint",
+      "groundElevationM",
+      "stories",
+      "program.residentialUnits"
+    ]
+  },
+  "notes": "Unreviewed draft. Unit count is 87 in the current listing and 90 in earlier stories. The mansion stays; the other parts are rough blocks placed over the existing building, with five levels added to the two-story school wing. All heights are estimates.",
+  "groundElevationM": 29
+}
